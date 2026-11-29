@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-29 22:13+0000\n"
+"PO-Revision-Date: 2026-11-29 23:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -145,7 +145,7 @@ msgstr ""
 #: src/components/core/ConfigEditor.tsx:69
 #: src/components/core/ConfigEditor.tsx:70
 msgid "Copy to the clipboard"
-msgstr ""
+msgstr "Kopioi leikepöydälle"
 
 #: src/components/core/ConfigEditor.tsx:71
 #, fuzzy
@@ -229,7 +229,7 @@ msgstr "Käynnistä uudelleen"
 
 #: src/components/core/ExitInstallationDialog.tsx:82
 msgid "Shut down"
-msgstr ""
+msgstr "Sammuta"
 
 #. TRANSLATORS: action that closes the terminal, ending the session
 #. TRANSLATORS: menu entry that closes the terminal, closing the session
@@ -240,19 +240,18 @@ msgstr ""
 #: src/components/core/TerminalShell.tsx:38
 #: src/components/core/TerminalUnavailable.tsx:56
 msgid "Close terminal"
-msgstr ""
+msgstr "Sulje terminaali"
 
 #. TRANSLATORS: action that opens a terminal to inspect the failed installation
 #. TRANSLATORS: menu entry that opens the terminal
 #: src/components/core/InstallationFailed.tsx:62
 #: src/components/core/InstallerOptionsMenu.tsx:159
 msgid "Open terminal"
-msgstr ""
+msgstr "Avaa terminaali"
 
 #: src/components/core/InstallationFailed.tsx:69
-#, fuzzy
 msgid "Installation failed"
-msgstr "Paketin asennus epäonnistui"
+msgstr "Asennus epäonnistui"
 
 #: src/components/core/InstallationFailed.tsx:72
 msgid "Download logs to troubleshoot or share with support."
@@ -298,14 +297,12 @@ msgid "You can reboot the machine to log in to the new system."
 msgstr "Voit käynnistää laitteen uudelleen kirjautuaksesi uuteen järjestelmään."
 
 #: src/components/core/InstallationFinished.tsx:75
-#, fuzzy
 msgid "Installation complete"
-msgstr "Vain asennus"
+msgstr "Asennus valmis"
 
 #: src/components/core/InstallationProgress.tsx:49
-#, fuzzy
 msgid "Installation in progress"
-msgstr "Asennuslaitteet"
+msgstr "Asennus on käynnissä"
 
 #. TRANSLATORS: label for the system language selector
 #. TRANSLATORS: label for the installer interface language selector
@@ -455,14 +452,12 @@ msgid "You must fix these issues"
 msgstr ""
 
 #: src/components/core/LoginPage.tsx:39
-#, fuzzy
 msgid "Could not log in"
-msgstr "Kohteeseen %s ei voi yhdistää"
+msgstr "Ei voitu kirjautua sisään"
 
 #: src/components/core/LoginPage.tsx:40
-#, fuzzy
 msgid "Make sure that the passsword is correct and try again."
-msgstr "Kirjautuminen ei onnistunut. Tarkista, että salasana on oikea."
+msgstr "Varmista, että salasana on oikein, ja yritä uudelleen."
 
 #: src/components/core/LoginPage.tsx:44
 #, fuzzy
@@ -729,26 +724,21 @@ msgid "The system is rebooting"
 msgstr "Järjestelmä käynnistyy uudelleen"
 
 #: src/components/core/TeardownDialog.tsx:35
-#, fuzzy
 msgid "The system is shutting down"
-msgstr "Järjestelmä käynnistyy uudelleen"
+msgstr "Järjestelmä sammuu"
 
 #: src/components/core/TeardownDialog.tsx:48
-#, fuzzy
 msgid "The installer interface is no longer available."
-msgstr ""
-"Asennuksen käyttöliittymä ei ole enää käytettävissä, joten tämän ikkunan voi "
-"sulkea turvallisesti."
+msgstr "Asennuksen käyttöliittymä ei ole enää käytettävissä."
 
 #: src/components/core/TeardownDialog.tsx:53
 msgid "You can safely close this window."
-msgstr ""
+msgstr "Voit sulkea tämän ikkunan turvallisesti."
 
 #. TRANSLATORS: accessible text while the terminal panel is loading
 #: src/components/core/TerminalDock.tsx:145
-#, fuzzy
 msgid "Loading terminal"
-msgstr "Ladataan tallennustilaa"
+msgstr "Ladataan terminaalia"
 
 #. TRANSLATORS: accessible name for the divider used to resize the
 #. terminal panel by dragging or with the arrow keys
@@ -897,7 +887,7 @@ msgstr ""
 #: src/components/form/multi-select-field/messages.ts:61
 #, javascript-format
 msgid "%s added."
-msgstr ""
+msgstr "%s lisätty."
 
 #. TRANSLATORS: screen reader announcement when an entry is removed. %s is
 #. the entry value.
@@ -906,7 +896,7 @@ msgstr ""
 #: src/components/form/multi-select-field/messages.ts:81
 #, javascript-format
 msgid "%s removed."
-msgstr ""
+msgstr "%s poistettu."
 
 #. TRANSLATORS: screen reader announcement when an entry is moved to the
 #. input for editing. %s is the entry value.
@@ -990,9 +980,9 @@ msgstr "Tuote on jo rekisteröity"
 #. TRANSLATORS: said when the text the user typed names none of the values on
 #. offer, and the field only takes those. %s is the text.
 #: src/components/form/multi-select-field/messages.ts:75
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s is not available."
-msgstr "Ei saatavilla"
+msgstr "%s ei ole saatavilla."
 
 #. TRANSLATORS: said when a value returns to the text box, where the user can
 #. change it. %s is the value.
@@ -1011,7 +1001,7 @@ msgstr ""
 #. TRANSLATORS: said after a single press takes every value out of the field.
 #: src/components/form/multi-select-field/messages.ts:101
 msgid "All values removed."
-msgstr ""
+msgstr "Kaikki arvot poistettu."
 
 #. TRANSLATORS: said when the field starts showing every value it holds. %d
 #. is how many there are.
@@ -1234,9 +1224,8 @@ msgstr "Yksikään aikavyöhykkeistä ei täsmää suodattimeen."
 #: src/components/l10n/l10n-form/validations.ts:33
 #: src/components/storage/logical-volume-form/validations.ts:92
 #: src/components/storage/partition-form/validations.ts:76
-#, fuzzy
 msgid "Value is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Arvo vaaditaan"
 
 #. TRANSLATORS: First breadcrumb item, linking back to the main page
 #. where the whole installation can be reviewed.
@@ -1476,9 +1465,8 @@ msgid "Interface"
 msgstr "Käyttöliittymä"
 
 #: src/components/network/ConnectionDetails.tsx:333
-#, fuzzy
 msgid "MAC address"
-msgstr "Osoite"
+msgstr "MAC-osoite"
 
 #: src/components/network/ConnectionDetails.tsx:371
 msgid "Connected device"
@@ -1643,9 +1631,8 @@ msgstr "Laitteita ei saatavilla"
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:170
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:179
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:188
-#, fuzzy
 msgid "All"
-msgstr "kaikki"
+msgstr "Kaikki"
 
 #: src/components/network/ConnectionsTable.tsx:317
 #: src/components/network/ConnectionsTable.tsx:397
@@ -1670,9 +1657,8 @@ msgstr "Tiedot"
 #: src/components/network/ConnectionsTable.tsx:349
 #: src/components/network/connection-form/Form.tsx:429
 #: src/components/storage/iscsi/TargetsTable.tsx:227
-#, fuzzy
 msgid "Edit connection"
-msgstr "Muokkaa yhteyttä %s"
+msgstr "Muokkaa yhteyttä"
 
 #. TRANSLATORS: button label, connect to a Wi-Fi network
 #: src/components/network/ConnectionsTable.tsx:358
@@ -1773,14 +1759,12 @@ msgid ""
 msgstr ""
 
 #: src/components/network/NetworkPage.tsx:59
-#, fuzzy
 msgid "Add connection"
-msgstr "Muokkaa yhteyttä %s"
+msgstr "Lisää yhteys"
 
 #: src/components/network/NetworkPage.tsx:65
-#, fuzzy
 msgid "Connect to Wi-Fi network"
-msgstr "Wi-Fi-verkot"
+msgstr "Yhdistä Wi-Fi-verkkoon"
 
 #: src/components/network/NoPersistentConnectionsAlert.tsx:40
 msgid "Installed system may not have network connections"
@@ -1834,16 +1818,14 @@ msgid "WPA Password"
 msgstr "WPA-salasana"
 
 #: src/components/network/WifiConnectionForm.tsx:201
-#, fuzzy
 msgid "New Wi-Fi connection"
-msgstr "Wi-Fi-yhteyden lomake"
+msgstr "Uusi Wi-Fi-yhteys"
 
 #. TRANSLATORS: description for the "None" binding mode. The connection is
 #. not limited to a specific device.
 #: src/components/network/connection-form/BindingModeSelector.tsx:35
-#, fuzzy
 msgid "The connection is available for all devices"
-msgstr "Yhteys on saatavilla kaikille laitteille."
+msgstr "Yhteys on saatavilla kaikille laitteille"
 
 #. TRANSLATORS: option label for binding by device interface name (e.g. eth0).
 #: src/components/network/connection-form/BindingModeSelector.tsx:40
@@ -1886,9 +1868,8 @@ msgstr "Muokkaa sidosasetuksia"
 #: src/components/network/connection-form/DeviceSelector.tsx:121
 #: src/components/network/connection-form/Form.tsx:233
 #: src/components/network/connection-form/VlanFields.tsx:134
-#, fuzzy
 msgid "Device name"
-msgstr "Laitteen %s valikko"
+msgstr "Laitteen nimi"
 
 #. TRANSLATORS: helper text for the bond device name field.
 #: src/components/network/connection-form/BondFields.tsx:74
@@ -2041,16 +2022,14 @@ msgstr ""
 #. of the network device dialog, when no device is picked.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:211
 #: src/components/storage/DeviceSelectorModal.tsx:310
-#, fuzzy
 msgid "Select a device"
-msgstr "Valitse levy"
+msgstr "Valitse laite"
 
 #. TRANSLATORS: title of an error for a failed network connection save.
 #. Do not end with a period.
 #: src/components/network/connection-form/Form.tsx:175
-#, fuzzy
 msgid "The connection could not be saved"
-msgstr "Alullepanijan nimeä ei voi päivittää"
+msgstr "Yhteyttä ei voitu tallentaa"
 
 #. TRANSLATORS: checkbox label for custom DNS server configuration.
 #: src/components/network/connection-form/Form.tsx:289
@@ -2059,9 +2038,8 @@ msgstr ""
 
 #. TRANSLATORS: label for the DNS servers field.
 #: src/components/network/connection-form/Form.tsx:302
-#, fuzzy
 msgid "DNS servers"
-msgstr "Palvelimen IP"
+msgstr "DNS-palvelimet"
 
 #. TRANSLATORS: helper text for DNS servers field explaining the format.
 #: src/components/network/connection-form/Form.tsx:306
@@ -2093,21 +2071,18 @@ msgstr "Lisää toinen osoite"
 #. TRANSLATORS: title of the page shown when the requested connection
 #. profile does not exist. Do not end with a period.
 #: src/components/network/connection-form/Form.tsx:384
-#, fuzzy
 msgid "Connection not found"
-msgstr "Yhetyttä ei ole tai se on väinnyt"
+msgstr "Yhteyttä ei löytynyt"
 
 #. TRANSLATORS: body text on the connection not found page.
 #: src/components/network/connection-form/Form.tsx:386
-#, fuzzy
 msgid "The connection does not exist or is no longer available."
-msgstr "”%s” ei ole enää olemassa tai saatavilla."
+msgstr "Yhteyttä ei ole enää olemassa tai saatavilla."
 
 #. TRANSLATORS: breadcrumb label for the new-connection form.
 #: src/components/network/connection-form/Form.tsx:433
-#, fuzzy
 msgid "New connection"
-msgstr "Wi-Fi-yhteyden lomake"
+msgstr "Uusi yhteys"
 
 #. TRANSLATORS: description for automatic IP configuration mode.
 #: src/components/network/connection-form/IpFields.tsx:50
@@ -2136,46 +2111,39 @@ msgstr "Manuaalinen"
 #. TRANSLATORS: description for manual IP configuration mode.
 #: src/components/network/connection-form/IpFields.tsx:64
 msgid "Static addresses and gateway"
-msgstr ""
+msgstr "Kiinteät osoitteet ja yhdyskäytävä"
 
 #. TRANSLATORS: description for the disabled IP configuration mode.
 #: src/components/network/connection-form/IpFields.tsx:71
-#, fuzzy
 msgid "No IP configuration for this protocol"
-msgstr "Poista tämän levyn asetukset"
+msgstr "Tälle protokollalle ei ole määritetty IP-asetuksia"
 
 #. TRANSLATORS: label for the IPv4 or IPv6 settings dropdown.
 #: src/components/network/connection-form/IpFields.tsx:103
-#, fuzzy
 msgid "IPv4 Settings"
-msgstr "IP-asetukset"
+msgstr "IPv4-asetukset"
 
 #: src/components/network/connection-form/IpFields.tsx:103
-#, fuzzy
 msgid "IPv6 Settings"
-msgstr "IP-asetukset"
+msgstr "IPv6-asetukset"
 
 #. TRANSLATORS: label for the IP addresses field.
 #: src/components/network/connection-form/IpFields.tsx:105
-#, fuzzy
 msgid "IPv4 Addresses"
-msgstr "IP-osoitteet"
+msgstr "IPv4-osoitteet"
 
 #: src/components/network/connection-form/IpFields.tsx:105
-#, fuzzy
 msgid "IPv6 Addresses"
-msgstr "IP-osoitteet"
+msgstr "IPv6-osoitteet"
 
 #. TRANSLATORS: label for the IP gateway field.
 #: src/components/network/connection-form/IpFields.tsx:107
-#, fuzzy
 msgid "IPv4 Gateway"
-msgstr "Yhdyskäytävä"
+msgstr "IPv4-yhdyskäytävä"
 
 #: src/components/network/connection-form/IpFields.tsx:107
-#, fuzzy
 msgid "IPv6 Gateway"
-msgstr "Yhdyskäytävä"
+msgstr "IPv6-yhdyskäytävä"
 
 #. TRANSLATORS: helper text for IPv4 addresses field. Explains format and that prefix is auto-added.
 #: src/components/network/connection-form/IpFields.tsx:140
@@ -2189,14 +2157,12 @@ msgstr ""
 
 #. TRANSLATORS: validation error for an invalid IP address entry.
 #: src/components/network/connection-form/IpFields.tsx:148
-#, fuzzy
 msgid "Invalid IPv4 address"
-msgstr "Ei selvitettäviä konflikteja"
+msgstr "Virheellinen IPv4-osoite"
 
 #: src/components/network/connection-form/IpFields.tsx:148
-#, fuzzy
 msgid "Invalid IPv6 address"
-msgstr "Ei selvitettäviä konflikteja"
+msgstr "Virheellinen IPv6-osoite"
 
 #. TRANSLATORS: helper text for IPv4 gateway field explaining the format.
 #: src/components/network/connection-form/IpFields.tsx:168
@@ -2211,9 +2177,8 @@ msgstr ""
 #. TRANSLATORS: helper text for the ports field of a bond
 #. or a bridge, naming the two ways of filling it in.
 #: src/components/network/connection-form/PortsField.tsx:164
-#, fuzzy
 msgid "Choose devices or enter their names."
-msgstr "Valitse laite joka sidotaan nimellä"
+msgstr "Valitse laitteet tai kirjoita niiden nimet."
 
 #. TRANSLATORS: description for the 'Default' VLAN protocol option.
 #: src/components/network/connection-form/VlanFields.tsx:40
@@ -2278,47 +2243,44 @@ msgstr "Laitetta ei voi pienentää:"
 
 #. TRANSLATORS: validation error for the connection name field.
 #: src/components/network/connection-form/validations.ts:172
-#, fuzzy
 msgid "Name is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Nimi vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:188
-#, fuzzy
 msgid "At least one IPv4 address is required"
-msgstr "Ainakin yksi osoite tulee antaa valitussa tilassa"
+msgstr "Ainakin yksi IPv4-osoite vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:189
 msgid "Some IPv4 addresses are invalid"
-msgstr ""
+msgstr "Jotkut IPv4-osoitteet ovat virheellisiä"
 
 #: src/components/network/connection-form/validations.ts:196
 msgid "IPv4 gateway is required"
-msgstr ""
+msgstr "IPv4-yhdyskäytävä vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:197
 msgid "Invalid IPv4 gateway"
-msgstr ""
+msgstr "Virheellinen IPv4-yhdyskäytävä"
 
 #: src/components/network/connection-form/validations.ts:204
-#, fuzzy
 msgid "At least one IPv6 address is required"
-msgstr "Ainakin yksi osoite tulee antaa valitussa tilassa"
+msgstr "Ainakin yksi IPv6-osoite vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:205
 msgid "Some IPv6 addresses are invalid"
-msgstr ""
+msgstr "Jotkut IPv6-osoitteet ovat virheellisiä"
 
 #: src/components/network/connection-form/validations.ts:212
 msgid "IPv6 gateway is required"
-msgstr ""
+msgstr "IPv6-yhdyskäytävä vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:213
 msgid "Invalid IPv6 gateway"
-msgstr ""
+msgstr "Virheellinen IPv6-yhdyskäytävä"
 
 #: src/components/network/connection-form/validations.ts:221
 msgid "At least one DNS server is required"
-msgstr ""
+msgstr "Ainakin yksi DNS-palvelin vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:222
 msgid "Some DNS server addresses are invalid"
@@ -2345,9 +2307,8 @@ msgstr ""
 #: src/components/network/connection-form/validations.ts:261
 #: src/components/network/connection-form/validations.ts:287
 #: src/components/network/connection-form/validations.ts:334
-#, fuzzy
 msgid "Device name is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Laitteen nimi vaaditaan"
 
 #. TRANSLATORS: validation error for the bond mode name field.
 #: src/components/network/connection-form/validations.ts:263
@@ -2417,15 +2378,15 @@ msgstr "Asenna"
 
 #. TRANSLATORS: Button to confirm and start the installation
 #: src/components/overview/InstallButton.tsx:78
-#, fuzzy
 msgid "Confirm and install"
-msgstr "Vahvista asentaminen"
+msgstr "Vahvista ja asenna"
 
 #. TRANSLATORS: shown at the top of the install confirmation dialog.
 #: src/components/overview/InstallButton.tsx:86
 msgid ""
 "Confirming starts the installation immediately with the defined settings."
 msgstr ""
+"Vahvistamalla asennus käynnistyy välittömästi määritetyillä asetuksilla."
 
 #: src/components/overview/InstallButton.tsx:125
 msgid "Install"
@@ -2575,27 +2536,25 @@ msgstr ""
 
 #. TRANSLATORS: empty state title when the product to install was not found
 #: src/components/overview/OverviewPage.tsx:101
-#, fuzzy
 msgid "Product not found"
-msgstr "Sisältöä ei löytynyt"
+msgstr "Tuotetta ei löytynyt"
 
 #: src/components/overview/OverviewPage.tsx:105
 msgid ""
 "The product was not found in the repositories so it is not possible to "
 "proceed with the installation."
-msgstr ""
+msgstr "Tuotetta ei löytynyt asennuslähteistä, joten asennusta ei voida jatkaa."
 
 #: src/components/overview/RegistrationSummary.tsx:36
-#, fuzzy
 msgid "Registered without a code"
-msgstr "Rekisteröintikoodi"
+msgstr "Rekisteröity ilman koodia"
 
 #. TRANSLATORS: Brief summary about the product registration.
 #. %s will be replaced with the last 4 digits of the registration code.
 #: src/components/overview/RegistrationSummary.tsx:41
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Using code ending in %s"
-msgstr "Käytetään %d yhteyttä: %s"
+msgstr "Käytetään koodia, joka loppuu %s"
 
 #: src/components/overview/RegistrationSummary.tsx:72
 #: src/components/product/ProductRegistrationPage.tsx:228
@@ -2608,9 +2567,8 @@ msgid "Not registered yet"
 msgstr "Ei valittu vielä"
 
 #: src/components/overview/RegistrationSummary.tsx:75
-#, fuzzy
 msgid "Registered"
-msgstr "Rekisteröi"
+msgstr "Rekisteröity"
 
 #. TRANSLATORS: count of patterns picked on top of the default selection.
 #. %d is a number.
@@ -2625,16 +2583,15 @@ msgstr[1] "Käytä levyä %s llisäosioihin"
 #. TRANSLATORS: shown in the software summary when no desktop is selected.
 #: src/components/overview/SoftwareSummary.tsx:72
 #: src/components/software/NoDesktopAlert.tsx:51
-#, fuzzy
 msgid "No desktop selected"
-msgstr "automaattisesti valittu"
+msgstr "Työpöytää ei ole valittu"
 
 #: src/components/overview/SoftwareSummary.tsx:88
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d desktop selected"
 msgid_plural "%d desktops selected"
-msgstr[0] "automaattisesti valittu"
-msgstr[1] "automaattisesti valittu"
+msgstr[0] "%d työpöytä valittu"
+msgstr[1] "%d työpöytää valittu"
 
 #. TRANSLATORS: shown in the software summary when the user hasn't picked
 #. anything on top of the product's default selection.
@@ -2740,9 +2697,9 @@ msgstr "Muisti"
 
 #. TRANSLATORS: system hostname in summary. %s is the hostname.
 #: src/components/overview/SystemSummary.tsx:43
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Name %s"
-msgstr "Nimi"
+msgstr "Nimi %s"
 
 #. TRANSLATORS: explanation shown when hostname is transient (not static)
 #: src/components/overview/SystemSummary.tsx:57
