@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-26 19:14+0000\n"
+"PO-Revision-Date: 2026-11-29 19:13+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sk/>\n"
@@ -1134,7 +1134,7 @@ msgstr "Odstrániť %s"
 #. dialog, since the ellipsis ending its text says nothing when read aloud.
 #: src/components/form/primitives/FooterEntryOption.tsx:98
 msgid "Opens a dialog"
-msgstr ""
+msgstr "Otvorí dialóg"
 
 #. TRANSLATORS: %d will be replaced with a number of duplicate entries skipped.
 #: src/components/form/primitives/entry-helpers.ts:128
@@ -1166,7 +1166,7 @@ msgstr "%d položiek bolo pridaných, %d bolo neplatných."
 #: src/components/form/primitives/entry-helpers.ts:145
 #, javascript-format
 msgid "%d entries added, %d not available."
-msgstr ""
+msgstr "%d položiek bolo pridaných, %d bolo nedostupných."
 
 #: src/components/form/primitives/entry-helpers.ts:151
 #, javascript-format
@@ -1179,6 +1179,8 @@ msgstr ""
 #, javascript-format
 msgid "%d entries added, %d not available, %d duplicates skipped."
 msgstr ""
+"%d položiek bolo pridaných, %d bolo nedostupných, %d duplikátov bolo "
+"preskočených."
 
 #. TRANSLATORS: screen reader announcement when all invalid entries are
 #. cleared at once. %d is the number of removed entries.
@@ -1193,6 +1195,9 @@ msgid ""
 "and keyboard layout can be adjusted using the [language and keyboard] option "
 "at the top bar."
 msgstr ""
+"Toto sú nastavenia pre produkt, ktorý sa má nainštalovať. Jazyk inštalátora "
+"a rozloženie klávesnice je možné upraviť pomocou možnosti [jazyk a "
+"klávesnica] v hornom paneli."
 
 #: src/components/l10n/L10nPage.tsx:47
 msgid ""
@@ -2836,7 +2841,7 @@ msgstr ""
 #: src/components/product/ProductSelectionPage.tsx:173
 #: src/components/product/ProductSelectionPage.tsx:177
 msgid "Select a product"
-msgstr ""
+msgstr "Vybrať produkt"
 
 #: src/components/product/ProductSelectionPage.tsx:200
 msgid "Select a mode and confirm your choice."
@@ -2862,16 +2867,16 @@ msgstr ""
 #: src/components/product/RegistrationExtension.tsx:53
 #, javascript-format
 msgid "The extension has been registered with key %s."
-msgstr ""
+msgstr "Rozšírenie bolo zaregistrované pomocou kľúča %s."
 
 #: src/components/product/RegistrationExtension.tsx:57
 msgid "The extension was registered without any registration code."
-msgstr ""
+msgstr "Rozšírenie bolo zaregistrované bez akéhokoľvek registračného kódu."
 
 #. TRANSLATORS: Beta version label
 #: src/components/product/RegistrationExtension.tsx:129
 msgid "Beta"
-msgstr ""
+msgstr "Beta"
 
 #. TRANSLATORS: Label for recommended extensions
 #: src/components/product/RegistrationExtension.tsx:135
@@ -2891,7 +2896,7 @@ msgstr ""
 #. TRANSLATORS: warning title, the extension is not available on the server and cannot be registered
 #: src/components/product/RegistrationExtension.tsx:183
 msgid "Not available"
-msgstr ""
+msgstr "Nie je k dispozícii"
 
 #. TRANSLATORS: warning message, the extension is not available on the server and cannot be registered
 #: src/components/product/RegistrationExtension.tsx:186
@@ -2899,6 +2904,8 @@ msgid ""
 "This extension is not available on the server. Ask the server administrator "
 "to mirror the extension."
 msgstr ""
+"Toto rozšírenie nie je na serveri k dispozícii. Požiadajte administrátora "
+"servera o zrkadlenie tohto rozšírenia."
 
 #. TRANSLATORS: Text used for the license acceptance checkbox. %s will be
 #. replaced with the product name and the text in the square brackets [] is
@@ -6245,7 +6252,7 @@ msgstr ""
 #. because its cable is unplugged
 #: src/utils/network.ts:86
 msgid "Unavailable"
-msgstr "Nie je k dispozícii"
+msgstr "Nedostupné"
 
 #. TRANSLATORS: state of a network device that is establishing a connection
 #: src/utils/network.ts:88
