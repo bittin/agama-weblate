@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-11-29 21:14+0000\n"
+"PO-Revision-Date: 2026-11-29 22:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -117,7 +117,7 @@ msgstr ""
 
 #: agama-cli/src/auth.rs:141
 msgid "Please enter the root password:"
-msgstr ""
+msgstr "Syötä pääkäyttäjän salasana:"
 
 #. TRANSLATORS: {0} is a host name
 #: agama-cli/src/auth.rs:179
@@ -126,9 +126,8 @@ msgstr ""
 
 #. TRANSLATORS: CLI help for: agama probe
 #: agama-cli/src/commands.rs:42
-#, fuzzy
 msgid "Analyze the system"
-msgstr "Valmistele järjestelmä"
+msgstr "Analysoi järjestelmä"
 
 #. TRANSLATORS: CLI help for: agama probe (details)
 #: agama-cli/src/commands.rs:44
@@ -404,7 +403,7 @@ msgstr ""
 #. TRANSLATORS: CLI help for: agama logs store
 #: agama-cli/src/logs.rs:50
 msgid "Collect and store the logs in a tar archive"
-msgstr ""
+msgstr "Kerää ja tallenna lokit tar-arkistoon"
 
 #. TRANSLATORS: CLI help for: agama logs store --destination <DESTINATION>
 #: agama-cli/src/logs.rs:58
@@ -441,7 +440,7 @@ msgstr ""
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:49
 msgid "Hostname"
-msgstr ""
+msgstr "Isäntänimi"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:51
@@ -496,7 +495,7 @@ msgstr "Käyttäjät"
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:71
 msgid "Proxy"
-msgstr ""
+msgstr "Välityspalvelin"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:73
@@ -527,11 +526,11 @@ msgstr "Asennus epäonnistui."
 
 #: agama-cli/src/monitor/ui/content.rs:69
 msgid "Use the \"agama logs\" command to collect the logs."
-msgstr ""
+msgstr "Käytä komentoa ”agama logs” lokitietojen keräämiseen."
 
 #: agama-cli/src/monitor/ui/content.rs:100
 msgid "Action needed:"
-msgstr ""
+msgstr "Tarvittava toimenpide:"
 
 #: agama-cli/src/monitor/ui/content.rs:108
 msgid "No product has been selected yet."
@@ -599,7 +598,7 @@ msgstr "Tuote: "
 
 #: agama-cli/src/monitor/ui/summary.rs:50
 msgid "Stage: "
-msgstr ""
+msgstr "Vaihe: "
 
 #: agama-cli/src/monitor/ui/summary.rs:51
 msgid "Status: "
@@ -632,7 +631,7 @@ msgstr "Määritetään"
 
 #: agama-cli/src/monitor/ui/summary.rs:104
 msgid "Finished"
-msgstr ""
+msgstr "Valmistunut"
 
 #: agama-cli/src/monitor/ui/summary.rs:119
 msgid "Not selected yet"
@@ -843,9 +842,8 @@ msgid "Preparing the software proposal"
 msgstr "Valmistellaan ohjelmistoehdotusta"
 
 #: agama-manager/src/actions.rs:769
-#, fuzzy
 msgid "Configuring SELinux"
-msgstr "Tehdään DASD-laitteiden asetuksia"
+msgstr "Määritetään SELinuxia"
 
 #: agama-network/src/service.rs:163
 msgid "Writing network configuration"
@@ -971,7 +969,7 @@ msgstr "Ohjelmistoehdotusta ei voi luoda sisäisen virheen takia."
 
 #: agama-software/src/zypp_server.rs:300
 msgid "Starting packages installation"
-msgstr ""
+msgstr "Aloitetaan pakettien asennusta"
 
 #: agama-software/src/zypp_server.rs:313
 msgid "Packages download and installation failed. Would you like to try again?"
@@ -984,11 +982,11 @@ msgstr "Asenna ohjelmistoja"
 
 #: agama-software/src/zypp_server.rs:373
 msgid "Updating the list of repositories"
-msgstr "Päivitetään ohjelmalähteiden luetteloa"
+msgstr "Päivitetään asennuslähteiden luetteloa"
 
 #: agama-software/src/zypp_server.rs:374
 msgid "Refreshing metadata from the repositories"
-msgstr "Päivitetään metatietoja ohjelmalähteistä"
+msgstr "Virkistetään metatietoja asennuslähteistä"
 
 #: agama-software/src/zypp_server.rs:375
 msgid "Calculating the software proposal"
@@ -1001,23 +999,23 @@ msgstr "Rekisteröidään järjestelmää"
 #. TRANSLATORS: %s is the alias of the repository.
 #: agama-software/src/zypp_server.rs:456
 msgid "Could not remove the repository %s"
-msgstr "Ohjelmalähdettä %s ei voi poistaa"
+msgstr "Asennuslähdettä %s ei voitu poistaa"
 
 #: agama-software/src/zypp_server.rs:477
 msgid "Could not read the repositories"
-msgstr "Ohjelmalähteitä ei voi lukea"
+msgstr "Asennuslähteitä ei voitu lukea"
 
 #: agama-software/src/zypp_server.rs:513
 msgid ""
 "Failed to find the product in the repositories. You might need to register "
 "the system."
 msgstr ""
-"Tuotetta ei löydy ohjelmalähteistä. Järjestelmä tulee mahdollisesti "
+"Tuotetta ei löytynyt asennuslähteistä. Järjestelmä tulee mahdollisesti "
 "rekisteröidä."
 
 #: agama-software/src/zypp_server.rs:516
 msgid "Failed to find the product in the repositories."
-msgstr "Tuotetta ei löydy ohjelmalähteistä."
+msgstr "Tuotetta ei löytynyt asennuslähteistä."
 
 #: agama-software/src/zypp_server.rs:579
 msgid "There are conflicts in the software selection"
@@ -1027,26 +1025,26 @@ msgstr "Ohjelmistovalinnoissa on ristiriitoja"
 #. and the second %s is the name of the resolvable.
 #: agama-software/src/zypp_server.rs:606
 msgid "Could not select %s '%s' for installation"
-msgstr "Asennukseen ei voi valita: %s ”%s”"
+msgstr "Asennukseen ei voitu valita: %s ”%s”"
 
 #: agama-software/src/zypp_server.rs:1024
 msgid "Failed to register the system"
-msgstr "Järjestelmä rekisteröinti ei onnistu"
+msgstr "Järjestelmän rekisteröinti ei onnistunut"
 
 #: agama-users/src/service.rs:177
 msgid ""
 "Defining a user, setting the root password or a SSH public key is required"
 msgstr ""
-"Määritetään käyttäjää, pääkäyttäjän salasana tai julkinen SSH-avain vaaditaan"
+"Käyttäjän määrittäminen, pääkäyttäjän salasanan tai SSH-julkisen avaimen "
+"asettaminen vaaditaan"
 
 #: agama-users/src/service.rs:190
 msgid "First user information is incomplete"
-msgstr "Ensimmäisen käyttäjän tiedot eivät ole riittävät"
+msgstr "Ensimmäisen käyttäjän tiedot ovat puutteelliset"
 
 #: agama-utils/src/api/problem_details.rs:129
-#, fuzzy
 msgid "Schema validation failed"
-msgstr "Asenna ohjelmistoja"
+msgstr "Skeeman validointi epäonnistui"
 
 #: agama-utils/src/api/problem_details.rs:131
 msgid "The provided configuration does not match the required schema"
