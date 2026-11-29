@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-29 20:13+0000\n"
+"PO-Revision-Date: 2026-11-29 21:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -294,10 +294,8 @@ msgstr ""
 "suoraan uudeen käynnistyslataimeen."
 
 #: src/components/core/InstallationFinished.tsx:68
-#, fuzzy
 msgid "You can reboot the machine to log in to the new system."
-msgstr ""
-"Laite voidaan nyt käynnistää uudelleen uuteen järjestelmään kirjautumiseksi."
+msgstr "Voit käynnistää laitteen uudelleen kirjautuaksesi uuteen järjestelmään."
 
 #: src/components/core/InstallationFinished.tsx:75
 #, fuzzy
