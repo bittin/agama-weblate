@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-11-29 20:14+0000\n"
+"PO-Revision-Date: 2026-11-29 21:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
@@ -76,7 +76,7 @@ msgstr "Kirjoitetaan alkulatausohjelman asetuksia"
 #. @raise [RuntimeError] If there is an unexpected error or the user decides to abort.
 #: service/lib/agama/dbus/storage/manager.rb:213
 msgid "Finishing installation"
-msgstr "Viimeistellään asennusta"
+msgstr "Viimeistelee asennusta"
 
 #. Implementation for the API method #Umount.
 #: service/lib/agama/dbus/storage/manager.rb:221
