@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-29 23:13+0000\n"
+"PO-Revision-Date: 2026-11-30 00:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2749,20 +2749,20 @@ msgstr ""
 
 #. TRANSLATORS: %s is either "root" or a username like 'jdoe'
 #: src/components/overview/UsersSummary.tsx:75
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Using %s account"
-msgstr "Käytetään [%s]-näppämistöä"
+msgstr "Käytetään %s-tiliä"
 
 #. TRANSLATORS: shown when no user accounts are configured yet
 #: src/components/overview/UsersSummary.tsx:88
 #: src/components/storage/UnusedMenu.tsx:33
 msgid "Not configured yet"
-msgstr "Asetuksia ei ole vielä tehty"
+msgstr "Ei vielä määritetty"
 
 #: src/components/overview/UsersSummary.tsx:97
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Using %s and %s accounts"
-msgstr "Käytetään [%s]-näppämistöä"
+msgstr "Käytetään %s- ja %s-tilejä"
 
 #. TRANSLATORS: both user accounts have SSH public keys configured
 #: src/components/overview/UsersSummary.tsx:127
@@ -2856,9 +2856,8 @@ msgid "Extensions"
 msgstr "Laajennukset"
 
 #: src/components/product/ProductSelectionPage.tsx:95
-#, fuzzy
 msgid "Current selection"
-msgstr "Väärä valinta"
+msgstr "Nykyinen valinta"
 
 #: src/components/product/ProductSelectionPage.tsx:128
 msgid "View license"
@@ -3010,9 +3009,8 @@ msgid "Choose a mode"
 msgstr "Vaihda tuotetta"
 
 #: src/components/product/product-selection-form/Form.tsx:165
-#, fuzzy
 msgid "Choose a product"
-msgstr "Vaihda tuotetta"
+msgstr "Valitse tuote"
 
 #: src/components/product/product-selection-form/Form.tsx:169
 #, fuzzy, javascript-format
@@ -3053,9 +3051,8 @@ msgid "License acceptance required"
 msgstr "Kaikki kentät vaaditaan"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:118
-#, fuzzy
 msgid "Show more"
-msgstr "Näytä enemmän toimintoja"
+msgstr "Näytä lisää"
 
 #. TRANSLATORS: button to dismiss the error alert and clear the registration data
 #: src/components/product/registration-form/Form.tsx:130
@@ -3103,15 +3100,13 @@ msgstr "Rekisteröintikoodi"
 
 #. TRANSLATORS: Clickable text to hide technical details at a popup window
 #: src/components/questions/ExpandableTechnicalSection.tsx:40
-#, fuzzy
 msgid "Hide technical details"
-msgstr "Alullepanijan tiedot"
+msgstr "Piilota tekniset tiedot"
 
 #. TRANSLATORS: Clickable text to show technical details at a popup window
 #: src/components/questions/ExpandableTechnicalSection.tsx:44
-#, fuzzy
 msgid "Show technical details"
-msgstr "Alullepanijan tiedot"
+msgstr "Näytä tekniset tiedot"
 
 #: src/components/questions/GenericQuestion.tsx:50
 msgid "Question"
@@ -3166,9 +3161,8 @@ msgid "Issuer"
 msgstr "Myöntäjä"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:79
-#, fuzzy
 msgid "Organization"
-msgstr "Kotoistaminen"
+msgstr "Organisaatio"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:81
 msgid "Issue date"
@@ -3192,13 +3186,12 @@ msgstr "Tekniset tiedot"
 
 #: src/components/questions/TechnicalDetails.tsx:65
 #: src/components/questions/TechnicalDetails.tsx:72
-#, fuzzy
 msgid "Copy to clipboard"
-msgstr "Asetuksia ei voida ladata tai ne eivät ole kelvollisia"
+msgstr "Kopioi leikepöydälle"
 
 #: src/components/questions/TechnicalDetails.tsx:72
 msgid "Copied"
-msgstr ""
+msgstr "Kopioitu"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:80
 msgid "Some of the elements in your AutoYaST profile are not supported."
@@ -3287,20 +3280,17 @@ msgstr "Yritä uudelleen"
 
 #. TRANSLATORS: link to go to network settings
 #: src/components/software/SoftwareIssueActions.tsx:107
-#, fuzzy
 msgid "Go to network settings"
-msgstr "Mene verkko-sivulle"
+msgstr "Mene verkkoasetuksiin"
 
 #. TRANSLATORS: empty state title for a software section with nothing selected
 #: src/components/software/SoftwarePage.tsx:86
-#, fuzzy
 msgid "None selected"
-msgstr "automaattisesti valittu"
+msgstr "Ei valittuja"
 
 #: src/components/software/SoftwarePage.tsx:131
-#, fuzzy
 msgid "Read less"
-msgstr "vain_luku"
+msgstr "Lue vähemmän"
 
 #. TRANSLATORS: accessible label for the collapse button; %s is the pattern name
 #: src/components/software/SoftwarePage.tsx:133
@@ -3309,9 +3299,8 @@ msgid "Read less about %s"
 msgstr "Vaatii noin %s"
 
 #: src/components/software/SoftwarePage.tsx:137
-#, fuzzy
 msgid "Read more"
-msgstr "vain_luku"
+msgstr "Lue lisää"
 
 #. TRANSLATORS: accessible label for the expand button; %s is the pattern name
 #: src/components/software/SoftwarePage.tsx:139
@@ -3323,13 +3312,13 @@ msgstr "Vaatii noin %s"
 #: src/components/software/SoftwarePage.tsx:209
 #, javascript-format
 msgid "Required space with current selection: [%s]"
-msgstr ""
+msgstr "Tämänhetkisen valinnan tarvitsema tila: [%s]"
 
 #. TRANSLATORS: %s is the required disk space. Keep the [brackets]: they mark the value to be displayed in bold.
 #: src/components/software/SoftwarePage.tsx:211
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Required space: [%s]"
-msgstr "Vaaditut paketit"
+msgstr "Tarvittava tila: [%s]"
 
 #. TRANSLATORS: %1$d is selected count, %2$d is total available count
 #: src/components/software/SoftwarePage.tsx:259
@@ -3346,9 +3335,8 @@ msgstr "Näytä tietoja kohteesta %s"
 
 #. TRANSLATORS: empty state title when no desktop environments are available
 #: src/components/software/SoftwarePage.tsx:302
-#, fuzzy
 msgid "No desktops available"
-msgstr "Laitteita ei saatavilla"
+msgstr "Ei työpöytiä saatavilla"
 
 #. TRANSLATORS: explanation shown when the product has no desktop environments
 #: src/components/software/SoftwarePage.tsx:304
@@ -3362,9 +3350,8 @@ msgstr ""
 
 #. TRANSLATORS: button to go to the desktop environment selection page
 #: src/components/software/SoftwarePage.tsx:312
-#, fuzzy
 msgid "Select a desktop"
-msgstr "Valitse levy"
+msgstr "Valitse työpöytä"
 
 #. TRANSLATORS: empty state title when no additional patterns are available
 #: src/components/software/SoftwarePage.tsx:320
@@ -3384,13 +3371,12 @@ msgstr ""
 
 #. TRANSLATORS: button to go to the pattern selection page
 #: src/components/software/SoftwarePage.tsx:330
-#, fuzzy
 msgid "Select patterns"
-msgstr "Valitut ohjelmistoryhmät"
+msgstr "Valitse ohjelmistoryhmät"
 
 #: src/components/software/SoftwarePage.tsx:342
 msgid "Desktops"
-msgstr ""
+msgstr "Työpöydät"
 
 #. TRANSLATORS: description for the Desktops section
 #: src/components/software/SoftwarePage.tsx:345
@@ -3399,11 +3385,10 @@ msgstr ""
 
 #. TRANSLATORS: button to change the desktop selection
 #: src/components/software/SoftwarePage.tsx:349
-#, fuzzy
 msgid "Change desktop"
 msgid_plural "Change desktops"
-msgstr[0] "Vaihda tuotetta"
-msgstr[1] "Vaihda tuotetta"
+msgstr[0] "Vaihda työpöytää"
+msgstr[1] "Vaihda työpöytiä"
 
 #: src/components/software/SoftwarePage.tsx:360
 #, fuzzy
@@ -3419,23 +3404,20 @@ msgstr ""
 
 #. TRANSLATORS: button to change the additional software selection
 #: src/components/software/SoftwarePage.tsx:366
-#, fuzzy
 msgid "Change patterns"
-msgstr "Yhdistä verkkoon %s"
+msgstr "Muuta ohjelmistoryhmiä"
 
 #. TRANSLATORS: page title when selecting all software patterns
 #. TRANSLATORS: page title when selecting non-desktop software patterns
 #: src/components/software/patterns-form/Form.tsx:113
 #: src/components/software/patterns-form/Form.tsx:117
-#, fuzzy
 msgid "Patterns selection"
-msgstr "Väärä valinta"
+msgstr "Ohjelmistoryhmien valinta"
 
 #. TRANSLATORS: page title when selecting desktop environments
 #: src/components/software/patterns-form/Form.tsx:115
-#, fuzzy
 msgid "Desktop selection"
-msgstr "Rivin valinta"
+msgstr "Työpöydän valinta"
 
 #. TRANSLATORS: shown next to a category heading when the search filter excludes all its patterns
 #: src/components/software/patterns-form/Form.tsx:156
