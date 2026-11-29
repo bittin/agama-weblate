@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-03-11 08:04+0000\n"
-"Last-Translator: Timo Jyrinki <tjyrinki@suse.com>\n"
+"PO-Revision-Date: 2026-11-29 20:14+0000\n"
+"Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
 "Language: fi\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -30,7 +30,7 @@ msgstr ""
 #. NOTE: implement confirm if needed
 #: service/lib/agama/autoyast/report_patching.rb:101
 msgid "Password"
-msgstr ""
+msgstr "Salasana"
 
 #. Implementation for the API method #Probe.
 #: service/lib/agama/dbus/storage/dasd.rb:65
