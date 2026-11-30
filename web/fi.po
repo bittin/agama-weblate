@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 01:13+0000\n"
+"PO-Revision-Date: 2026-11-30 13:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4502,14 +4502,14 @@ msgid ""
 "%s will still contain the configured LVM groups and any partition needed to "
 "boot"
 msgstr ""
-"%s sisältää edelleen määritellyt LVM-ryhmät sekä käynnistämiseen tarvittavat "
+"%s sisältää edelleen määritetyt LVM-ryhmät sekä käynnistämiseen tarvittavat "
 "osiot"
 
 #. TRANSLATORS: %s is the name of the disk (eg. sda)
 #: src/components/storage/SearchedDeviceMenu.tsx:183
 #, javascript-format
 msgid "The configured LVM groups will remain at %s"
-msgstr "Määritellyt LVM-ryhmät säilyvät levyllä %s"
+msgstr "Määritetyt LVM-ryhmät säilyvät levyllä %s"
 
 #. TRANSLATORS: %1$s is the name of the disk (eg. sda) and %2$s the name of the LVM
 #: src/components/storage/SearchedDeviceMenu.tsx:189
@@ -4584,11 +4584,11 @@ msgstr "Tee asetukset loogiselle LVM-taltiolle taltioryhmässä %s"
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
 #. single mount point in the singular case).
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:136
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s will be created as a partition"
 msgid_plural "%s will be created as partitions"
-msgstr[0] "%1$s luodaan osiona levylle %2$s"
-msgstr[1] "%1$s luodaan osioina levylle %2$s"
+msgstr[0] "%s luodaan osiona"
+msgstr[1] "%s luodaan osioina"
 
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:159
 #, fuzzy
@@ -4730,9 +4730,9 @@ msgid "Volume group %s"
 msgstr "Taltioryhmä %s"
 
 #: src/components/storage/VolumeGroupEditor.tsx:205
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Use LVM volume group %s"
-msgstr "Luo LVM-taltioryhmä %s"
+msgstr "Käytä LVM-taltioryhmää %s"
 
 #: src/components/storage/VolumeGroupEditor.tsx:208
 #, javascript-format
@@ -4775,9 +4775,8 @@ msgid "Physical volumes"
 msgstr "looginen taltio"
 
 #: src/components/storage/dasd/DASDFormatProgress.tsx:106
-#, fuzzy
 msgid "Formatting devices"
-msgstr "Alustetaan DASD-laitteita"
+msgstr "Alustetaan laitteita"
 
 #: src/components/storage/dasd/DASDPage.tsx:41
 #: src/components/storage/zfcp/ZFCPPage.tsx:59
@@ -4785,9 +4784,8 @@ msgid "No devices available"
 msgstr "Laitteita ei saatavilla"
 
 #: src/components/storage/dasd/DASDPage.tsx:42
-#, fuzzy
 msgid "No DASD devices found in this machine."
-msgstr "DASD-laitteita ei löydy tältä koneelta."
+msgstr "DASD-laitteita ei löytynyt tältä koneelta."
 
 #: src/components/storage/dasd/DASDPage.tsx:72
 msgid "DASD"
@@ -4803,9 +4801,8 @@ msgid "Offline"
 msgstr "poiskytketty"
 
 #: src/components/storage/dasd/DASDTable.tsx:125
-#, fuzzy
 msgid "Read only"
-msgstr "vain_luku"
+msgstr "Vain luku"
 
 #: src/components/storage/dasd/DASDTable.tsx:139
 #: src/components/storage/dasd/DASDTable.tsx:540
@@ -4857,9 +4854,9 @@ msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
 #. %s is the total number of devices.
 #: src/components/storage/dasd/DASDTable.tsx:309
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:157
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d devices available"
-msgstr "Laitteita ei saatavilla"
+msgstr "%d laitetta saatavilla"
 
 #. TRANSLATORS: table header for a column in a DASD devices table that
 #. usually contains "Yes" or "No"" values
@@ -4879,17 +4876,16 @@ msgstr "Maksimikanava"
 #. TRANSLATORS: message shown in bulk action toolbar when just one device
 #. is selected
 #: src/components/storage/dasd/DASDTable.tsx:389
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Actions for the selected device:"
 msgid_plural "Actions for %s selected devices:"
-msgstr[0] "Toteuta valitulle laitteelle"
-msgstr[1] "Toteuta valituille %s laitteelle"
+msgstr[0] "Toimenpiteet valitulle laitteelle:"
+msgstr[1] "Toimenpiteet valituille %s laitteille:"
 
 #. TRANSLATORS: hint shown in the bulk actions toolbar when no devices are selected.
 #: src/components/storage/dasd/DASDTable.tsx:398
-#, fuzzy
 msgid "Select devices to perform bulk actions"
-msgstr "Valitse laitteita massatoimintojen toteuttamiseen."
+msgstr "Valitse laitteita massatoimintojen toteuttamiseen"
 
 #. TRANSLATORS: message announced to screen reader users when just one
 #. device is selected.
@@ -4930,9 +4926,8 @@ msgstr "Osion tiedot"
 
 #: src/components/storage/dasd/DASDTable.tsx:675
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:375
-#, fuzzy
 msgid "No devices match filters"
-msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
+msgstr "Mikään laite ei vastaa suodattimia"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:92
 #, javascript-format
