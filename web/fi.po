@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 14:13+0000\n"
+"PO-Revision-Date: 2026-11-30 15:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -5348,18 +5348,17 @@ msgid "New partition. There are no available existing partitions on %s."
 msgstr ""
 
 #: src/components/storage/partition-form/PartitionFields.tsx:85
-#, fuzzy
 msgid "New partition"
-msgstr "osio"
+msgstr "Uusi osio"
 
 #: src/components/storage/partition-form/PartitionFields.tsx:88
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Create a new partition on %s"
-msgstr "Uutena osiona kohteelle %s"
+msgstr "Luo uusi osio kohteelle %s"
 
 #: src/components/storage/shared/FilesystemAdditionalFields.tsx:54
 msgid "Mount options"
-msgstr "Liitoskohtavalinnat"
+msgstr "Liitosvalinnat"
 
 #: src/components/storage/shared/FilesystemAdditionalFields.tsx:55
 msgid "E.g. rw, noatime, umask=0666"
@@ -5405,9 +5404,9 @@ msgstr "%s (yleisten liitospisteiden oletustiedostojärjestelmä)"
 
 #. TRANSLATORS: %1$s is a filesystem (eg. XFS), %2$s is a mount point (eg. "/home")
 #: src/components/storage/shared/FilesystemSelector.tsx:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s (default file system for %2$s)"
-msgstr "Oletustiedostojärjestelmä kohteelle %s"
+msgstr "%1$s (%2$s:n oletustiedostojärjestelmä)"
 
 #: src/components/storage/shared/FilesystemSelector.tsx:146
 #: src/components/storage/shared/FilesystemSelector.tsx:162
@@ -5426,19 +5425,18 @@ msgstr "Liitoskohta"
 
 #. TRANSLATORS: description for automatic size mode
 #: src/components/storage/shared/SizeFields.tsx:69
-#, fuzzy
 msgid "Let the installer set the size"
-msgstr "Anna asennusohjelman suositella sopivaa kokoa"
+msgstr "Anna asennusohjelman asettaa koko"
 
 #. TRANSLATORS: size mode option
 #: src/components/storage/shared/SizeFields.tsx:74
 msgid "Fixed"
-msgstr ""
+msgstr "Kiinteä"
 
 #. TRANSLATORS: description for fixed size mode
 #: src/components/storage/shared/SizeFields.tsx:76
 msgid "Set a specific size"
-msgstr ""
+msgstr "Aseta tietty koko"
 
 #. TRANSLATORS: size mode option
 #: src/components/storage/shared/SizeFields.tsx:81
@@ -5448,143 +5446,139 @@ msgstr "Alue"
 #. TRANSLATORS: description for range size mode
 #: src/components/storage/shared/SizeFields.tsx:83
 msgid "Set minimum and maximum"
-msgstr ""
+msgstr "Aseta minimi ja maksimi"
 
 #. TRANSLATORS: size mode option
 #: src/components/storage/shared/SizeFields.tsx:88
 msgid "Expand if possible"
-msgstr ""
+msgstr "Laajenna, jos mahdollista"
 
 #. TRANSLATORS: description for expand size mode
 #: src/components/storage/shared/SizeFields.tsx:90
 msgid "Set minimum; use more space if available"
-msgstr ""
+msgstr "Aseta vähimmäismäärä; käytä enemmän tilaa, jos sitä on käytettävissä"
 
 #. TRANSLATORS: %s is an already escaped path like "/home"
 #: src/components/storage/shared/SizeFields.tsx:109
 #, javascript-format
 msgid "size for %s with the current settings"
-msgstr ""
+msgstr "%s:n koko tämänhetkisillä asetuksilla"
 
 #. TRANSLATORS: %s is an already escaped path like "/home"
 #: src/components/storage/shared/SizeFields.tsx:113
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "default size for %s"
-msgstr "Oletustiedostojärjestelmä kohteelle %s"
+msgstr "%s:n oletuskoko"
 
 #. TRANSLATORS: %1$s is a size, %2$s is a sentence explaining why that minimum is used
 #: src/components/storage/shared/SizeFields.tsx:121
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Minimum: %1$s (%2$s)"
-msgstr "%1$s (koko %2$s)"
+msgstr "Minimi: %1$s (%2$s)"
 
 #. TRANSLATORS: %1$s is a size, %2$s is a sentence explaining why that size is used
 #: src/components/storage/shared/SizeFields.tsx:126
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Value: %1$s (%2$s)"
-msgstr "%1$s (koko %2$s)"
+msgstr "Arvo: %1$s (%2$s)"
 
 #. TRANSLATORS: %1$s and %2$s are sizes, %3%s is a sentence explaining why those limits are used
 #: src/components/storage/shared/SizeFields.tsx:130
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Range: %1$s - %2$s (%3$s)"
-msgstr "%1$s - %2$s"
+msgstr "Alue: %1$s - %2$s (%3$s)"
 
 #: src/components/storage/shared/SizeFields.tsx:147
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system, the "
 "usage of Btrfs snapshots and the presence of a separate file system for %s."
 msgstr ""
-"Kohteen %1$s koko määritellään dynaamisesti järjestelmä RAM-muistin, Btrfs-"
-"vedosten käytön ja kohteen %2$s erillisen tiedostojärjestelmän olemassa olon "
-"perusteella."
+"Voidaan säätää dynaamisesti järjestelmän RAM-muistin määrän, Btrfs-"
+"tilannekuvien käytön ja %s:lle varatun erillisen tiedostojärjestelmän "
+"olemassaolon perusteella."
 
 #: src/components/storage/shared/SizeFields.tsx:157
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system, the "
 "usage of Btrfs snapshots and the presence of separate file systems for %s."
 msgstr ""
-"Kohteen %1$s koko määritellään dynaamisesti järjestelmä RAM-muistin, Btrfs-"
-"vedosten käytön ja kohteen %2$s erillisten tiedostojärjestelmien olemassa "
-"olon perusteella."
+"Voidaan säätää dynaamisesti järjestelmän RAM-muistin määrän, Btrfs-"
+"tilannekuvien käytön ja %s:lle tarkoitettujen erillisten "
+"tiedostojärjestelmien olemassaolon perusteella."
 
 #: src/components/storage/shared/SizeFields.tsx:164
-#, fuzzy
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "usage of Btrfs snapshots."
 msgstr ""
-"Kohteen %s koko määritellään dynaamisesti järjestelmä RAM-muistinja Btrfs-"
-"vedosten käytön perusteella."
+"Voidaan säätää dynaamisesti järjestelmän RAM-muistin määrän ja Btrfs-"
+"tilannekuvien käytön perusteella."
 
 #: src/components/storage/shared/SizeFields.tsx:173
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "presence of a separate file system for %s."
 msgstr ""
-"Kohteen %1$s koko määritellään dynaamisesti järjestelmä RAM-muistin ja "
-"kohteen %2$s erillisen tiedostojärjestelmän olemassa olon perusteella."
+"Voidaan säätää dynaamisesti järjestelmän RAM-muistin määrän ja %s:lle "
+"tarkoitetun erillisen tiedostojärjestelmän olemassaolon perusteella."
 
 #: src/components/storage/shared/SizeFields.tsx:182
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "presence of separate file systems for %s."
 msgstr ""
-"Kohteen %1$s koko määritellään dynaamisesti järjestelmä RAM-muistin ja "
-"kohteen %2$s erillisten tiedostojärjestelmien olemassa olon perusteella."
+"Voidaan säätää dynaamisesti järjestelmän RAM-muistin määrän ja %s:lle "
+"tarkoitettujen erillisten tiedostojärjestelmien olemassaolon perusteella."
 
 #: src/components/storage/shared/SizeFields.tsx:193
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of a separate file system for %s."
 msgstr ""
-"Kohteen %1$s koko määritellään dynaamisesti Btrfs-vedosten käytön ja kohteen "
-"%2$s erillisen tiedostojärjestelmän olemassa olon perusteella."
+"Voidaan säätää dynaamisesti Btrfs-tilannekuvien käytön ja %s:lle tarkoitetun "
+"erillisen tiedostojärjestelmän olemassaolon perusteella."
 
 #: src/components/storage/shared/SizeFields.tsx:203
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of separate file systems for %s."
 msgstr ""
-"Kohteen %1$s koko määritellään dynaamisesti Btrfs-vedosten käytön ja kohteen "
-"%2$s erillisten tiedostojärjestelmien olemassa olon perusteella."
+"Voidaan säätää dynaamisesti Btrfs-tilannekuvien käytön ja %s:lle "
+"tarkoitettujen erillisten tiedostojärjestelmien olemassaolon perusteella."
 
 #: src/components/storage/shared/SizeFields.tsx:209
-#, fuzzy
 msgid "Can be dynamically adjusted based on the usage of Btrfs snapshots."
-msgstr ""
-"Kohteen %s koko määritellään dynaamisesti Btrfs-vedosten käytön perusteella."
+msgstr "Voidaan säätää dynaamisesti Btrfs-tilannekuvien käytön perusteella."
 
 #. TRANSLATORS: %s is an already formatted mount point (eg. "/home")
 #: src/components/storage/shared/SizeFields.tsx:215
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the presence of a separate file system "
 "for %s."
 msgstr ""
-"Kohteen %1$s koko määritellään dynaamisesti kohteen %2$s erillisen "
-"tiedostojärjestelmän olemassa olon perusteella."
+"Voidaan säätää dynaamisesti %s:lle tarkoitetun erillisen "
+"tiedostojärjestelmän olemassaolon perusteella."
 
 #. TRANSLATORS: %s is an already formatted list of mount paths (eg. "/home" and "/var/lib")
 #: src/components/storage/shared/SizeFields.tsx:222
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the presence of separate file systems "
 "for %s."
 msgstr ""
-"Kohteen %1$s koko määritellään dynaamisesti kohteen %2$s erillisten "
-"tiedostojärjestelmien olemassa olon perusteella."
+"Voidaan säätää dynaamisesti %s:lle tarkoitettujen erillisten "
+"tiedostojärjestelmien olemassaolon perusteella."
 
 #: src/components/storage/shared/SizeFields.tsx:251
-#, fuzzy
 msgid "Based on the mount point"
-msgstr "Siirrä liitoskohtia"
+msgstr "Liitospisteen perusteella"
 
 #: src/components/storage/shared/SizeFields.tsx:351
 msgid "Value"
@@ -5593,16 +5587,15 @@ msgstr "Arvo"
 #: src/components/storage/shared/SizeFields.tsx:362
 #: src/components/storage/shared/SizeFields.tsx:376
 msgid "Minimum"
-msgstr ""
+msgstr "Minimi"
 
 #: src/components/storage/shared/SizeFields.tsx:365
 msgid "Maximum"
-msgstr ""
+msgstr "Maksimi"
 
 #: src/components/storage/shared/helpers.ts:70
-#, fuzzy
 msgid "Current"
-msgstr "Tämänhetkinen %s"
+msgstr "Tämänhetkinen"
 
 #. TRANSLATORS: %s is a device name like "/dev/vdd2"
 #: src/components/storage/shared/helpers.ts:73
@@ -5611,20 +5604,19 @@ msgid "Do not format %s and keep data"
 msgstr "Älä alusta kohdetta %s ja säilytä tiedot"
 
 #: src/components/storage/shared/validation-helpers.ts:74
-#, fuzzy
 msgid "Mount point is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Liitospiste vaaditaan"
 
 #: src/components/storage/shared/validation-helpers.ts:75
 msgid "Select or enter a valid mount point"
-msgstr "Valitse tai syötä kelvollinen liitoskohtaa"
+msgstr "Valitse tai syötä kelvollinen liitospiste"
 
 #: src/components/storage/shared/validation-helpers.ts:77
 msgid ""
 "Select or enter a mount point that is not already assigned to another device"
 msgstr ""
-"Valitse tai syötä kelvollinen liitoskohtaa joka ei ole jo toisen laitteen "
-"käytössä"
+"Valitse tai syötä kiinnityspiste, jota ei ole vielä määritetty toiselle "
+"laitteelle"
 
 #: src/components/storage/shared/validation-helpers.ts:95
 msgid "Invalid label format"
@@ -5636,16 +5628,15 @@ msgstr "Poista nykyinen sisältö"
 
 #: src/components/storage/utils.ts:68
 msgid "Shrink existing partitions"
-msgstr "Pienennä olevmassa olevia osioita"
+msgstr "Kutista olemassa olevia osioita"
 
 #: src/components/storage/utils.ts:70 src/components/storage/utils.ts:89
 msgid "Use available space"
 msgstr "Käytä käytettävissä olevaa tilaa"
 
 #: src/components/storage/utils.ts:87
-#, fuzzy
 msgid "Shrink existing logical volumes"
-msgstr "Pienennä olevmassa olevia osioita"
+msgstr "Kutista olemassa olevia loogisia taltioita"
 
 #: src/components/storage/utils.ts:330
 msgid "Bcachefs"
@@ -5657,7 +5648,7 @@ msgstr "Btrfs"
 
 #: src/components/storage/utils.ts:334
 msgid "immutable Btrfs"
-msgstr ""
+msgstr "muuttumaton Btrfs"
 
 #: src/components/storage/utils.ts:336
 msgid "Btrfs with snapshots"
@@ -5778,14 +5769,14 @@ msgid "No content found"
 msgstr "Sisältöä ei löytynyt"
 
 #: src/components/storage/utils/device.tsx:83
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volume %s"
-msgstr "Taltioryhmä %s"
+msgstr "Taltio %s"
 
 #: src/components/storage/utils/device.tsx:85
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volumes %s"
-msgstr "Taltioryhmä %s"
+msgstr "Taltiot %s"
 
 #. TRANSLATORS: disk partition info, %s is replaced by partition table
 #. type (MS-DOS or GPT), %d is the number of the partitions
@@ -5839,7 +5830,7 @@ msgstr "Uudelleenkäytettyjä osioita ei tulla pienentämään"
 
 #: src/components/storage/utils/drive.tsx:78
 msgid "Some existing partitions may be shrunk"
-msgstr "Joitain olemassa olevia osioita tullaan pienentämään"
+msgstr "Joitain olemassa olevia osioita saatetaan pienentää"
 
 #: src/components/storage/utils/drive.tsx:80
 #: src/components/storage/utils/drive.tsx:115
@@ -5879,7 +5870,8 @@ msgstr ""
 
 #: src/components/storage/utils/drive.tsx:140
 msgid "Partitions that are not reused would be resized if needed."
-msgstr "Osioiden, joita ei uudelleenkäytetä, kokoja muutetaan tarpeen mukaan."
+msgstr ""
+"Osioiden, joita ei uudelleenkäytetä, kokoja muutettaisiin tarpeen mukaan."
 
 #: src/components/storage/utils/drive.tsx:142
 msgid "The data is kept, but the current partitions will be resized as needed."
@@ -5957,79 +5949,67 @@ msgid "%1$s at %2$s"
 msgstr "%1$s laitteella %2$s"
 
 #: src/components/storage/utils/volume-group.tsx:35
-#, fuzzy
 msgid "A logical volume will be deleted"
-msgstr "Looginen taltio myös poistetaan"
+msgstr "Looginen taltio poistetaan"
 
 #: src/components/storage/utils/volume-group.tsx:36
-#, fuzzy
 msgid "At least one logical volume will be deleted"
-msgstr "Looginen taltio myös poistetaan"
+msgstr "Ainakin yksi looginen taltio poistetaan"
 
 #: src/components/storage/utils/volume-group.tsx:37
-#, fuzzy
 msgid "Several logical volumes will be deleted"
-msgstr "Looginen taltio myös poistetaan"
+msgstr "Useita loogisia taltioita poistetaan"
 
 #: src/components/storage/utils/volume-group.tsx:38
-#, fuzzy
 msgid "A logical volume may be deleted"
-msgstr "Looginen taltio myös poistetaan"
+msgstr "Looginen taltio saatetaan poistaa"
 
 #: src/components/storage/utils/volume-group.tsx:40
-#, fuzzy
 msgid "Some logical volumes may be deleted"
-msgstr "Looginen taltio myös poistetaan"
+msgstr "Joitain loogisia taltioita saatetaan poistaa"
 
 #: src/components/storage/utils/volume-group.tsx:51
-#, fuzzy
 msgid "A logical volume may be shrunk"
-msgstr "Alusta looginen taltio tiedostojärjestelmällä"
+msgstr "Looginen taltio saatetaan pienentää"
 
 #: src/components/storage/utils/volume-group.tsx:53
-#, fuzzy
 msgid "Some logical volumes may be shrunk"
-msgstr "Joitain osioita saatetaan pienentää"
+msgstr "Joitain loogisia taltioita saatetaan pienentää"
 
 #: src/components/storage/utils/volume-group.tsx:67
-#, fuzzy
 msgid "Reused logical volumes will not be shrunk"
-msgstr "Uudelleenkäytettyjä osioita ei tulla pienentämään"
+msgstr "Uudelleenkäytettyjä taltioita ei tulla pienentämään"
 
 #: src/components/storage/utils/volume-group.tsx:68
-#, fuzzy
 msgid "Some existing logical volumes may be shrunk"
-msgstr "Joitain olemassa olevia osioita tullaan pienentämään"
+msgstr "Joitain olemassa olevia loogisia taltioita saatetaan pienentää"
 
 #: src/components/storage/utils/volume-group.tsx:70
 #: src/components/storage/utils/volume-group.tsx:105
-#, fuzzy
 msgid "Current logical volumes will be kept"
-msgstr "Looginen taltio myös poistetaan"
+msgstr "Nykyiset loogiset taltiot säilytetään"
 
 #: src/components/storage/utils/volume-group.tsx:120
-#, fuzzy
 msgid ""
 "Logical volumes that are not reused will be removed and that data will be "
 "lost."
 msgstr ""
-"Osiot, joita ei uudelleenkäytetä, tullaan poistamaan ja niiden tiedot "
-"menetetään."
+"Loogiset taltiot, joita ei uudelleenkäytetä, tullaan poistamaan ja niiden "
+"tiedot menetetään."
 
 #: src/components/storage/utils/volume-group.tsx:122
-#, fuzzy
 msgid ""
 "Any existing logical volume will be removed and all data in the volume group "
 "will be lost."
 msgstr ""
-"Kaikki olemassa olevat osiot tullaan poistamaan ja levyn tiedot menetetään."
+"Kaikki olemassa olevat loogiset taltiot tullaan poistamaan ja kaikki "
+"taltioryhmän tiedot menetetään."
 
 #: src/components/storage/utils/volume-group.tsx:127
-#, fuzzy
 msgid "Logical volumes that are not reused will be resized as needed."
 msgstr ""
-"Osioiden, joita ei uudelleenkäytetä, kokoja tullaan muuttamaan tarpeen "
-"mukaan."
+"Loogisten taltioiden, joita ei uudelleenkäytetä, kokoja tullaan muuttamaan "
+"tarpeen mukaan."
 
 #: src/components/storage/utils/volume-group.tsx:129
 #, fuzzy
