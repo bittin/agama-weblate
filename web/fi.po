@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 18:13+0000\n"
+"PO-Revision-Date: 2026-11-30 19:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -807,7 +807,7 @@ msgstr "Paina %1$s tai %2$s kirjoittaaksesi tähän, tai %3$s jatkaaksesi."
 #: src/components/core/TerminalPane.tsx:169
 #, javascript-format
 msgid "Then %1$s+%2$s+%3$s to move out."
-msgstr ""
+msgstr "Sitten %1$s+%2$s+%3$s siirtyäksesi pois."
 
 #. TRANSLATORS: accessible name of the terminal surface, where the shell
 #. output is shown and typed into
@@ -815,66 +815,70 @@ msgstr ""
 #: src/components/core/TerminalPane.tsx:208
 #: src/components/core/TerminalShell.tsx:80
 msgid "Terminal"
-msgstr ""
+msgstr "Terminaali"
 
 #. TRANSLATORS: tooltip and accessible name for the button that collapses the
 #. terminal panel to a bar, keeping the session
 #: src/components/core/TerminalPane.tsx:310
 msgid "Minimize terminal"
-msgstr ""
+msgstr "Pienennä terminaali"
 
 #. TRANSLATORS: tooltip and accessible name for the button that expands the
 #. collapsed terminal panel back to its full size
 #: src/components/core/TerminalPane.tsx:313
 msgid "Restore terminal"
-msgstr ""
+msgstr "Palauta terminaali"
 
 #. TRANSLATORS: one-line summary of what the terminal is for
 #: src/components/core/TerminalPane.tsx:317
 msgid ""
 "Linux command-line with administrative privileges on the installer system."
 msgstr ""
+"Linux-komentorivi, jolla on järjestelmänvalvojan oikeudet "
+"asennusjärjestelmässä."
 
 #: src/components/core/TerminalShell.tsx:98
 #: src/components/layout/Header.tsx:191
-#, fuzzy
 msgid "Skip to terminal"
-msgstr "Kuvaus"
+msgstr "Siirry terminaaliin"
 
 #. TRANSLATORS: shown when the screen is too small to use the terminal
 #: src/components/core/TerminalUnavailable.tsx:48
 msgid "The terminal requires a larger screen size"
-msgstr ""
+msgstr "Terminaali vaatii suuremman näytön"
 
 #: src/components/form/ArrayField.tsx:67
 msgid ""
 "Enter to add, Backspace or Delete to remove, arrow keys to navigate entries, "
 "Escape to exit"
 msgstr ""
+"Lisää painikkeella Enter, poista painikkeilla Backspace tai Delete, siirry "
+"merkintöjen välillä nuolinäppäimillä, poistu painikkeella Escape"
 
 #. TRANSLATORS: keyboard usage hint when entries exist.
 #: src/components/form/ArrayField.tsx:89
 msgid "Enter to add, Backspace or Delete to remove, arrow keys to navigate"
 msgstr ""
+"Lisää painikkeella Enter, poista painikkeilla Backspace tai Delete, siirry "
+"merkintöjen välillä nuolinäppäimillä"
 
 #. TRANSLATORS: keyboard usage hint when field is empty.
 #: src/components/form/ArrayField.tsx:91
-#, fuzzy
 msgid "Enter to add"
-msgstr "Syötä nimi"
+msgstr "Lisää painikkeella Enter"
 
 #. TRANSLATORS: screen reader announcement when a duplicate entry is skipped. %s is the entry value.
 #: src/components/form/ArrayField.tsx:363
 #, javascript-format
 msgid "%s already exists, skipped."
-msgstr ""
+msgstr "%s on jo olemassa, ohitettu."
 
 #. TRANSLATORS: screen reader announcement when an invalid entry is
 #. added. First %s is the entry value, second %s is the validation error.
 #: src/components/form/ArrayField.tsx:374
 #, javascript-format
 msgid "%s added but is invalid: %s. Select to edit."
-msgstr ""
+msgstr "%s on lisätty, mutta se on virheellinen: %s. Valitse muokataksesi."
 
 #. TRANSLATORS: screen reader announcement when an entry is added. %s
 #. is the entry value.
@@ -900,12 +904,14 @@ msgstr "%s poistettu."
 #: src/components/form/ArrayField.tsx:402
 #, javascript-format
 msgid "%s moved to input for editing."
-msgstr ""
+msgstr "%s siirrettiin syöttökenttään muokattavaksi."
 
 #: src/components/form/ArrayField.tsx:576
 #: src/components/form/multi-select-field/MultiSelectField.tsx:908
 msgid "Select entries to edit or remove them. Or [remove all invalid entries.]"
 msgstr ""
+"Valitse merkinnät muokattavaksi tai poistettavaksi. Tai [poista kaikki "
+"virheelliset merkinnät.]"
 
 #: src/components/form/PreservedValueField.tsx:64
 #: src/components/product/product-selection-form/Form.tsx:66
@@ -920,59 +926,55 @@ msgstr "Muuta"
 #. the values it holds.
 #: src/components/form/multi-select-field/Entries.tsx:116
 #: src/components/product/product-selection-form/ProductOption.tsx:119
-#, fuzzy
 msgid "Show less"
-msgstr "Näytä vähemmän toimintoja"
+msgstr "Näytä vähemmän"
 
 #. TRANSLATORS: stands for the values a field holds but does not show. %d
 #. is how many of them there are.
 #: src/components/form/multi-select-field/Entries.tsx:120
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d more"
-msgstr "vain_luku"
+msgstr "%d lisää"
 
 #. TRANSLATORS: accessible name of the arrow that opens the list of
 #. values a field offers.
 #: src/components/form/multi-select-field/MultiSelectField.tsx:785
-#, fuzzy
 msgid "Show options"
-msgstr "Näytä enemmän toimintoja"
+msgstr "Näytä vaihtoehdot"
 
 #. TRANSLATORS: accessible name of the button that empties a
 #. field holding several values.
 #: src/components/form/multi-select-field/MultiSelectField.tsx:854
-#, fuzzy
 msgid "Clear all"
-msgstr "Tyhjennä"
+msgstr "Tyhjennä kaikki"
 
 #. TRANSLATORS: shown in place of the options when the text the
 #. user typed leaves nothing to choose from.
 #: src/components/form/multi-select-field/MultiSelectField.tsx:879
-#, fuzzy
 msgid "No options match"
-msgstr "Yksikään ohjelmistoryhmä ei vastaa suodatinta."
+msgstr "Ei vastaavia vaihtoehtoja"
 
 #. TRANSLATORS: row that takes the text as typed as one of the
 #. field's values, for text naming nothing on offer. %s is that
 #. text, and the quotation marks set it apart from the rest.
 #: src/components/form/multi-select-field/OptionList.tsx:132
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Use \"%s\""
-msgstr "Käytä levyä %s"
+msgstr "Käytä \"%s\""
 
 #. TRANSLATORS: said after adding a value that does not pass validation.
 #. First %s is the value, second %s is what is wrong with it.
 #: src/components/form/multi-select-field/messages.ts:57
 #, javascript-format
 msgid "%s added but is invalid: %s. Select it to edit."
-msgstr ""
+msgstr "%s lisättiin, mutta se on virheellinen: %s. Valitse se muokataksesi."
 
 #. TRANSLATORS: said when the field already holds the value the user is
 #. adding, so nothing changes. %s is the value.
 #: src/components/form/multi-select-field/messages.ts:68
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s is already selected."
-msgstr "Tuote on jo rekisteröity"
+msgstr "%s on jo valittu."
 
 #. TRANSLATORS: said when the text the user typed names none of the values on
 #. offer, and the field only takes those. %s is the text.
@@ -986,14 +988,14 @@ msgstr "%s ei ole saatavilla."
 #: src/components/form/multi-select-field/messages.ts:88
 #, javascript-format
 msgid "%s moved to the text box for editing."
-msgstr ""
+msgstr "%s siirretty tekstikenttään muokattavaksi."
 
 #. TRANSLATORS: said when the list of options opens showing a value the field
 #. already holds, so the user can take it back out. %s is the value.
 #: src/components/form/multi-select-field/messages.ts:95
 #, javascript-format
 msgid "%s shown in the list of options."
-msgstr ""
+msgstr "%s näkyy vaihtoehtoluettelossa."
 
 #. TRANSLATORS: said after a single press takes every value out of the field.
 #: src/components/form/multi-select-field/messages.ts:101
@@ -1005,7 +1007,7 @@ msgstr "Kaikki arvot poistettu."
 #: src/components/form/multi-select-field/messages.ts:109
 #, javascript-format
 msgid "Showing all %d values."
-msgstr ""
+msgstr "Näytetään kaikki %d arvoa."
 
 #. TRANSLATORS: said when the field shows only part of the values it holds,
 #. and stands for the rest with a summary. First %d is how many are shown,
@@ -1013,45 +1015,43 @@ msgstr ""
 #: src/components/form/multi-select-field/messages.ts:114
 #, javascript-format
 msgid "Showing %d of %d values."
-msgstr ""
+msgstr "Näytetään %d / %d arvosta."
 
 #. TRANSLATORS: said when nothing in the list matches what the user typed.
 #: src/components/form/multi-select-field/messages.ts:121
-#, fuzzy
 msgid "No options match."
-msgstr "Yksikään ohjelmistoryhmä ei vastaa suodatinta."
+msgstr "Ei vastaavia vaihtoehtoja."
 
 #. TRANSLATORS: said when the user stops typing, to tell how much is left in
 #. the list. %d is how many options match.
 #: src/components/form/multi-select-field/messages.ts:125
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d options available."
-msgstr "Laitteita ei saatavilla"
+msgstr "%d vaihtoehtoa saatavilla."
 
 #. TRANSLATORS: read when a field taking several values gets focus, for a
 #. field that also takes values the user writes out.
 #: src/components/form/multi-select-field/messages.ts:145
 msgid "Type to filter the options, or to write a value of your own."
-msgstr ""
+msgstr "Kirjoita suodattaaksesi vaihtoehtoja tai syöttääksesi oman arvon."
 
 #. TRANSLATORS: read when a field taking several values gets focus.
 #: src/components/form/multi-select-field/messages.ts:148
 msgid "Type to filter the options."
-msgstr ""
+msgstr "Kirjoita suodattaaksesi vaihtoehtoja."
 
 #. TRANSLATORS: read when a field taking several values gets focus, about the
 #. key that shows what the field offers.
 #: src/components/form/multi-select-field/messages.ts:153
-#, fuzzy
 msgid "Down arrow opens the list of options."
-msgstr "Supista suunniteltujen toimintojen luettelo"
+msgstr "Alasnuoli avaa valintaluettelon."
 
 #. TRANSLATORS: read when a field taking several values gets focus, about
 #. reaching the values it already holds. %d is how many there are.
 #: src/components/form/multi-select-field/messages.ts:158
 #, javascript-format
 msgid "Left arrow reaches the %d values already added."
-msgstr ""
+msgstr "Vasen nuoli siirtyy jo lisättyihin arvoihin (%d)."
 
 #. TRANSLATORS: keyboard hint shown under a field that already holds values.
 #: src/components/form/multi-select-field/messages.ts:182
@@ -1059,40 +1059,50 @@ msgid ""
 "Down arrow for options, Enter to add, Delete to remove, arrow keys to "
 "navigate"
 msgstr ""
+"Alasnuoli vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen, Delete-"
+"näppäin poistamiseen, nuolinäppäimet selaamiseen"
 
 #. TRANSLATORS: keyboard hint shown under a field taking several values.
 #: src/components/form/multi-select-field/messages.ts:185
 msgid "Down arrow for options, Enter to add"
-msgstr ""
+msgstr "Alasnuoli vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen"
 
 #. TRANSLATORS: said the first time the keyboard reaches the list of options.
 #: src/components/form/multi-select-field/messages.ts:198
 msgid "Enter selects or deselects an option, Escape closes the list."
 msgstr ""
+"Enter-näppäimellä valitaan tai poistetaan valinta, Escape-näppäin sulkee "
+"luettelon."
 
 #. TRANSLATORS: said the first time the keyboard reaches the summary
 #. standing for the values the field does not show.
 #: src/components/form/multi-select-field/messages.ts:204
 msgid "Enter shows or hides the remaining values."
-msgstr ""
+msgstr "Enter näyttää tai piilottaa jäljellä olevat arvot."
 
 #. TRANSLATORS: said the first time the keyboard reaches the button that
 #. empties the field.
 #: src/components/form/multi-select-field/messages.ts:210
 msgid "Enter removes every value, Left arrow goes back to the text box."
 msgstr ""
+"Enter poistaa kaikki arvot, vasen nuolinäppäin vie takaisin tekstikenttään."
 
 #: src/components/form/multi-select-field/messages.ts:217
 msgid ""
 "Enter shows a chosen value in the list or takes a written one back to the "
 "text box, Delete removes it, arrow keys move between values."
 msgstr ""
+"Enter näyttää valitun arvon luettelossa tai siirtää kirjoitetun arvon "
+"takaisin tekstikenttään, Delete poistaa sen, nuolinäppäimillä voi liikkua "
+"arvojen välillä."
 
 #: src/components/form/multi-select-field/messages.ts:225
 msgid ""
 "Enter takes a value back to the text box, Delete removes it, arrow keys move "
 "between values."
 msgstr ""
+"Enter siirtää arvon takaisin tekstikenttään, Delete poistaa sen, "
+"nuolinäppäimillä voi liikkua arvojen välillä."
 
 #. TRANSLATORS: said the first time the keyboard reaches the values a field
 #. holds, when they come from its list of options.
@@ -1101,6 +1111,8 @@ msgid ""
 "Enter shows a value in the list, Delete removes it, arrow keys move between "
 "values."
 msgstr ""
+"Enter näyttää arvon luettelossa, Delete poistaa sen, nuolinäppäimillä voi "
+"liikkua arvojen välillä."
 
 #. TRANSLATORS: accessible name for the entries list. %s is
 #. the field label (e.g. "DNS servers").
