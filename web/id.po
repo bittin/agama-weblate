@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-18 01:13+0000\n"
-"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
+"PO-Revision-Date: 2026-11-30 15:13+0000\n"
+"Last-Translator: Sendy Aditya Suryana <sendzation@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
 "web/id/>\n"
 "Language: id\n"
@@ -3170,13 +3170,12 @@ msgid "No support is planned."
 msgstr "Tidak ada dukungan yang direncanakan."
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:103
-#, fuzzy
 msgid ""
 "If you want to disable this check, please specify \"inst.ay_check=0\" at "
 "kernel's command-line"
 msgstr ""
-"Jika Anda ingin menonaktifkan pemeriksaan ini, harap tentukan "
-"\"inst.ay_check=0\" pada baris perintah kernel"
+"Jika anda ingin menonaktifkan pemeriksaan ini, harap masukkan "
+"\"inst.ay_check=0\" di command-line kernel"
 
 #. TRANSLATORS: label shown for patterns automatically selected as dependencies
 #: src/components/software/AutoSelectedLabel.tsx:34
