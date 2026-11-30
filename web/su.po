@@ -8,14 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-30 15:14+0000\n"
+"Last-Translator: Sendy Aditya Suryana <sendzation@gmail.com>\n"
+"Language-Team: Sundanese <https://l10n.opensuse.org/projects/agama/agama-web/"
+"su/>\n"
 "Language: su\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -543,7 +545,7 @@ msgstr ""
 #: src/components/storage/iscsi/TargetLoginPage.tsx:278
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:162
 msgid "Cancel"
-msgstr ""
+msgstr "Bolaykeun"
 
 #. TRANSLATORS: progress message
 #: src/components/core/Popup.tsx:301
@@ -739,7 +741,7 @@ msgstr ""
 #. TRANSLATORS: the tabulator key, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:68
 msgid "Tab"
-msgstr ""
+msgstr "Tab"
 
 #. TRANSLATORS: tooltip for the button that makes the terminal text smaller
 #: src/components/core/TerminalPane.tsx:90
@@ -1241,7 +1243,7 @@ msgstr ""
 #: src/components/network/WifiConnectionForm.tsx:156
 #: src/components/network/WifiConnectionForm.tsx:159
 msgid "Security"
-msgstr ""
+msgstr "Kaamanan"
 
 #. TRANSLATORS: table header for a zFCP devices table.
 #. TRANSLATORS: table header for an iSCSI targets table
@@ -1311,7 +1313,7 @@ msgstr ""
 #: src/components/network/connection-form/IpFields.tsx:69
 #: src/components/users/authentication-form/RootAuthFields.tsx:76
 msgid "Disabled"
-msgstr ""
+msgstr "Ditumpurkeun"
 
 #: src/components/network/ConnectionDetails.tsx:180
 msgid "Enabled"
@@ -1374,7 +1376,7 @@ msgstr ""
 #: src/components/network/ConnectionDetails.tsx:248
 #: src/components/network/ConnectionDetails.tsx:449
 msgid "Gateway"
-msgstr ""
+msgstr "Gateway"
 
 #: src/components/network/ConnectionDetails.tsx:263
 #: src/components/network/ConnectionDetails.tsx:461
@@ -1432,7 +1434,7 @@ msgstr ""
 #: src/components/network/ConnectionDetails.tsx:412
 #: src/components/storage/ProposalPage.tsx:200
 msgid "Settings"
-msgstr ""
+msgstr "Setelan"
 
 #: src/components/network/ConnectionDetails.tsx:415
 msgid "Edit connection settings"
@@ -1934,7 +1936,7 @@ msgstr ""
 #. plugged in and, when it does, how fast the link is.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:163
 msgid "Link"
-msgstr ""
+msgstr "Sambungan"
 
 #. TRANSLATORS: table column telling which bond or bridge already
 #. uses a network device as one of its ports.
@@ -2119,7 +2121,7 @@ msgstr ""
 #. TRANSLATORS: label for the '802.1ad' VLAN protocol option.
 #: src/components/network/connection-form/VlanFields.tsx:52
 msgid "802.1ad"
-msgstr ""
+msgstr "802.1ad"
 
 #. TRANSLATORS: description for the '802.1ad' VLAN protocol option.
 #: src/components/network/connection-form/VlanFields.tsx:54
@@ -2468,7 +2470,7 @@ msgstr ""
 #: src/components/overview/RegistrationSummary.tsx:72
 #: src/components/product/ProductRegistrationPage.tsx:228
 msgid "Registration"
-msgstr ""
+msgstr "Pendaptaran"
 
 #: src/components/overview/RegistrationSummary.tsx:75
 msgid "Not registered yet"
@@ -2680,7 +2682,7 @@ msgstr ""
 #: src/components/overview/UsersSummary.tsx:157
 #: src/components/users/UsersPage.tsx:36
 msgid "Authentication"
-msgstr ""
+msgstr "Oténtikasi"
 
 #: src/components/product/LicenseDialog.tsx:40
 #, javascript-format
@@ -2811,7 +2813,7 @@ msgstr ""
 #. TRANSLATORS: Label for recommended extensions
 #: src/components/product/RegistrationExtension.tsx:135
 msgid "Recommended"
-msgstr ""
+msgstr "Dianjurkeun"
 
 #. TRANSLATORS: button label
 #: src/components/product/RegistrationExtension.tsx:164
@@ -2865,7 +2867,7 @@ msgstr ""
 
 #: src/components/product/product-selection-form/Form.tsx:66
 msgid "Select"
-msgstr ""
+msgstr "Pilih"
 
 #: src/components/product/product-selection-form/Form.tsx:111
 msgid "Select a product to continue."
@@ -3058,7 +3060,7 @@ msgstr ""
 
 #: src/components/questions/TechnicalDetails.tsx:72
 msgid "Copied"
-msgstr ""
+msgstr "Disalin"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:80
 msgid "Some of the elements in your AutoYaST profile are not supported."
@@ -3556,7 +3558,7 @@ msgstr ""
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 msgid "Content"
-msgstr ""
+msgstr "Eusi"
 
 #: src/components/storage/DeviceSelectorPage.tsx:58
 msgid "Filesystems"
@@ -3784,7 +3786,7 @@ msgstr[1] ""
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:59
 #: src/components/storage/iscsi/TargetLoginPage.tsx:303
 msgid "iSCSI"
-msgstr ""
+msgstr "iSCSI"
 
 #. TRANSLATORS: Option to decide which physical volumes create for an LVM
 #: src/components/storage/LvmPage.tsx:61
@@ -4421,7 +4423,7 @@ msgstr ""
 
 #: src/components/storage/SpaceActionsTable.tsx:235
 msgid "Action"
-msgstr ""
+msgstr "Tindakan"
 
 #: src/components/storage/SpacePolicySelectionPage.tsx:108
 msgid ""
@@ -4586,7 +4588,7 @@ msgstr ""
 #: src/components/storage/iscsi/TargetsTable.tsx:468
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:298
 msgid "No"
-msgstr ""
+msgstr "Henteu"
 
 #: src/components/storage/dasd/DASDTable.tsx:195
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:229
@@ -4675,14 +4677,14 @@ msgstr ""
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:176
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:267
 msgid "Channel"
-msgstr ""
+msgstr "Saluran"
 
 #. TRANSLATORS: table header for `DIAG access mode` on DASD devices table.
 #. It refers to an special disk access mode on IBM mainframes. Keep
 #. untranslated.
 #: src/components/storage/dasd/DASDTable.tsx:536
 msgid "DIAG"
-msgstr ""
+msgstr "DIAG"
 
 #. TRANSLATORS: table header for a DASD devices table
 #: src/components/storage/dasd/DASDTable.tsx:553
@@ -4908,7 +4910,7 @@ msgstr ""
 
 #: src/components/storage/iscsi/TargetLoginPage.tsx:304
 msgid "Login"
-msgstr ""
+msgstr "Lebet"
 
 #: src/components/storage/iscsi/TargetLoginPage.tsx:310
 msgid "Target not found"
@@ -5187,7 +5189,7 @@ msgstr ""
 #. TRANSLATORS: size mode option
 #: src/components/storage/shared/SizeFields.tsx:81
 msgid "Range"
-msgstr ""
+msgstr "Rentang"
 
 #. TRANSLATORS: description for range size mode
 #: src/components/storage/shared/SizeFields.tsx:83
@@ -5317,11 +5319,11 @@ msgstr ""
 
 #: src/components/storage/shared/SizeFields.tsx:365
 msgid "Maximum"
-msgstr ""
+msgstr "Maksimum"
 
 #: src/components/storage/shared/helpers.ts:70
 msgid "Current"
-msgstr ""
+msgstr "Ayeuna"
 
 #. TRANSLATORS: %s is a device name like "/dev/vdd2"
 #: src/components/storage/shared/helpers.ts:73
@@ -5396,7 +5398,7 @@ msgstr ""
 
 #: src/components/storage/utils.ts:346
 msgid "F2FS"
-msgstr ""
+msgstr "F2FS"
 
 #: src/components/storage/utils.ts:348
 msgid "JFS"
@@ -5477,7 +5479,7 @@ msgstr ""
 
 #: src/components/storage/utils/device.tsx:49
 msgid "Disk"
-msgstr ""
+msgstr "Diska"
 
 #. TRANSLATORS: software RAID device, %s is replaced by the RAID level, e.g. RAID-1
 #: src/components/storage/utils/device.tsx:61
@@ -5810,7 +5812,7 @@ msgstr ""
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:191
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "zFCP"
-msgstr ""
+msgstr "zFCP"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:192
 #: src/components/storage/zfcp/ZFCPPage.tsx:104
@@ -6145,7 +6147,7 @@ msgstr ""
 
 #: src/utils/network.ts:64
 msgid "Activating"
-msgstr ""
+msgstr "Ngaktipkeun"
 
 #: src/utils/network.ts:66
 msgid "Deactivating"
@@ -6208,7 +6210,7 @@ msgstr ""
 
 #: src/utils/network.ts:198
 msgid "Wi-Fi"
-msgstr ""
+msgstr "Wi-Fi"
 
 #: src/utils/network.ts:199
 msgid "Loopback"
