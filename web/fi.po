@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 00:13+0000\n"
+"PO-Revision-Date: 2026-11-30 01:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3341,12 +3341,12 @@ msgstr "Ei työpöytiä saatavilla"
 #. TRANSLATORS: explanation shown when the product has no desktop environments
 #: src/components/software/SoftwarePage.tsx:304
 msgid "This product does not provide desktop environments."
-msgstr ""
+msgstr "Tämä tuote ei sisällä työpöytäympäristöjä."
 
 #. TRANSLATORS: hint shown when no desktop environment has been chosen
 #: src/components/software/SoftwarePage.tsx:310
 msgid "Select a desktop environment to get a graphical interface."
-msgstr ""
+msgstr "Valitse työpöytäympäristö, jotta saat graafisen käyttöliittymän."
 
 #. TRANSLATORS: button to go to the desktop environment selection page
 #: src/components/software/SoftwarePage.tsx:312
@@ -3355,19 +3355,18 @@ msgstr "Valitse työpöytä"
 
 #. TRANSLATORS: empty state title when no additional patterns are available
 #: src/components/software/SoftwarePage.tsx:320
-#, fuzzy
 msgid "No additional patterns available"
-msgstr "Käytä kohdetta RAID %s lisäosioihin"
+msgstr "Lisäohjelmistoryhmiä ei ole saatavilla"
 
 #. TRANSLATORS: explanation shown when the product has no additional patterns
 #: src/components/software/SoftwarePage.tsx:322
 msgid "This product does not provide additional patterns."
-msgstr ""
+msgstr "Tämä tuote ei sisällä lisäohjelmistoryhmiä"
 
 #. TRANSLATORS: hint shown when no additional software patterns have been chosen
 #: src/components/software/SoftwarePage.tsx:328
 msgid "Select one or more to extend the system."
-msgstr ""
+msgstr "Valitse yksi tai useampi järjestelmän laajentamiseksi."
 
 #. TRANSLATORS: button to go to the pattern selection page
 #: src/components/software/SoftwarePage.tsx:330
@@ -3381,7 +3380,7 @@ msgstr "Työpöydät"
 #. TRANSLATORS: description for the Desktops section
 #: src/components/software/SoftwarePage.tsx:345
 msgid "Graphical desktop environments for the system."
-msgstr ""
+msgstr "Graafiset työpöytäympäristöt järjestelmälle."
 
 #. TRANSLATORS: button to change the desktop selection
 #: src/components/software/SoftwarePage.tsx:349
@@ -3391,9 +3390,8 @@ msgstr[0] "Vaihda työpöytää"
 msgstr[1] "Vaihda työpöytiä"
 
 #: src/components/software/SoftwarePage.tsx:360
-#, fuzzy
 msgid "Additional patterns"
-msgstr "Käytä kohdetta RAID %s lisäosioihin"
+msgstr "Lisäohjelmistoryhmät"
 
 #. TRANSLATORS: description for the Additional software section
 #: src/components/software/SoftwarePage.tsx:363
@@ -3483,8 +3481,7 @@ msgstr ""
 
 #: src/components/storage/BootSection.tsx:66
 msgid "No partitions will be automatically configured for booting."
-msgstr ""
-"Käynnistämiseen käytettäviä osioita ei ole automaattisesti otettu käyttöön."
+msgstr "Mitään osioita ei määritetä automaattisesti käynnistystä varten."
 
 #. TRANSLATORS: %s is replaced by a disk name and size (eg. "sda (500GiB)")
 #: src/components/storage/BootSection.tsx:70
@@ -3552,19 +3549,16 @@ msgid "reset to defaults"
 msgstr "palauta oletuksiin"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:56
-#, fuzzy
 msgid "Select an existing device"
-msgstr "Valitse levy"
+msgstr "Valitse olemassa oleva laite"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:57
-#, fuzzy
 msgid "Select another existing device"
-msgstr "Valitse vähintään yksi levy."
+msgstr "Valitse toinen olemassa oleva laite"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:61
-#, fuzzy
 msgid "Select another disk"
-msgstr "Valitse levy"
+msgstr "Valitse toinen levy"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:66
 msgid "Already using all available devices"
@@ -3622,9 +3616,8 @@ msgid "Choose a disk to define partitions or to mount"
 msgstr "Valitse levy osioiden määrittämiseen tai liittämiseen"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:214
-#, fuzzy
 msgid "Choose a RAID device to define partitions or to mount"
-msgstr "Valitse laite osioiden määrittämiseen tai liittämiseen"
+msgstr "Valitse RAID-laite osioiden määrittämiseen tai liittämiseen"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:215
 msgid "Choose a volume group to define logical volumes"
@@ -3641,7 +3634,7 @@ msgstr "Löydä ja yhdistä iSCSI-kohteita"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:57
 msgid "Configure iSCSI"
-msgstr "Tee iSCSI-asetukset"
+msgstr "Määritä iSCSI"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:63
 #: src/components/storage/ProposalPage.tsx:166
@@ -3650,7 +3643,7 @@ msgstr "Aktivoi zFCP-levyt"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:65
 msgid "Configure zFCP"
-msgstr "Tee zFCP-asetukset"
+msgstr "Määritä zFCP"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:72
 msgid "Activate and format DASD devices"
@@ -3658,11 +3651,11 @@ msgstr "Aktivoi ja alusta DASD-laitteita"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:74
 msgid "Configure DASD"
-msgstr "Tee DASD-asetukset"
+msgstr "Määritä DASD"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:80
 msgid "Update available disks and activate crypt devices"
-msgstr "Päivitä saatavilla olevia laitteita ja aktivoi salatut laitteet"
+msgstr "Päivitä saatavilla olevat levyt ja aktivoi salatut laitteet"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:82
 msgid "Rescan devices"
@@ -3674,18 +3667,18 @@ msgstr "Lisää"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/storage/DeviceSelectorModal.tsx:298
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Add %s"
-msgstr "Lisää DNS"
+msgstr "Lisää %s"
 
 #: src/components/storage/DeviceSelectorModal.tsx:301
 #, javascript-format
 msgid "Keep %s"
-msgstr ""
+msgstr "Pidä %s"
 
 #: src/components/storage/DeviceSelectorModal.tsx:337
 msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
-msgstr ""
+msgstr "Käytä välilehtiä selataksesi levyjä, RAID-laitteita ja LVM-tilaryhmiä."
 
 #: src/components/storage/DeviceSelectorModal.tsx:358
 #: src/components/storage/LvmPage.tsx:220
@@ -3693,23 +3686,20 @@ msgid "Disks"
 msgstr "Levyt"
 
 #: src/components/storage/DeviceSelectorModal.tsx:360
-#, fuzzy
 msgid "No disks found"
-msgstr "zFCP-levyjä ei löydy."
+msgstr "Levyjä ei löytynyt"
 
 #: src/components/storage/DeviceSelectorModal.tsx:361
-#, fuzzy
 msgid "No disks are available for selection."
-msgstr "Asennukseen käytettävissä olevia levyjä ei ole"
+msgstr "Levyjä ei ole valittavissa."
 
 #: src/components/storage/DeviceSelectorModal.tsx:373
 msgid "RAID"
 msgstr "RAID"
 
 #: src/components/storage/DeviceSelectorModal.tsx:375
-#, fuzzy
 msgid "No RAID devices found"
-msgstr "Laitteita ei löydy"
+msgstr "RAID-laitteita ei löytynyt"
 
 #: src/components/storage/DeviceSelectorModal.tsx:378
 msgid "No software RAID devices are available for selection."
@@ -3738,9 +3728,8 @@ msgid "Filesystems"
 msgstr "Tiedostojärjestelmät"
 
 #: src/components/storage/DeviceSelectorPage.tsx:76
-#, fuzzy
 msgid "Select device"
-msgstr "Valitse levy"
+msgstr "Valitse laite"
 
 #: src/components/storage/DeviceSelectorPage.tsx:81
 msgid ""
@@ -3991,9 +3980,8 @@ msgstr "Lisää looginen taltio"
 
 #. TRANSLATORS: Option to decide which physical volumes create for an LVM
 #: src/components/storage/LvmPage.tsx:63
-#, fuzzy
 msgid "Use all available space"
-msgstr "Käytä käytettävissä olevaa tilaa"
+msgstr "Käytä kaikki käytettävissä oleva tila"
 
 #: src/components/storage/LvmPage.tsx:66
 msgid ""
@@ -4062,7 +4050,7 @@ msgstr ""
 #: src/components/storage/MdRaidHeader.tsx:38
 #, javascript-format
 msgid "Mount RAID %s"
-msgstr "Liitäs RAID %s"
+msgstr "Liitä RAID %s"
 
 #. TRANSLATORS: %s will be replaced by a RAID name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:40
@@ -4086,7 +4074,7 @@ msgstr "Käytä kohdetta RAID %s asennukseen ja LVM-taltioihin"
 #: src/components/storage/MdRaidHeader.tsx:60
 #, javascript-format
 msgid "Use RAID %s to install and boot"
-msgstr "Käytä RAID-kohdetta %s asennukseen ja käynnistämiseen"
+msgstr "Käytä kohdetta RAID %s asennukseen ja käynnistämiseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:63
@@ -4326,7 +4314,7 @@ msgstr "Asetusten muuttaminen ei onnistu"
 #: src/components/storage/ProposalPage.tsx:123
 msgid ""
 "The storage configuration uses elements not supported by this interface."
-msgstr "Tämä liitäntä ei tue tallennustilan käyttämäiä elementtejä."
+msgstr "Tämä liitäntä ei tue tallennustilan käyttämiä elementtejä."
 
 #: src/components/storage/ProposalPage.tsx:129
 msgid ""
@@ -4346,7 +4334,7 @@ msgstr ""
 
 #: src/components/storage/ProposalPage.tsx:151
 msgid "No devices found"
-msgstr "Laitteita ei löydy"
+msgstr "Laitteita ei löytynyt"
 
 #: src/components/storage/ProposalPage.tsx:160
 msgid "Connect to iSCSI targets"
