@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-11-29 22:14+0000\n"
+"PO-Revision-Date: 2026-11-30 17:21+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -611,7 +611,7 @@ msgstr "Varattu"
 #: agama-cli/src/monitor/ui/summary.rs:77
 #: agama-cli/src/monitor/ui/summary.rs:105
 msgid "Failed"
-msgstr "Epäonnistui"
+msgstr "Epäonnistunut"
 
 #: agama-cli/src/monitor/ui/summary.rs:78
 msgid "Idle"
