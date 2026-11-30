@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 16:13+0000\n"
+"PO-Revision-Date: 2026-11-30 17:21+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -22,18 +22,17 @@ msgstr ""
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
 msgid "Appearance"
-msgstr ""
+msgstr "Ulkonäkö"
 
 #. TRANSLATORS: label for the group of color scheme options (Automatic, Light, Dark)
 #: src/components/core/AppearanceSettings.tsx:65
 msgid "Color scheme"
-msgstr ""
+msgstr "Värimaailma"
 
 #. TRANSLATORS: label for the group of contrast options (Automatic, Standard, High)
 #: src/components/core/AppearanceSettings.tsx:67
-#, fuzzy
 msgid "Contrast"
-msgstr "Sisältö"
+msgstr "Kontrasti"
 
 #. TRANSLATORS: size mode option
 #. TRANSLATORS: option label for automatic IP configuration.
@@ -52,35 +51,33 @@ msgstr "Automaattinen"
 
 #. TRANSLATORS: accessible name for the color scheme option that follows the OS
 #: src/components/core/AppearanceSettings.tsx:80
-#, fuzzy
 msgid "Automatic color scheme"
-msgstr "Automaattinen ja käyttäjän määrittämä"
+msgstr "Automaattinen värimaailma"
 
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:86
 msgid "Light"
-msgstr ""
+msgstr "Vaalea"
 
 #. TRANSLATORS: accessible name for the bright color scheme option
 #: src/components/core/AppearanceSettings.tsx:88
 msgid "Light color scheme"
-msgstr ""
+msgstr "Vaalea värimaailma"
 
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:94
 msgid "Dark"
-msgstr ""
+msgstr "Tumma"
 
 #. TRANSLATORS: accessible name for the dark color scheme option
 #: src/components/core/AppearanceSettings.tsx:96
 msgid "Dark color scheme"
-msgstr ""
+msgstr "Tumma värimaailma"
 
 #. TRANSLATORS: accessible name for the contrast option that follows the OS
 #: src/components/core/AppearanceSettings.tsx:111
-#, fuzzy
 msgid "Automatic contrast"
-msgstr "Automaattinen ja käyttäjän määrittämä"
+msgstr "Automaattinen kontrasti"
 
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:117
@@ -90,40 +87,38 @@ msgstr "Vakio"
 #. TRANSLATORS: accessible name for the normal contrast option
 #: src/components/core/AppearanceSettings.tsx:119
 msgid "Standard contrast"
-msgstr ""
+msgstr "Vakiokontrasti"
 
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:125
 msgid "High"
-msgstr ""
+msgstr "Korkea"
 
 #. TRANSLATORS: accessible name for the increased contrast option
 #: src/components/core/AppearanceSettings.tsx:127
 msgid "High contrast"
-msgstr ""
+msgstr "Korkea kontrasti"
 
 #. TRANSLATORS: explains the "Automatic" appearance option; %s is
 #. replaced by the "Automatic" option name (shown quoted)
 #: src/components/core/AppearanceSettings.tsx:140
 #, javascript-format
 msgid "%s honors the browser and system preferences"
-msgstr ""
+msgstr "%s noudattaa selaimen ja järjestelmän asetuksia"
 
 #: src/components/core/Breadcrumbs.tsx:135
 msgid "Breadcrumbs"
-msgstr ""
+msgstr "Leivänmurut"
 
 #: src/components/core/ChangeProductOption.tsx:92
 #: src/components/product/ProductSelectionPage.tsx:168
-#, fuzzy
 msgid "Change mode"
-msgstr "Vaihda tuotetta"
+msgstr "Vaihda tilaa"
 
 #: src/components/core/ChangeProductOption.tsx:93
 #: src/components/product/ProductSelectionPage.tsx:181
-#, fuzzy
 msgid "Change product or mode"
-msgstr "Vaihda tuotetta"
+msgstr "Vaihda tuotetta tai tilaa"
 
 #: src/components/core/ChangeProductOption.tsx:94
 #: src/components/product/ProductSelectionPage.tsx:184
@@ -132,15 +127,16 @@ msgstr "Vaihda tuotetta"
 
 #. TRANSLATORS: dialog title
 #: src/components/core/ConfigDialog.tsx:57
-#, fuzzy
 msgid "Installation settings in JSON format"
-msgstr "Asennuslaitteet"
+msgstr "Asennusasetukset JSON-muodossa"
 
 #: src/components/core/ConfigDialog.tsx:65
 msgid ""
 "Use this to reproduce this installation later using the installer command-"
 "line interface or the unattended mode."
 msgstr ""
+"Käytä tätä, kun haluat toistaa tämän asennuksen myöhemmin asennusohjelman "
+"komentoriviliittymän tai automaattisen asennustilan avulla."
 
 #: src/components/core/ConfigEditor.tsx:69
 #: src/components/core/ConfigEditor.tsx:70
@@ -148,21 +144,18 @@ msgid "Copy to the clipboard"
 msgstr "Kopioi leikepöydälle"
 
 #: src/components/core/ConfigEditor.tsx:71
-#, fuzzy
 msgid "Configuration added to clipboard"
-msgstr "Asetuksia ei voida ladata tai ne eivät ole kelvollisia"
+msgstr "Määritys lisätty leikepöydälle"
 
 #: src/components/core/ConfigEditor.tsx:72
 #: src/components/core/ConfigEditor.tsx:73
-#, fuzzy
 msgid "Download configuration"
-msgstr "Lataa lokit"
+msgstr "Lataa määritys"
 
 #. TRANSLATORS: error message displayed in the JSON editor when trying to change the read-only text
 #: src/components/core/ConfigEditor.tsx:87
-#, fuzzy
 msgid "The configuration is read-only."
-msgstr "Asetuksia on muutettu ulkoisesti."
+msgstr "Määritys on vain luku -tilassa."
 
 #: src/components/core/DownloadLogsFeedback.tsx:34
 #, javascript-format
@@ -170,38 +163,40 @@ msgid ""
 "The file %s contains a record of the installer activity so far, useful to "
 "diagnose installation issues."
 msgstr ""
+"Tiedosto %s sisältää kirjaukset asennusohjelman tähänastisesta toiminnasta, "
+"mistä on hyötyä asennusongelmien selvittämisessä."
 
 #. TRANSLATORS: alert title for installation logs download
 #: src/components/core/DownloadLogsFeedback.tsx:43
-#, fuzzy
 msgid "Installation logs download"
-msgstr "Vain asennus"
+msgstr "Asennuslokien lataus"
 
 #: src/components/core/DownloadLogsFeedback.tsx:56
 msgid ""
 "Data collection may take a while. The download will start automatically once "
 "the file is ready."
 msgstr ""
+"Tietojen kerääminen voi kestää jonkin aikaa. Lataus alkaa automaattisesti, "
+"kun tiedosto on valmis."
 
 #: src/components/core/ErrorPage.tsx:86
-#, fuzzy
 msgid "Retrieving error details"
-msgstr "Lisää yksityiskohtia"
+msgstr "Hakee virhetietoja"
 
 #: src/components/core/ErrorPage.tsx:131
 #: src/components/storage/EncryptionSettingsPage.tsx:129
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:176
 #: src/components/storage/iscsi/TargetLoginPage.tsx:188
 msgid "Something went wrong"
-msgstr "Tapahtui virhe"
+msgstr "Jokin meni pieleen"
 
 #: src/components/core/ErrorPage.tsx:131
 msgid "Unexpected error"
-msgstr ""
+msgstr "Odottamaton virhe"
 
 #: src/components/core/ErrorPage.tsx:132
 msgid "Unknown error"
-msgstr ""
+msgstr "Tuntematon virhe"
 
 #: src/components/core/ExitInstallationDialog.tsx:51
 msgid ""
@@ -209,18 +204,22 @@ msgid ""
 "system. You can reboot or shut down, but any changes made by these scripts "
 "will not be undone."
 msgstr ""
+"Määrityksen esiskriptit on suoritettu, ja ne ovat saattaneet muuttaa "
+"järjestelmääsi. Voit käynnistää tietokoneen uudelleen tai sammuttaa sen, "
+"mutta näiden skriptien tekemät muutokset eivät kumoudu."
 
 #: src/components/core/ExitInstallationDialog.tsx:56
 msgid ""
 "You can safely reboot or shut down the system. No changes have been made to "
 "your disks, and your current installation setup will be canceled."
 msgstr ""
+"Voit käynnistää järjestelmän uudelleen tai sammuttaa sen turvallisesti. "
+"Levyillesi ei ole tehty muutoksia, ja nykyinen asennus peruutetaan."
 
 #: src/components/core/ExitInstallationDialog.tsx:73
 #: src/components/core/InstallerOptionsMenu.tsx:169
-#, fuzzy
 msgid "Exit installation"
-msgstr "Vain asennus"
+msgstr "Poistu asennuksesta"
 
 #: src/components/core/ExitInstallationDialog.tsx:79
 #: src/components/core/RebootButton.tsx:54
@@ -255,11 +254,11 @@ msgstr "Asennus epäonnistui"
 
 #: src/components/core/InstallationFailed.tsx:72
 msgid "Download logs to troubleshoot or share with support."
-msgstr ""
+msgstr "Lataa lokit vianmääritystä varten tai jaa ne tukipalvelun kanssa."
 
 #: src/components/core/InstallationFailed.tsx:73
 msgid "Reboot to try again."
-msgstr ""
+msgstr "Käynnistä uudelleen ja yritä uudelleen."
 
 #. TRANSLATORS: action to download the installer logs as an archive
 #. TRANSLATORS: menu entry to download the installer logs as an archive
@@ -287,10 +286,10 @@ msgid ""
 "of the new system. For that to work, the machine needs to boot directly to "
 "the new boot loader."
 msgstr ""
-"Viimeinen kohta on tehdä Trusted Platform Module (TPM) -asetukset, jotta "
-"salattujen laitteiden aukaisu automaattisesti tapahtuu uuteen järjestelmään "
-"ensimmäistä kertaa käytettäessä. Jotta tämä toimisi, laite tulee käynnistää "
-"suoraan uudeen käynnistyslataimeen."
+"Viimeinen vaihe Trusted Platform Module (TPM) -moduulin määrittämisessä "
+"salattujen laitteiden automaattista avaamista varten tapahtuu uuden "
+"järjestelmän ensimmäisen käynnistyksen yhteydessä. Jotta tämä toimisi, "
+"laitteen on käynnistyttävä suoraan uuteen käynnistyslataajaan."
 
 #: src/components/core/InstallationFinished.tsx:68
 msgid "You can reboot the machine to log in to the new system."
@@ -6344,7 +6343,7 @@ msgstr "Käytetään tiivisteellistä salasanaa."
 #: src/components/users/authentication-form/FirstUserFields.tsx:158
 #: src/components/users/authentication-form/RootAuthFields.tsx:170
 msgid "SSH Public Keys"
-msgstr "Julkiset SSH-avaimet"
+msgstr "SSH-julkiset avaimet"
 
 #: src/components/users/authentication-form/FirstUserFields.tsx:164
 #: src/components/users/authentication-form/RootAuthFields.tsx:176
@@ -6370,110 +6369,99 @@ msgstr "Kirjaudu sisään salasanalla"
 
 #. TRANSLATORS: authentication mode option
 #: src/components/users/authentication-form/RootAuthFields.tsx:90
-#, fuzzy
 msgid "SSH Public Key"
-msgstr "Julkinen SSH-avain"
+msgstr "SSH-julkinen avain"
 
 #. TRANSLATORS: description for SSH public key authentication mode
 #: src/components/users/authentication-form/RootAuthFields.tsx:92
 msgid "Log in using a trusted SSH public key"
-msgstr ""
+msgstr "Kirjaudu sisään luotettavalla SSH-julkisella avaimella"
 
 #. TRANSLATORS: authentication mode option
 #: src/components/users/authentication-form/RootAuthFields.tsx:97
-#, fuzzy
 msgid "Password and SSH Public Key"
-msgstr "Lataa, liitä tai pudota julkinen SSH-avain"
+msgstr "Salasana ja SSH-julkinen avain"
 
 #. TRANSLATORS: description for both password and SSH key authentication
 #: src/components/users/authentication-form/RootAuthFields.tsx:99
 msgid "Sets up both and use either to log in"
-msgstr ""
+msgstr "Asettaa molemmat ja käyttää kumpaa tahansa kirjautumiseen"
 
 #. TRANSLATORS: fieldset legend for root authentication configuration
 #: src/components/users/authentication-form/RootAuthFields.tsx:121
 msgid "Root account"
-msgstr ""
+msgstr "Root-tili"
 
 #. TRANSLATORS: explanation of how to enable the root account
 #: src/components/users/authentication-form/RootAuthFields.tsx:125
 msgid "Choose whether to enable the root account."
-msgstr ""
+msgstr "Valitse, otatko root-tilin käyttöön."
 
 #. TRANSLATORS: label for the root authentication mode selector
 #: src/components/users/authentication-form/RootAuthFields.tsx:132
-#, fuzzy
 msgid "Root login method"
-msgstr "Pääkäyttäjän tunnistautumistavat"
+msgstr "Root-kirjautumistapa"
 
 #: src/components/users/authentication-form/fields.ts:138
-#, fuzzy
 msgid "Full name is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Koko nimi vaaditaan"
 
 #: src/components/users/authentication-form/fields.ts:139
-#, fuzzy
 msgid "Username is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Käyttäjänimi vaaditaan"
 
 #: src/components/users/authentication-form/fields.ts:141
 #: src/components/users/authentication-form/fields.ts:172
-#, fuzzy
 msgid "Password is required"
 msgstr "Salasana vaaditaan"
 
 #: src/components/users/authentication-form/fields.ts:146
 #: src/components/users/authentication-form/fields.ts:177
-#, fuzzy
 msgid "Password confirmation is required"
-msgstr "Salasanan vahvistus"
+msgstr "Salasanan vahvistus vaaditaan"
 
 #: src/components/users/authentication-form/fields.ts:151
 #: src/components/users/authentication-form/fields.ts:184
 msgid "Some SSH public keys are invalid"
-msgstr ""
+msgstr "Jotkut SSH-julkiset avaimet ovat virheellisiä"
 
 #: src/components/users/authentication-form/fields.ts:183
-#, fuzzy
 msgid "At least one SSH public key is required"
-msgstr "Ainakin yksi osoite tulee antaa valitussa tilassa"
+msgstr "Ainakin yksi SSH-julkinen avain vaaditaan"
 
 #: src/hooks/use-form-submit.tsx:33
 msgid "Unsaved changes"
-msgstr ""
+msgstr "Tallentamattomia muutoksia"
 
 #: src/hooks/use-form-submit.tsx:34
 msgid "There are unsaved changes. If you leave now, your changes will be lost."
 msgstr ""
+"Sinulla on tallentamattomia muutoksia. Jos poistut nyt, muutokset menetetään."
 
 #: src/hooks/use-form-submit.tsx:35
 msgid "Keep editing"
-msgstr ""
+msgstr "Jatka muokkaamista"
 
 #: src/hooks/use-form-submit.tsx:36
-#, fuzzy
 msgid "Discard changes"
-msgstr "Havaitaan iSCSI-kohteita"
+msgstr "Hylkää muutokset"
 
 #: src/hooks/use-form-submit.tsx:203
-#, fuzzy
 msgid "Changes successfully applied"
-msgstr "Verkkonimi päivitetty"
+msgstr "Muutokset on otettu käyttöön onnistuneesti"
 
 #: src/hooks/use-form-submit.tsx:204
 msgid "No changes to apply"
-msgstr ""
+msgstr "Ei muutoksia"
 
 #: src/hooks/use-form-submit.tsx:205
-#, fuzzy
 msgid "Fix the errors below and try again"
-msgstr "Muuta suodattimia ja yritä uudelleen."
+msgstr "Korjaa alla olevat virheet ja yritä uudelleen"
 
 #. TRANSLATORS: Link shown in the alert after submitting a form. Text in [brackets] becomes a link. Keep the brackets.
 #: src/hooks/use-form-submit.tsx:324
-#, fuzzy
 msgid "Go to [installation] summary."
-msgstr "Asennuksen yhteenveto"
+msgstr "Siirry [asennuksen] yhteenvetoon."
 
 #: src/utils/network.ts:64
 msgid "Activating"
@@ -6481,12 +6469,12 @@ msgstr "Aktivoidaan"
 
 #: src/utils/network.ts:66
 msgid "Deactivating"
-msgstr "Passivoidaan"
+msgstr "Deaktivoidaan"
 
 #. TRANSLATORS: state of a network device that the installer does not manage
 #: src/utils/network.ts:83
 msgid "Unmanaged"
-msgstr ""
+msgstr "Hallinnoimaton"
 
 #. TRANSLATORS: state of a network device that cannot be used, for example
 #. because its cable is unplugged
@@ -6496,20 +6484,18 @@ msgstr "Ei käytettävissä"
 
 #. TRANSLATORS: state of a network device that is establishing a connection
 #: src/utils/network.ts:88
-#, fuzzy
 msgid "Connecting"
-msgstr "Yhdistä"
+msgstr "Yhdistää"
 
 #. TRANSLATORS: state of a network device that is tearing its connection down
 #: src/utils/network.ts:92
-#, fuzzy
 msgid "Disconnecting"
-msgstr "Yhteys katkaistu"
+msgstr "Yhteyttä katkaistaan"
 
 #. TRANSLATORS: state of a network device whose connection attempt did not succeed
 #: src/utils/network.ts:96
 msgid "Failed"
-msgstr "Epäonnistui"
+msgstr "Epäonnistunut"
 
 #. TRANSLATORS: link speed of a network device in megabits per second. %d is
 #. replaced by the number, e.g. "100 Mb/s".
@@ -6528,13 +6514,13 @@ msgstr ""
 #. TRANSLATORS: shown for a network device with no cable plugged in.
 #: src/utils/network.ts:139
 msgid "No link"
-msgstr ""
+msgstr "Ei linkkiä"
 
 #. TRANSLATORS: shown for a network device that has a link but does not
 #. report how fast it is, e.g. a wireless or a virtual one.
 #: src/utils/network.ts:144
 msgid "Link up"
-msgstr ""
+msgstr "Linkki toiminnassa"
 
 #: src/utils/network.ts:197
 msgid "Ethernet"
