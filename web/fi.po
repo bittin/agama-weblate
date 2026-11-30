@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 23:13+0000\n"
+"PO-Revision-Date: 2026-12-01 00:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2772,12 +2772,12 @@ msgstr "Tunnistautuminen"
 #: src/components/product/LicenseDialog.tsx:40
 #, javascript-format
 msgid "This license is not available in %s."
-msgstr "Lisenssiä ei ole saatavilla tuotteelle %s."
+msgstr "Tätä lisenssiä ei ole saatavilla kielellä %s."
 
 #. TRANSLATORS: additional hint when the product is missing
 #: src/components/product/MissingProductState.tsx:56
 msgid "This might be due to network connectivity."
-msgstr ""
+msgstr "Tämä saattaa johtua verkkoyhteydestä."
 
 #. TRANSLATORS: %s will be replaced by a product name. E.g., "openSUSE Tumbleweed"
 #: src/components/product/ProductLogo.tsx:49
@@ -2818,15 +2818,14 @@ msgid "Email"
 msgstr "Sähköposti"
 
 #: src/components/product/ProductRegistrationPage.tsx:110
-#, fuzzy
 msgid "Hostname cannot be changed after registration"
-msgstr "Ei voi muuttaa etäasennuksessa"
+msgstr "Isäntänimeä ei voi muuttaa rekisteröinnin jälkeen"
 
 #. TRANSLATORS: %s will be replaced with the hostname value
 #: src/components/product/ProductRegistrationPage.tsx:119
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Configured as %s."
-msgstr "Tee laitteen %s asetukset"
+msgstr "Määritetty isäntänimenä %s."
 
 #. TRANSLATORS: text in square brackets is the section name and will be
 #. rendered as a link. Keep the brackets
@@ -2834,6 +2833,8 @@ msgstr "Tee laitteen %s asetukset"
 msgid ""
 "To change that name, visit [system] section settings before registering."
 msgstr ""
+"Muuttaaksesi sitä nimeä, siirry [järjestelmä]-osion asetuksiin ennen "
+"rekisteröitymistä."
 
 #: src/components/product/ProductRegistrationPage.tsx:208
 msgid "Extensions"
@@ -2869,9 +2870,8 @@ msgid "Select a mode and confirm your choice."
 msgstr "Valitse ratkaisu jatkaaksesi"
 
 #: src/components/product/ProductSelectionPage.tsx:202
-#, fuzzy
 msgid "Confirm the product selection."
-msgstr "Tehdään tuotteen asetuksia, odota hetki ..."
+msgstr "Vahvista tuotteen valinta."
 
 #: src/components/product/ProductSelectionPage.tsx:208
 #, fuzzy
@@ -2881,12 +2881,12 @@ msgstr[0] "Valitse ratkaisu jatkaaksesi"
 msgstr[1] "Valitse ratkaisu jatkaaksesi"
 
 #: src/components/product/ProductSelectionPage.tsx:271
-#, fuzzy
 msgid ""
 "The current configuration will be discarded to apply the default settings of "
 "the new product."
 msgstr ""
-"Nykyisillä asetuksilla %1$s kooltaan vähintään %2$s tullaan yrittämään luoda."
+"Nykyiset määritykset hylätään uuden tuotteen oletusasetusten "
+"käyttöönottamiseksi."
 
 #. TRANSLATORS: %s will be replaced by the registration key.
 #: src/components/product/RegistrationExtension.tsx:53
@@ -2915,9 +2915,8 @@ msgid "Register"
 msgstr "Rekisteröi"
 
 #: src/components/product/RegistrationExtension.tsx:173
-#, fuzzy
 msgid "Do not register"
-msgstr "Älä käytä"
+msgstr "Älä rekisteröi"
 
 #. TRANSLATORS: warning title, the extension is not available on the server and cannot be registered
 #: src/components/product/RegistrationExtension.tsx:183
@@ -2945,30 +2944,29 @@ msgstr "Olen lukenut ja hyväksyn [lisenssin] tuotteelle %s"
 #. product. %s will be replaced with the license name, which is also a link
 #. to show the license.
 #: src/components/product/product-selection-form/EulaCheckbox.tsx:83
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "I have read and accept the %s"
-msgstr "Olen lukenut ja hyväksyn [lisenssin] tuotteelle %s"
+msgstr "Olen lukenut ja hyväksyn lisenssin %s"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:65
 #: src/components/storage/DeviceSelectorModal.tsx:303
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Change to %s"
-msgstr "Yhdistä verkkoon %s"
+msgstr "Vaihda laitteeseen %s"
 
 #: src/components/product/product-selection-form/Form.tsx:65
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Select %s"
-msgstr "Valitse"
+msgstr "Valitse %s"
 
 #: src/components/product/product-selection-form/Form.tsx:66
 msgid "Select"
 msgstr "Valitse"
 
 #: src/components/product/product-selection-form/Form.tsx:111
-#, fuzzy
 msgid "Select a product to continue."
-msgstr "Valitse ratkaisu jatkaaksesi"
+msgstr "Valitse tuote jatkaaksesi."
 
 #: src/components/product/product-selection-form/Form.tsx:113
 #, fuzzy
@@ -3030,9 +3028,8 @@ msgstr[0] "Laitteita ei saatavilla"
 msgstr[1] "Laitteita ei saatavilla"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:104
-#, fuzzy
 msgid "License acceptance required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Lisenssin hyväksyminen vaaditaan"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:118
 msgid "Show more"
@@ -3040,9 +3037,8 @@ msgstr "Näytä lisää"
 
 #. TRANSLATORS: button to dismiss the error alert and clear the registration data
 #: src/components/product/registration-form/Form.tsx:130
-#, fuzzy
 msgid "Dismiss and clear registration data"
-msgstr "Kirjoita rekisteröintikoodi"
+msgstr "Hylkää ja tyhjennä rekisteröintitiedot"
 
 #: src/components/product/registration-form/Form.tsx:155
 msgid "SUSE Customer Center (SCC)"
@@ -3063,24 +3059,21 @@ msgstr "Palvelimen URL"
 #: src/components/product/registration-form/Form.tsx:176
 #, javascript-format
 msgid "E.g., %s"
-msgstr ""
+msgstr "Esim. %s"
 
 #: src/components/product/registration-form/Form.tsx:223
-#, fuzzy
 msgid "Registration in progress"
-msgstr "Asennuslaitteet"
+msgstr "Rekisteröinti käynnissä"
 
 #. TRANSLATORS: validation error for the registration server URL field.
 #: src/components/product/registration-form/fields.ts:75
-#, fuzzy
 msgid "Enter a server URL"
-msgstr "Palvelimen URL"
+msgstr "Syötä palvelimen URL"
 
 #. TRANSLATORS: validation error for the registration code field.
 #: src/components/product/registration-form/fields.ts:80
-#, fuzzy
 msgid "Enter a registration code"
-msgstr "Rekisteröintikoodi"
+msgstr "Syötä rekisteröintikoodi"
 
 #. TRANSLATORS: Clickable text to hide technical details at a popup window
 #: src/components/questions/ExpandableTechnicalSection.tsx:40
