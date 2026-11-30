@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 17:21+0000\n"
+"PO-Revision-Date: 2026-11-30 18:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -322,7 +322,7 @@ msgstr "Suodata kielen, alueen tai lokaalikoodin mukaan"
 #: src/components/core/InstallerL10nOptions.tsx:118
 #: src/components/l10n/l10n-form/LanguageField.tsx:64
 msgid "None of the locales match the filter."
-msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
+msgstr "Yksikään lokaaleista ei vastaa suodatinta."
 
 #. TRANSLATORS: label for the installer interface keyboard layout selector
 #: src/components/core/InstallerL10nOptions.tsx:144
@@ -333,19 +333,19 @@ msgstr "Näppäimistön asettelu"
 #: src/components/core/InstallerL10nOptions.tsx:145
 #: src/components/core/InstallerL10nOptions.tsx:434
 msgid "Cannot be changed in remote installation"
-msgstr "Ei voi muuttaa etäasennuksessa"
+msgstr "Ei voida muuttaa etäasennuksessa"
 
 #. TRANSLATORS: hint for the keyboard filter input
 #: src/components/core/InstallerL10nOptions.tsx:170
 #: src/components/l10n/l10n-form/KeyboardField.tsx:59
 msgid "Filter by description or keymap code"
-msgstr "Suodata kuvauksen tai näppäinkartan koodilla"
+msgstr "Suodata kuvauksen tai näppäinasettelukoodin perusteella"
 
 #. TRANSLATORS: shown when no keyboard layout matches the filter
 #: src/components/core/InstallerL10nOptions.tsx:172
 #: src/components/l10n/l10n-form/KeyboardField.tsx:61
 msgid "None of the keymaps match the filter."
-msgstr "Yksikään näppäinkartta ei täsmää suodattimeen."
+msgstr "Yksikään näppäinasettelu ei vastaa suodatinta."
 
 #. TRANSLATORS: Explains where users can find more language and keyboard
 #. options for the product to install. The text in square brackets [] is a
@@ -357,6 +357,8 @@ msgid ""
 "The [language and region] settings for the product may offer more options to "
 "choose from."
 msgstr ""
+"Tuotteen [kieli- ja alue]asetuksissa saattaa olla tarjolla lisää "
+"vaihtoehtoja."
 
 #. TRANSLATORS: Shown while no product has been chosen yet, to tell users
 #. that more language and keyboard options become available, in the
@@ -368,6 +370,8 @@ msgid ""
 "Once a product is selected, its language and region settings may offer more "
 "options to choose from."
 msgstr ""
+"Kun tuote on valittu, sen kieli- ja alueasetuksissa saattaa olla lisää "
+"vaihtoehtoja, joista valita."
 
 #. TRANSLATORS: button to save the localization settings
 #. TRANSLATORS: button to save system settings changes
@@ -400,7 +404,7 @@ msgstr "Käytä näitä samoja asetuksia valitulle tuotteelle"
 
 #: src/components/core/InstallerL10nOptions.tsx:405
 msgid "Change Language"
-msgstr "Vaihda kieltä"
+msgstr "Vaihda Kieltä"
 
 #: src/components/core/InstallerL10nOptions.tsx:412
 #: src/components/core/InstallerL10nOptions.tsx:451
@@ -423,7 +427,7 @@ msgstr "Näppäimistö"
 #. keyboard layout settings
 #: src/components/core/InstallerL10nOptions.tsx:515
 msgid "Language and Keyboard"
-msgstr "Kieli ja näppäimistö"
+msgstr "Kieli ja Näppäimistö"
 
 #. TRANSLATORS: label for the button that opens the menu with additional
 #. actions (show settings, download logs, change product...)
@@ -435,20 +439,19 @@ msgstr "Lisää toimintoja"
 #: src/components/core/InstallerOptionsMenu.tsx:130
 #: src/components/storage/ConnectedDevicesMenu.tsx:86
 msgid "More"
-msgstr ""
+msgstr "Lisää"
 
 #. TRANSLATORS: menu entry that opens the installation
 #. configuration as a JSON file: the machine-readable
 #. representation of the same settings the UI otherwise shows
 #. as widgets across its screens.
 #: src/components/core/InstallerOptionsMenu.tsx:142
-#, fuzzy
 msgid "Show configuration"
-msgstr "Lataa lokit"
+msgstr "Näytä määritykset"
 
 #: src/components/core/IssuesAlert.tsx:55
 msgid "You must fix these issues"
-msgstr ""
+msgstr "Nämä ongelmat on korjattava"
 
 #: src/components/core/LoginPage.tsx:39
 msgid "Could not log in"
@@ -475,13 +478,12 @@ msgid "The installer requires [root] user privileges."
 msgstr "Asennusohjelma vaatii [root]-käyttäjäoikeudet."
 
 #: src/components/core/LoginPage.tsx:95
-#, fuzzy
 msgid "Provide its password to log in to the system."
-msgstr "Kirjoita salasana jota käytetään järjestelmään kirjautumiseen."
+msgstr "Anna sen salasana kirjautuaksesi järjestelmään."
 
 #: src/components/core/LoginPage.tsx:99
 msgid "Login form"
-msgstr "Kirjautuminen"
+msgstr "Kirjautumislomake"
 
 #. TRANSLATORS: authentication mode option
 #. TRANSLATORS: field label
@@ -531,7 +533,7 @@ msgstr "Salasanan vahvistus"
 #: src/components/form/MaskedField.tsx:86
 #, javascript-format
 msgid "Using %s keyboard layout"
-msgstr "Käytetään %s-näppämistöä"
+msgstr "Käytetään %s-näppämistöasettelua"
 
 #. TRANSLATORS: Warns users that CAPS LOCK is on.
 #. Text inside square brackets [] will be formatted in bold.
@@ -566,7 +568,7 @@ msgstr "Sulje"
 #: src/components/storage/iscsi/TargetLoginPage.tsx:278
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:162
 msgid "Cancel"
-msgstr "Peru"
+msgstr "Keskeytä"
 
 #. TRANSLATORS: progress message
 #: src/components/core/Popup.tsx:301
@@ -583,12 +585,12 @@ msgstr "Virkistetään tietoja…"
 #: src/components/core/ProgressStatusMonitor.tsx:74
 #, javascript-format
 msgid "(step %s of %s)"
-msgstr "(vaihe %s/%s)"
+msgstr "(vaihe %s / %s)"
 
 #: src/components/core/ProgressReport.tsx:70
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Step %1$d of %2$d"
-msgstr "%d / %d"
+msgstr "Vaihe %1$d / %2$d"
 
 #: src/components/core/ProgressStatusMonitor.tsx:41
 #: src/components/overview/SoftwareSummary.tsx:161
@@ -643,28 +645,27 @@ msgstr[0] "%s aktiivinen tehtävä"
 msgstr[1] "%s aktiivista tehtävää"
 
 #: src/components/core/ProgressStatusMonitor.tsx:115
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Status: %s task active"
 msgid_plural "Status: %s tasks active"
-msgstr[0] "%s aktiivinen tehtävä"
-msgstr[1] "%s aktiivista tehtävää"
+msgstr[0] "Tila: %s aktiivinen tehtävä"
+msgstr[1] "Tila: %s aktiivista tehtävää"
 
 #. TRANSLATORS: label for the system status button when there are no
 #. background tasks running
 #: src/components/core/ProgressStatusMonitor.tsx:123
-#, fuzzy
 msgid "Status: Idle"
-msgstr "Tila"
+msgstr "Tila: Joutilas"
 
 #. TRANSLATORS: header when no background tasks are running
 #: src/components/core/ProgressStatusMonitor.tsx:141
 msgid "No pending tasks"
-msgstr ""
+msgstr "Ei odottavia tehtäviä"
 
 #. TRANSLATORS: message when all background tasks completed
 #: src/components/core/ProgressStatusMonitor.tsx:143
 msgid "All background tasks completed"
-msgstr ""
+msgstr "Kaikki taustatehtävät on suoritettu"
 
 #: src/components/core/ResourceNotFound.tsx:42
 msgid "Resource not found or lost"
@@ -672,12 +673,12 @@ msgstr "Resrussia ei löydy tai se on menetetty"
 
 #: src/components/core/ResourceNotFound.tsx:43
 msgid "It doesn't exist or can't be reached."
-msgstr "Se ei joko ole olemassa tai saavutettavissa."
+msgstr "Se ei ole olemassa tai sitä ei voi tavoittaa."
 
 #: src/components/core/RowActions.tsx:71
 #: src/components/storage/ProposalResultSection.tsx:136
 msgid "Actions"
-msgstr "Toiminnot"
+msgstr "Toimenpiteet"
 
 #: src/components/core/SelectableDataTable.tsx:401
 msgid "Row expansion"
@@ -692,14 +693,12 @@ msgid "Row actions"
 msgstr "Rivitoiminnot"
 
 #: src/components/core/ServerError.tsx:34
-#, fuzzy
 msgid "Cannot connect"
-msgstr "Yhdistä"
+msgstr "Ei voi yhdistää"
 
 #: src/components/core/ServerError.tsx:40
-#, fuzzy
 msgid "Check whether Agama server is running."
-msgstr "Tarkista onko se käynnissä."
+msgstr "Tarkista, onko Agama-palvelin käynnissä."
 
 #: src/components/core/ServerError.tsx:42
 msgid "Reload"
@@ -743,7 +742,7 @@ msgstr "Ladataan terminaalia"
 #. terminal panel by dragging or with the arrow keys
 #: src/components/core/TerminalDock.tsx:162
 msgid "Resize terminal"
-msgstr ""
+msgstr "Muuta terminaalin kokoa"
 
 #. TRANSLATORS: the Control key, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:60
@@ -763,28 +762,27 @@ msgstr ""
 #. TRANSLATORS: the space bar, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:66
 msgid "Space"
-msgstr ""
+msgstr "Välilyönti"
 
 #. TRANSLATORS: the tabulator key, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:68
 msgid "Tab"
-msgstr "Välilehti"
+msgstr "Sarkain"
 
 #. TRANSLATORS: tooltip for the button that makes the terminal text smaller
 #: src/components/core/TerminalPane.tsx:90
 msgid "Decrease font size"
-msgstr ""
+msgstr "Pienennä fonttikokoa"
 
 #. TRANSLATORS: tooltip for the button that makes the terminal text bigger
 #: src/components/core/TerminalPane.tsx:92
 msgid "Increase font size"
-msgstr ""
+msgstr "Suurenna fonttikokoa"
 
 #. TRANSLATORS: tooltip for the button that clears the terminal output
 #: src/components/core/TerminalPane.tsx:94
-#, fuzzy
 msgid "Clear terminal"
-msgstr "Tyhjennä syöte"
+msgstr "Tyhjennä terminaali"
 
 #. TRANSLATORS: how to move the keyboard focus out of the terminal, where
 #. every key press otherwise goes to the shell. %1$s, %2$s and %3$s are the
@@ -792,7 +790,7 @@ msgstr "Tyhjennä syöte"
 #: src/components/core/TerminalPane.tsx:141
 #, javascript-format
 msgid "%1$s+%2$s+%3$s to move focus out"
-msgstr ""
+msgstr "%1$s+%2$s+%3$s siirtääksesi kohdistuksen pois"
 
 #. TRANSLATORS: shown over the terminal when it is reached with the keyboard,
 #. before entering the shell. %1$s and %2$s are the Enter and Space keys,
@@ -801,7 +799,7 @@ msgstr ""
 #: src/components/core/TerminalPane.tsx:165
 #, javascript-format
 msgid "Press %1$s or %2$s to type here, or %3$s to move on."
-msgstr ""
+msgstr "Paina %1$s tai %2$s kirjoittaaksesi tähän, tai %3$s jatkaaksesi."
 
 #. TRANSLATORS: shown right below the sentence above, as the way back out of
 #. the shell once inside. %1$s, %2$s and %3$s are the Ctrl, Shift and L keys,
