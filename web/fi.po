@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 19:13+0000\n"
+"PO-Revision-Date: 2026-11-30 20:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -1119,100 +1119,98 @@ msgstr ""
 #: src/components/form/primitives/EntriesListbox.tsx:88
 #, javascript-format
 msgid "%s entries"
-msgstr ""
+msgstr "%s-merkinnät"
 
 #. TRANSLATORS: accessible label for an invalid entry. First %s is the entry value, second %s is the validation error.
 #: src/components/form/primitives/FieldEntry.tsx:117
 #, javascript-format
 msgid "%s is invalid: %s"
-msgstr ""
+msgstr "%s on virheellinen: %s"
 
 #. TRANSLATORS: accessible label for the remove button of an entry. %s is the entry value.
 #: src/components/form/primitives/FieldEntry.tsx:126
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Remove %s"
-msgstr "Poista"
+msgstr "Poista %s"
 
 #. TRANSLATORS: told to screen reader users about an entry that opens a
 #. dialog, since the ellipsis ending its text says nothing when read aloud.
 #: src/components/form/primitives/FooterEntryOption.tsx:98
 msgid "Opens a dialog"
-msgstr ""
+msgstr "Avaa valintaikkunan"
 
 #. TRANSLATORS: %d will be replaced with a number of duplicate entries skipped.
 #: src/components/form/primitives/entry-helpers.ts:128
 #, javascript-format
 msgid "%d duplicates skipped."
-msgstr ""
+msgstr "%d kaksoiskappaletta ohitettu."
 
 #. TRANSLATORS: %d will be replaced with a number of added entries.
 #: src/components/form/primitives/entry-helpers.ts:132
 #, javascript-format
 msgid "%d entries added."
-msgstr ""
+msgstr "%d merkintää lisätty."
 
 #. TRANSLATORS: first %d is the number of added entries, second %d is the number of duplicate entries skipped.
 #: src/components/form/primitives/entry-helpers.ts:136
 #, javascript-format
 msgid "%d entries added, %d duplicates skipped."
-msgstr ""
+msgstr "%d merkintää lisätty, %d kaksoiskappaleita ohitettu."
 
 #. TRANSLATORS: first %d is the number of added entries, second %d is
 #. the number of invalid entries.
 #: src/components/form/primitives/entry-helpers.ts:142
 #, javascript-format
 msgid "%d entries added, %d invalid."
-msgstr ""
+msgstr "%d merkintää lisätty, %d virheellistä."
 
 #. TRANSLATORS: first %d is the number of added entries, second %d is
 #. how many the field does not offer and left out.
 #: src/components/form/primitives/entry-helpers.ts:145
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d entries added, %d not available."
-msgstr "Laitteita ei saatavilla"
+msgstr "%d merkintää lisätty, %d ei saatavilla."
 
 #: src/components/form/primitives/entry-helpers.ts:151
 #, javascript-format
 msgid "%d entries added, %d invalid, %d duplicates skipped."
-msgstr ""
+msgstr "%d merkintää lisätty, %d virheellistä, %d kaksoiskappaletta ohitettu."
 
 #: src/components/form/primitives/entry-helpers.ts:160
 #, javascript-format
 msgid "%d entries added, %d not available, %d duplicates skipped."
-msgstr ""
+msgstr "%d merkintää lisätty, %d ei saatavilla, %d kaksoiskappaletta ohitettu."
 
 #. TRANSLATORS: screen reader announcement when all invalid entries are
 #. cleared at once. %d is the number of removed entries.
 #: src/components/form/primitives/entry-helpers.ts:188
 #, javascript-format
 msgid "%d invalid entries removed."
-msgstr ""
+msgstr "%d virheellistä merkintää poistettu."
 
 #: src/components/l10n/L10nPage.tsx:41
-#, fuzzy
 msgid ""
 "These are the settings for the product to install. The installer language "
 "and keyboard layout can be adjusted using the [language and keyboard] option "
 "at the top bar."
 msgstr ""
 "Nämä ovat asennettavan tuotteen asetukset. Asennusohjelman kieltä ja "
-"näppäimistön asettelua voi muuttaa yläpalkin [asetuspaneelista]."
+"näppäimistöasettelua voi muuttaa yläpalkin [kieli ja näppäimistö]-"
+"vaihtoehdosta."
 
 #: src/components/l10n/L10nPage.tsx:47
-#, fuzzy
 msgid ""
 "These are the settings for the product to install. The installer language "
 "can be adjusted using the [language] option at the top bar."
 msgstr ""
 "Nämä ovat asennettavan tuotteen asetukset. Asennusohjelman kieltä voi "
-"muuttaa yläpalkin [asetuspaneelista]."
+"muuttaa yläpalkin [kieli]-vaihtoehdosta."
 
 #. TRANSLATORS: error message when the localization update request fails
 #: src/components/l10n/l10n-form/Form.tsx:93
 #: src/components/users/authentication-form/Form.tsx:262
-#, fuzzy
 msgid "Changes could not be applied"
-msgstr "Alullepanijan nimeä ei voi päivittää"
+msgstr "Muutoksia ei voitu ottaa käyttöön"
 
 #. TRANSLATORS: label for the time zone selector
 #: src/components/l10n/l10n-form/TimezoneField.tsx:89
@@ -1222,12 +1220,12 @@ msgstr "Aikavyöhyke"
 #. TRANSLATORS: hint for the time zone filter input
 #: src/components/l10n/l10n-form/TimezoneField.tsx:91
 msgid "Filter by territory, time zone code or UTC offset"
-msgstr "Suodata alueen, aikavyöhykoodin tai UTC-aikaeron mukaan"
+msgstr "Suodata alueen, aikavyöhykekoodin tai UTC-aikaeron mukaan"
 
 #. TRANSLATORS: shown when no time zone matches the filter
 #: src/components/l10n/l10n-form/TimezoneField.tsx:93
 msgid "None of the time zones match the filter."
-msgstr "Yksikään aikavyöhykkeistä ei täsmää suodattimeen."
+msgstr "Yksikään aikavyöhykkeistä ei vastaa suodatinta."
 
 #. TRANSLATORS: validation error shown when a required selection is missing
 #: src/components/l10n/l10n-form/validations.ts:33
@@ -1317,9 +1315,8 @@ msgid "Signal strength"
 msgstr "Signaalin voimakkuus"
 
 #: src/components/network/ConnectionDetails.tsx:136
-#, fuzzy
 msgid "Network not available"
-msgstr "Ei saatavilla"
+msgstr "Ei verkkoa saatavilla"
 
 # PL
 #: src/components/network/ConnectionDetails.tsx:146 src/utils/network.ts:200
@@ -1327,38 +1324,34 @@ msgid "Bond"
 msgstr "Liitos"
 
 #: src/components/network/ConnectionDetails.tsx:147
-#, fuzzy
 msgid "Bond details"
-msgstr "Piilota yksityiskohdat"
+msgstr "Liitoksen tiedot"
 
 #. TRANSLATORS: label for the bond mode field.
 #: src/components/network/ConnectionDetails.tsx:149
 #: src/components/network/connection-form/BondFields.tsx:85
-#, fuzzy
 msgid "Bond mode"
-msgstr "Vaihda tuotetta"
+msgstr "Liitoksen tila"
 
 #. TRANSLATORS: label for the bond options field.
 #: src/components/network/ConnectionDetails.tsx:155
 #: src/components/network/connection-form/BondFields.tsx:96
-#, fuzzy
 msgid "Bond options"
-msgstr "Käynnistysvalinnat"
+msgstr "Liitoksen valinnat"
 
 #. TRANSLATORS: label for the bond ports field.
 #: src/components/network/ConnectionDetails.tsx:161
 #: src/components/network/connection-form/BondFields.tsx:112
 msgid "Bond ports"
-msgstr ""
+msgstr "Liitoksen portit"
 
 #: src/components/network/ConnectionDetails.tsx:175 src/utils/network.ts:201
 msgid "Bridge"
 msgstr "Silta"
 
 #: src/components/network/ConnectionDetails.tsx:176
-#, fuzzy
 msgid "Bridge details"
-msgstr "Piilota yksityiskohdat"
+msgstr "Sillan tiedot"
 
 #: src/components/network/ConnectionDetails.tsx:178
 msgid "STP"
@@ -1372,7 +1365,7 @@ msgstr ""
 #: src/components/network/connection-form/IpFields.tsx:69
 #: src/components/users/authentication-form/RootAuthFields.tsx:76
 msgid "Disabled"
-msgstr ""
+msgstr "Ei käytössä"
 
 #: src/components/network/ConnectionDetails.tsx:180
 msgid "Enabled"
@@ -1382,13 +1375,13 @@ msgstr "Käytössä"
 #: src/components/network/ConnectionDetails.tsx:186
 #: src/components/network/connection-form/BridgeFields.tsx:142
 msgid "Priority"
-msgstr "Etusijaisuus"
+msgstr "Prioriteetti"
 
 #. TRANSLATORS: label for the bridge forward delay field.
 #: src/components/network/ConnectionDetails.tsx:190
 #: src/components/network/connection-form/BridgeFields.tsx:171
 msgid "Forward delay"
-msgstr ""
+msgstr "Eteenpäinlähetysviive"
 
 #. TRANSLATORS: label for the bridge hello time field.
 #: src/components/network/ConnectionDetails.tsx:196
@@ -1406,16 +1399,15 @@ msgstr ""
 #: src/components/network/ConnectionDetails.tsx:206
 #: src/components/network/connection-form/BridgeFields.tsx:107
 msgid "Bridge ports"
-msgstr ""
+msgstr "Sillan portit"
 
 #: src/components/network/ConnectionDetails.tsx:218 src/utils/network.ts:202
 msgid "VLAN"
 msgstr "VLAN"
 
 #: src/components/network/ConnectionDetails.tsx:219
-#, fuzzy
 msgid "VLAN details"
-msgstr "Näytä yksityiskohdat"
+msgstr "VLAN-tiedot"
 
 #. TRANSLATORS: label for the VLAN ID field.
 #: src/components/network/ConnectionDetails.tsx:221
@@ -1426,13 +1418,12 @@ msgstr "VLAN ID"
 #. TRANSLATORS: label for the VLAN parent device field.
 #: src/components/network/ConnectionDetails.tsx:225
 #: src/components/network/connection-form/VlanFields.tsx:91
-#, fuzzy
 msgid "Parent device"
-msgstr "Lisää laitteita"
+msgstr "Emolaite"
 
 #: src/components/network/ConnectionDetails.tsx:231
 msgid "Protocol"
-msgstr ""
+msgstr "Protokolla"
 
 #: src/components/network/ConnectionDetails.tsx:248
 #: src/components/network/ConnectionDetails.tsx:449
@@ -1455,9 +1446,8 @@ msgstr "DNS"
 #: src/components/network/ConnectionDetails.tsx:283
 #: src/components/network/ConnectionDetails.tsx:485
 #: src/components/network/connection-form/Form.tsx:338
-#, fuzzy
 msgid "DNS search domains"
-msgstr "Lisää toinen osoite"
+msgstr "DNS-hakudomainit"
 
 #: src/components/network/ConnectionDetails.tsx:293
 msgid "Routes"
@@ -1507,9 +1497,8 @@ msgid "Binding"
 msgstr "Sidotaan"
 
 #: src/components/network/ConnectionDetails.tsx:427
-#, fuzzy
 msgid "Controller"
-msgstr "Ohjaimet"
+msgstr "Ohjain"
 
 #. TRANSLATORS: label for NTP mode selector
 #. TRANSLATORS: label for hostname mode selector
@@ -1534,11 +1523,11 @@ msgstr "IPv6"
 #: src/components/network/ConnectionPage.tsx:45
 #, javascript-format
 msgid "\"%s\" does not exist or is no longer available."
-msgstr "”%s” ei ole enää olemassa tai saatavilla."
+msgstr "”%s” ei ole olemassa tai se ei ole enää saatavilla."
 
 #: src/components/network/ConnectionPage.tsx:50
 msgid "Connection not found or lost"
-msgstr "Yhetyttä ei ole tai se on väinnyt"
+msgstr "Yhetyttä ei löytynyt tai se katosi"
 
 #. TRANSLATORS: link text on the connection not found page.
 #: src/components/network/ConnectionPage.tsx:57
@@ -1628,9 +1617,9 @@ msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
 #. TRANSLATORS: shown in the filter toolbar when no filters are active.
 #. %s is the total number of connections.
 #: src/components/network/ConnectionsTable.tsx:259
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d connections available"
-msgstr "Laitteita ei saatavilla"
+msgstr "%d yhteyttä saatavilla"
 
 #: src/components/network/ConnectionsTable.tsx:282
 #: src/components/network/ConnectionsTable.tsx:297
@@ -1680,7 +1669,7 @@ msgstr "Yhdistä"
 #: src/components/network/ConnectionsTable.tsx:363
 #: src/components/storage/iscsi/TargetsTable.tsx:231
 msgid "Disconnect"
-msgstr "Irrota"
+msgstr "Katkaise yhteys"
 
 #: src/components/network/ConnectionsTable.tsx:371
 #: src/components/storage/PartitionsSection.tsx:191
@@ -1688,7 +1677,7 @@ msgstr "Irrota"
 #: src/components/storage/VolumeGroupEditor.tsx:184
 #: src/components/storage/iscsi/TargetsTable.tsx:255
 msgid "Delete"
-msgstr "Poisto"
+msgstr "Poista"
 
 #. TRANSLATORS: accessible label for the connection actions toggle
 #. button. %s is replaced with the zFCP LUN, e.g. "Actions for
@@ -1702,14 +1691,13 @@ msgstr "Poisto"
 #: src/components/network/ConnectionsTable.tsx:382
 #: src/components/storage/dasd/DASDTable.tsx:669
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:370
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Actions for %s"
-msgstr "Tiedot kohteelle %s"
+msgstr "Toimenpiteet kohteelle %s"
 
 #: src/components/network/ConnectionsTable.tsx:389
-#, fuzzy
 msgid "No connections match filters"
-msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
+msgstr "Mikään yhteys ei vastaa suodattimia"
 
 #: src/components/network/ConnectionsTable.tsx:393
 #: src/components/storage/dasd/DASDTable.tsx:679
@@ -1766,6 +1754,8 @@ msgstr ""
 msgid ""
 "Manage available connections, connect to Wi-Fi, or add a new connection."
 msgstr ""
+"Hallitse käytettävissä olevia yhteyksiä, muodosta yhteys Wi-Fi-verkkoon tai "
+"lisää uusi yhteys."
 
 #: src/components/network/NetworkPage.tsx:59
 msgid "Add connection"
@@ -1803,7 +1793,7 @@ msgstr "WPA & WPA2 henkilökohtainen"
 
 #: src/components/network/WifiConnectionForm.tsx:62
 msgid "Not protected network"
-msgstr "Ei suojattu verkko"
+msgstr "Suojaamaton verkko"
 
 #: src/components/network/WifiConnectionForm.tsx:64
 msgid ""
@@ -1838,9 +1828,8 @@ msgstr "Yhteys on saatavilla kaikille laitteille"
 
 #. TRANSLATORS: option label for binding by device interface name (e.g. eth0).
 #: src/components/network/connection-form/BindingModeSelector.tsx:40
-#, fuzzy
 msgid "Chosen by name"
-msgstr "Valitse laite joka sidotaan nimellä"
+msgstr "Valittu nimen perusteella"
 
 #. TRANSLATORS: description for the "Chosen by name" binding mode. The
 #. "device name" refers to the interface name (e.g. eth0).
