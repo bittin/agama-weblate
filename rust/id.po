@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-10-20 15:13+0000\n"
-"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
+"PO-Revision-Date: 2026-11-30 05:13+0000\n"
+"Last-Translator: Sendy Aditya Suryana <sendzation@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
 "rust-master/id/>\n"
 "Language: id\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: agama-autoinstall/src/auto_loader.rs:167
 msgid ""
@@ -610,7 +610,7 @@ msgstr "Keamanan"
 #. TRANSLATORS: fallback for a scope not known to this client version
 #: agama-cli/src/monitor/ui.rs:77 agama-cli/src/monitor/ui/summary.rs:106
 msgid "Unknown"
-msgstr "Tidak dikenal"
+msgstr "Tidak diketahui"
 
 #: agama-cli/src/monitor/ui/content.rs:64
 msgid "Installation complete."
@@ -683,6 +683,8 @@ msgid ""
 "This question needs a kind of answer this client version does not support. "
 "Choosing an action below might not answer it as intended."
 msgstr ""
+"Pertanyaan ini memerlukan jenis jawaban yang tidak didukung oleh versi klien "
+"ini. Memilih tindakan di bawah mungkin tidak menjawabnya sesuai harapan."
 
 #: agama-cli/src/monitor/ui/summary.rs:47
 msgid "Host: "
@@ -1185,7 +1187,7 @@ msgstr "Tidak diizinkan"
 
 #: agama-utils/src/api/problem_details.rs:205
 msgid "An error occurred that this client version doesn't recognize"
-msgstr ""
+msgstr "Terjadi galat yang tidak dikenali oleh versi klien ini"
 
 #: agama-utils/src/api/problem_details.rs:221
 msgid "Error:"
