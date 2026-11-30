@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 21:14+0000\n"
+"PO-Revision-Date: 2026-11-30 22:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2275,22 +2275,22 @@ msgstr "Ainakin yksi DNS-palvelin vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:222
 msgid "Some DNS server addresses are invalid"
-msgstr ""
+msgstr "Jotkut DNS-palvelinten osoitteet ovat virheellisiä"
 
 #: src/components/network/connection-form/validations.ts:230
 msgid "At least one DNS search domain is required"
-msgstr ""
+msgstr "Ainakin yksi DNS-hakudomain on vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:231
 msgid "Some DNS search domains are invalid"
-msgstr ""
+msgstr "Jotkut DNS-hakudomainit ovat virheellisiä"
 
 #. TRANSLATORS: validation error for the bond options field when the 'primary' option is used in an invalid mode.
 #. %s is replaced with a list of valid mode names.
 #: src/components/network/connection-form/validations.ts:256
 #, javascript-format
 msgid "The 'primary' option is only valid for %s modes"
-msgstr ""
+msgstr "'primary'-vaihtoehto on pätevä vain %s-tiloissa"
 
 #. TRANSLATORS: validation error for the bond device name field.
 #. TRANSLATORS: validation error for the bridge device name field.
@@ -2321,7 +2321,7 @@ msgstr "Ainakin yksi osoite tulee antaa valitussa tilassa"
 
 #: src/components/network/connection-form/validations.ts:301
 msgid "Priority must be between 0 and 61440"
-msgstr ""
+msgstr "Prioriteetin on oltava välillä 0–61440"
 
 #: src/components/network/connection-form/validations.ts:308
 msgid "Forward delay must be between 4 and 30 seconds"
@@ -2329,20 +2329,19 @@ msgstr ""
 
 #: src/components/network/connection-form/validations.ts:315
 msgid "Hello time must be between 1 and 10 seconds"
-msgstr ""
+msgstr "Hello-ajan on oltava välillä 1–10 sekuntia"
 
 #: src/components/network/connection-form/validations.ts:322
 msgid "Max message age must be between 6 and 40 seconds"
 msgstr ""
 
 #: src/components/network/connection-form/validations.ts:340
-#, fuzzy
 msgid "VLAN ID is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "VLAN ID vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:341
 msgid "VLAN ID must be between 0 and 4094"
-msgstr ""
+msgstr "VLAN ID:n on oltava välillä 0–4094"
 
 #. TRANSLATORS: fieldset legend for hostname configuration
 #: src/components/overview/HostnameSummary.tsx:47
@@ -2353,19 +2352,19 @@ msgstr "Isäntänimi"
 #: src/components/overview/HostnameSummary.tsx:55
 msgid "Temporary name that may change after reboot or network changes"
 msgstr ""
-"Väliaikaisnimi voi muuttua uudelleenkäynnistyksen jälkeen tai verkon "
-"muuttuessa"
+"Väliaikainen nimi, joka voi muuttua uudelleenkäynnistyksen jälkeen tai "
+"verkon muuttuessa"
 
 #. TRANSLATORS: Confirmation dialog title. %s is replaced with the product name (e.g., "openSUSE Leap")
 #: src/components/overview/InstallButton.tsx:64
 #, javascript-format
 msgid "Delete existing data and install %s?"
-msgstr ""
+msgstr "Poistetaanko olemassa olevat tiedot ja asennetaan %s?"
 
 #: src/components/overview/InstallButton.tsx:64
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Install %s?"
-msgstr "Asenna"
+msgstr "Asenna %s?"
 
 #. TRANSLATORS: Button to confirm and start the installation
 #: src/components/overview/InstallButton.tsx:78
@@ -2393,17 +2392,15 @@ msgstr "Asenna nyt"
 
 #: src/components/overview/InstallButton.tsx:148
 msgid "Wait until current operations are completed."
-msgstr ""
+msgstr "Odota kunnes nykyiset toiminnot ovat valmistuneet."
 
 #: src/components/overview/InstallButton.tsx:158
-#, fuzzy
 msgid "Fix invalid settings before starting the installation."
-msgstr "Järjestelmän lopullinen rakenne asennuksen jälkeen."
+msgstr "Korjaa virheelliset asetukset ennen asennuksen aloittamista."
 
 #: src/components/overview/InstallationSettings.tsx:48
-#, fuzzy
 msgid "Installation settings"
-msgstr "Asennuslaitteet"
+msgstr "Asennuksen asetukset"
 
 #. TRANSLATORS: %1$s is a description of the device (eg. "Encrypted XFS RAID") and %2$s is
 #. the RAID level (eg. "RAID0")
@@ -2488,8 +2485,8 @@ msgstr "DHCP, %s"
 #, javascript-format
 msgid "Configured with %d connection"
 msgid_plural "Configured with %d connections"
-msgstr[0] "Määritettiin %d yhteys"
-msgstr[1] "Määritettiin %d yhteyttä"
+msgstr[0] "Määritettiin %d yhteydellä"
+msgstr[1] "Määritettiin %d yhteyksillä"
 
 #. TRANSLATORS: Network summary title when no network has been configured
 #: src/components/overview/NetworkSummary.tsx:118
@@ -2517,13 +2514,13 @@ msgstr "Automaattinen"
 msgid ""
 "Take a moment to review the installation settings below and adjust them as "
 "needed."
-msgstr ""
+msgstr "Tarkista alla olevat asennusasetukset ja muokkaa niitä tarvittaessa."
 
 #. TRANSLATORS: This hint helps users locate the install button. Text inside
 #. square brackets [] appears in bold. Keep brackets for proper formatting.
 #: src/components/overview/OverviewPage.tsx:59
 msgid "When ready, click on the [install] button at the end of the page."
-msgstr ""
+msgstr "Kun olet valmis, napsauta sivun lopussa olevaa [asenna]-painiketta."
 
 #. TRANSLATORS: empty state title when the product to install was not found
 #: src/components/overview/OverviewPage.tsx:101
@@ -2553,9 +2550,8 @@ msgid "Registration"
 msgstr "Rekisteröinti"
 
 #: src/components/overview/RegistrationSummary.tsx:75
-#, fuzzy
 msgid "Not registered yet"
-msgstr "Ei valittu vielä"
+msgstr "Ei vielä rekisteröity"
 
 #: src/components/overview/RegistrationSummary.tsx:75
 msgid "Registered"
