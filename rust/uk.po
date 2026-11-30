@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-11-16 15:13+0000\n"
+"PO-Revision-Date: 2026-11-30 21:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-"
 "rust-master/uk/>\n"
@@ -29,9 +29,8 @@ msgstr ""
 "недоступною."
 
 #: agama-autoinstall/src/auto_loader.rs:169
-#, fuzzy
 msgid "Configuration error"
-msgstr "Налаштовуємо"
+msgstr "Помилка конфігурації"
 
 #: agama-autoinstall/src/questions.rs:49
 msgid "Reload configuration"
@@ -46,9 +45,8 @@ msgid "Found unsupported elements in the AutoYaST profile:"
 msgstr "У профілі AutoYaST виявлено елементи, що не підтримуються:"
 
 #: agama-autoinstall/src/questions.rs:94
-#, fuzzy
 msgid "Load the profile"
-msgstr "Не вдалося завантажити профіль"
+msgstr "Завантажити профіль"
 
 #: agama-autoinstall/src/questions.rs:95
 #: agama-software/src/callbacks/security.rs:120
@@ -57,7 +55,7 @@ msgstr "Пропустити"
 
 #: agama-autoinstall/src/questions.rs:97
 msgid "Unsupported AutoYaST elements"
-msgstr ""
+msgstr "Непідтримувані елементи AutoYaST"
 
 #. TRANSLATORS: {0} is a URL
 #: agama-autoinstall/src/scripts.rs:136
@@ -66,9 +64,8 @@ msgid ""
 msgstr "Не вдалося завантажити скрипт із {0}. Спробувати ще раз?"
 
 #: agama-autoinstall/src/scripts.rs:139
-#, fuzzy
 msgid "Configuration script failed"
-msgstr "Налаштування віддаленого доступу"
+msgstr "Сценарій конфігурації завершився з помилкою"
 
 #. TRANSLATORS: CLI help for: agama auth
 #: agama-cli/src/auth.rs:65
@@ -836,7 +833,7 @@ msgstr ""
 
 #: agama-files/src/runner.rs:152
 msgid "Failed to run a script"
-msgstr ""
+msgstr "Не вдалося запустити скрипт"
 
 #. TRANSLATORS: %s is replaced by the script name.
 #: agama-files/src/service.rs:183
@@ -845,7 +842,7 @@ msgstr "Не вдалося завантажити скрипт %s. Чи хоч�
 
 #: agama-files/src/service.rs:186
 msgid "Script fetching error"
-msgstr ""
+msgstr "Помилка під час завантаження скрипту"
 
 #. TRANSLATORS: %s is replaced by the script name.
 #: agama-files/src/service.rs:208
@@ -853,9 +850,8 @@ msgid "Failed to write the file %s. Do you want to try again?"
 msgstr "Не вдалося записати файл %s. Спробувати ще раз?"
 
 #: agama-files/src/service.rs:210
-#, fuzzy
 msgid "File write error"
-msgstr "Помилка профілю"
+msgstr "Помилка запису файлу"
 
 #: agama-manager/src/actions.rs:78
 msgid "Prepare the system"
@@ -983,17 +979,16 @@ msgid "Trust"
 msgstr "Довіряти"
 
 #: agama-security/src/service.rs:229
-#, fuzzy
 msgid ""
 "The registration server uses a self-signed certificate. Do you want to trust "
 "the certificate?"
 msgstr ""
-"Ви намагаєтеся імпортувати самопідписаний сертифікат. Бажаєте довіряти йому "
-"та зареєструвати продукт?"
+"Сервер реєстрації використовує самопідписаний сертифікат. Довіряти цьому "
+"сертифікату?"
 
 #: agama-security/src/service.rs:234
 msgid "Self-signed certificate"
-msgstr ""
+msgstr "Самопідписаний сертифікат"
 
 #: agama-server/src/profile/web.rs:97
 msgid "Profile validation failed"
@@ -1017,7 +1012,7 @@ msgstr "Помилка перетворення AutoYaST"
 
 #: agama-software/src/callbacks/commit_download.rs:46
 msgid "Package download failed"
-msgstr ""
+msgstr "Не вдалося завантажити пакет"
 
 #: agama-software/src/callbacks/commit_download.rs:52
 #: agama-software/src/callbacks/install.rs:60
@@ -1032,23 +1027,24 @@ msgid "Retry"
 msgstr "Повторити"
 
 #: agama-software/src/callbacks/install.rs:55
-#, fuzzy
 msgid "Package installation error"
-msgstr "Початок встановлення пакетів"
+msgstr "Помилка під час встановлення пакета"
 
 #: agama-software/src/callbacks/install.rs:83
 msgid ""
 "There was a problem running a package script. You can try running the script "
 "again or ignore the error and continue."
 msgstr ""
+"Виникла проблема під час виконання скрипта пакета. Ви можете спробувати "
+"запустити скрипт ще раз або проігнорувати помилку та продовжити роботу."
 
 #: agama-software/src/callbacks/install.rs:88
 msgid "Package script error"
-msgstr ""
+msgstr "Помилка скрипта пакета"
 
 #: agama-software/src/callbacks/security.rs:68
 msgid "Unsigned file"
-msgstr ""
+msgstr "Файл без підпису"
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
@@ -1059,26 +1055,24 @@ msgstr "Ключ {0} ({1}) з відбитком {2} невідомий. Дов�
 
 #: agama-software/src/callbacks/security.rs:119
 #: agama-software/src/callbacks/security.rs:160
-#, fuzzy
 msgid "Unknown GPG key"
-msgstr "Невідоме"
+msgstr "Невідомий ключ GPG"
 
 #: agama-software/src/callbacks/security.rs:203
 msgid "Signature check failed"
-msgstr ""
+msgstr "Не вдалося перевірити підпис"
 
 #: agama-software/src/callbacks/security.rs:226
 msgid "Missing checksum"
-msgstr ""
+msgstr "Відсутня контрольна сума"
 
 #: agama-software/src/callbacks/security.rs:248
-#, fuzzy
 msgid "Unknown checksum"
-msgstr "Невідоме"
+msgstr "Невідома контрольна сума"
 
 #: agama-software/src/callbacks/security.rs:267
 msgid "Wrong checksum"
-msgstr ""
+msgstr "Неправильна контрольна сума"
 
 #: agama-software/src/service.rs:297
 msgid ""
@@ -1092,14 +1086,13 @@ msgid "Starting packages installation"
 msgstr "Початок встановлення пакетів"
 
 #: agama-software/src/zypp_server.rs:313
-#, fuzzy
 msgid "Packages download and installation failed. Would you like to try again?"
-msgstr "Завантаження та встановлення пакетів не вдалося. Спробувати ще раз?"
+msgstr ""
+"Завантаження та встановлення пакетів не вдалося. Хочете спробувати ще раз?"
 
 #: agama-software/src/zypp_server.rs:315
-#, fuzzy
 msgid "Packages installation failed"
-msgstr "Встановлення не вдалося."
+msgstr "Встановлення не вдалося"
 
 #: agama-software/src/zypp_server.rs:373
 msgid "Updating the list of repositories"
@@ -1195,7 +1188,6 @@ msgid "Details:"
 msgstr "Подробиці:"
 
 #: agama-utils/src/api/question.rs:252
-#, fuzzy
 msgid "Question"
 msgstr "Питання"
 
