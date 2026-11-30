@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-11-05 17:16+0000\n"
+"PO-Revision-Date: 2026-11-30 21:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/uk/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -26,12 +26,12 @@ msgstr ""
 #. FIXME: what to do with richtext?
 #: service/lib/agama/autoyast/report_patching.rb:56
 msgid "Question"
-msgstr ""
+msgstr "Питання"
 
 #. NOTE: implement confirm if needed
 #: service/lib/agama/autoyast/report_patching.rb:101
 msgid "Password"
-msgstr ""
+msgstr "Пароль"
 
 #. Implementation for the API method #Probe.
 #: service/lib/agama/dbus/storage/dasd.rb:65
@@ -104,33 +104,33 @@ msgstr "Застосування конфігурації сховища"
 #: service/lib/agama/storage/bootloader_config_checker.rb:63
 #, c-format
 msgid "The bootloader '%s' cannot be installed on a non-EFI system."
-msgstr ""
+msgstr "Завантажувач «%s» неможливо встановити на системі, що не підтримує EFI."
 
 #: service/lib/agama/storage/bootloader_config_checker.rb:71
 #, c-format
 msgid "The bootloader '%s' is not supported on this architecture."
-msgstr ""
+msgstr "Завантажувач «%s» не підтримується на цій архітектурі."
 
 #. Question to ask for LUKS activation
 #.
 #. @return [QuestionWithPassword]
 #: service/lib/agama/storage/callbacks/activate_luks.rb:83
 msgid "Encrypted device"
-msgstr ""
+msgstr "Зашифрований пристрій"
 
 #. Question to ask for multipath activation
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/activate_multipath.rb:74
 msgid "Multipath activation"
-msgstr ""
+msgstr "Багатошляхова активація"
 
 #. Question to ask to continue
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/commit_error.rb:81
 msgid "Storage error"
-msgstr ""
+msgstr "Помилка сховища"
 
 #. Issue when the device has several users.
 #.
@@ -532,6 +532,9 @@ msgid ""
 "bootloader installation completely. If you skip the bootloader installation "
 "your system might not boot."
 msgstr ""
+"Встановити завантажувач не вдалося. Ви можете спробувати ще раз або взагалі "
+"пропустити встановлення завантажувача. Якщо ви пропустите встановлення "
+"завантажувача, система може не завантажитися."
 
 #. Step to finish the Y2Storage configuration
 #: service/lib/agama/storage/finisher.rb:245
