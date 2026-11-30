@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 22:13+0000\n"
+"PO-Revision-Date: 2026-11-30 23:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2560,11 +2560,11 @@ msgstr "Rekisteröity"
 #. TRANSLATORS: count of patterns picked on top of the default selection.
 #. %d is a number.
 #: src/components/overview/SoftwareSummary.tsx:49
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Using %d additional pattern"
 msgid_plural "Using %d additional patterns"
-msgstr[0] "Käytä levyä %s llisäosioihin"
-msgstr[1] "Käytä levyä %s llisäosioihin"
+msgstr[0] "Käytetään %d lisäohjelmistoryhmää"
+msgstr[1] "Käytetään %d lisäohjelmistoryhmää"
 
 #. TRANSLATORS: alert title shown in the install confirmation dialog when no desktop is selected.
 #. TRANSLATORS: shown in the software summary when no desktop is selected.
@@ -2583,28 +2583,26 @@ msgstr[1] "%d työpöytää valittu"
 #. TRANSLATORS: shown in the software summary when the user hasn't picked
 #. anything on top of the product's default selection.
 #: src/components/overview/SoftwareSummary.tsx:98
-#, fuzzy
 msgid "Default selection"
-msgstr "Maa-asetusten valinnat"
+msgstr "Oletusvalinta"
 
 #: src/components/overview/SoftwareSummary.tsx:133
 #, javascript-format
 msgid "Includes %1$d additional pattern. Requires %2$s"
 msgid_plural "Includes %1$d additional patterns. Requires %2$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sisältää %1$d lisäohjelmistoryhmän. Vaatii %2$s"
+msgstr[1] "Sisältää %1$d lisäohjelmistoryhmää. Vaatii %2$s"
 
 #. TRANSLATORS: total installation size shown in the software summary.
 #. %s is a human-readable disk size (e.g. "5.95 GiB").
 #: src/components/overview/SoftwareSummary.tsx:144
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Requires %s"
-msgstr "Vaaditut paketit"
+msgstr "Vaatii %s"
 
 #: src/components/overview/SoftwareSummary.tsx:164
-#, fuzzy
 msgid "Invalid software selection"
-msgstr "Ohjelmistojen valinta"
+msgstr "Virheellinen ohjelmistovalinta"
 
 #: src/components/overview/StorageSummary.tsx:54
 msgid "No device selected yet"
@@ -2623,26 +2621,25 @@ msgstr "Käytä useita laitteita"
 
 #. TRANSLATORS: The text in [] is used as a link.
 #: src/components/overview/StorageSummary.tsx:91
-#, fuzzy
 msgid "Invalid [zFCP] settings"
-msgstr "Virheellisiä asetuksia"
+msgstr "Virheelliset [zFCP]-asetukset"
 
 #: src/components/overview/StorageSummary.tsx:111
 msgid "There are no disks available for the installation"
-msgstr "Asennukseen käytettävissä olevia levyjä ei ole"
+msgstr "Asennukseen ei ole käytettävissä levyjä"
 
 #: src/components/overview/StorageSummary.tsx:117
 msgid "Using an advanced storage configuration"
-msgstr "Käytetään tarkkaa talletustilamääritystä"
+msgstr "Käytetään edistynyttä tallennustilan määritystä"
 
 #: src/components/overview/StorageSummary.tsx:132
 #: src/components/storage/ProposalFailedInfo.tsx:77
 msgid "Failed to calculate a storage layout"
-msgstr "Tallennustilan määritysten laskeminen ei onnistunut"
+msgstr "Tallennustilasuunnitelman laskeminen epäonnistui"
 
 #: src/components/overview/StorageSummary.tsx:135
 msgid "No data loss is expected"
-msgstr "Tietoja ei odoteta menetettävän"
+msgstr "Tietojen menetystä ei ole odotettavissa"
 
 #. TRANSLATORS: %s will be replaced by a formatted list of affected systems
 #. like "Windows and openSUSE Tumbleweed".
@@ -2663,7 +2660,7 @@ msgstr "Tuntematon"
 
 #: src/components/overview/SystemInformationSection.tsx:80
 msgid "IPs"
-msgstr "IP-osoitteet"
+msgstr "IP:t"
 
 #: src/components/overview/SystemInformationSection.tsx:109
 #, fuzzy
@@ -2690,38 +2687,37 @@ msgstr "Nimi %s"
 
 #. TRANSLATORS: explanation shown when hostname is transient (not static)
 #: src/components/overview/SystemSummary.tsx:57
-#, fuzzy
 msgid "Using transient name, which may change after reboot or network changes"
 msgstr ""
-"Väliaikaisnimi voi muuttua uudelleenkäynnistyksen jälkeen tai verkon "
-"muuttuessa"
+"Käytetään väliaikaista isäntänimeä, joka voi muuttua uudelleenkäynnistyksen "
+"jälkeen tai verkon muuttuessa"
 
 #. TRANSLATORS: NTP server count shown inline (transient mode). %d is the count.
 #: src/components/overview/SystemSummary.tsx:69
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d NTP server"
 msgid_plural "%d NTP servers"
-msgstr[0] "Palvelimen IP"
-msgstr[1] "Palvelimen IP"
+msgstr[0] "%d NTP-palvelin"
+msgstr[1] "%d NTP-palvelinta"
 
 #. TRANSLATORS: shown when using product default NTP servers (transient mode)
 #. TRANSLATORS: shown when using product default NTP servers (static mode)
 #: src/components/overview/SystemSummary.tsx:76
 #: src/components/overview/SystemSummary.tsx:86
 msgid "Default NTP"
-msgstr ""
+msgstr "Oletus-NTP"
 
 #. TRANSLATORS: shown when using a single custom NTP server (static mode). %s is the server address (shown in bold).
 #: src/components/overview/SystemSummary.tsx:95
 #, javascript-format
 msgid "Using %s as NTP server"
-msgstr ""
+msgstr "Käytetään %s NTP-palvelimena"
 
 #. TRANSLATORS: shown when using multiple custom NTP servers (static mode). First %s is the count, second %s is the first server address. Keep the brackets [] around the second %s - they mark bold text.
 #: src/components/overview/SystemSummary.tsx:107
 #, javascript-format
 msgid "Using %s NTP servers, including [%s]"
-msgstr ""
+msgstr "Käytetään %s NTP-palvelinta, mukaan lukien [%s]"
 
 #: src/components/overview/SystemSummary.tsx:143
 #: src/components/system/SystemPage.tsx:33
@@ -2732,7 +2728,7 @@ msgstr "Järjestelmä"
 #: src/components/overview/UsersSummary.tsx:64
 #, javascript-format
 msgid "Public key provided for %s"
-msgstr ""
+msgstr "Julkinen avain annettu %s:lle"
 
 #. TRANSLATORS: %s is either "root" or a username like 'jdoe'
 #: src/components/overview/UsersSummary.tsx:75
@@ -2754,17 +2750,18 @@ msgstr "Käytetään %s- ja %s-tilejä"
 #. TRANSLATORS: both user accounts have SSH public keys configured
 #: src/components/overview/UsersSummary.tsx:127
 msgid "Public key provided for both"
-msgstr ""
+msgstr "Julkinen avain annettu molemmille"
 
 #. TRANSLATORS: SSH public key is configured for a single account
 #: src/components/overview/UsersSummary.tsx:130
 msgid "Public key provided"
-msgstr ""
+msgstr "Julkinen avain annettu"
 
 #. TRANSLATORS: warning when root account has no SSH public key configured
 #: src/components/overview/UsersSummary.tsx:140
 msgid "No public key provided, SSH login might be restricted"
 msgstr ""
+"Julkista avainta ei ole annettu, SSH-kirjautuminen saattaa olla rajoitettu"
 
 #. TRANSLATORS: section title for user authentication configuration
 #: src/components/overview/UsersSummary.tsx:157
