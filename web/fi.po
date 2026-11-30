@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 15:14+0000\n"
+"PO-Revision-Date: 2026-11-30 16:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -6009,120 +6009,109 @@ msgstr ""
 msgid "Logical volumes that are not reused will be resized as needed."
 msgstr ""
 "Loogisten taltioiden, joita ei uudelleenkäytetä, kokoja tullaan muuttamaan "
-"tarpeen mukaan."
+"tarvittaessa."
 
 #: src/components/storage/utils/volume-group.tsx:129
-#, fuzzy
 msgid "Logical volumes that are not reused would be resized if needed."
-msgstr "Osioiden, joita ei uudelleenkäytetä, kokoja muutetaan tarpeen mukaan."
+msgstr ""
+"Loogisten taltioiden, joita ei uudelleenkäytetä, kokoja muutettaisiin "
+"tarvittaessa."
 
 #: src/components/storage/utils/volume-group.tsx:131
-#, fuzzy
 msgid ""
 "The data is kept, but the current logical volumes will be resized as needed."
 msgstr ""
-"Tiedot säilytetään, mutta nykyisten osioiden kokoa tullaan muuttamaan "
-"tarpeen mukaan."
+"Tiedot säilytetään, mutta nykyisten loogisten taltioiden kokoja tullaan "
+"muuttamaan tarvittaessa."
 
 #: src/components/storage/utils/volume-group.tsx:136
-#, fuzzy
 msgid ""
 "Only reused logical volumes and space not assigned to any logical volume "
 "will be used."
 msgstr ""
-"Vain uudelleenkäytettyjä osioita sekä varaamatonta tilaa tullaan käyttämään."
+"Vain uudelleenkäytettyjä loogisia taltioita sekä varaamatonta tilaa tullaan "
+"käyttämään."
 
 #: src/components/storage/utils/volume-group.tsx:139
-#, fuzzy
 msgid "Only reused logical volumes will be used."
-msgstr "Vain uudelleenkäytettyjä osioita tullaan käyttämään."
+msgstr "Vain uudelleenkäytettyjä loogisia taltioita tullaan käyttämään."
 
 #: src/components/storage/utils/volume-group.tsx:141
-#, fuzzy
 msgid ""
 "The data is kept. Only the space not assigned to any logical volume will be "
 "used."
 msgstr ""
-"Tiedot säilytetään. Vain varaamaton tila, jota mikään osio ei käytä, otetaan "
-"käyttöön."
+"Tiedot säilytetään. Vain varaamatonta tilaa, jota mikään looginen taltio ei "
+"käytä, tullaan käyttämään."
 
 #: src/components/storage/utils/volume-group.tsx:143
-#, fuzzy
 msgid "Select what to do with each logical volume."
-msgstr "Valitse mitä kullekin osiolle tehdään."
+msgstr "Valitse mitä kullekin loogiselle taltiolle tehdään."
 
 #: src/components/storage/utils/volume-group.tsx:153
-#, fuzzy
 msgid "No additional logical volumes will be created"
-msgstr "Ylimääräisiä osioita ei luoda"
+msgstr "Ylimääräisiä loogisia taltioita ei luoda"
 
 #: src/components/storage/utils/volume-group.tsx:161
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "An existing logical volume will be used for %s"
 msgid_plural "Existing logical volumes will be used for %s"
-msgstr[0] "Olemassa olevaa osiota käytetään kohteelle %s"
-msgstr[1] "Olemassa olevia osioita käytetään kohteelle %s"
+msgstr[0] "Olemassa olevaa loogista taltiota tullaan käyttämään kohteelle %s"
+msgstr[1] "Olemassa olevia loogisia taltioita tullaan käyttämään kohteelle %s"
 
 #: src/components/storage/utils/volume-group.tsx:175
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "A new logical volume will be created for %s"
 msgid_plural "New logical volumes will be created for %s"
-msgstr[0] "Uusi taltio tullaan luomaan kohteelle %s"
-msgstr[1] "Uusia taltioita tullaan luomaan kohteelle %s"
+msgstr[0] "Uusi looginen taltio tullaan luomaan kohteelle %s"
+msgstr[1] "Uusia loogisia taltioita tullaan luomaan kohteelle %s"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
 #. single mount point in the singular case).
 #: src/components/storage/utils/volume-group.tsx:188
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Logical volumes will be used and created for %s"
-msgstr "Osioita tullaan luomaan ja käyttämään liitoskohdalle %s"
+msgstr "Loogisia taltioita tullaan luomaan ja käyttämään liitospisteelle %s"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:50
-#, fuzzy
 msgid "No controllers available"
-msgstr "Ei saatavilla"
+msgstr "Ei ohjaimia saatavilla"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:51
 msgid "There are not zFCP controllers pending of activation."
-msgstr ""
+msgstr "Aktivointia odottavia zFCP-ohjaimia ei ole."
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:63
 msgid "Automatic LUN scan is enabled"
-msgstr ""
+msgstr "Automaattinen LUN-skannaus on käytössä"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:65
-#, fuzzy
 msgid ""
 "Activating a controller which is running in NPIV mode will automatically "
 "configures all its LUNs."
 msgstr ""
-"Automaattinen LUN-skannaus on [käytössä]. NPIV-tilassa toimivan ohjaimen "
-"aktivoiminen määrittää automaattisesti kaikkien LUNien asetukset."
+"NPIV-tilassa toimivan ohjaimen aktivoiminen määrittää automaattisesti sen "
+"kaikkien LUNien asetukset."
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:70
 msgid "Automatic LUN scan is disabled"
-msgstr ""
+msgstr "Automaattinen LUN-skannaus on pois käytöstä"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:71
-#, fuzzy
 msgid "LUNs have to be manually configured after activating a controller."
-msgstr ""
-"Automaattinen LUN-skannaus on [pois käytöstä]. LUNien asetukset tulee "
-"määrittää käsin ohjaimen aktivoinnin jälkeen."
+msgstr "LUNien asetukset tulee määrittää käsin ohjaimen aktivoinnin jälkeen."
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:93
-#, fuzzy
 msgid "Performs auto LUN scan"
-msgstr "Automaattinen LUN-skannaus"
+msgstr "Suorittaa automaattisen LUN-skannauksen"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:134
-#, fuzzy
 msgid "Select the controllers to activate"
-msgstr "Valitse ratkaisu jatkaaksesi"
+msgstr "Valitse aktivoitavat ohjaimet"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:142
 msgid "Select the zFCP controllers to activate:"
-msgstr ""
+msgstr "Valitse aktivoitavat zFCP-ohjaimet:"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:191
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
@@ -6131,9 +6120,8 @@ msgstr "zFCP"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:192
 #: src/components/storage/zfcp/ZFCPPage.tsx:104
-#, fuzzy
 msgid "Activate controllers"
-msgstr "Aktivoi uusi levy"
+msgstr "Aktivoi ohjaimet"
 
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:58 src/utils/network.ts:65
 msgid "Activated"
@@ -6150,23 +6138,20 @@ msgid "WWPN"
 msgstr "WWPN"
 
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:229
-#, fuzzy
 msgid "Try to activate again"
-msgstr "Yritä uudelleen"
+msgstr "Yritä aktivoida uudelleen"
 
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:235
 msgid "Try to deactivate again"
-msgstr ""
+msgstr "Yritä deaktivoida uudelleen"
 
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:243
-#, fuzzy
 msgid "Do not activate"
-msgstr "Deaktivoi"
+msgstr "Älä aktivoi"
 
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:243
-#, fuzzy
 msgid "Do not deactivate"
-msgstr "Deaktivoi"
+msgstr "Älä deaktivoi"
 
 #. TRANSLATORS: table header for a zFCP devices table.
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:279
@@ -6175,78 +6160,68 @@ msgstr "LUN"
 
 #. TRANSLATORS: table header for a zFCP devices table.
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:297
-#, fuzzy
 msgid "Auto Scanned"
-msgstr "Automaattinen LUN-skannaus"
+msgstr "Autom. Skannattu"
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:47
-#, fuzzy
 msgid "zFCP is not available"
-msgstr "Ei saatavilla"
+msgstr "zFCP ei ole saatavilla"
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:48
-#, fuzzy
 msgid "No zFCP controllers found in this machine."
-msgstr "zFCP-ohjaimia ei löydy."
+msgstr "zFCP-ohjaimia ei löytynyt tältä koneelta."
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:60
-#, fuzzy
 msgid "No zFCP devices found in this machine."
-msgstr "DASD-laitteita ei löydy tältä koneelta."
+msgstr "zFCP-laitteita ei löytynyt tältä koneelta."
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:80
-#, fuzzy
 msgid "There is a deactivated zFCP controller."
-msgstr "Yritä aktivoida zFCP-ohjain."
+msgstr "On olemassa deaktivoitu zFCP-ohjain."
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:81
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "There are %s deactivated zFCP controllers."
-msgstr "Yritä aktivoida zFCP-ohjain."
+msgstr "On olemassa deaktivoituja zFCP-ohjaimia."
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:85
 msgid "All the available zFCP controllers are already activated."
-msgstr ""
+msgstr "Kaikki käytettävissä olevat zFCP-ohjaimet on jo aktivoitu."
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:98
-#, fuzzy
 msgid "zFCP controllers"
-msgstr "Ohjaimet"
+msgstr "zFCP-ohjaimet"
 
 #. TRANSLATORS: error message when system settings update request fails
 #: src/components/system/system-form/Form.tsx:148
-#, fuzzy
 msgid "System settings could not be updated"
-msgstr "Verkkonimeä ei voi päivittää"
+msgstr "Järjestelmäasetuksia ei voitu päivittää"
 
 #. TRANSLATORS: explanation of transient hostname behavior.
 #. Text in square brackets will be displayed in bold.
 #: src/components/system/system-form/HostnameFields.tsx:44
-#, fuzzy
 msgid "Hostname is dynamic and [may change after a reboot or network update]."
 msgstr ""
-"Väliaikaisnimi voi muuttua uudelleenkäynnistyksen jälkeen tai verkon "
-"muuttuessa"
+"Isäntänimi on dynaaminen ja [voi muuttua uudelleenkäynnistyksen tai "
+"verkkopäivityksen jälkeen]."
 
 #. TRANSLATORS: helper text for static hostname input.
 #. Text in square brackets will be displayed in bold.
 #: src/components/system/system-form/HostnameFields.tsx:47
-#, fuzzy
 msgid "Hostname [will remain unchanged] across reboots and network changes."
 msgstr ""
-"Väliaikaisnimi voi muuttua uudelleenkäynnistyksen jälkeen tai verkon "
-"muuttuessa"
+"Isäntänimi [pysyy muuttumattomana] uudelleenkäynnistyksistä ja "
+"verkkomuutoksista huolimatta."
 
 #. TRANSLATORS: hostname mode option
 #: src/components/system/system-form/HostnameFields.tsx:131
 msgid "Transient"
-msgstr ""
+msgstr "Tilapäinen"
 
 #. TRANSLATORS: description for transient hostname mode
 #: src/components/system/system-form/HostnameFields.tsx:133
-#, fuzzy
 msgid "Provided by the network"
-msgstr "Tunnistautuminen"
+msgstr "Verkon toimittama"
 
 #. TRANSLATORS: hostname mode option
 #: src/components/system/system-form/HostnameFields.tsx:138
@@ -6256,79 +6231,79 @@ msgstr "Staattinen"
 #. TRANSLATORS: description for static hostname mode
 #: src/components/system/system-form/HostnameFields.tsx:140
 msgid "Set manually"
-msgstr ""
+msgstr "Aseta manuaalisesti"
 
 #. TRANSLATORS: alert title warning about registered hostname not changing
 #: src/components/system/system-form/HostnameFields.tsx:187
-#, fuzzy
 msgid "Registered hostname will not change"
-msgstr "Rekisteröintikoodi"
+msgstr "Rekisteröity isäntänimi ei muutu"
 
 #: src/components/system/system-form/HostnameFields.tsx:192
 msgid ""
 "The product is already registered. Hostname changes will not affect the "
 "hostname stored at the registration server."
 msgstr ""
+"Tuote on jo rekisteröity. Isäntänimen muutokset eivät vaikuta "
+"rekisteröintipalvelimelle tallennettuun isäntänimeen."
 
 #. TRANSLATORS: fieldset legend for NTP configuration
 #: src/components/system/system-form/NtpFields.tsx:47
 msgid "Time Synchronization Servers"
-msgstr ""
+msgstr "Aikasynkronointipalvelimet"
 
 #: src/components/system/system-form/NtpFields.tsx:52
 msgid ""
 "Configure the Network Time Protocol (NTP) servers used to set the system "
 "date and time."
 msgstr ""
+"Määritä Network Time Protocol (NTP) -palvelimet, joita käytetään "
+"järjestelmän päivämäärän ja kellonajan asettamiseen."
 
 #. TRANSLATORS: description for default NTP mode
 #: src/components/system/system-form/NtpFields.tsx:68
 msgid "Use product's default NTP servers"
-msgstr ""
+msgstr "Käytä tuotteen oletusarvoisia NTP-palvelimia"
 
 #. TRANSLATORS: description for custom NTP mode
 #: src/components/system/system-form/NtpFields.tsx:75
 msgid "Set NTP servers manually"
-msgstr ""
+msgstr "Aseta NTP-palvelimet manuaalisesti"
 
 #. TRANSLATORS: label for NTP servers input field
 #: src/components/system/system-form/NtpFields.tsx:89
-#, fuzzy
 msgid "Server addresses"
-msgstr "IP-osoitteet"
+msgstr "Palvelinten osoitteet"
 
 #: src/components/system/system-form/NtpFields.tsx:92
 msgid ""
 "Hostnames, IP addresses, or fully qualified domain names (FQDNs). E.g., "
 "pool.ntp.org"
 msgstr ""
+"Isäntänimet, IP-osoitteet tai täysin määritellyt verkkotunnukset (FQDN). "
+"Esim. pool.ntp.org"
 
 #. TRANSLATORS: validation error for an invalid NTP server address entry
 #: src/components/system/system-form/NtpFields.tsx:97
-#, fuzzy
 msgid "Invalid NTP server address"
-msgstr "Ei selvitettäviä konflikteja"
+msgstr "Virheellinen NTP-palvelimen osoite"
 
 #: src/components/system/system-form/fields.ts:133
-#, fuzzy
 msgid "Enter a hostname value."
-msgstr "Syötä verkkonimi."
+msgstr "Syötä isäntänimen arvo."
 
 #: src/components/system/system-form/fields.ts:134
-#, fuzzy
 msgid "Invalid hostname value."
-msgstr "Syötä verkkonimi."
+msgstr "Virheellinen isäntänimen arvo."
 
 #. TRANSLATORS: validation error when no NTP servers are provided in custom mode
 #: src/components/system/system-form/fields.ts:151
-#, fuzzy
 msgid "At least one NTP server is required"
-msgstr "Ainakin yksi osoite tulee antaa valitussa tilassa"
+msgstr "Ainakin yksi NTP-palvelin vaaditaan"
 
 #. TRANSLATORS: validation error when some NTP server addresses are invalid
 #: src/components/system/system-form/fields.ts:153
 msgid "Some NTP server addresses are invalid"
-msgstr ""
+msgstr "Jotkin NTP-palvelinten osoitteet ovat virheellisiä"
 
 #: src/components/users/PasswordCheck.tsx:40
 msgid "The password is weak"
@@ -6337,19 +6312,20 @@ msgstr "Salasana on heikko"
 #. TRANSLATORS: fieldset legend for first user configuration
 #: src/components/users/authentication-form/FirstUserFields.tsx:82
 msgid "Administrator account"
-msgstr ""
+msgstr "Järjestelmänvalvojan tili"
 
 #: src/components/users/authentication-form/FirstUserFields.tsx:90
 msgid ""
 "Sets up a main login account. It can run administrator commands using [sudo] "
 "but is separate from the root account."
 msgstr ""
+"Luo pääkäyttäjätilin. Tällä tilillä voi suorittaa järjestelmänvalvojan "
+"komentoja [sudo]-komennolla, mutta se on erillinen root-tilistä."
 
 #. TRANSLATORS: checkbox label to enable first user definition
 #: src/components/users/authentication-form/FirstUserFields.tsx:106
-#, fuzzy
 msgid "Define an administrator user"
-msgstr "Määritä oma koko"
+msgstr "Määritä järjestelmänvalvojakäyttäjä"
 
 #: src/components/users/authentication-form/FirstUserFields.tsx:124
 msgid "Full name"
@@ -6372,14 +6348,15 @@ msgstr "Julkiset SSH-avaimet"
 
 #: src/components/users/authentication-form/FirstUserFields.tsx:164
 #: src/components/users/authentication-form/RootAuthFields.tsx:176
-#, fuzzy
 msgid "Invalid SSH Key"
-msgstr "Julkinen SSH-avain"
+msgstr "Virheellinen SSH-avain"
 
 #: src/components/users/authentication-form/FirstUserFields.tsx:167
 #: src/components/users/authentication-form/RootAuthFields.tsx:179
 msgid "Paste or enter one or more public SSH keys (e.g. ssh-ed25519 AAAA...)"
 msgstr ""
+"Liitä tai kirjoita yksi tai useampi julkinen SSH-avain (esim. ssh-ed25519 "
+"AAAA...)"
 
 #. TRANSLATORS: description for no authentication mode
 #: src/components/users/authentication-form/RootAuthFields.tsx:78
@@ -6388,9 +6365,8 @@ msgstr ""
 
 #. TRANSLATORS: description for password authentication mode
 #: src/components/users/authentication-form/RootAuthFields.tsx:85
-#, fuzzy
 msgid "Log in using a password"
-msgstr "Käytetään tiivisteellistä salasanaa."
+msgstr "Kirjaudu sisään salasanalla"
 
 #. TRANSLATORS: authentication mode option
 #: src/components/users/authentication-form/RootAuthFields.tsx:90
