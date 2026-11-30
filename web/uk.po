@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-10-13 20:13+0000\n"
+"PO-Revision-Date: 2026-11-30 21:13+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -1500,9 +1500,8 @@ msgid "Binding"
 msgstr "Прив'язка"
 
 #: src/components/network/ConnectionDetails.tsx:427
-#, fuzzy
 msgid "Controller"
-msgstr "Контролери zFCP"
+msgstr "Контро́лер"
 
 #. TRANSLATORS: label for NTP mode selector
 #. TRANSLATORS: label for hostname mode selector
@@ -1551,9 +1550,9 @@ msgstr "(прив'язаний до MAC-адреси)"
 #. connections table for a port of a bond or a bridge. %s is replaced by
 #. the name of the bond or the bridge, e.g. "(port of bond0)".
 #: src/components/network/ConnectionsTable.tsx:132
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "(port of %s)"
-msgstr "(крок %s з %s)"
+msgstr "(порт із %s)"
 
 #. TRANSLATORS: table header for an iSCSI targets table
 #. TRANSLATORS: input field for the iSCSI initiator name
@@ -2951,7 +2950,7 @@ msgstr "Я прочитав і приймаю [license] на %s"
 #: src/components/product/product-selection-form/EulaCheckbox.tsx:83
 #, javascript-format
 msgid "I have read and accept the %s"
-msgstr "Я прочитав і приймаю %s"
+msgstr "Я ознайомився(лася) та погоджуюся з %s"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:65
@@ -2994,14 +2993,13 @@ msgid "Choose a mode"
 msgstr "Виберіть режим"
 
 #: src/components/product/product-selection-form/Form.tsx:165
-#, fuzzy
 msgid "Choose a product"
-msgstr "Виберіть %d продукт"
+msgstr "Виберіть продукт"
 
 #: src/components/product/product-selection-form/Form.tsx:169
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose from %d available products"
-msgstr "Виберіть %d продукт"
+msgstr "Оберіть один із %d доступних продуктів"
 
 #: src/components/product/product-selection-form/Form.tsx:175
 #, javascript-format
@@ -3116,9 +3114,8 @@ msgstr "Пароль шифрування не спрацював"
 
 #. TRANSLATORS: field label
 #: src/components/questions/LuksActivationQuestion.tsx:75
-#, fuzzy
 msgid "Encryption password"
-msgstr "Пароль шифрування"
+msgstr "Пароль для шифрування"
 
 #. TRANSLATORS: a special warning message for installing broken package
 #: src/components/questions/PackageErrorQuestion.tsx:46
@@ -3138,18 +3135,16 @@ msgstr ""
 "системи. У деяких випадках система може навіть не завантажитися."
 
 #: src/components/questions/QuestionWithPassword.tsx:52
-#, fuzzy
 msgid "Password needed"
-msgstr "Потрібен пароль"
+msgstr "Необхідний пароль"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:77
 msgid "Issuer"
 msgstr "Сертифікаційний центр"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:79
-#, fuzzy
 msgid "Organization"
-msgstr "Локалізація"
+msgstr "Організація"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:81
 msgid "Issue date"
@@ -3168,19 +3163,17 @@ msgid "SHA256 fingerprint"
 msgstr "Відбиток SHA256"
 
 #: src/components/questions/TechnicalDetails.tsx:61
-#, fuzzy
 msgid "Technical details"
-msgstr "Приховати технічні деталі"
+msgstr "Технічні деталі"
 
 #: src/components/questions/TechnicalDetails.tsx:65
 #: src/components/questions/TechnicalDetails.tsx:72
-#, fuzzy
 msgid "Copy to clipboard"
 msgstr "Скопіювати в буфер обміну"
 
 #: src/components/questions/TechnicalDetails.tsx:72
 msgid "Copied"
-msgstr ""
+msgstr "Скопійовано"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:80
 msgid "Some of the elements in your AutoYaST profile are not supported."
@@ -3207,7 +3200,6 @@ msgid "No support is planned."
 msgstr "Підтримки немає у планах."
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:103
-#, fuzzy
 msgid ""
 "If you want to disable this check, please specify \"inst.ay_check=0\" at "
 "kernel's command-line"
