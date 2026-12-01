@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 16:13+0000\n"
+"PO-Revision-Date: 2026-12-01 17:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4648,8 +4648,8 @@ msgid ""
 "You can proceed to install with the current settings or you may want to "
 "discard the configuration and start from scratch with a simple one."
 msgstr ""
-"Voit jatkaa asennusta nykyisillä asetuksilla tai saatat haluta hylätä "
-"asetukset ja aloittaa alusta yksinkertaisilla asetuksilla."
+"Voit jatkaa asennusta nykyisillä asetuksilla, tai voit hylätä asetukset ja "
+"aloittaa alusta yksinkertaisilla asetuksilla."
 
 #: src/components/storage/UnusedMenu.tsx:69
 msgid "Use the disk without partitions"
@@ -4679,8 +4679,8 @@ msgstr[1] "%1$s luodaan osioina levylle %2$s"
 #: src/components/storage/VolumeGroupEditor.tsx:95
 msgid "The logical volume will also be deleted"
 msgid_plural "The logical volumes will also be deleted"
-msgstr[0] "Looginen taltio myös poistetaan"
-msgstr[1] "Loogiset taltiot myös poistetaan"
+msgstr[0] "Myös looginen taltio poistetaan"
+msgstr[1] "Myös loogiset taltiot poistetaan"
 
 #: src/components/storage/VolumeGroupEditor.tsx:110
 msgid "Delete volume group"
@@ -4720,9 +4720,8 @@ msgid "Add logical volume"
 msgstr "Lisää looginen taltio"
 
 #: src/components/storage/VolumeGroupEditor.tsx:293
-#, fuzzy
 msgid "Add or use logical volume"
-msgstr "Lisää looginen taltio"
+msgstr "Lisää tai käytä loogista taltiota"
 
 #: src/components/storage/VolumeGroupEditor.tsx:306
 #, javascript-format
@@ -4736,14 +4735,12 @@ msgstr[0] "Seuraava looginen taltio luodaan"
 msgstr[1] "Seuraavat loogiset taltiot luodaan"
 
 #: src/components/storage/VolumeGroupsTable.tsx:85
-#, fuzzy
 msgid "Logical volumes"
-msgstr "looginen taltio"
+msgstr "Loogiset taltiot"
 
 #: src/components/storage/VolumeGroupsTable.tsx:89
-#, fuzzy
 msgid "Physical volumes"
-msgstr "looginen taltio"
+msgstr "Fyysiset taltiot"
 
 #: src/components/storage/dasd/DASDFormatProgress.tsx:106
 msgid "Formatting devices"
@@ -4752,7 +4749,7 @@ msgstr "Alustetaan laitteita"
 #: src/components/storage/dasd/DASDPage.tsx:41
 #: src/components/storage/zfcp/ZFCPPage.tsx:59
 msgid "No devices available"
-msgstr "Laitteita ei saatavilla"
+msgstr "Ei laitteita saatavilla"
 
 #: src/components/storage/dasd/DASDPage.tsx:42
 msgid "No DASD devices found in this machine."
@@ -4856,7 +4853,7 @@ msgstr[1] "Toimenpiteet valituille %s laitteille:"
 #. TRANSLATORS: hint shown in the bulk actions toolbar when no devices are selected.
 #: src/components/storage/dasd/DASDTable.tsx:398
 msgid "Select devices to perform bulk actions"
-msgstr "Valitse laitteita massatoimintojen toteuttamiseen"
+msgstr "Valitse laitteet massatoimintojen toteuttamiseen"
 
 #. TRANSLATORS: message announced to screen reader users when just one
 #. device is selected.
@@ -4864,8 +4861,9 @@ msgstr "Valitse laitteita massatoimintojen toteuttamiseen"
 #, javascript-format
 msgid "1 device selected. Use the actions toolbar to apply changes."
 msgid_plural "%s devices selected. Use the actions toolbar to apply changes."
-msgstr[0] ""
+msgstr[0] "1 laite valittu. Käytä toiminnot-työkaluriviä muutosten vahvistamiseen."
 msgstr[1] ""
+"%s laitetta valittu. Käytä toiminnot-työkaluriviä muutosten vahvistamiseen."
 
 #. TRANSLATORS: message announced to screen reader users when no devices
 #. are selected.
@@ -4894,7 +4892,7 @@ msgstr "DIAG"
 #. TRANSLATORS: table header for a DASD devices table
 #: src/components/storage/dasd/DASDTable.tsx:553
 msgid "Partition Info"
-msgstr "Osion tiedot"
+msgstr "Osion Tiedot"
 
 #: src/components/storage/dasd/DASDTable.tsx:675
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:375
@@ -4908,7 +4906,7 @@ msgstr "%s ei voida alustaa"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:97
 msgid "It is offline and must be activated before formatting it."
-msgstr "Se ei ole kytketty ja tulee aktivoida ennen alustusta."
+msgstr "Sitä ei ole kytketty ja se tulee aktivoida ennen alustusta."
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:117
 msgid "Cannot format all the selected devices"
@@ -4917,11 +4915,11 @@ msgstr "Kaikkia valittuja laitteita ei voi alustaa"
 #: src/components/storage/dasd/FormatActionHandler.tsx:123
 #, javascript-format
 msgid "Below %s devices are offline and cannot be formatted."
-msgstr "Alla olevat %s laitteet eivät ole kytketty ja niitä ei voi alustaa."
+msgstr "Alla olevia %s-laitteita ei ole kytketty, eikä niitä voi alustaa."
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:125
 msgid "Unselect or activate them and try it again."
-msgstr "Poista valintoja tai aktivoi laitteita, yritä sitten uudelleen."
+msgstr "Poista valintoja tai aktivoi laitteita. Yritä sitten uudelleen."
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:143
 #, javascript-format
@@ -5031,7 +5029,7 @@ msgstr "Tunnistautuminen"
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:196
 #: src/components/storage/iscsi/TargetLoginPage.tsx:226
 msgid "CHAP authentication performed by the target"
-msgstr "Kohteen suorittama CHAP-todennus"
+msgstr "Kohteen suorittama CHAP-tunnistautuminen"
 
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:203
 #: src/components/storage/iscsi/TargetLoginPage.tsx:233
@@ -5041,19 +5039,17 @@ msgstr "Käyttäjänimi"
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:223
 #: src/components/storage/iscsi/TargetLoginPage.tsx:248
 msgid "Enable mutual verification"
-msgstr ""
+msgstr "Ota käyttöön keskinäinen todentaminen"
 
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:224
 #: src/components/storage/iscsi/TargetLoginPage.tsx:249
-#, fuzzy
 msgid "Additional CHAP authentication performed by the initiator"
-msgstr "Alullepanijan mukaan tunnistautuminen"
+msgstr "Alullepanijan suorittama lisä-CHAP-tunnistautuminen"
 
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:230
 #: src/components/storage/iscsi/TargetLoginPage.tsx:255
-#, fuzzy
 msgid "Initiator user name"
-msgstr "Alullepanijan nimi"
+msgstr "Alullepanijan käyttäjänimi"
 
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:238
 #: src/components/storage/iscsi/TargetLoginPage.tsx:263
@@ -5080,24 +5076,24 @@ msgid "Initiator name"
 msgstr "Alullepanijan nimi"
 
 #: src/components/storage/iscsi/InitiatorSection.tsx:36
-#, fuzzy
 msgid ""
 "Configuration read from the iSCSI Boot Firmware Table (iBFT). Initiator "
 "cannot be changed."
-msgstr "Asetukset luettu kohteesta iSCSI Boot Firmware Table (iBFT)."
+msgstr ""
+"Määritykset luettu kohteesta iSCSI Boot Firmware Table (iBFT). Alullepanijaa "
+"ei voi muuttaa."
 
 #: src/components/storage/iscsi/InitiatorSection.tsx:41
-#, fuzzy
 msgid ""
 "No iSCSI Boot Firmware Table (iBFT) found. The initiator can be [configured "
 "manually.]"
 msgstr ""
-"iSCSI Boot Firmware Table (iBFT):tä ei löydy. Alullepanija (initiator) "
-"voidaan määrittää käsin."
+"iSCSI Boot Firmware Table (iBFT) ei löytynyt. Alullepanija voidaan "
+"[määrittää manuaalisesti.]"
 
 #: src/components/storage/iscsi/StatusFilter.tsx:67
 msgid "Status filter toggle"
-msgstr ""
+msgstr "Tilan suodattimen kytkin"
 
 #: src/components/storage/iscsi/TargetLoginPage.tsx:57
 msgid "On boot"
@@ -5190,23 +5186,24 @@ msgstr ""
 "löytämiseksi."
 
 #: src/components/storage/iscsi/TargetsTable.tsx:358
-#, fuzzy
 msgid "No targets matches filters"
-msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
+msgstr "Mikään kohde ei vastaa suodattimia"
 
 #: src/components/storage/iscsi/TargetsTable.tsx:467
 msgid "iBFT"
 msgstr "iBFT"
 
 #: src/components/storage/iscsi/TargetsTable.tsx:572
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Actions for %s at portal %s"
-msgstr "Osion %s valinnat"
+msgstr "Toiminnot %s:lle portaalissa %s"
 
 #: src/components/storage/iscsi/TargetsTable.tsx:581
 msgid ""
 "Locked targets cannot be managed from here and do not offer any actions."
 msgstr ""
+"Lukittuja kohteita ei voi hallita täältä käsin, eikä niihin voi suorittaa "
+"mitään toimintoja."
 
 #: src/components/storage/logical-volume-form/Form.tsx:188
 msgid "Logical volume could not be configured"
@@ -5234,7 +5231,8 @@ msgstr "Looginen taltio"
 msgid ""
 "New logical volume. There are no available existing logical volumes on %s."
 msgstr ""
-"Uusi looginen taltio. %s:llä ei ole käytettävissä olevia loogisia taltioita."
+"Uusi looginen taltio. Taltioryhmässä %s ei ole käytettävissä olevia loogisia "
+"taltioita."
 
 #: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:100
 msgid "New logical volume"
@@ -5244,7 +5242,7 @@ msgstr "Uusi looginen taltio"
 #: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:103
 #, javascript-format
 msgid "Create a new logical volume on %s"
-msgstr "Luo uusi looginen taltio %s:lle"
+msgstr "Luo uusi looginen taltio taltioryhmään %s"
 
 #. TRANSLATORS: %s is a description like "XFS partition")
 #. TRANSLATORS: %s is a description like "Ext4 logical volume"
@@ -5267,21 +5265,19 @@ msgstr "Syötä nimi"
 #: src/components/storage/partition-form/validations.ts:92
 #: src/components/storage/partition-form/validations.ts:116
 msgid "Invalid format (e.g. 20 GiB)"
-msgstr ""
+msgstr "Virheellinen muoto (esim. 20 GiB)"
 
 #: src/components/storage/logical-volume-form/validations.ts:101
 #: src/components/storage/logical-volume-form/validations.ts:131
 #: src/components/storage/partition-form/validations.ts:85
 #: src/components/storage/partition-form/validations.ts:115
-#, fuzzy
 msgid "Minimum is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Minimi vaaditaan"
 
 #: src/components/storage/logical-volume-form/validations.ts:107
 #: src/components/storage/partition-form/validations.ts:91
-#, fuzzy
 msgid "Maximum is required"
-msgstr "Kaikki kentät vaaditaan"
+msgstr "Maksimi vaaditaan"
 
 #: src/components/storage/logical-volume-form/validations.ts:119
 #: src/components/storage/partition-form/validations.ts:103
@@ -5317,6 +5313,7 @@ msgstr "Osio"
 #, javascript-format
 msgid "New partition. There are no available existing partitions on %s."
 msgstr ""
+"Uusi osio. Levyllä %s ei ole käytettävissä olevia olemassa olevia osioita."
 
 #: src/components/storage/partition-form/PartitionFields.tsx:85
 msgid "New partition"
@@ -5333,23 +5330,22 @@ msgstr "Liitosvalinnat"
 
 #: src/components/storage/shared/FilesystemAdditionalFields.tsx:55
 msgid "E.g. rw, noatime, umask=0666"
-msgstr ""
+msgstr "Esim. rw, noatime, umask=0666"
 
 #: src/components/storage/shared/FilesystemAdditionalFields.tsx:65
-#, fuzzy
 msgid "Additional format arguments"
-msgstr "Käytä kohdetta RAID %s lisäosioihin"
+msgstr "Alustuksen lisäargumentit"
 
 #. TRANSLATORS: %s is replaced by "mkfs" (command used to format devices)
 #: src/components/storage/shared/FilesystemAdditionalFields.tsx:72
 #, javascript-format
 msgid "This will be injected to the command to create the file system (%s)."
-msgstr ""
+msgstr "Tämä lisätään tiedostojärjestelmän luomiskomentoon (%s)."
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
 #: src/components/storage/shared/FilesystemFields.tsx:151
 msgid "Define more file system settings"
-msgstr "Aseta lisää tiedostojärjestelmän asetuksia"
+msgstr "Määritä lisää tiedostojärjestelmän asetuksia"
 
 #: src/components/storage/shared/FilesystemLabelField.tsx:51
 msgid "Label"
@@ -5359,13 +5355,13 @@ msgstr "Nimike"
 #: src/components/storage/shared/FilesystemSelector.tsx:58
 #, javascript-format
 msgid "%s (keep data)"
-msgstr "%s (pidä tiedot)"
+msgstr "%s (säilytä tiedot)"
 
 #. TRANSLATORS: %s is a device name like "/dev/vdd2"
 #: src/components/storage/shared/FilesystemSelector.tsx:67
 #, javascript-format
 msgid "Any existing data on %s will be destroyed when installation begins."
-msgstr "Kaikki tiedot levyltä %s tullaan poistamaan, kun asennus alkaa."
+msgstr "Kaikki tiedot laitteelta %s tullaan poistamaan, kun asennus alkaa."
 
 #. TRANSLATORS: %s is a filesystem type (eg. XFS)
 #: src/components/storage/shared/FilesystemSelector.tsx:79
@@ -5388,7 +5384,7 @@ msgstr "Tiedostojärjestelmä"
 #: src/components/storage/shared/MountPointField.tsx:33
 #, javascript-format
 msgid "E.g., %s, %s, %s"
-msgstr ""
+msgstr "Esim. %s, %s, %s"
 
 #: src/components/storage/shared/MountPointField.tsx:98
 msgid "Mount point"
