@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 15:13+0000\n"
+"PO-Revision-Date: 2026-12-01 16:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -4235,7 +4235,8 @@ msgid ""
 "It is not possible to install the system with the current configuration. "
 "Adjust the settings below."
 msgstr ""
-"Järjestelmää ei voi asentaa nykyisillä asetuksilla. Muuta asetuksia alta."
+"Järjestelmää ei voi asentaa nykyisillä asetuksilla. Muuta alla olevia "
+"asetuksia."
 
 #. TRANSLATORS: %s is a list of formatted mount points with a partition size like
 #. '"/" (at least 10 GiB), "/var" (20 GiB) and "swap" (2 GiB)'
@@ -4256,8 +4257,8 @@ msgid ""
 "Adjust the settings below to make the new system fit into the available "
 "space."
 msgstr ""
-"Muuta alla olevia asetuksia mahdollistaaksesi riittävän tilan löytymisen "
-"uudelle järjestelmälle."
+"Säädä alla olevia asetuksia, jotta uusi järjestelmä mahtuu käytettävissä "
+"olevaan tilaan."
 
 #: src/components/storage/ProposalPage.tsx:79
 msgid "Invalid storage settings"
@@ -4428,17 +4429,16 @@ msgstr "Valitse levy jolle tehdään asetukset"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:105
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:87
-#, fuzzy
 msgid "Change the device to install the system"
-msgstr "Valitse levy jolle järjestelmän asennus tehdään"
+msgstr "Vaihda laite, johon järjestelmä asennetaan"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
 #. single mount point in the singular case).
 #: src/components/storage/SearchedDeviceMenu.tsx:115
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:97
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Change the device to create %s"
-msgstr "Valitse levy jolle luodaan \"%s\""
+msgstr "Vaihda laite, johon luodaan %s"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:138
 msgid "This uses the existing file system at the disk"
@@ -4450,27 +4450,27 @@ msgstr "Tämä käyttää levyn olemassa olevia osioita"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:150
 msgid "It is chosen for booting and for some LVM groups"
-msgstr "Se on valittu käynnistämiseenja joitain LVM-ryhmiä varten"
+msgstr "Se on valittu käynnistykseen ja joillekin LVM-ryhmille"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:152
 msgid "It is chosen for some LVM groups"
-msgstr "Se on valittu LVM-ryhmiä varten"
+msgstr "Se on valittu joillekin LVM-ryhmille"
 
 #. TRANSLATORS: %s is the name of the LVM
 #: src/components/storage/SearchedDeviceMenu.tsx:157
 #, javascript-format
 msgid "It is chosen for booting and for the LVM group '%s'"
-msgstr "Se on valittu käynnistämiseenja LVM-ryhmää ”%s” varten"
+msgstr "Se on valittu käynnistykseen ja LVM-ryhmälle '%s'"
 
 #. TRANSLATORS: %s is the name of the LVM
 #: src/components/storage/SearchedDeviceMenu.tsx:163
 #, javascript-format
 msgid "It is chosen for the LVM group '%s'"
-msgstr "Se on LVM-ryhmää ”%s” varten"
+msgstr "Se on valittu LVM-ryhmälle '%s'"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:168
 msgid "It is chosen for booting"
-msgstr "Se on valittu käynnistämiseen"
+msgstr "Se on valittu käynnistykseen"
 
 #. TRANSLATORS: %s is the name of the disk (eg. sda)
 #: src/components/storage/SearchedDeviceMenu.tsx:177
@@ -4479,7 +4479,7 @@ msgid ""
 "%s will still contain the configured LVM groups and any partition needed to "
 "boot"
 msgstr ""
-"%s sisältää edelleen määritetyt LVM-ryhmät sekä käynnistämiseen tarvittavat "
+"%s sisältää edelleen määritetyt LVM-ryhmät sekä käynnistykseen tarvittavat "
 "osiot"
 
 #. TRANSLATORS: %s is the name of the disk (eg. sda)
@@ -4494,7 +4494,7 @@ msgstr "Määritetyt LVM-ryhmät säilyvät levyllä %s"
 msgid ""
 "%1$s will still contain the LVM group '%2$s' and any partition needed to boot"
 msgstr ""
-"%1$s sisältää edelleen LVM-ryhmän ”%2$s” sekä käynnistämiseen tarvittavat "
+"%1$s sisältää edelleen LVM-ryhmän \"%2$s\" sekä käynnistykseen tarvittavat "
 "osiot"
 
 #. TRANSLATORS: %1$s is the name of the LVM and %2$s the name of the disk (eg. sda)
@@ -4507,12 +4507,12 @@ msgstr "LVM-ryhmä ”%1$s” säilyy levyllä %2$s"
 #: src/components/storage/SearchedDeviceMenu.tsx:205
 #, javascript-format
 msgid "Partitions needed for booting will remain at %s"
-msgstr "Käynnistämiseen tarvittavat osiot säilyvät levyllä %s"
+msgstr "Käynnistykseen tarvittavat osiot säilyvät levyllä %s"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:209
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:118
 msgid "Partitions needed for booting will also be adapted"
-msgstr "Myös käynnistämiseen tarvittavia osioita mukautetaan"
+msgstr "Myös käynnistykseen tarvittavia osioita mukautetaan"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:262
 msgid "Change device menu"
@@ -4520,11 +4520,11 @@ msgstr "Laitteen valintavalikko"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:295
 msgid "The disk is used for LVM and boot"
-msgstr "Tätä levyä käytetään LVM:ään ja käynnistämiseen"
+msgstr "Tätä levyä käytetään LVM:ään ja käynnistykseen"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:297
 msgid "The disk is used for booting"
-msgstr "Tätä levyä käytetään käynnistämiseen"
+msgstr "Tätä levyä käytetään käynnistykseen"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:301
 msgid "The disk is used for LVM"
@@ -4532,7 +4532,7 @@ msgstr "Tätä levyä käytetään LVM:ään"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:303
 msgid "Remove the configuration for this disk"
-msgstr "Poista tämän levyn asetukset"
+msgstr "Poista tämän levyn määritykset"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:315
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:188
@@ -4541,7 +4541,7 @@ msgstr "Älä käytä"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:357
 msgid "Volume groups cannot be formatted"
-msgstr ""
+msgstr "Taltioryhmiä ei voi alustaa"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:364
 #, javascript-format
@@ -4549,14 +4549,12 @@ msgid "Device %s menu"
 msgstr "Laitteen %s valikko"
 
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:76
-#, fuzzy
 msgid "Selected volume group cannot be changed"
-msgstr "Valittua levyä ei voi muuttaa"
+msgstr "Valittua taltioryhmää ei voi muuttaa"
 
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:114
-#, fuzzy
 msgid "This uses existing logical volumes at the volume group"
-msgstr "Tee asetukset loogiselle LVM-taltiolle taltioryhmässä %s"
+msgstr "Tämä käyttää olemassa olevia loogisia taltioita taltioryhmässä"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
 #. single mount point in the singular case).
@@ -4568,19 +4566,17 @@ msgstr[0] "%s luodaan osiona"
 msgstr[1] "%s luodaan osioina"
 
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:159
-#, fuzzy
 msgid "Change volume group menu"
-msgstr "Luo LVM-taltioryhmä %s"
+msgstr "Taltioryhmän valintavalikko"
 
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:184
-#, fuzzy
 msgid "Remove the configuration for this volume group"
-msgstr "Poista tämän levyn asetukset"
+msgstr "Poista tämän taltioryhmän määritykset"
 
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:253
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volume group %s menu"
-msgstr "Taltioryhmä %s"
+msgstr "Taltioryhmän %s valikko"
 
 #: src/components/storage/SpaceActionsTable.tsx:73
 msgid "The device will be used by the new system."
@@ -4590,7 +4586,7 @@ msgstr "Uusi järjestelmä käyttää tätä laitetta."
 #: src/components/storage/SpaceActionsTable.tsx:76
 #, javascript-format
 msgid "The device will be mounted at %s."
-msgstr "Laite tullaan liittämään liitoskohtaan %s."
+msgstr "Laite tullaan liittämään liitospisteeseen %s."
 
 #: src/components/storage/SpaceActionsTable.tsx:82
 #, javascript-format
@@ -4611,22 +4607,20 @@ msgid "Do not modify"
 msgstr "Älä muuta"
 
 #: src/components/storage/SpaceActionsTable.tsx:158
-#, fuzzy
 msgid "Allow shrinking"
-msgstr "Salli suureneminen"
+msgstr "Salli pienentäminen"
 
 #: src/components/storage/SpaceActionsTable.tsx:235
 msgid "Action"
 msgstr "Toiminto"
 
 #: src/components/storage/SpacePolicySelectionPage.tsx:108
-#, fuzzy
 msgid ""
 "Select what to do with each logical volume in order to find space for "
 "allocating the new system."
 msgstr ""
-"Valitse mitä jokaiselle osiolle tehdään, jotta uuden järjestelmän käyttöön "
-"vapautuisi tilaa."
+"Valitse mitä jokaiselle loogiselle taltiolle tehdään, jotta uuden "
+"järjestelmän käyttöön vapautuisi tilaa."
 
 #: src/components/storage/SpacePolicySelectionPage.tsx:113
 msgid ""
@@ -4639,14 +4633,14 @@ msgstr ""
 #: src/components/storage/SpacePolicySelectionPage.tsx:121
 #, javascript-format
 msgid "Find space in %s"
-msgstr "Vapauta tilaa kohteessa %s"
+msgstr "Etsi tilaa kohteessa %s"
 
 #: src/components/storage/UnsupportedModelInfo.tsx:44
 msgid ""
 "The storage configuration is valid (see result below) but uses elements not "
 "supported by this interface."
 msgstr ""
-"Tallennustilan asetukset ovat kelvolliset (katso alla) mutta ne käyttävät "
+"Tallennustilan määritys on kelvollinen (katso tulos alta), mutta se käyttää "
 "elementtejä, joita tämä liitäntä ei tue."
 
 #: src/components/storage/UnsupportedModelInfo.tsx:49
