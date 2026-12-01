@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-30 15:13+0000\n"
-"Last-Translator: Sendy Aditya Suryana <sendzation@gmail.com>\n"
+"PO-Revision-Date: 2026-12-01 06:13+0000\n"
+"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
 "web/id/>\n"
 "Language: id\n"
@@ -1487,9 +1487,8 @@ msgid "Binding"
 msgstr "Pengikatan"
 
 #: src/components/network/ConnectionDetails.tsx:427
-#, fuzzy
 msgid "Controller"
-msgstr "Pengontrol zFCP"
+msgstr "Pengendali"
 
 #. TRANSLATORS: label for NTP mode selector
 #. TRANSLATORS: label for hostname mode selector
@@ -1538,9 +1537,9 @@ msgstr "(terikat berdasarkan MAC)"
 #. connections table for a port of a bond or a bridge. %s is replaced by
 #. the name of the bond or the bridge, e.g. "(port of bond0)".
 #: src/components/network/ConnectionsTable.tsx:132
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "(port of %s)"
-msgstr "(langkah %s dari %s)"
+msgstr "(port %s)"
 
 #. TRANSLATORS: table header for an iSCSI targets table
 #. TRANSLATORS: input field for the iSCSI initiator name
@@ -2966,12 +2965,11 @@ msgid "Choose a mode"
 msgstr "Pilih mode"
 
 #: src/components/product/product-selection-form/Form.tsx:165
-#, fuzzy
 msgid "Choose a product"
-msgstr "Pilih dari %d produk yang tersedia"
+msgstr "Pilih produk"
 
 #: src/components/product/product-selection-form/Form.tsx:169
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose from %d available products"
 msgstr "Pilih dari %d produk yang tersedia"
 
@@ -3079,9 +3077,8 @@ msgstr "Kata sandi enkripsi tidak berfungsi"
 
 #. TRANSLATORS: field label
 #: src/components/questions/LuksActivationQuestion.tsx:75
-#, fuzzy
 msgid "Encryption password"
-msgstr "Kata Sandi Enkripsi"
+msgstr "Kata sandi enkripsi"
 
 #. TRANSLATORS: a special warning message for installing broken package
 #: src/components/questions/PackageErrorQuestion.tsx:46
@@ -3101,18 +3098,16 @@ msgstr ""
 "beberapa kasus, sistem bahkan mungkin tidak dapat melakukan booting."
 
 #: src/components/questions/QuestionWithPassword.tsx:52
-#, fuzzy
 msgid "Password needed"
-msgstr "Diperlukan Kata Sandi"
+msgstr "Kata sandi diperlukan"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:77
 msgid "Issuer"
 msgstr "Penerbit"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:79
-#, fuzzy
 msgid "Organization"
-msgstr "Pelokalan"
+msgstr "Organisasi"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:81
 msgid "Issue date"
@@ -3131,19 +3126,17 @@ msgid "SHA256 fingerprint"
 msgstr "Tanda tangan SHA256"
 
 #: src/components/questions/TechnicalDetails.tsx:61
-#, fuzzy
 msgid "Technical details"
-msgstr "Sembunyikan detail teknis"
+msgstr "Rincian teknis"
 
 #: src/components/questions/TechnicalDetails.tsx:65
 #: src/components/questions/TechnicalDetails.tsx:72
-#, fuzzy
 msgid "Copy to clipboard"
 msgstr "Salin ke papan klip"
 
 #: src/components/questions/TechnicalDetails.tsx:72
 msgid "Copied"
-msgstr ""
+msgstr "Tersalin"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:80
 msgid "Some of the elements in your AutoYaST profile are not supported."
