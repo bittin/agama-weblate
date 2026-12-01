@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 00:13+0000\n"
+"PO-Revision-Date: 2026-12-01 12:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2983,49 +2983,49 @@ msgstr ""
 
 #: src/components/product/product-selection-form/Form.tsx:158
 msgid "Switch to a different mode"
-msgstr ""
+msgstr "Vaihda toiseen tilaan"
 
 #: src/components/product/product-selection-form/Form.tsx:162
-#, fuzzy
 msgid "Choose a mode"
-msgstr "Vaihda tuotetta"
+msgstr "Valitse tila"
 
 #: src/components/product/product-selection-form/Form.tsx:165
 msgid "Choose a product"
 msgstr "Valitse tuote"
 
 #: src/components/product/product-selection-form/Form.tsx:169
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose from %d available products"
-msgstr "Vaihda tuotetta"
+msgstr "Valitse %d saatavilla olevasta tuotteesta"
 
 #: src/components/product/product-selection-form/Form.tsx:175
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Switch to another product"
 msgid_plural "Switch to one of %d available products"
-msgstr[0] "Saatavilla olevat tuotteet"
-msgstr[1] "Saatavilla olevat tuotteet"
+msgstr[0] "Vaihda toiseen tuotteeseen"
+msgstr[1] "Vaihda johonkin %d:stä saatavilla olevasta tuotteesta"
 
 #: src/components/product/product-selection-form/Form.tsx:185
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Switch to a different mode or another product"
 msgid_plural "Switch to a different mode or to one of %d available products"
-msgstr[0] "Saatavilla olevat tuotteet"
-msgstr[1] "Saatavilla olevat tuotteet"
+msgstr[0] "Vaihda toiseen tilaan tai toiseen tuotteeseen"
+msgstr[1] ""
+"Vaihda toiseen tilaan tai johonkin %d:stä saatavilla olevasta tuotteesta"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:79
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d other mode available"
 msgid_plural "%d other modes available"
-msgstr[0] "Laitteita ei saatavilla"
-msgstr[1] "Laitteita ei saatavilla"
+msgstr[0] "%d muu tila käytettävissä"
+msgstr[1] "%d muuta tilaa käytettävissä"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:80
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d mode available"
 msgid_plural "%d modes available"
-msgstr[0] "Laitteita ei saatavilla"
-msgstr[1] "Laitteita ei saatavilla"
+msgstr[0] "%d tila käytettävissä"
+msgstr[1] "%d tilaa käytettävissä"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:104
 msgid "License acceptance required"
