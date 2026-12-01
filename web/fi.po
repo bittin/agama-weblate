@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 21:13+0000\n"
+"PO-Revision-Date: 2026-12-01 22:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4232,7 +4232,7 @@ msgid ""
 "It is not possible to install the system with the current configuration. "
 "Adjust the settings below."
 msgstr ""
-"Järjestelmää ei voi asentaa nykyisillä asetuksilla. Muuta alla olevia "
+"Järjestelmää ei voi asentaa nykyisillä määrityksillä. Muuta alla olevia "
 "asetuksia."
 
 #. TRANSLATORS: %s is a list of formatted mount points with a partition size like
@@ -4240,14 +4240,15 @@ msgstr ""
 #: src/components/storage/ProposalFailedInfo.tsx:57
 #, javascript-format
 msgid "It is not possible to allocate space for the boot partition and for %s."
-msgstr "Käynnistysosiolle ja kohteelle %s ei ole mahdollista varata tilaa."
+msgstr ""
+"Käynnistysosiolle ja liitospisteelle %s ei ole mahdollista varata tilaa."
 
 #. TRANSLATORS: %s is a list of formatted mount points with a partition size like
 #. '"/" (at least 10 GiB), "/var" (20 GiB) and "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:60
 #, javascript-format
 msgid "It is not possible to allocate space for %s."
-msgstr "Kohteelle %s ei ole mahdollista varata tilaa."
+msgstr "Liitospisteelle %s ei ole mahdollista varata tilaa."
 
 #: src/components/storage/ProposalFailedInfo.tsx:65
 msgid ""
@@ -4272,7 +4273,7 @@ msgid ""
 "You may want to discard those settings and start from scratch with a simple "
 "configuration."
 msgstr ""
-"Saatat haluta hylätä nykyiset asetukset ja aloittaa alusta yksinkertaisilla "
+"Saatat haluta hylätä nuo asetukset ja aloittaa alusta yksinkertaisilla "
 "asetuksilla."
 
 #: src/components/storage/ProposalPage.tsx:104
@@ -4296,16 +4297,16 @@ msgid ""
 "You may want to discard the current settings and start from scratch with a "
 "simple configuration."
 msgstr ""
-"Saatat haluta hylätä nykyiset asetukset ja aloittaa tyhjältä pöydältä "
-"yksinkertaisilla asetuksilla."
+"Saatat haluta hylätä nykyiset asetukset ja aloittaa alusta yksinkertaisilla "
+"asetuksilla."
 
 #: src/components/storage/ProposalPage.tsx:145
 msgid ""
 "There are not disks available for the installation. You may need to "
 "configure some device."
 msgstr ""
-"Asennukseen ei ole käytettävissä levyjä. Jonkin laitteen asetukset tulee "
-"tehdä."
+"Asennukseen ei ole käytettävissä levyjä. Saatat joutua määrittämään jonkin "
+"laitteen asetukset."
 
 #: src/components/storage/ProposalPage.tsx:151
 msgid "No devices found"
@@ -4321,7 +4322,7 @@ msgstr "Hallitse DASD-laitteita"
 
 #: src/components/storage/ProposalPage.tsx:216
 msgid "Start from scratch with the default configuration"
-msgstr "Lähde liikkeelle tyhjältä pöydältä oletusetuksilla"
+msgstr "Aloita alusta oletusasetuksilla"
 
 #: src/components/storage/ProposalPage.tsx:218
 msgid "Reset to defaults"
@@ -4343,7 +4344,7 @@ msgid ""
 "Structure of the new system, including disks to use and additional devices "
 "like LVM volume groups."
 msgstr ""
-"Uuden järjestelmän rakenne, mukaan lukien käytettävät levyt ja lisälaitteet "
+"Uuden järjestelmän rakenne, mukaan lukien käytettävät levyt ja lisälaitteet, "
 "kuten LVM-taltioryhmät."
 
 #: src/components/storage/ProposalPage.tsx:246
@@ -4352,7 +4353,7 @@ msgstr "Salaus"
 
 #: src/components/storage/ProposalResultSection.tsx:48
 msgid "Waiting for information about storage configuration"
-msgstr "Odotetaan tietoja tallennustilan asetuksista"
+msgstr "Odotetaan tietoja tallennustilan määrityksistä"
 
 #: src/components/storage/ProposalResultSection.tsx:73
 #, javascript-format
@@ -4414,15 +4415,14 @@ msgstr "Valittua levyä ei voi muuttaa"
 
 #. TRANSLATORS: %s is a formatted mount point like '"/home"'
 #: src/components/storage/SearchedDeviceMenu.tsx:94
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Change the device to format as %s"
-msgstr "Valitse levy joka alustetaan liitoskohtaan ”%s”"
+msgstr "Vaihda laite, joka alustetaan liitospisteeksi ”%s”"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:101
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:83
-#, fuzzy
 msgid "Change the device to configure"
-msgstr "Valitse levy jolle tehdään asetukset"
+msgstr "Vaihda määritettävä laite"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:105
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:87
@@ -4583,7 +4583,7 @@ msgstr "Uusi järjestelmä käyttää tätä laitetta."
 #: src/components/storage/SpaceActionsTable.tsx:76
 #, javascript-format
 msgid "The device will be mounted at %s."
-msgstr "Laite tullaan liittämään liitospisteeseen %s."
+msgstr "Laite liitetään liitospisteeseen %s."
 
 #: src/components/storage/SpaceActionsTable.tsx:82
 #, javascript-format
@@ -4645,8 +4645,8 @@ msgid ""
 "You can proceed to install with the current settings or you may want to "
 "discard the configuration and start from scratch with a simple one."
 msgstr ""
-"Voit jatkaa asennusta nykyisillä asetuksilla, tai voit hylätä asetukset ja "
-"aloittaa alusta yksinkertaisilla asetuksilla."
+"Voit jatkaa asennusta nykyisillä asetuksilla, tai saatat haluta hylätä "
+"määritykset ja aloittaa alusta yksinkertaisilla asetuksilla."
 
 #: src/components/storage/UnusedMenu.tsx:69
 msgid "Use the disk without partitions"
