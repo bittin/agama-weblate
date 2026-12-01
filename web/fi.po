@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 13:13+0000\n"
+"PO-Revision-Date: 2026-12-01 14:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3491,18 +3491,18 @@ msgstr "Valitse levy jolle käynnistyslatain asennetaan"
 
 #: src/components/storage/BootSelectionPage.tsx:251
 msgid "Do not configure"
-msgstr "Älä tee asetuksia"
+msgstr "Älä määritä"
 
 #: src/components/storage/BootSelectionPage.tsx:257
 msgid ""
 "No partitions will be automatically configured for booting. Use with caution."
 msgstr ""
-"Käynnistämiseen käytettäviä osioita ei ole automaattisesti otettu käyttöön. "
-"Käytä tällaisia asetuksia varoen."
+"Käynnistystä varten ei määritetä automaattisesti mitään osioita. Käytä "
+"varoen."
 
 #: src/components/storage/ConfigEditor.tsx:36
 msgid "No devices configured yet"
-msgstr "Laitteiden asetuksia ei ole tehty"
+msgstr "Laitteita ei ole vielä määritetty"
 
 #: src/components/storage/ConfigEditor.tsx:39
 #, javascript-format
@@ -3510,8 +3510,8 @@ msgid ""
 "Use actions below to set up your devices or click %s to start from scratch "
 "with the default configuration."
 msgstr ""
-"Käytä alle olevia toimintoja laitteiden asetusten tekemiseen tai napsauta %s "
-"lähteäksesi liikkeelle tyhjältä pöydältä oletuasetuksilla."
+"Käytä alla olevia toimintoja laitteiden määrittämiseen tai napsauta %s, jos "
+"haluat aloittaa alusta oletusasetuksilla."
 
 #. TRANSLATORS: label for a button
 #: src/components/storage/ConfigEditor.tsx:50
@@ -3554,7 +3554,7 @@ msgstr[1] "Laajenna asennusta käyttämään muutakin kuin nykyisiä %d levyjä"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:91
 msgid "Start configuring a basic installation"
-msgstr "Ala perusasennuksen asetusten teko"
+msgstr "Aloita perusasennuksen määrittäminen"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:108
 msgid "Add device menu"
@@ -3591,7 +3591,7 @@ msgstr "Valitse RAID-laite osioiden määrittämiseen tai liittämiseen"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:215
 msgid "Choose a volume group to define logical volumes"
-msgstr ""
+msgstr "Valitse taltioryhmä loogisten taltioiden määrittämiseksi"
 
 #. TRANSLATORS: this is an ARIA (accesibility) description of an UI element
 #: src/components/storage/ConnectedDevicesMenu.tsx:49
@@ -3629,7 +3629,7 @@ msgstr "Päivitä saatavilla olevat levyt ja aktivoi salatut laitteet"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:82
 msgid "Rescan devices"
-msgstr "Tutki laitteet uudelleen"
+msgstr "Hae laitteet uudelleen"
 
 #: src/components/storage/DeviceSelectorModal.tsx:296
 msgid "Add"
@@ -3648,7 +3648,8 @@ msgstr "Pidä %s"
 
 #: src/components/storage/DeviceSelectorModal.tsx:337
 msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
-msgstr "Käytä välilehtiä selataksesi levyjä, RAID-laitteita ja LVM-tilaryhmiä."
+msgstr ""
+"Käytä välilehtiä selataksesi levyjä, RAID-laitteita ja LVM-taltioryhmiä."
 
 #: src/components/storage/DeviceSelectorModal.tsx:358
 #: src/components/storage/LvmPage.tsx:220
@@ -3673,7 +3674,7 @@ msgstr "RAID-laitteita ei löytynyt"
 
 #: src/components/storage/DeviceSelectorModal.tsx:378
 msgid "No software RAID devices are available for selection."
-msgstr ""
+msgstr "Valittavissa ei ole yhtään ohjelmistopohjaista RAID-laitetta."
 
 #: src/components/storage/DeviceSelectorModal.tsx:391
 #: src/components/storage/LvmPage.tsx:204
@@ -3681,13 +3682,12 @@ msgid "LVM"
 msgstr "LVM"
 
 #: src/components/storage/DeviceSelectorModal.tsx:393
-#, fuzzy
 msgid "No LVM volume groups found"
-msgstr "Lisää LVM-taltioryhmä"
+msgstr "LVM-taltioryhmiä ei löytynyt"
 
 #: src/components/storage/DeviceSelectorModal.tsx:396
 msgid "No LVM volume groups are available for selection."
-msgstr ""
+msgstr "Valittavissa ei ole yhtään LVM-taltioryhmää."
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 msgid "Content"
@@ -3715,9 +3715,10 @@ msgid ""
 "version that provides more space for detailed views, additional columns, "
 "filters, and extended functionality."
 msgstr ""
-"Edistyneempiin tarpeisiin voidaan vaihtaa koko sivun kokoinen versio "
-"käyttöön, joka tarjoaa enemmän tilaa tiedoille, lisäsarakkeita, suodattimia "
-"ja lisätoimintoja."
+"Vaativampia tarpeita varten käyttäjät voivat siirtyä tähän koko sivun "
+"kattavaan, erilliseen näkymään, joka tarjoaa enemmän tilaa "
+"yksityiskohtaisille näkymille, lisäsarakkeille, suodattimille ja "
+"laajennetuille toiminnoille."
 
 #: src/components/storage/DeviceSelectorPage.tsx:91
 msgid ""
@@ -3726,10 +3727,11 @@ msgid ""
 "deeper exploration and more complex actions, specially for users with tons "
 "of devices."
 msgstr ""
-"Tämä valinta on selkeyden ja tehokkuuden väliltä: yksinkertaiset valinnat on "
-"helppo tehdä, kun taas täysi näkymä tukee syvempää paneutumista valintoihin "
-"ja monimutkaisempia toimintoja erityisesti runsaiden laitemäärien "
-"käyttäjille."
+"Tämä ohjelmistoryhmä tarjoaa tasapainon selkeyden ja tehokkuuden välillä: "
+"modaalinäkymä pitää käyttöliittymän kevyenä yksinkertaisia valintoja varten, "
+"kun taas täysi näkymä mahdollistaa syvemmän tarkastelun ja monimutkaisemmat "
+"toiminnot – erityisesti käyttäjille, joilla on käytössään suuri määrä "
+"laitteita."
 
 #. TRANSLATORS: %s will be replaced by a disk name and its size - "sda (20 GiB)"
 #: src/components/storage/DriveHeader.tsx:38
@@ -3747,7 +3749,7 @@ msgstr "Alusta levy %s"
 #: src/components/storage/DriveHeader.tsx:52
 #, javascript-format
 msgid "Use disk %s to install, host LVM and boot"
-msgstr "Käytä levyä %s asennukseen, LVM:n käyttöön ja käynnistymiseen"
+msgstr "Käytä levyä %s asennukseen, LVM:n käyttöön ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
 #: src/components/storage/DriveHeader.tsx:55
@@ -3783,7 +3785,7 @@ msgstr "Käytä levyä %s LVM:n käyttöön ja lisäosioihin"
 #: src/components/storage/DriveHeader.tsx:78
 #, javascript-format
 msgid "Use disk %s for additional partitions and booting"
-msgstr "Käytä levyä %s lisäosioihin ja käynnistymiseen"
+msgstr "Käytä levyä %s lisäosioihin ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
 #: src/components/storage/DriveHeader.tsx:81
@@ -3795,7 +3797,7 @@ msgstr "Käytä levyä %s llisäosioihin"
 #: src/components/storage/DriveHeader.tsx:87
 #, javascript-format
 msgid "Use disk %s to host LVM and boot"
-msgstr "Käytä levyä %s LVM:n käyttöön ja käynnistymiseen"
+msgstr "Käytä levyä %s LVM:n käyttöön ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
 #: src/components/storage/DriveHeader.tsx:90
@@ -3807,7 +3809,7 @@ msgstr "Käytä levyä %s LVM:n käyttöön"
 #: src/components/storage/DriveHeader.tsx:95
 #, javascript-format
 msgid "Use disk %s to configure boot partitions"
-msgstr "Käytä levyä %s käynnistymisosioiden määrittämiseen"
+msgstr "Käytä levyä %s käynnistysosioiden määrittämiseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
 #: src/components/storage/DriveHeader.tsx:98
@@ -3854,20 +3856,19 @@ msgstr ""
 "ohjelmistot ja järjestelmätiedostot."
 
 #: src/components/storage/EncryptionSettingsPage.tsx:42
-#, fuzzy
 msgid ""
 "The password will not be needed to boot and access the data if the TPM can "
 "verify the integrity of the system."
 msgstr ""
-"Salasanaa ei tarvita käynnistämiseen ja tietoihin pääsyyn, jos TPM onnistuu "
-"varmistamaan järjestelmän eheyden. TPM-sinetöinti vaatii, että uuteen "
-"järjestelmään käynnistetään suoraan ensimmäisellä kerralla."
+"Salasanaa ei tarvita käynnistykseen ja tietoihin pääsyyn, jos TPM onnistuu "
+"varmistamaan järjestelmän eheyden."
 
 #: src/components/storage/EncryptionSettingsPage.tsx:50
-#, fuzzy
 msgid ""
 "TPM sealing requires the new system to be booted directly on its first run."
-msgstr "TPM-sinetöinti vaatii uuden järjestelmän suoran käynnistämisen."
+msgstr ""
+"TPM-sinetöinti edellyttää, että uusi järjestelmä käynnistetään suoraan sen "
+"ensimmäisellä käyttökerralla."
 
 #: src/components/storage/EncryptionSettingsPage.tsx:100
 msgid "Password is empty."
@@ -3878,8 +3879,8 @@ msgstr "Salasana on tyhjä."
 msgid ""
 "Use the Trusted Platform Module (TPM) to decrypt automatically on each boot"
 msgstr ""
-"Käytä Trusted Platform Module (TPM) -ominaisuutta salauksen purkamiseen "
-"automaattisesti jokaisessa käynnistyksessä"
+"Käytä Trusted Platform Module (TPM) -moduulia salauksen purkamiseen "
+"automaattisesti jokaisen käynnistyksen yhteydessä"
 
 #: src/components/storage/EncryptionSettingsPage.tsx:123
 msgid "Encryption settings"
@@ -3894,8 +3895,9 @@ msgid ""
 "Full Disk Encryption (FDE) allows to protect the information stored at the "
 "new file systems, including data, programs, and system files."
 msgstr ""
-"Koko levyn salaus (FDE) mahdollistaa uusien tiedostojärjestelmien tietojen, "
-"kuten datan, ohjelmistojen ja järjestelmätiedostojen, turvaamisen."
+"Koko levyn salaus (Full Disk Encryption, FDE) mahdollistaa uusissa "
+"tiedostojärjestelmissä säilytettävien tietojen – mukaan lukien datan, "
+"ohjelmien ja järjestelmätiedostojen – suojaamisen."
 
 #: src/components/storage/FilesystemMenu.tsx:42
 msgid "The device will be mounted"
