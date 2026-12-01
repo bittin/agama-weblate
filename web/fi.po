@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 18:13+0000\n"
+"PO-Revision-Date: 2026-12-01 19:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -328,7 +328,7 @@ msgstr "Yksikään lokaaleista ei vastaa suodatinta."
 #: src/components/core/InstallerL10nOptions.tsx:144
 #: src/components/core/InstallerL10nOptions.tsx:168
 msgid "Keyboard layout"
-msgstr "Näppäimistön asettelu"
+msgstr "Näppäimistöasettelu"
 
 #: src/components/core/InstallerL10nOptions.tsx:145
 #: src/components/core/InstallerL10nOptions.tsx:434
@@ -669,16 +669,16 @@ msgstr "Kaikki taustatehtävät on suoritettu"
 
 #: src/components/core/ResourceNotFound.tsx:42
 msgid "Resource not found or lost"
-msgstr "Resrussia ei löydy tai se on menetetty"
+msgstr "Resurssia ei löytynyt, tai se on kadonnut"
 
 #: src/components/core/ResourceNotFound.tsx:43
 msgid "It doesn't exist or can't be reached."
-msgstr "Se ei ole olemassa tai sitä ei voi tavoittaa."
+msgstr "Sitä ei ole olemassa tai sitä ei voi tavoittaa."
 
 #: src/components/core/RowActions.tsx:71
 #: src/components/storage/ProposalResultSection.tsx:136
 msgid "Actions"
-msgstr "Toimenpiteet"
+msgstr "Toiminnot"
 
 #: src/components/core/SelectableDataTable.tsx:401
 msgid "Row expansion"
@@ -1044,14 +1044,14 @@ msgstr "Kirjoita suodattaaksesi vaihtoehtoja."
 #. key that shows what the field offers.
 #: src/components/form/multi-select-field/messages.ts:153
 msgid "Down arrow opens the list of options."
-msgstr "Alasnuoli avaa valintaluettelon."
+msgstr "Alas-nuoli avaa valintaluettelon."
 
 #. TRANSLATORS: read when a field taking several values gets focus, about
 #. reaching the values it already holds. %d is how many there are.
 #: src/components/form/multi-select-field/messages.ts:158
 #, javascript-format
 msgid "Left arrow reaches the %d values already added."
-msgstr "Vasen nuoli siirtyy jo lisättyihin arvoihin (%d)."
+msgstr "Vasen-nuoli siirtyy jo lisättyihin arvoihin (%d)."
 
 #. TRANSLATORS: keyboard hint shown under a field that already holds values.
 #: src/components/form/multi-select-field/messages.ts:182
@@ -1059,13 +1059,13 @@ msgid ""
 "Down arrow for options, Enter to add, Delete to remove, arrow keys to "
 "navigate"
 msgstr ""
-"Alasnuoli vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen, Delete-"
+"Alas-nuoli vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen, Delete-"
 "näppäin poistamiseen, nuolinäppäimet selaamiseen"
 
 #. TRANSLATORS: keyboard hint shown under a field taking several values.
 #: src/components/form/multi-select-field/messages.ts:185
 msgid "Down arrow for options, Enter to add"
-msgstr "Alasnuoli vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen"
+msgstr "Alas-nuoli vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen"
 
 #. TRANSLATORS: said the first time the keyboard reaches the list of options.
 #: src/components/form/multi-select-field/messages.ts:198
@@ -1085,7 +1085,7 @@ msgstr "Enter näyttää tai piilottaa jäljellä olevat arvot."
 #: src/components/form/multi-select-field/messages.ts:210
 msgid "Enter removes every value, Left arrow goes back to the text box."
 msgstr ""
-"Enter poistaa kaikki arvot, vasen nuolinäppäin vie takaisin tekstikenttään."
+"Enter poistaa kaikki arvot, vasen-nuolinäppäin vie takaisin tekstikenttään."
 
 #: src/components/form/multi-select-field/messages.ts:217
 msgid ""
@@ -1155,7 +1155,7 @@ msgstr "%d merkintää lisätty."
 #: src/components/form/primitives/entry-helpers.ts:136
 #, javascript-format
 msgid "%d entries added, %d duplicates skipped."
-msgstr "%d merkintää lisätty, %d kaksoiskappaleita ohitettu."
+msgstr "%d merkintää lisätty, %d kaksoiskappaletta ohitettu."
 
 #. TRANSLATORS: first %d is the number of added entries, second %d is
 #. the number of invalid entries.
@@ -1249,7 +1249,7 @@ msgstr "Ladataan"
 
 #: src/components/network/ConnectionDetails.tsx:60
 msgid "Connection is available to all devices."
-msgstr "Yhteys on saatavilla kaikille laitteille."
+msgstr "Yhteys on käytettävissä kaikille laitteille."
 
 #. TRANSLATORS: %s will be replaced by a network device name, like eth0 or enp1s0
 #: src/components/network/ConnectionDetails.tsx:63
@@ -1331,13 +1331,13 @@ msgstr "Liitoksen tiedot"
 #: src/components/network/ConnectionDetails.tsx:149
 #: src/components/network/connection-form/BondFields.tsx:85
 msgid "Bond mode"
-msgstr "Liitoksen tila"
+msgstr "Liitostila"
 
 #. TRANSLATORS: label for the bond options field.
 #: src/components/network/ConnectionDetails.tsx:155
 #: src/components/network/connection-form/BondFields.tsx:96
 msgid "Bond options"
-msgstr "Liitoksen valinnat"
+msgstr "Liitosvalinnat"
 
 #. TRANSLATORS: label for the bond ports field.
 #: src/components/network/ConnectionDetails.tsx:161
@@ -1387,13 +1387,13 @@ msgstr "Eteenpäinlähetysviive"
 #: src/components/network/ConnectionDetails.tsx:196
 #: src/components/network/connection-form/BridgeFields.tsx:191
 msgid "Hello time"
-msgstr ""
+msgstr "Hello-aika"
 
 #. TRANSLATORS: label for the bridge max message age field.
 #: src/components/network/ConnectionDetails.tsx:200
 #: src/components/network/connection-form/BridgeFields.tsx:211
 msgid "Max message age"
-msgstr ""
+msgstr "Viestin enimmäisikä"
 
 #. TRANSLATORS: label for the bridge ports field.
 #: src/components/network/ConnectionDetails.tsx:206
@@ -1461,7 +1461,7 @@ msgstr "Laitteen tiedot"
 #: src/components/network/ConnectionDetails.tsx:325
 #: src/components/storage/iscsi/TargetsTable.tsx:454
 msgid "Interface"
-msgstr "Käyttöliittymä"
+msgstr "Liitäntä"
 
 #: src/components/network/ConnectionDetails.tsx:333
 msgid "MAC address"
@@ -1523,7 +1523,7 @@ msgstr "IPv6"
 #: src/components/network/ConnectionPage.tsx:45
 #, javascript-format
 msgid "\"%s\" does not exist or is no longer available."
-msgstr "”%s” ei ole olemassa tai se ei ole enää saatavilla."
+msgstr "\"%s\" ei ole olemassa tai se ei ole enää käytettävissä."
 
 #: src/components/network/ConnectionPage.tsx:50
 msgid "Connection not found or lost"
@@ -6322,7 +6322,7 @@ msgstr ""
 #. TRANSLATORS: description for no authentication mode
 #: src/components/users/authentication-form/RootAuthFields.tsx:78
 msgid "Root login is off"
-msgstr ""
+msgstr "Root-kirjautuminen on pois käytöstä"
 
 #. TRANSLATORS: description for password authentication mode
 #: src/components/users/authentication-form/RootAuthFields.tsx:85
@@ -6410,7 +6410,7 @@ msgstr "Hylkää muutokset"
 
 #: src/hooks/use-form-submit.tsx:203
 msgid "Changes successfully applied"
-msgstr "Muutokset on otettu käyttöön onnistuneesti"
+msgstr "Muutokset otettu käyttöön onnistuneesti"
 
 #: src/hooks/use-form-submit.tsx:204
 msgid "No changes to apply"
