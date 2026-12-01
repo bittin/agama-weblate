@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 19:13+0000\n"
+"PO-Revision-Date: 2026-12-01 20:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -1527,7 +1527,7 @@ msgstr "\"%s\" ei ole olemassa tai se ei ole enää käytettävissä."
 
 #: src/components/network/ConnectionPage.tsx:50
 msgid "Connection not found or lost"
-msgstr "Yhetyttä ei löytynyt tai se katosi"
+msgstr "Yhetyttä ei löytynyt tai se on kadonnut"
 
 #. TRANSLATORS: link text on the connection not found page.
 #: src/components/network/ConnectionPage.tsx:57
@@ -1547,9 +1547,9 @@ msgstr ""
 #. connections table for a port of a bond or a bridge. %s is replaced by
 #. the name of the bond or the bridge, e.g. "(port of bond0)".
 #: src/components/network/ConnectionsTable.tsx:132
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "(port of %s)"
-msgstr "(vaihe %s/%s)"
+msgstr "(%s:n portti)"
 
 #. TRANSLATORS: table header for an iSCSI targets table
 #. TRANSLATORS: input field for the iSCSI initiator name
@@ -1610,16 +1610,16 @@ msgstr "Laite"
 #. TRANSLATORS: shown in the filter toolbar when filters are active.
 #. %1$s is the number of matching connections, %2$s is the total number.
 #: src/components/network/ConnectionsTable.tsx:252
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$d of %2$d connections match filters"
-msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
+msgstr "%1$d / %2$d yhteydestä vastaa suodatinta"
 
 #. TRANSLATORS: shown in the filter toolbar when no filters are active.
 #. %s is the total number of connections.
 #: src/components/network/ConnectionsTable.tsx:259
 #, javascript-format
 msgid "%d connections available"
-msgstr "%d yhteyttä saatavilla"
+msgstr "%d yhteyttä käytettävissä"
 
 #: src/components/network/ConnectionsTable.tsx:282
 #: src/components/network/ConnectionsTable.tsx:297
@@ -1693,7 +1693,7 @@ msgstr "Poista"
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:370
 #, javascript-format
 msgid "Actions for %s"
-msgstr "Toimenpiteet kohteelle %s"
+msgstr "Toiminnot yhteydelle %s"
 
 #: src/components/network/ConnectionsTable.tsx:389
 msgid "No connections match filters"
@@ -1767,7 +1767,7 @@ msgstr "Yhdistä Wi-Fi-verkkoon"
 
 #: src/components/network/NoPersistentConnectionsAlert.tsx:40
 msgid "Installed system may not have network connections"
-msgstr "Asennetussa järjestelmässä ei välttämättä ole verkkoyhteyttä"
+msgstr "Asennetussa järjestelmässä ei välttämättä ole verkkoyhteyksiä"
 
 #: src/components/network/NoPersistentConnectionsAlert.tsx:42
 msgid ""
@@ -1805,7 +1805,7 @@ msgstr ""
 
 #: src/components/network/WifiConnectionForm.tsx:138
 msgid "No Wi-Fi networks were found"
-msgstr "Wi-Fi-verkkoja ei löydy"
+msgstr "Wi-Fi-verkkoja ei löytynyt"
 
 #: src/components/network/WifiConnectionForm.tsx:144
 msgid "Wi-Fi connection form"
@@ -1824,7 +1824,7 @@ msgstr "Uusi Wi-Fi-yhteys"
 #. not limited to a specific device.
 #: src/components/network/connection-form/BindingModeSelector.tsx:35
 msgid "The connection is available for all devices"
-msgstr "Yhteys on saatavilla kaikille laitteille"
+msgstr "Yhteys on käytettävissä kaikille laitteille"
 
 #. TRANSLATORS: option label for binding by device interface name (e.g. eth0).
 #: src/components/network/connection-form/BindingModeSelector.tsx:40
@@ -1956,6 +1956,8 @@ msgstr "(valinnainen)"
 #: src/components/network/connection-form/BridgeFields.tsx:153
 msgid "Root bridge selection (0-61440). [Lower is higher priority]."
 msgstr ""
+"Root-sillan valinta (0–61440). [Pienempi luku tarkoittaa korkeampaa "
+"prioriteettia]."
 
 #. TRANSLATORS: helper text for the bridge forward delay field.
 #: src/components/network/connection-form/BridgeFields.tsx:177
@@ -2001,13 +2003,13 @@ msgstr "Selaa lisätiedoilla..."
 #. plugged in and, when it does, how fast the link is.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:163
 msgid "Link"
-msgstr ""
+msgstr "Linkki"
 
 #. TRANSLATORS: table column telling which bond or bridge already
 #. uses a network device as one of its ports.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:177
 msgid "Used by"
-msgstr ""
+msgstr "Käyttää"
 
 #. TRANSLATORS: shown next to the disabled confirmation button
 #. of the network device dialog, when no device is picked.
@@ -2087,7 +2089,7 @@ msgstr "Automaattinen ja käyttäjän määrittämä"
 #. TRANSLATORS: description for advanced automatic mode with static addresses.
 #: src/components/network/connection-form/IpFields.tsx:57
 msgid "Configuration from the network plus static addresses and gateway"
-msgstr "Määritys verkosta sekä staattiset osoitteet ja yhdyskäytävä"
+msgstr "Määritys verkosta, sekä staattiset osoitteet ja yhdyskäytävä"
 
 #. TRANSLATORS: option label for manual IP configuration
 #. TRANSLATORS: Network summary title when using manual/static IP configuration
@@ -2105,7 +2107,7 @@ msgstr "Kiinteät osoitteet ja yhdyskäytävä"
 #. TRANSLATORS: description for the disabled IP configuration mode.
 #: src/components/network/connection-form/IpFields.tsx:71
 msgid "No IP configuration for this protocol"
-msgstr "Tälle protokollalle ei ole määritetty IP-asetuksia"
+msgstr "Ei IP-määritystä tälle protokollalle"
 
 #. TRANSLATORS: label for the IPv4 or IPv6 settings dropdown.
 #: src/components/network/connection-form/IpFields.tsx:103
@@ -2243,7 +2245,7 @@ msgstr "Ainakin yksi IPv4-osoite vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:189
 msgid "Some IPv4 addresses are invalid"
-msgstr "Jotkut IPv4-osoitteet ovat virheellisiä"
+msgstr "Jotkin IPv4-osoitteet ovat virheellisiä"
 
 #: src/components/network/connection-form/validations.ts:196
 msgid "IPv4 gateway is required"
@@ -2259,7 +2261,7 @@ msgstr "Ainakin yksi IPv6-osoite vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:205
 msgid "Some IPv6 addresses are invalid"
-msgstr "Jotkut IPv6-osoitteet ovat virheellisiä"
+msgstr "Jotkin IPv6-osoitteet ovat virheellisiä"
 
 #: src/components/network/connection-form/validations.ts:212
 msgid "IPv6 gateway is required"
@@ -2275,7 +2277,7 @@ msgstr "Ainakin yksi DNS-palvelin vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:222
 msgid "Some DNS server addresses are invalid"
-msgstr "Jotkut DNS-palvelinten osoitteet ovat virheellisiä"
+msgstr "Jotkin DNS-palvelinten osoitteet ovat virheellisiä"
 
 #: src/components/network/connection-form/validations.ts:230
 msgid "At least one DNS search domain is required"
@@ -2283,7 +2285,7 @@ msgstr "Ainakin yksi DNS-hakudomain on vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:231
 msgid "Some DNS search domains are invalid"
-msgstr "Jotkut DNS-hakudomainit ovat virheellisiä"
+msgstr "Jotkin DNS-hakudomainit ovat virheellisiä"
 
 #. TRANSLATORS: validation error for the bond options field when the 'primary' option is used in an invalid mode.
 #. %s is replaced with a list of valid mode names.
@@ -2325,7 +2327,7 @@ msgstr "Prioriteetin on oltava välillä 0–61440"
 
 #: src/components/network/connection-form/validations.ts:308
 msgid "Forward delay must be between 4 and 30 seconds"
-msgstr ""
+msgstr "Eteenpäinlähetysviiveen on oltava välillä 4-30 sekuntia"
 
 #: src/components/network/connection-form/validations.ts:315
 msgid "Hello time must be between 1 and 10 seconds"
@@ -2333,7 +2335,7 @@ msgstr "Hello-ajan on oltava välillä 1–10 sekuntia"
 
 #: src/components/network/connection-form/validations.ts:322
 msgid "Max message age must be between 6 and 40 seconds"
-msgstr ""
+msgstr "Viestin enimmäisiän on oltava välillä 6–40 sekuntia"
 
 #: src/components/network/connection-form/validations.ts:340
 msgid "VLAN ID is required"
@@ -2635,7 +2637,7 @@ msgstr "Käytetään edistynyttä tallennustilan määritystä"
 #: src/components/overview/StorageSummary.tsx:132
 #: src/components/storage/ProposalFailedInfo.tsx:77
 msgid "Failed to calculate a storage layout"
-msgstr "Tallennustilasuunnitelman laskeminen epäonnistui"
+msgstr "Tallennustila-asetelman laskeminen epäonnistui"
 
 #: src/components/overview/StorageSummary.tsx:135
 msgid "No data loss is expected"
