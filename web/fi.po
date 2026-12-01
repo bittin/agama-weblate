@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 12:13+0000\n"
+"PO-Revision-Date: 2026-12-01 13:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2969,17 +2969,16 @@ msgid "Select a product to continue."
 msgstr "Valitse tuote jatkaaksesi."
 
 #: src/components/product/product-selection-form/Form.tsx:113
-#, fuzzy
 msgid "Select a product mode to continue."
-msgstr "Valitse ratkaisu jatkaaksesi"
+msgstr "Valitse tuotetila jatkaaksesi."
 
 #: src/components/product/product-selection-form/Form.tsx:115
 msgid "License acceptance is required to continue."
-msgstr ""
+msgstr "Jatkaaksesi sinun on hyväksyttävä käyttöoikeussopimus."
 
 #: src/components/product/product-selection-form/Form.tsx:120
 msgid "Changing the product will reset your current settings."
-msgstr ""
+msgstr "Tuotteen vaihtaminen nollaa nykyiset asetuksesi."
 
 #: src/components/product/product-selection-form/Form.tsx:158
 msgid "Switch to a different mode"
@@ -3046,11 +3045,11 @@ msgstr "SUSE-asiakaskeskus (SUSE Customer Center, SCC)"
 
 #: src/components/product/registration-form/Form.tsx:156
 msgid "Register using SUSE server"
-msgstr "Rekisteröi SUSE-palvelinta käyttämällä"
+msgstr "Rekisteröi käyttämällä SUSE-palvelinta"
 
 #: src/components/product/registration-form/Form.tsx:161
 msgid "Register using a custom registration server"
-msgstr "Rekisteröi käyttäen mukautettua rekisteröintipalvelinta"
+msgstr "Rekisteröi käyttämällä mukautettua rekisteröintipalvelinta"
 
 #: src/components/product/registration-form/Form.tsx:175
 msgid "Server URL"
@@ -3096,9 +3095,8 @@ msgstr "Sijainti"
 
 #. TRANSLATORS: help text in popup to clarify what user should do
 #: src/components/questions/LoadConfigRetryQuestion.tsx:74
-#, fuzzy
 msgid "Make sure the location is correct and the configuration is valid."
-msgstr "Kirjautuminen ei onnistunut. Tarkista, että salasana on oikea."
+msgstr "Varmista, että sijainti ja määritykset ovat oikein."
 
 #. TRANSLATORS: error message, user entered a wrong password
 #: src/components/questions/LuksActivationQuestion.tsx:39
@@ -3129,9 +3127,8 @@ msgstr ""
 "Joissain tapauksissa järjestelmä ei välttämättä edes käynnisty."
 
 #: src/components/questions/QuestionWithPassword.tsx:52
-#, fuzzy
 msgid "Password needed"
-msgstr "Salasana vaaditaan"
+msgstr "Salasana tarvitaan"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:77
 msgid "Issuer"
@@ -3172,7 +3169,7 @@ msgstr "Kopioitu"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:80
 msgid "Some of the elements in your AutoYaST profile are not supported."
-msgstr "Joitain AutoYaST-profiilin elementeistä ei ole tuettu."
+msgstr "Jotkut AutoYaST-profiilisi osat eivät ole tuettuja."
 
 #. TRANSLATORS: %s is replaced by the quantity of not implemented elements
 #: src/components/questions/UnsupportedAutoYaST.tsx:86
@@ -3195,13 +3192,12 @@ msgid "No support is planned."
 msgstr "Tukea ei ole suunniteltu."
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:103
-#, fuzzy
 msgid ""
 "If you want to disable this check, please specify \"inst.ay_check=0\" at "
 "kernel's command-line"
 msgstr ""
-"Jos haluat poistaa tarkistuksen, aseta Linux-ytimen komentoriville "
-"”inst.ay_check=0”"
+"Jos haluat poistaa tämän tarkistuksen käytöstä, määritä ytimen "
+"komentorivillä ”inst.ay_check=0”"
 
 #. TRANSLATORS: label shown for patterns automatically selected as dependencies
 #: src/components/software/AutoSelectedLabel.tsx:34
@@ -3211,19 +3207,20 @@ msgstr "automaattisesti valittu"
 #. TRANSLATORS: explains the consequence of installing without a desktop.
 #: src/components/software/NoDesktopAlert.tsx:55
 msgid "The system will boot to a command-line interface."
-msgstr ""
+msgstr "Järjestelmä käynnistyy komentoriviliittymään."
 
 #: src/components/software/NoDesktopAlert.tsx:62
 msgid ""
 "If that is not intended, cancel and select a desktop in the [software] "
 "settings."
 msgstr ""
+"Jos se ei ole tarkoituksesi, peruuta valinta ja valitse työpöytä "
+"[ohjelmisto]-asetuksista."
 
 #. TRANSLATORS: empty state title when software cannot be selected
 #: src/components/software/PatternSelectionUnavailable.tsx:59
-#, fuzzy
 msgid "Software selection is not available"
-msgstr "Ei saatavilla"
+msgstr "Valittua ohjelmistoa ei ole saatavilla"
 
 #. TRANSLATORS: link to go to registration settings
 #: src/components/software/PatternSelectionUnavailable.tsx:69
@@ -3232,19 +3229,17 @@ msgid "Go to registration"
 msgstr "Rekisteröinti"
 
 #: src/components/software/PatternSelectionUnavailable.tsx:87
-#, fuzzy
 msgid ""
 "This product does not allow selecting software at installation time. "
 "Additional software can be added after the installation is complete."
 msgstr ""
-"Tämä tuote ei salli ohjelmistoryhmien valitsemista asennuksen aikana. On "
-"kuitenkin mahdollista valita lisäohjelmistoja asennuksen jälkeen."
+"Tämä tuote ei salli ohjelmistojen valitsemista asennuksen aikana. On "
+"kuitenkin mahdollista lisätä lisäohjelmistoja asennuksen jälkeen."
 
 #. TRANSLATORS: shown when software selection cannot be determined
 #: src/components/software/PatternSelectionUnavailable.tsx:99
-#, fuzzy
 msgid "The software selection could not be loaded."
-msgstr "Alullepanijan nimeä ei voi päivittää"
+msgstr "Ohjelmistovalintaa ei voitu ladata."
 
 #: src/components/software/SoftwareIssueActions.tsx:90
 msgid "Loading the installation repositories..."
@@ -3271,9 +3266,9 @@ msgstr "Lue vähemmän"
 
 #. TRANSLATORS: accessible label for the collapse button; %s is the pattern name
 #: src/components/software/SoftwarePage.tsx:133
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Read less about %s"
-msgstr "Vaatii noin %s"
+msgstr "Lue vähemmän %s-ohjelmistoryhmästä"
 
 #: src/components/software/SoftwarePage.tsx:137
 msgid "Read more"
@@ -3281,9 +3276,9 @@ msgstr "Lue lisää"
 
 #. TRANSLATORS: accessible label for the expand button; %s is the pattern name
 #: src/components/software/SoftwarePage.tsx:139
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Read more about %s"
-msgstr "Vaatii noin %s"
+msgstr "Lue lisää %s-ohjelmistoryhmästä"
 
 #. TRANSLATORS: %s is the required disk space. Keep the [brackets]: they mark the value to be displayed in bold.
 #: src/components/software/SoftwarePage.tsx:209
@@ -3300,15 +3295,14 @@ msgstr "Tarvittava tila: [%s]"
 #. TRANSLATORS: %1$d is selected count, %2$d is total available count
 #: src/components/software/SoftwarePage.tsx:259
 #: src/components/software/patterns-form/Form.tsx:147
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$d of %2$d selected"
-msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
+msgstr "%1$d / %2$d valittu"
 
 #. TRANSLATORS: shown while the software proposal is not yet available
 #: src/components/software/SoftwarePage.tsx:286
-#, fuzzy
 msgid "No information available yet"
-msgstr "Näytä tietoja kohteesta %s"
+msgstr "Tietoja ei ole vielä saatavilla"
 
 #. TRANSLATORS: empty state title when no desktop environments are available
 #: src/components/software/SoftwarePage.tsx:302
@@ -3348,7 +3342,7 @@ msgstr "Valitse yksi tai useampi järjestelmän laajentamiseksi."
 #. TRANSLATORS: button to go to the pattern selection page
 #: src/components/software/SoftwarePage.tsx:330
 msgid "Select patterns"
-msgstr "Valitse ohjelmistoryhmät"
+msgstr "Valitse ohjelmistoryhmiä"
 
 #: src/components/software/SoftwarePage.tsx:342
 msgid "Desktops"
@@ -3376,6 +3370,8 @@ msgid ""
 "Curated sets of packages for common use cases and features to extend the "
 "system."
 msgstr ""
+"Valikoituja pakettikokonaisuuksia yleisiin käyttötarkoituksiin sekä "
+"järjestelmän laajentamiseen tarkoitettuja ominaisuuksia."
 
 #. TRANSLATORS: button to change the additional software selection
 #: src/components/software/SoftwarePage.tsx:366
@@ -3402,18 +3398,18 @@ msgstr "Yksikään ohjelmistoryhmä ei vastaa suodatinta."
 
 #. TRANSLATORS: count of patterns matching the search filter in this category
 #: src/components/software/patterns-form/Form.tsx:158
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d matches the filter"
 msgid_plural "%d match the filter"
-msgstr[0] "Yksikään lokaaleista ei täsmää suodattimeen."
-msgstr[1] "Yksikään lokaaleista ei täsmää suodattimeen."
+msgstr[0] "%d vastaa suodatinta"
+msgstr[1] "%d vastaa suodatinta"
 
 #: src/components/software/patterns-form/Form.tsx:332
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d pattern found"
 msgid_plural "%d patterns found"
-msgstr[0] "Sisältöä ei löytynyt"
-msgstr[1] "Sisältöä ei löytynyt"
+msgstr[0] "%d ohjelmistoryhmä löytyi"
+msgstr[1] "%d ohjelmistoryhmää löytyi"
 
 #. TRANSLATORS: search results badge on the filter input when no pattern matches
 #: src/components/software/patterns-form/Form.tsx:354
@@ -3424,16 +3420,15 @@ msgstr "Yksikään ohjelmistoryhmä ei vastaa suodatinta."
 #. TRANSLATORS: search results badge on the filter input.
 #. %1$d is matches found, %2$d is the total number of patterns.
 #: src/components/software/patterns-form/Form.tsx:357
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$d of %2$d patterns"
-msgstr "Yksikään lokaaleista ei täsmää suodattimeen."
+msgstr "%1$d / %2$d ohjelmistoryhmästä"
 
 #. TRANSLATORS: placeholder for the search field on the patterns selection page
 #: src/components/software/patterns-form/Form.tsx:394
 #: src/components/software/patterns-form/Form.tsx:396
-#, fuzzy
 msgid "Filter by name and description"
-msgstr "Suodata ohjelmistoryhmän nimen tai kuvauksen perusteella"
+msgstr "Suodata nimen tai kuvauksen perusteella"
 
 #: src/components/storage/BootSection.tsx:42
 #: src/components/storage/BootSelectionPage.tsx:156
@@ -3442,8 +3437,8 @@ msgid ""
 "Partitions to boot will be set up if needed at the installation disk, based "
 "on the location of the %s file system."
 msgstr ""
-"Käynnistämiseen tarvittavat osiot otetaan käyttöön tarvittaessa "
-"asennuslevyltä, perustuen %s-tiedostojärjestelmän sijaintiin."
+"Käynnistykseen tarvittavat osiot määritetään tarvittaessa asennuslevylle %s-"
+"tiedostojärjestelmän sijainnin perusteella."
 
 #: src/components/storage/BootSection.tsx:53
 #: src/components/storage/BootSelectionPage.tsx:167
@@ -3452,9 +3447,8 @@ msgid ""
 "Partitions to boot will be set up if needed at the installation disk. "
 "Currently %1$s, based on the location of the %2$s file system."
 msgstr ""
-"Käynnistämiseen tarvittavat osiot otetaan tarvittaessa käyttöön "
-"asennuslevyltä. Tällä hetkellä kyseessä on %1$s, perustuen %2$s-"
-"tiedostojärjestelmän sijaintiin."
+"Käynnistykseen tarvittavat osiot määritetään tarvittaessa asennuslevylle. "
+"Tällä hetkellä %1$s, perustuen %2$s-tiedostojärjestelmän sijaintiin."
 
 #: src/components/storage/BootSection.tsx:66
 msgid "No partitions will be automatically configured for booting."
@@ -3464,8 +3458,7 @@ msgstr "Mitään osioita ei määritetä automaattisesti käynnistystä varten."
 #: src/components/storage/BootSection.tsx:70
 #, javascript-format
 msgid "Partitions to boot will be set up if needed at %s."
-msgstr ""
-"Käynnistämiseen tarvittavat osiot otetaan käyttöön tarvittaessa kohteessa %s."
+msgstr "Käynnistykseen tarvittavat osiot määritetään tarvittaessa levylle %s."
 
 #: src/components/storage/BootSection.tsx:87
 #: src/components/storage/BootSelectionPage.tsx:147
@@ -3473,8 +3466,8 @@ msgid ""
 "To ensure the new system is able to boot, the installer may need to create "
 "or configure some partitions in the appropriate disk."
 msgstr ""
-"Jotta järjestelmä käynnistyisi, asennusohjelman saattaa täytyä luoda tai "
-"tehdä osioiden asetusmuutoksia soveltuvalla levyllä."
+"Jotta uusi järjestelmä pystyy käynnistymään, asennusohjelman on ehkä luotava "
+"tai määritettävä joitakin osioita kyseiselle levylle."
 
 #: src/components/storage/BootSelectionPage.tsx:184
 #: src/components/storage/ProposalPage.tsx:251
@@ -3489,8 +3482,8 @@ msgstr "Valitse levy"
 #: src/components/storage/BootSelectionPage.tsx:226
 msgid "Partitions to boot will be set up if needed at the following device."
 msgstr ""
-"Käynnistämiseen tarvittavat osiot otetaan tarvittaessa käyttöön seuraavalta "
-"laitteelta."
+"Käynnistämiseen tarvittavat osiot määritetään tarvittaessa seuraavalle "
+"laitteelle."
 
 #: src/components/storage/BootSelectionPage.tsx:228
 msgid "Choose a disk for placing the boot loader"
