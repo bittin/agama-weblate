@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 14:13+0000\n"
+"PO-Revision-Date: 2026-12-01 15:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3911,18 +3911,19 @@ msgstr "Laite alustetaan"
 #: src/components/storage/FilesystemMenu.tsx:49
 #, javascript-format
 msgid "The current file system will be mounted at %s"
-msgstr "Nykyinen tiedostojärjestelmä liitetään kohteeseen %s"
+msgstr "Nykyinen tiedostojärjestelmä liitetään liitospisteeseen %s"
 
 #. TRANSLATORS: %1$s is a filesystem type (eg. Btrfs), %2$s is a mount point (eg. '"/home"').
 #: src/components/storage/FilesystemMenu.tsx:52
 #, javascript-format
 msgid "The device will be formatted as %1$s and mounted at %2$s"
 msgstr ""
-"Laite alustetaan tiedostojärjestelmällä %1$s ja liitetään kohteeseen %2$s"
+"Laite alustetaan %1$s-tiedostojärjestelmällä ja liitetään liitospisteeseen "
+"%2$s"
 
 #: src/components/storage/FilesystemMenu.tsx:106
 msgid "Change the file system or mount point"
-msgstr "Vaihda tiedostojärjestelmää tai liitoskohtaa"
+msgstr "Muuta tiedostojärjestelmää tai liitospistettä"
 
 #: src/components/storage/FilesystemMenu.tsx:109
 #: src/components/storage/PartitionsSection.tsx:183
@@ -3934,8 +3935,8 @@ msgstr "Muokkaa"
 msgid "The configuration must be adapted to address the following issue:"
 msgid_plural ""
 "The configuration must be adapted to address the following issues:"
-msgstr[0] "Asetuksia tulee muuttaa seuraavan ongelman ratkaisemiseksi:"
-msgstr[1] "Asetuksia tulee muuttaa seuraavien ongelmien ratkaisemiseksi:"
+msgstr[0] "Määritystä on mukautettava seuraavan ongelman ratkaisemiseksi:"
+msgstr[1] "Määritystä on mukautettava seuraavien ongelmien ratkaisemiseksi:"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -3946,9 +3947,8 @@ msgstr "iSCSI"
 
 #. TRANSLATORS: Option to decide which physical volumes create for an LVM
 #: src/components/storage/LvmPage.tsx:61
-#, fuzzy
 msgid "As required by the logical volumes"
-msgstr "Lisää looginen taltio"
+msgstr "Loogisten taltioiden vaatimusten mukaisesti"
 
 #. TRANSLATORS: Option to decide which physical volumes create for an LVM
 #: src/components/storage/LvmPage.tsx:63
@@ -3960,6 +3960,8 @@ msgid ""
 "Physical volumes may be created on some of the chosen disks based on the "
 "logical volumes total size."
 msgstr ""
+"Joillekin valituista levyistä voidaan luoda fyysisiä taltioita loogisten "
+"taltioiden kokonaiskoon perusteella."
 
 #. TRANSLATORS: Explanation of the size option 'Use all available space'
 #: src/components/storage/LvmPage.tsx:69
@@ -3967,21 +3969,22 @@ msgid ""
 "All the available space in the chosen disks will be used to create physical "
 "volumes."
 msgstr ""
+"Valittujen levyjen koko käytettävissä oleva tila käytetään fyysisten "
+"taltioiden luomiseen."
 
 #. TRANSLATORS: Label for the form element to configure LVM extent size
 #: src/components/storage/LvmPage.tsx:71
-#, fuzzy
 msgid "Physical extent size"
-msgstr "looginen taltio"
+msgstr "Fyysisen laajuuden koko"
 
 #: src/components/storage/LvmPage.tsx:97
 msgid "Enter a name for the volume group."
-msgstr "Syötä taltioryhmän nimi."
+msgstr "Anna taltioryhmälle nimi."
 
 #: src/components/storage/LvmPage.tsx:101
 #, javascript-format
 msgid "Volume group '%s' already exists. Enter a different name."
-msgstr "Taltioryhmä ”%s” on jo olemassa, syötä toinen nimi."
+msgstr "Taltioryhmä ”%s” on jo olemassa. Anna toinen nimi."
 
 #: src/components/storage/LvmPage.tsx:105
 msgid "Select at least one disk."
@@ -3992,11 +3995,13 @@ msgid ""
 "This volume group only occupies the space required by its logical volumes. "
 "To expand it to cover all available disk space, recreate the volume group."
 msgstr ""
+"Tämä taltioryhmä vie vain sen loogisten levyjen tarvitseman tilan. Jos "
+"haluat laajentaa sen kattamaan kaiken käytettävissä olevan levytilan, luo "
+"taltioryhmä uudelleen."
 
 #: src/components/storage/LvmPage.tsx:205
-#, fuzzy
 msgid "Configure Volume Group"
-msgstr "Tee LVM-taltioryhmän asetukset"
+msgstr "Määritä Taltioryhmä"
 
 #: src/components/storage/LvmPage.tsx:211
 msgid "Check the following before continuing"
@@ -4004,19 +4009,19 @@ msgstr "Tarkista seuraavat ennen jatkamista"
 
 #: src/components/storage/LvmPage.tsx:222
 msgid "LVM physical volumes will be added as partitions on the chosen disks."
-msgstr ""
+msgstr "LVM-fyysiset taltiot lisätään osioina valituille levyille."
 
 #: src/components/storage/LvmPage.tsx:255
 msgid "Move mount points"
-msgstr "Siirrä liitoskohtia"
+msgstr "Siirrä liitospisteitä"
 
 #: src/components/storage/LvmPage.tsx:259
 msgid ""
 "Move the mount points currently configured at the selected disks to logical "
 "volumes of this volume group."
 msgstr ""
-"Siirrä nykyisten valittujen levyjen asetettuja liitoskohtia tämän "
-"taltioryhmän loogisille taltioille."
+"Siirrä valituille levyille tällä hetkellä määritetyt liitospisteet tämän "
+"taltioryhmän loogisiin taltioihin."
 
 #. TRANSLATORS: %s will be replaced by a RAID name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:38
@@ -4034,77 +4039,78 @@ msgstr "Alusta RAID %s"
 #: src/components/storage/MdRaidHeader.tsx:52
 #, javascript-format
 msgid "Use RAID %s to install, host LVM and boot"
-msgstr "Käytä kohdetta RAID %s asennukseen, LVM-taltioihin ja käynnistämiseen"
+msgstr ""
+"Käytä RAID %s-laitetta asennukseen, LVM:n isännöintiin ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:55
 #, javascript-format
 msgid "Use RAID %s to install and host LVM"
-msgstr "Käytä kohdetta RAID %s asennukseen ja LVM-taltioihin"
+msgstr "Käytä RAID %s-laitetta asennukseen ja LVM:n isännöintiin"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:60
 #, javascript-format
 msgid "Use RAID %s to install and boot"
-msgstr "Käytä kohdetta RAID %s asennukseen ja käynnistämiseen"
+msgstr "Käytä RAID %s-laitetta asennukseen ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:63
 #, javascript-format
 msgid "Use RAID %s to install"
-msgstr "Käytä kohdetta RAID %s asennukseen"
+msgstr "Käytä RAID %s-laitetta asennukseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:70
 #, javascript-format
 msgid "Use RAID %s for LVM, additional partitions and booting"
-msgstr "Käytä kohdetta RAID %s asennukseen, lisäosioihin ja käynnistämiseen"
+msgstr "Käytä RAID %s -laitetta asennukseen, lisäosioihin ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:73
 #, javascript-format
 msgid "Use RAID %s for LVM and additional partitions"
-msgstr "Käytä kohdetta RAID %s LVM-taltioihin ja lisäosioihin"
+msgstr "Käytä RAID %s-laitetta LVM-taltioihin ja lisäosioihin"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:78
 #, javascript-format
 msgid "Use RAID %s for additional partitions and booting"
-msgstr "Käytä kohdetta RAID %s lisäosioihin ja käynnistämiseen"
+msgstr "Käytä RAID %s-laitetta lisäosioihin ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:81
 #, javascript-format
 msgid "Use RAID %s for additional partitions"
-msgstr "Käytä kohdetta RAID %s lisäosioihin"
+msgstr "Käytä RAID %s-laitetta lisäosioihin"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:87
 #, javascript-format
 msgid "Use RAID %s to host LVM and boot"
-msgstr "Käytä kohdetta RAID %s LVM-taltioihin ja käynnistämiseen"
+msgstr "Käytä RAID %s-laitetta LVM:n isännöintiin ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:90
 #, javascript-format
 msgid "Use RAID %s to host LVM"
-msgstr "Käytä kohdetta RAID %s LVM-taltioihin"
+msgstr "Käytä RAID %s-laitetta LVM:n isännöintiin"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:95
 #, javascript-format
 msgid "Use RAID %s to configure boot partitions"
-msgstr "Käytä kohdetta RAID %s käynnistysosioiden asettamiseen"
+msgstr "Käytä RAID %s-laitetta käynnistysosioiden määrittämiseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
 #: src/components/storage/MdRaidHeader.tsx:98
 #, javascript-format
 msgid "Use RAID %s"
-msgstr "Käytä kohdetta RAID %s"
+msgstr "Käytä RAID %s-laitetta"
 
 #: src/components/storage/MdRaidsTable.tsx:82
 msgid "Level"
-msgstr ""
+msgstr "Taso"
 
 #: src/components/storage/MdRaidsTable.tsx:84
 msgid "Members"
@@ -4114,13 +4120,13 @@ msgstr "Jäsenet"
 #: src/components/storage/NewVgMenuOption.tsx:51
 #, javascript-format
 msgid "Create another LVM volume group on %s"
-msgstr "Luo ylimääräinen LVM-taltioryhmä kohteelle %s"
+msgstr "Luo toinen LVM-taltioryhmä levylle %s"
 
 #. TRANSLATORS: %s is the short name of a disk, like 'sda'
 #: src/components/storage/NewVgMenuOption.tsx:55
 #, javascript-format
 msgid "Create LVM volume group on %s"
-msgstr "Luo LVM-taltioryhmä kohteelle %s"
+msgstr "Luo LVM-taltioryhmä levylle %s"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
 #. single mount point in the singular case).
@@ -4155,7 +4161,7 @@ msgstr "Seuraavat osiot luodaan tai liitetään"
 #: src/components/storage/PartitionsSection.tsx:108
 msgid "The following partition will be created."
 msgid_plural "The following partitions will be created."
-msgstr[0] "Seuraavat osio luodaan."
+msgstr[0] "Seuraava osio luodaan."
 msgstr[1] "Seuraavat osiot luodaan."
 
 #: src/components/storage/PartitionsSection.tsx:114
@@ -4166,11 +4172,11 @@ msgstr[1] "Seuraavat osiot liitetään."
 
 #: src/components/storage/PartitionsSection.tsx:124
 msgid "Any partition needed to boot will be configured."
-msgstr "Kaikkien käynnistämiseen käytettävien osioiden asetukset tehdään."
+msgstr "Kaikki käynnistykseen tarvittavat osiot määritetään."
 
 #: src/components/storage/PartitionsSection.tsx:125
 msgid "Partitions to host \"system\" will be created if needed."
-msgstr "Järjestelmätiedostojen tarvitsemat osiot luodaan tarvittaessa."
+msgstr "Tarvittaessa luodaan ”järjestelmän” isännöimiseen tarvittavat osiot."
 
 #. TRANSLATORS: ARIA (accesibility) description of an UI element. %s is a mount path.
 #: src/components/storage/PartitionsSection.tsx:162
@@ -4196,9 +4202,9 @@ msgstr "Lisää tai käytä osiota"
 #. TRANSLATORS: %s will be replaced by a formatted list of affected
 #. systems like "Windows and openSUSE Tumbleweed".
 #: src/components/storage/PotentialDataLossAlert.tsx:52
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Proceeding will delete existing data, including %s"
-msgstr "Jatkaminen voi johtaa tiedon menettämiseen"
+msgstr "Jatkaminen poistaa olemassa olevat tiedot, mukaan lukien %s"
 
 #: src/components/storage/PotentialDataLossAlert.tsx:56
 msgid "Proceeding may result in data loss"
@@ -4207,9 +4213,8 @@ msgstr "Jatkaminen voi johtaa tiedon menettämiseen"
 #. TRANSLATORS: advice shown when destructive actions are pending.
 #. The text inside [] becomes a link that navigates to the storage section.
 #: src/components/storage/PotentialDataLossAlert.tsx:71
-#, fuzzy
 msgid "If unsure, cancel and review [storage] settings."
-msgstr "Virheelliset tallennustilan asetukset"
+msgstr "Jos olet epävarma, peruuta ja tarkista [tallennustilan] asetukset."
 
 #: src/components/storage/ProposalActions.tsx:66
 #, javascript-format
