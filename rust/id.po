@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-11-30 15:14+0000\n"
-"Last-Translator: Sendy Aditya Suryana <sendzation@gmail.com>\n"
+"PO-Revision-Date: 2026-12-01 06:14+0000\n"
+"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
 "rust-master/id/>\n"
 "Language: id\n"
@@ -28,9 +28,8 @@ msgstr ""
 "dijangkau."
 
 #: agama-autoinstall/src/auto_loader.rs:169
-#, fuzzy
 msgid "Configuration error"
-msgstr "Mengonfigurasi"
+msgstr "Kesalahan konfigurasi"
 
 #: agama-autoinstall/src/questions.rs:49
 msgid "Reload configuration"
@@ -45,9 +44,8 @@ msgid "Found unsupported elements in the AutoYaST profile:"
 msgstr "Ditemukan elemen yang tidak didukung dalam profil AutoYaST:"
 
 #: agama-autoinstall/src/questions.rs:94
-#, fuzzy
 msgid "Load the profile"
-msgstr "Tidak dapat mengambil profil"
+msgstr "Muat profil"
 
 #: agama-autoinstall/src/questions.rs:95
 #: agama-software/src/callbacks/security.rs:120
@@ -67,9 +65,8 @@ msgstr ""
 "lagi?"
 
 #: agama-autoinstall/src/scripts.rs:139
-#, fuzzy
 msgid "Configuration script failed"
-msgstr "Mengkonfigurasi akses jarak jauh"
+msgstr "Skrip konfigurasi gagal"
 
 #. TRANSLATORS: CLI help for: agama auth
 #: agama-cli/src/auth.rs:65
@@ -659,7 +656,7 @@ msgstr "dari"
 #. TRANSLATORS: additional data that question passed to user beside main question message
 #: agama-cli/src/monitor/ui/question.rs:307
 msgid "Technical details"
-msgstr "Detail teknis"
+msgstr "Rincian teknis"
 
 #. TRANSLATORS: CLI hint how to scroll through additional data
 #: agama-cli/src/monitor/ui/question.rs:317
@@ -837,7 +834,7 @@ msgstr ""
 
 #: agama-files/src/runner.rs:152
 msgid "Failed to run a script"
-msgstr ""
+msgstr "Gagal menjalankan skrip"
 
 #. TRANSLATORS: %s is replaced by the script name.
 #: agama-files/src/service.rs:183
@@ -846,7 +843,7 @@ msgstr "Gagal mengambil skrip %s. Apakah Anda ingin mencoba lagi?"
 
 #: agama-files/src/service.rs:186
 msgid "Script fetching error"
-msgstr ""
+msgstr "Kesalahan pengambilan skrip"
 
 #. TRANSLATORS: %s is replaced by the script name.
 #: agama-files/src/service.rs:208
@@ -854,9 +851,8 @@ msgid "Failed to write the file %s. Do you want to try again?"
 msgstr "Gagal menulis file %s. Apakah Anda ingin mencoba lagi?"
 
 #: agama-files/src/service.rs:210
-#, fuzzy
 msgid "File write error"
-msgstr "Kesalahan Profil"
+msgstr "Kesalahan penulisan berkas"
 
 #: agama-manager/src/actions.rs:78
 msgid "Prepare the system"
@@ -984,17 +980,16 @@ msgid "Trust"
 msgstr "Percayai"
 
 #: agama-security/src/service.rs:229
-#, fuzzy
 msgid ""
 "The registration server uses a self-signed certificate. Do you want to trust "
 "the certificate?"
 msgstr ""
-"Mencoba mengimpor sertifikat yang ditandatangani sendiri. Apakah Anda ingin "
-"mempercayainya dan mendaftarkan produk?"
+"Server registrasi menggunakan sertifikat yang ditandatangani sendiri. Apakah "
+"Anda ingin mempercayai sertifikat ini?"
 
 #: agama-security/src/service.rs:234
 msgid "Self-signed certificate"
-msgstr ""
+msgstr "Sertifikat yang ditandatangani sendiri"
 
 #: agama-server/src/profile/web.rs:97
 msgid "Profile validation failed"
@@ -1018,7 +1013,7 @@ msgstr "Konversi AutoYaST gagal"
 
 #: agama-software/src/callbacks/commit_download.rs:46
 msgid "Package download failed"
-msgstr ""
+msgstr "Gagal mengunduh paket"
 
 #: agama-software/src/callbacks/commit_download.rs:52
 #: agama-software/src/callbacks/install.rs:60
@@ -1033,23 +1028,24 @@ msgid "Retry"
 msgstr "Coba lagi"
 
 #: agama-software/src/callbacks/install.rs:55
-#, fuzzy
 msgid "Package installation error"
-msgstr "Memulai instalasi paket"
+msgstr "Kesalahan instalasi paket"
 
 #: agama-software/src/callbacks/install.rs:83
 msgid ""
 "There was a problem running a package script. You can try running the script "
 "again or ignore the error and continue."
 msgstr ""
+"Terjadi masalah saat menjalankan skrip paket. Anda dapat mencoba menjalankan "
+"skrip lagi atau mengabaikan kesalahan dan melanjutkan."
 
 #: agama-software/src/callbacks/install.rs:88
 msgid "Package script error"
-msgstr ""
+msgstr "Kesalahan skrip paket"
 
 #: agama-software/src/callbacks/security.rs:68
 msgid "Unsigned file"
-msgstr ""
+msgstr "Berkas tidak bertanda tangan"
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
@@ -1062,26 +1058,24 @@ msgstr ""
 
 #: agama-software/src/callbacks/security.rs:119
 #: agama-software/src/callbacks/security.rs:160
-#, fuzzy
 msgid "Unknown GPG key"
-msgstr "Tidak dikenal"
+msgstr "Kunci GPG tidak dikenal"
 
 #: agama-software/src/callbacks/security.rs:203
 msgid "Signature check failed"
-msgstr ""
+msgstr "Pemeriksaan tanda tangan gagal"
 
 #: agama-software/src/callbacks/security.rs:226
 msgid "Missing checksum"
-msgstr ""
+msgstr "Checksum tidak ada"
 
 #: agama-software/src/callbacks/security.rs:248
-#, fuzzy
 msgid "Unknown checksum"
-msgstr "Tidak dikenal"
+msgstr "Checksum tidak dikenal"
 
 #: agama-software/src/callbacks/security.rs:267
 msgid "Wrong checksum"
-msgstr ""
+msgstr "Checksum salah"
 
 #: agama-software/src/service.rs:297
 msgid ""
@@ -1095,14 +1089,12 @@ msgid "Starting packages installation"
 msgstr "Memulai instalasi paket"
 
 #: agama-software/src/zypp_server.rs:313
-#, fuzzy
 msgid "Packages download and installation failed. Would you like to try again?"
-msgstr "Unduhan dan instalasi paket gagal. Apakah Anda ingin mencoba lagi?"
+msgstr "Gagal mengunduh dan menginstal paket. Apakah Anda ingin mencoba lagi?"
 
 #: agama-software/src/zypp_server.rs:315
-#, fuzzy
 msgid "Packages installation failed"
-msgstr "Instalasi gagal."
+msgstr "Instalasi paket gagal"
 
 #: agama-software/src/zypp_server.rs:373
 msgid "Updating the list of repositories"
@@ -1198,7 +1190,6 @@ msgid "Details:"
 msgstr "Detail:"
 
 #: agama-utils/src/api/question.rs:252
-#, fuzzy
 msgid "Question"
 msgstr "Pertanyaan"
 
