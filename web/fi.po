@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 17:14+0000\n"
+"PO-Revision-Date: 2026-12-01 18:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -5373,7 +5373,7 @@ msgstr "%s (yleisten liitospisteiden oletustiedostojärjestelmä)"
 #: src/components/storage/shared/FilesystemSelector.tsx:86
 #, javascript-format
 msgid "%1$s (default file system for %2$s)"
-msgstr "%1$s (%2$s:n oletustiedostojärjestelmä)"
+msgstr "%1$s (liitospisteen %2$s oletustiedostojärjestelmä)"
 
 #: src/components/storage/shared/FilesystemSelector.tsx:146
 #: src/components/storage/shared/FilesystemSelector.tsx:162
@@ -5388,7 +5388,7 @@ msgstr "Esim. %s, %s, %s"
 
 #: src/components/storage/shared/MountPointField.tsx:98
 msgid "Mount point"
-msgstr "Liitoskohta"
+msgstr "Liitospiste"
 
 #. TRANSLATORS: description for automatic size mode
 #: src/components/storage/shared/SizeFields.tsx:69
@@ -5566,9 +5566,9 @@ msgstr "Tämänhetkinen"
 
 #. TRANSLATORS: %s is a device name like "/dev/vdd2"
 #: src/components/storage/shared/helpers.ts:73
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Do not format %s and keep data"
-msgstr "Älä alusta kohdetta %s ja säilytä tiedot"
+msgstr "Älä alusta laitetta %s ja säilytä tiedot"
 
 #: src/components/storage/shared/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -5582,12 +5582,12 @@ msgstr "Valitse tai syötä kelvollinen liitospiste"
 msgid ""
 "Select or enter a mount point that is not already assigned to another device"
 msgstr ""
-"Valitse tai syötä kiinnityspiste, jota ei ole vielä määritetty toiselle "
+"Valitse tai syötä liitospiste, jota ei ole vielä määritetty toiselle "
 "laitteelle"
 
 #: src/components/storage/shared/validation-helpers.ts:95
 msgid "Invalid label format"
-msgstr ""
+msgstr "Virheellinen nimikkeen muoto"
 
 #: src/components/storage/utils.ts:66 src/components/storage/utils.ts:85
 msgid "Delete current content"
@@ -5595,7 +5595,7 @@ msgstr "Poista nykyinen sisältö"
 
 #: src/components/storage/utils.ts:68
 msgid "Shrink existing partitions"
-msgstr "Kutista olemassa olevia osioita"
+msgstr "Pienennä olemassa olevia osioita"
 
 #: src/components/storage/utils.ts:70 src/components/storage/utils.ts:89
 msgid "Use available space"
@@ -5603,7 +5603,7 @@ msgstr "Käytä käytettävissä olevaa tilaa"
 
 #: src/components/storage/utils.ts:87
 msgid "Shrink existing logical volumes"
-msgstr "Kutista olemassa olevia loogisia taltioita"
+msgstr "Pienennä olemassa olevia loogisia taltioita"
 
 #: src/components/storage/utils.ts:330
 msgid "Bcachefs"
@@ -5619,7 +5619,7 @@ msgstr "muuttumaton Btrfs"
 
 #: src/components/storage/utils.ts:336
 msgid "Btrfs with snapshots"
-msgstr "Btrfs tilannevedoksilla"
+msgstr "Btrfs tilannekuvilla"
 
 #: src/components/storage/utils.ts:338
 msgid "ExFAT"
@@ -5627,7 +5627,7 @@ msgstr "ExFAT"
 
 #: src/components/storage/utils.ts:340
 msgid "Ext2"
-msgstr "Ext2"
+msgstr ""
 
 #: src/components/storage/utils.ts:342
 msgid "Ext3"
@@ -5681,7 +5681,7 @@ msgstr "XFS"
 #. itself, the rest of the string (quotation marks in the English case) is used to encapsulate the
 #. path in a bigger sentence like 'Create partitions for "/" and "/var"'.
 #: src/components/storage/utils.ts:398
-#, javascript-format
+#, fuzzy, javascript-format
 msgid "\"%s\""
 msgstr "\"%s\""
 
@@ -5783,17 +5783,16 @@ msgstr "Joitain osioita saatetaan pienentää"
 #: src/components/storage/utils/drive.tsx:73
 #: src/components/storage/utils/volume-group.tsx:63
 msgid "All content not configured to be mounted will be deleted"
-msgstr ""
-"Kaikki sisältö, joita ei ole asetettu liitettäväksi, tullaan poistamaan"
+msgstr "Poistetaan kaikki sisältö, jota ei ole asetettu liitettäväksi"
 
 #: src/components/storage/utils/drive.tsx:74
 #: src/components/storage/utils/volume-group.tsx:64
 msgid "All content will be deleted"
-msgstr "Kaikki sisältö tullaan poistamaan"
+msgstr "Kaikki sisältö poistetaan"
 
 #: src/components/storage/utils/drive.tsx:77
 msgid "Reused partitions will not be shrunk"
-msgstr "Uudelleenkäytettyjä osioita ei tulla pienentämään"
+msgstr "Uudelleenkäytettyjä osioita ei pienennetä"
 
 #: src/components/storage/utils/drive.tsx:78
 msgid "Some existing partitions may be shrunk"
@@ -5820,48 +5819,43 @@ msgstr "%s - %s"
 msgid ""
 "Partitions that are not reused will be removed and that data will be lost."
 msgstr ""
-"Osiot, joita ei uudelleenkäytetä, tullaan poistamaan ja niiden tiedot "
-"menetetään."
+"Osiot, joita ei uudelleenkäytetä, poistetaan ja niiden tiedot menetetään."
 
 #: src/components/storage/utils/drive.tsx:134
 msgid ""
 "Any existing partition will be removed and all data in the disk will be lost."
-msgstr ""
-"Kaikki olemassa olevat osiot tullaan poistamaan ja levyn tiedot menetetään."
+msgstr "Kaikki olemassa olevat osiot poistetaan ja levyn tiedot menetetään."
 
 #: src/components/storage/utils/drive.tsx:138
 msgid "Partitions that are not reused will be resized as needed."
-msgstr ""
-"Osioiden, joita ei uudelleenkäytetä, kokoja tullaan muuttamaan tarpeen "
-"mukaan."
+msgstr "Osioiden, joita ei uudelleenkäytetä, kokoja muutetaan tarvittaessa."
 
 #: src/components/storage/utils/drive.tsx:140
 msgid "Partitions that are not reused would be resized if needed."
-msgstr ""
-"Osioiden, joita ei uudelleenkäytetä, kokoja muutettaisiin tarpeen mukaan."
+msgstr "Osioiden, joita ei uudelleenkäytetä, kokoja muutettaisiin tarvittaessa."
 
 #: src/components/storage/utils/drive.tsx:142
 msgid "The data is kept, but the current partitions will be resized as needed."
 msgstr ""
-"Tiedot säilytetään, mutta nykyisten osioiden kokoa tullaan muuttamaan "
-"tarpeen mukaan."
+"Tiedot säilytetään, mutta nykyisten osioiden kokoja muutetaan tarvittaessa."
 
 #: src/components/storage/utils/drive.tsx:146
 msgid ""
 "Only reused partitions and space not assigned to any partition will be used."
 msgstr ""
-"Vain uudelleenkäytettyjä osioita sekä varaamatonta tilaa tullaan käyttämään."
+"Käytetään vain uudelleenkäytettyjä osioita sekä tilaa, jota ei ole varattu "
+"millekään osiolle."
 
 #: src/components/storage/utils/drive.tsx:148
 msgid "Only reused partitions will be used."
-msgstr "Vain uudelleenkäytettyjä osioita tullaan käyttämään."
+msgstr "Käytetään vain uudelleenkäytettyjä osioita."
 
 #: src/components/storage/utils/drive.tsx:150
 msgid ""
 "The data is kept. Only the space not assigned to any partition will be used."
 msgstr ""
-"Tiedot säilytetään. Vain varaamaton tila, jota mikään osio ei käytä, otetaan "
-"käyttöön."
+"Tiedot säilytetään. Käytetään vain tilaa, jota ei ole varattu millekään "
+"osiolle."
 
 #: src/components/storage/utils/drive.tsx:152
 msgid "Select what to do with each partition."
@@ -5870,11 +5864,11 @@ msgstr "Valitse mitä kullekin osiolle tehdään."
 #: src/components/storage/utils/drive.tsx:162
 #, javascript-format
 msgid "The whole device will be used for %s"
-msgstr "Koko laitetta tullaan käyttämään kohteelle %s"
+msgstr "Koko laitetta käytetään kohteelle %s"
 
 #: src/components/storage/utils/drive.tsx:166
 msgid "A file system will be used for the whole device"
-msgstr "Tiedostojärjestelmää tullaan käyttämään koko laitteelle"
+msgstr "Tiedostojärjestelmää käytetään koko laitteelle"
 
 #: src/components/storage/utils/drive.tsx:171
 msgid "No additional partitions will be created"
@@ -5899,7 +5893,7 @@ msgstr[1] "Uusia osioita luodaan kohteelle %s"
 #: src/components/storage/utils/drive.tsx:204
 #, javascript-format
 msgid "Partitions will be used and created for %s"
-msgstr "Osioita tullaan luomaan ja käyttämään liitoskohdalle %s"
+msgstr "Luodaan ja käytetään osioita liitospisteille %s"
 
 #. TRANSLATORS: %1$s is a filesystem type (eg. Btrfs), %2$s is a device name (eg. /dev/sda3).
 #. if (fsType) return sprintf(_("Current %1$s at %2$s"), fsType, partition.name);
@@ -5945,7 +5939,7 @@ msgstr "Joitain loogisia taltioita saatetaan pienentää"
 
 #: src/components/storage/utils/volume-group.tsx:67
 msgid "Reused logical volumes will not be shrunk"
-msgstr "Uudelleenkäytettyjä taltioita ei tulla pienentämään"
+msgstr "Uudelleenkäytettyjä loogisia taltioita ei pienennetä"
 
 #: src/components/storage/utils/volume-group.tsx:68
 msgid "Some existing logical volumes may be shrunk"
@@ -5961,21 +5955,21 @@ msgid ""
 "Logical volumes that are not reused will be removed and that data will be "
 "lost."
 msgstr ""
-"Loogiset taltiot, joita ei uudelleenkäytetä, tullaan poistamaan ja niiden "
-"tiedot menetetään."
+"Loogiset taltiot, joita ei uudelleenkäytetä, poistetaan ja niiden tiedot "
+"menetetään."
 
 #: src/components/storage/utils/volume-group.tsx:122
 msgid ""
 "Any existing logical volume will be removed and all data in the volume group "
 "will be lost."
 msgstr ""
-"Kaikki olemassa olevat loogiset taltiot tullaan poistamaan ja kaikki "
-"taltioryhmän tiedot menetetään."
+"Kaikki olemassa olevat loogiset taltiot poistetaan ja kaikki taltioryhmän "
+"tiedot menetetään."
 
 #: src/components/storage/utils/volume-group.tsx:127
 msgid "Logical volumes that are not reused will be resized as needed."
 msgstr ""
-"Loogisten taltioiden, joita ei uudelleenkäytetä, kokoja tullaan muuttamaan "
+"Loogisten taltioiden, joita ei uudelleenkäytetä, kokoja muutetaan "
 "tarvittaessa."
 
 #: src/components/storage/utils/volume-group.tsx:129
@@ -5988,28 +5982,28 @@ msgstr ""
 msgid ""
 "The data is kept, but the current logical volumes will be resized as needed."
 msgstr ""
-"Tiedot säilytetään, mutta nykyisten loogisten taltioiden kokoja tullaan "
-"muuttamaan tarvittaessa."
+"Tiedot säilytetään, mutta nykyisten loogisten taltioiden kokoja muutetaan "
+"tarvittaessa."
 
 #: src/components/storage/utils/volume-group.tsx:136
 msgid ""
 "Only reused logical volumes and space not assigned to any logical volume "
 "will be used."
 msgstr ""
-"Vain uudelleenkäytettyjä loogisia taltioita sekä varaamatonta tilaa tullaan "
-"käyttämään."
+"Käytetään vain uudelleenkäytettyjä loogisia taltioita sekä tilaa, jota ei "
+"ole varattu millekään loogiselle taltiolle."
 
 #: src/components/storage/utils/volume-group.tsx:139
 msgid "Only reused logical volumes will be used."
-msgstr "Vain uudelleenkäytettyjä loogisia taltioita tullaan käyttämään."
+msgstr "Käytetään vain uudelleenkäytettyjä loogisia taltioita."
 
 #: src/components/storage/utils/volume-group.tsx:141
 msgid ""
 "The data is kept. Only the space not assigned to any logical volume will be "
 "used."
 msgstr ""
-"Tiedot säilytetään. Vain varaamatonta tilaa, jota mikään looginen taltio ei "
-"käytä, tullaan käyttämään."
+"Tiedot säilytetään. Käytetään vain tilaa, jota ei ole varattu millekään "
+"loogiselle taltiolle."
 
 #: src/components/storage/utils/volume-group.tsx:143
 msgid "Select what to do with each logical volume."
@@ -6023,22 +6017,22 @@ msgstr "Ylimääräisiä loogisia taltioita ei luoda"
 #, javascript-format
 msgid "An existing logical volume will be used for %s"
 msgid_plural "Existing logical volumes will be used for %s"
-msgstr[0] "Olemassa olevaa loogista taltiota tullaan käyttämään kohteelle %s"
-msgstr[1] "Olemassa olevia loogisia taltioita tullaan käyttämään kohteelle %s"
+msgstr[0] "Käytetään olemassa olevaa loogista taltiota kohteelle %s"
+msgstr[1] "Käytetään oemassa olevia loogisia taltioita kohteelle %s"
 
 #: src/components/storage/utils/volume-group.tsx:175
 #, javascript-format
 msgid "A new logical volume will be created for %s"
 msgid_plural "New logical volumes will be created for %s"
-msgstr[0] "Uusi looginen taltio tullaan luomaan kohteelle %s"
-msgstr[1] "Uusia loogisia taltioita tullaan luomaan kohteelle %s"
+msgstr[0] "Luodaan uusi looginen taltio kohteelle %s"
+msgstr[1] "Luodaan uusia loogisia taltioita kohteelle %s"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
 #. single mount point in the singular case).
 #: src/components/storage/utils/volume-group.tsx:188
 #, javascript-format
 msgid "Logical volumes will be used and created for %s"
-msgstr "Loogisia taltioita tullaan luomaan ja käyttämään liitospisteelle %s"
+msgstr "Luodaan ja käytetään loogisia taltioita liitospisteelle %s"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:50
 msgid "No controllers available"
