@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 20:13+0000\n"
+"PO-Revision-Date: 2026-12-01 21:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2762,8 +2762,7 @@ msgstr "Julkinen avain annettu"
 #. TRANSLATORS: warning when root account has no SSH public key configured
 #: src/components/overview/UsersSummary.tsx:140
 msgid "No public key provided, SSH login might be restricted"
-msgstr ""
-"Julkista avainta ei ole annettu, SSH-kirjautuminen saattaa olla rajoitettu"
+msgstr "Julkista avainta ei ole annettu, SSH-kirjautumista voi olla rajoitettu"
 
 #. TRANSLATORS: section title for user authentication configuration
 #: src/components/overview/UsersSummary.tsx:157
@@ -2848,18 +2847,17 @@ msgstr "Nykyinen valinta"
 
 #: src/components/product/ProductSelectionPage.tsx:128
 msgid "View license"
-msgstr ""
+msgstr "Näytä käyttöoikeussopimus"
 
 #. TRANSLATORS: title of the list of licenses accepted for
 #. the selected product
 #: src/components/product/ProductSelectionPage.tsx:137
 msgid "Accepted licenses"
-msgstr ""
+msgstr "Hyväksytyt käyttöoikeussopimukset"
 
 #: src/components/product/ProductSelectionPage.tsx:171
-#, fuzzy
 msgid "Select a mode"
-msgstr "Valitse levy"
+msgstr "Valitse tila"
 
 #: src/components/product/ProductSelectionPage.tsx:173
 #: src/components/product/ProductSelectionPage.tsx:177
@@ -2867,20 +2865,18 @@ msgid "Select a product"
 msgstr "Valitse tuote"
 
 #: src/components/product/ProductSelectionPage.tsx:200
-#, fuzzy
 msgid "Select a mode and confirm your choice."
-msgstr "Valitse ratkaisu jatkaaksesi"
+msgstr "Valitse tila ja vahvista valintasi."
 
 #: src/components/product/ProductSelectionPage.tsx:202
 msgid "Confirm the product selection."
 msgstr "Vahvista tuotteen valinta."
 
 #: src/components/product/ProductSelectionPage.tsx:208
-#, fuzzy
 msgid "Select a product and confirm your choice."
 msgid_plural "Select a product and confirm your choice at the end of the list."
-msgstr[0] "Valitse ratkaisu jatkaaksesi"
-msgstr[1] "Valitse ratkaisu jatkaaksesi"
+msgstr[0] "Valitse tuote ja vahvista valintasi."
+msgstr[1] "Valitse tuote ja vahvista valintasi luettelon lopussa."
 
 #: src/components/product/ProductSelectionPage.tsx:271
 msgid ""
@@ -2940,7 +2936,7 @@ msgstr ""
 #: src/components/product/product-selection-form/EulaCheckbox.tsx:60
 #, javascript-format
 msgid "I have read and accept the [license] for %s"
-msgstr "Olen lukenut ja hyväksyn [lisenssin] tuotteelle %s"
+msgstr "Olen lukenut ja hyväksyn [käyttöoikeussopimuksen] tuotteelle %s"
 
 #. TRANSLATORS: Text used for accepting one of the several licenses of a
 #. product. %s will be replaced with the license name, which is also a link
@@ -2948,7 +2944,7 @@ msgstr "Olen lukenut ja hyväksyn [lisenssin] tuotteelle %s"
 #: src/components/product/product-selection-form/EulaCheckbox.tsx:83
 #, javascript-format
 msgid "I have read and accept the %s"
-msgstr "Olen lukenut ja hyväksyn lisenssin %s"
+msgstr "Olen lukenut ja hyväksyn %s"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:65
@@ -3004,15 +3000,14 @@ msgstr "Valitse %d saatavilla olevasta tuotteesta"
 msgid "Switch to another product"
 msgid_plural "Switch to one of %d available products"
 msgstr[0] "Vaihda toiseen tuotteeseen"
-msgstr[1] "Vaihda johonkin %d:stä saatavilla olevasta tuotteesta"
+msgstr[1] "Vaihda johonkin %d saatavilla olevasta tuotteesta"
 
 #: src/components/product/product-selection-form/Form.tsx:185
 #, javascript-format
 msgid "Switch to a different mode or another product"
 msgid_plural "Switch to a different mode or to one of %d available products"
 msgstr[0] "Vaihda toiseen tilaan tai toiseen tuotteeseen"
-msgstr[1] ""
-"Vaihda toiseen tilaan tai johonkin %d:stä saatavilla olevasta tuotteesta"
+msgstr[1] "Vaihda toiseen tilaan tai johonkin %d saatavilla olevasta tuotteesta"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:79
 #, javascript-format
@@ -3142,11 +3137,11 @@ msgstr "Organisaatio"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:81
 msgid "Issue date"
-msgstr "Myöntämispäivä"
+msgstr "Myöntämispäivämäärä"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:82
 msgid "Expiration date"
-msgstr "Vanhentumispäivä"
+msgstr "Vanhentumispäivämäärä"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:83
 msgid "SHA1 fingerprint"
@@ -3171,7 +3166,7 @@ msgstr "Kopioitu"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:80
 msgid "Some of the elements in your AutoYaST profile are not supported."
-msgstr "Jotkut AutoYaST-profiilisi osat eivät ole tuettuja."
+msgstr "Jotkin AutoYaST-profiilisi osat eivät ole tuettuja."
 
 #. TRANSLATORS: %s is replaced by the quantity of not implemented elements
 #: src/components/questions/UnsupportedAutoYaST.tsx:86
@@ -3216,8 +3211,8 @@ msgid ""
 "If that is not intended, cancel and select a desktop in the [software] "
 "settings."
 msgstr ""
-"Jos se ei ole tarkoituksesi, peruuta valinta ja valitse työpöytä "
-"[ohjelmisto]-asetuksista."
+"Jos se ei ole tarkoituksesi, keskeytä ja valitse työpöytä [ohjelmisto]-"
+"asetuksista."
 
 #. TRANSLATORS: empty state title when software cannot be selected
 #: src/components/software/PatternSelectionUnavailable.tsx:59
@@ -3286,7 +3281,7 @@ msgstr "Lue lisää %s-ohjelmistoryhmästä"
 #: src/components/software/SoftwarePage.tsx:209
 #, javascript-format
 msgid "Required space with current selection: [%s]"
-msgstr "Tämänhetkisen valinnan tarvitsema tila: [%s]"
+msgstr "Tämänhetkisten valintojen tarvitsema tila: [%s]"
 
 #. TRANSLATORS: %s is the required disk space. Keep the [brackets]: they mark the value to be displayed in bold.
 #: src/components/software/SoftwarePage.tsx:211
@@ -3627,7 +3622,7 @@ msgstr "Määritä DASD"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:80
 msgid "Update available disks and activate crypt devices"
-msgstr "Päivitä saatavilla olevat levyt ja aktivoi salatut laitteet"
+msgstr "Päivitä käytettävissä olevat levyt ja aktivoi salatut laitteet"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:82
 msgid "Rescan devices"
@@ -3646,7 +3641,7 @@ msgstr "Lisää %s"
 #: src/components/storage/DeviceSelectorModal.tsx:301
 #, javascript-format
 msgid "Keep %s"
-msgstr "Pidä %s"
+msgstr "Säilytä %s"
 
 #: src/components/storage/DeviceSelectorModal.tsx:337
 msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
@@ -3676,7 +3671,7 @@ msgstr "RAID-laitteita ei löytynyt"
 
 #: src/components/storage/DeviceSelectorModal.tsx:378
 msgid "No software RAID devices are available for selection."
-msgstr "Valittavissa ei ole yhtään ohjelmistopohjaista RAID-laitetta."
+msgstr "Yhtään ohjelmistopohjaista RAID-laitetta ei ole valittavissa."
 
 #: src/components/storage/DeviceSelectorModal.tsx:391
 #: src/components/storage/LvmPage.tsx:204
@@ -3689,7 +3684,7 @@ msgstr "LVM-taltioryhmiä ei löytynyt"
 
 #: src/components/storage/DeviceSelectorModal.tsx:396
 msgid "No LVM volume groups are available for selection."
-msgstr "Valittavissa ei ole yhtään LVM-taltioryhmää."
+msgstr "Yhtään LVM-taltioryhmää ei ole valittavissa."
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 msgid "Content"
