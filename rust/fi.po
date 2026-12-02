@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-11-30 17:21+0000\n"
+"PO-Revision-Date: 2026-12-02 16:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: agama-autoinstall/src/auto_loader.rs:167
 msgid ""
@@ -45,14 +45,13 @@ msgid "Found unsupported elements in the AutoYaST profile:"
 msgstr "AutoYaST-profiilista löytyi elementtejä, joita ei tueta:"
 
 #: agama-autoinstall/src/questions.rs:94
-#, fuzzy
 msgid "Load the profile"
-msgstr "Ohjelmalähteitä ei voi lukea"
+msgstr "Lataa profiili"
 
 #: agama-autoinstall/src/questions.rs:95
 #: agama-software/src/callbacks/security.rs:120
 msgid "Skip"
-msgstr "Ohita tämä kohta"
+msgstr "Ohita"
 
 #: agama-autoinstall/src/questions.rs:97
 msgid "Unsupported AutoYaST elements"
@@ -94,7 +93,7 @@ msgstr ""
 #. TRANSLATORS: CLI help for: agama auth logout
 #: agama-cli/src/auth.rs:88
 msgid "Deauthenticate by removing the token"
-msgstr ""
+msgstr "Poista todennus poistamalla tunniste"
 
 #. TRANSLATORS: CLI help for: agama auth show
 #: agama-cli/src/auth.rs:93
@@ -104,7 +103,7 @@ msgstr ""
 #. TRANSLATORS: CLI help for: agama auth login
 #: agama-cli/src/auth.rs:99
 msgid "Authenticate with Agama's server and store the token"
-msgstr ""
+msgstr "Tunnistaudu Agaman palvelimelle ja tallenna tunniste"
 
 #. TRANSLATORS: CLI help for: agama auth login (details)
 #: agama-cli/src/auth.rs:101
@@ -122,7 +121,7 @@ msgstr "Syötä pääkäyttäjän salasana:"
 #. TRANSLATORS: {0} is a host name
 #: agama-cli/src/auth.rs:179
 msgid "Not authenticated in {0}"
-msgstr ""
+msgstr "Ei todennettu {0}:ssa"
 
 #. TRANSLATORS: CLI help for: agama probe
 #: agama-cli/src/commands.rs:42
@@ -157,7 +156,7 @@ msgstr ""
 #. TRANSLATORS: CLI help for: agama download
 #: agama-cli/src/commands.rs:78
 msgid "Download file from a given (AutoYaST) URL"
-msgstr ""
+msgstr "Lataa tiedosto annetusta (AutoYaST) URL-osoitteesta"
 
 #. TRANSLATORS: CLI help for: agama download (details)
 #: agama-cli/src/commands.rs:80
@@ -374,6 +373,9 @@ msgid ""
 "\n"
 "Examples: https://my-server.lan my-server.local localhost:10443"
 msgstr ""
+"URI, joka osoittaa Agaman etäisäntään.\n"
+"\n"
+"Esimerkkejä: https://my-server.lan my-server.local localhost:10443"
 
 #. TRANSLATORS: CLI help for: agama --insecure
 #: agama-cli/src/lib.rs:127
@@ -500,7 +502,7 @@ msgstr "Välityspalvelin"
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:73
 msgid "Questions"
-msgstr ""
+msgstr "Kysymykset"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:75
@@ -615,7 +617,7 @@ msgstr "Epäonnistunut"
 
 #: agama-cli/src/monitor/ui/summary.rs:78
 msgid "Idle"
-msgstr ""
+msgstr "Joutilas"
 
 #: agama-cli/src/monitor/ui/summary.rs:79
 msgid "Waiting for user"
@@ -696,6 +698,8 @@ msgid ""
 "The installation failed. Use the \"agama logs store\" command to get the "
 "logs to troubleshoot or share with support."
 msgstr ""
+"Asennus epäonnistui. Käytä komentoa ”agama logs store” saadaksesi lokit "
+"vianmääritystä varten tai jakaaksesi ne tukipalvelulle."
 
 #: agama-cli/src/status.rs:80
 msgid "The installation finished successfully."
