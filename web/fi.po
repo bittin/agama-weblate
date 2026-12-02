@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-01 22:13+0000\n"
+"PO-Revision-Date: 2026-12-02 14:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4407,7 +4407,7 @@ msgstr "Ennen %s"
 
 #: src/components/storage/ProposalResultTable.tsx:135
 msgid "Mount Point"
-msgstr "Liitoskohta"
+msgstr "Liitospiste"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:89
 msgid "Selected disk cannot be changed"
@@ -6382,7 +6382,7 @@ msgstr "Salasanan vahvistus vaaditaan"
 #: src/components/users/authentication-form/fields.ts:151
 #: src/components/users/authentication-form/fields.ts:184
 msgid "Some SSH public keys are invalid"
-msgstr "Jotkut SSH-julkiset avaimet ovat virheellisiä"
+msgstr "Jotkin SSH-julkiset avaimet ovat virheellisiä"
 
 #: src/components/users/authentication-form/fields.ts:183
 msgid "At least one SSH public key is required"
