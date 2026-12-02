@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-02 14:13+0000\n"
+"PO-Revision-Date: 2026-12-02 16:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -568,7 +568,7 @@ msgstr "Sulje"
 #: src/components/storage/iscsi/TargetLoginPage.tsx:278
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:162
 msgid "Cancel"
-msgstr "Keskeytä"
+msgstr "Peruuta"
 
 #. TRANSLATORS: progress message
 #: src/components/core/Popup.tsx:301
@@ -597,7 +597,7 @@ msgstr "Vaihe %1$d / %2$d"
 #: src/components/software/SoftwarePage.tsx:394
 #: src/components/software/patterns-form/Form.tsx:363
 msgid "Software"
-msgstr "Ohjelmistot"
+msgstr "Ohjelmisto"
 
 #. TRANSLATORS: breadcrumb label for the storage configuration section.
 #: src/components/core/ProgressStatusMonitor.tsx:42
