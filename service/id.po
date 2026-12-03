@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-12-01 06:14+0000\n"
-"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
+"PO-Revision-Date: 2026-12-03 08:13+0000\n"
+"Last-Translator: quratul aini <ummiqurratul@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/id/>\n"
 "Language: id\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -30,7 +30,7 @@ msgstr "Pertanyaan"
 #. NOTE: implement confirm if needed
 #: service/lib/agama/autoyast/report_patching.rb:101
 msgid "Password"
-msgstr ""
+msgstr "kata sandi"
 
 #. Implementation for the API method #Probe.
 #: service/lib/agama/dbus/storage/dasd.rb:65
@@ -103,33 +103,33 @@ msgstr "Menerapkan konfigurasi penyimpanan"
 #: service/lib/agama/storage/bootloader_config_checker.rb:63
 #, c-format
 msgid "The bootloader '%s' cannot be installed on a non-EFI system."
-msgstr ""
+msgstr "bootleader%s' tidak dapat diinstal pada sistem non-Efi."
 
 #: service/lib/agama/storage/bootloader_config_checker.rb:71
 #, c-format
 msgid "The bootloader '%s' is not supported on this architecture."
-msgstr ""
+msgstr "bootloader %s tidak didukung pada arsitektur ini"
 
 #. Question to ask for LUKS activation
 #.
 #. @return [QuestionWithPassword]
 #: service/lib/agama/storage/callbacks/activate_luks.rb:83
 msgid "Encrypted device"
-msgstr ""
+msgstr "perangkat terenkripsi"
 
 #. Question to ask for multipath activation
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/activate_multipath.rb:74
 msgid "Multipath activation"
-msgstr ""
+msgstr "aktivasi multipath"
 
 #. Question to ask to continue
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/commit_error.rb:81
 msgid "Storage error"
-msgstr ""
+msgstr "kesalahan penyimpanan"
 
 #. Issue when the device has several users.
 #.
@@ -215,7 +215,7 @@ msgstr "%{crypt_method} tidak sesuai untuk bootloader %{bootloader}."
 #: service/lib/agama/storage/config_checkers/filesystem.rb:75
 #, c-format
 msgid "Missing file system type for '%s'"
-msgstr "Tidak ada tipe sistem berkas untuk '%s'"
+msgstr "tipe sistem berkas hilang untuk '%s'"
 
 #. TRANSLATORS: %{filesystem} is replaced by a file system type (e.g., "Btrfs") and
 #. %{path} is replaced by a mount path (e.g., "/home").
@@ -241,7 +241,7 @@ msgstr "Tidak ada perangkat member MD RAID dengan alias '%s'"
 #. @return [Issue, nil]
 #: service/lib/agama/storage/config_checkers/md_raid.rb:115
 msgid "There is a MD RAID without level"
-msgstr "Ada MD RAID tanpa tingkat"
+msgstr "ada MD RAID tanpa level"
 
 #. Issue if the MD RAID does not contain enough member devices.
 #.
