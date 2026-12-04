@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-11-26 20:14+0000\n"
+"PO-Revision-Date: 2026-12-04 06:13+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: agama-autoinstall/src/auto_loader.rs:167
 msgid ""
@@ -44,9 +44,8 @@ msgid "Found unsupported elements in the AutoYaST profile:"
 msgstr "Im AutoYaST-Profil wurden nicht unterstützte Elemente gefunden:"
 
 #: agama-autoinstall/src/questions.rs:94
-#, fuzzy
 msgid "Load the profile"
-msgstr "Profil konnte nicht abgerufen werden"
+msgstr "Profil laden"
 
 #: agama-autoinstall/src/questions.rs:95
 #: agama-software/src/callbacks/security.rs:120
@@ -852,7 +851,7 @@ msgstr ""
 
 #: agama-files/src/runner.rs:152
 msgid "Failed to run a script"
-msgstr ""
+msgstr "Ausführung eines Skripts fehlgeschlagen"
 
 #. TRANSLATORS: %s is replaced by the script name.
 #: agama-files/src/service.rs:183
@@ -1002,13 +1001,12 @@ msgid "Trust"
 msgstr "Vertrauen"
 
 #: agama-security/src/service.rs:229
-#, fuzzy
 msgid ""
 "The registration server uses a self-signed certificate. Do you want to trust "
 "the certificate?"
 msgstr ""
-"Es wird versucht, ein selbstsigniertes Zertifikat zu importieren. Möchten "
-"Sie diesem Zertifikat vertrauen und das Produkt registrieren?"
+"Der Registrierungsserver verwendet ein selbstsigniertes Zertifikat. Möchten "
+"Sie dem Zertifikat vertrauen?"
 
 #: agama-security/src/service.rs:234
 msgid "Self-signed certificate"
@@ -1059,10 +1057,13 @@ msgid ""
 "There was a problem running a package script. You can try running the script "
 "again or ignore the error and continue."
 msgstr ""
+"Bei der Ausführung eines Paketskripts ist ein Problem aufgetreten. Sie "
+"können versuchen, das Skript erneut auszuführen, oder den Fehler ignorieren "
+"und fortfahren."
 
 #: agama-software/src/callbacks/install.rs:88
 msgid "Package script error"
-msgstr ""
+msgstr "Paketskriptfehler"
 
 #: agama-software/src/callbacks/security.rs:68
 msgid "Unsigned file"
@@ -1109,7 +1110,6 @@ msgid "Starting packages installation"
 msgstr "Paketinstallation starten"
 
 #: agama-software/src/zypp_server.rs:313
-#, fuzzy
 msgid "Packages download and installation failed. Would you like to try again?"
 msgstr ""
 "Das Herunterladen und die Installation der Pakete sind fehlgeschlagen. "
