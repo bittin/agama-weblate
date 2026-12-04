@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-11-26 20:14+0000\n"
+"PO-Revision-Date: 2026-12-04 06:13+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -104,11 +104,12 @@ msgstr "Speicherkonfiguration anwenden"
 #, c-format
 msgid "The bootloader '%s' cannot be installed on a non-EFI system."
 msgstr ""
+"Der Bootloader ‚%s‘ kann nicht auf einem Nicht-EFI-System installiert werden."
 
 #: service/lib/agama/storage/bootloader_config_checker.rb:71
 #, c-format
 msgid "The bootloader '%s' is not supported on this architecture."
-msgstr ""
+msgstr "Der Bootloader ‚%s‘ wird auf dieser Architektur nicht unterstützt."
 
 #. Question to ask for LUKS activation
 #.
@@ -122,14 +123,14 @@ msgstr "Verschlüsseltes Gerät"
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/activate_multipath.rb:74
 msgid "Multipath activation"
-msgstr ""
+msgstr "Multipath-Aktivierung"
 
 #. Question to ask to continue
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/commit_error.rb:81
 msgid "Storage error"
-msgstr ""
+msgstr "Speicherfehler"
 
 #. Issue when the device has several users.
 #.
@@ -538,6 +539,10 @@ msgid ""
 "bootloader installation completely. If you skip the bootloader installation "
 "your system might not boot."
 msgstr ""
+"Es war nicht möglich, den Bootloader zu installieren. Sie können es erneut "
+"versuchen oder die Installation des Bootloaders ganz überspringen. Wenn Sie "
+"die Installation des Bootloaders überspringen, lässt sich Ihr System "
+"möglicherweise nicht mehr starten."
 
 #. Step to finish the Y2Storage configuration
 #: service/lib/agama/storage/finisher.rb:245
