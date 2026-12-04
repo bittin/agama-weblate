@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-04 02:14+0000\n"
+"PO-Revision-Date: 2026-12-04 03:13+0000\n"
 "Last-Translator: nur hayati <nurhayati-@student.plai.ac.id>\n"
 "Language-Team: Sundanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "su/>\n"
@@ -4582,7 +4582,7 @@ msgstr ""
 #: src/components/storage/iscsi/TargetsTable.tsx:468
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:298
 msgid "Yes"
-msgstr ""
+msgstr "Enya"
 
 #: src/components/storage/dasd/DASDTable.tsx:140
 #: src/components/storage/dasd/DASDTable.tsx:540
