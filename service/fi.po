@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-12-05 16:14+0000\n"
+"PO-Revision-Date: 2026-12-05 17:21+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
@@ -53,7 +53,7 @@ msgstr "Tehdään iSCSI-asetuksia"
 #. @return [Number] 0 success; 1 failure.
 #: service/lib/agama/dbus/storage/iscsi.rb:120
 msgid "Performing iSCSI discovery"
-msgstr "Havaitaan iSCSI-laitteita"
+msgstr "Suoritetaan iSCSI-etsintä"
 
 #. Implementation for the API method #Install.
 #.
@@ -532,7 +532,7 @@ msgstr "Määritetään iSCSI-asetuksia"
 #. Step to configure the file-system snapshots
 #: service/lib/agama/storage/finisher.rb:271
 msgid "Configuring file systems snapshots"
-msgstr "Tehdään tiedostojärjestelmien tilannevedosten asetuksia"
+msgstr "Määritetään tiedostojärjestelmän tilannekuvia"
 
 #. Returns an issue if there is no candidate device for installation
 #.
