@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-12-02 16:14+0000\n"
+"PO-Revision-Date: 2026-12-05 19:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: agama-autoinstall/src/auto_loader.rs:167
 msgid ""
@@ -299,6 +299,8 @@ msgid ""
 "Run subcommands (if possible) in local mode - without trying to connect to "
 "remote agama server"
 msgstr ""
+"Suorita alikomennot (jos mahdollista) paikallisessa tilassa – ilman yritystä "
+"muodostaa yhteyttä etä-Agama-palvelimeen"
 
 #. TRANSLATORS: CLI help for: agama config generate
 #: agama-cli/src/config.rs:144
@@ -592,7 +594,7 @@ msgstr "Isäntä: "
 
 #: agama-cli/src/monitor/ui/summary.rs:48
 msgid "Model: "
-msgstr "Malli: "
+msgstr "Toimintatila: "
 
 #: agama-cli/src/monitor/ui/summary.rs:49
 msgid "Product: "
@@ -658,7 +660,7 @@ msgstr ""
 #. TRANSLATORS: CLI help for: agama questions mode
 #: agama-cli/src/questions.rs:49
 msgid "Set the mode for answering questions"
-msgstr ""
+msgstr "Aseta kysymyksiin vastaamisen tila"
 
 #. TRANSLATORS: CLI help for: agama questions list
 #: agama-cli/src/questions.rs:61
@@ -687,6 +689,12 @@ msgid ""
 "Please check Agama documentation for more details and examples: https://"
 "github.com/openSUSE/agama/blob/master/doc/questions."
 msgstr ""
+"Sen avulla voidaan määrittää valmiita vastauksia tiettyihin kysymyksiin, "
+"jotta ne voidaan ohittaa interaktiivisessa tilassa tai muuttaa vastausta "
+"automaattisessa tilassa.\n"
+"\n"
+"Lisätietoja ja esimerkkejä löytyy Agaman ohjeista: https://github.com/"
+"openSUSE/agama/blob/master/doc/questions."
 
 #. TRANSLATORS: CLI help for: agama questions answers <PATH>
 #: agama-cli/src/questions.rs:94
