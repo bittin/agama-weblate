@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-05 16:13+0000\n"
+"PO-Revision-Date: 2026-12-05 17:21+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3211,7 +3211,7 @@ msgid ""
 "If that is not intended, cancel and select a desktop in the [software] "
 "settings."
 msgstr ""
-"Jos se ei ole tarkoituksesi, keskeytä ja valitse työpöytä [ohjelmisto]-"
+"Jos se ei ole tarkoituksesi, peruuta ja valitse työpöytä [ohjelmisto]-"
 "asetuksista."
 
 #. TRANSLATORS: empty state title when software cannot be selected
@@ -4850,7 +4850,7 @@ msgstr[1] "Toimenpiteet valituille %s laitteille:"
 #. TRANSLATORS: hint shown in the bulk actions toolbar when no devices are selected.
 #: src/components/storage/dasd/DASDTable.tsx:398
 msgid "Select devices to perform bulk actions"
-msgstr "Valitse laitteet massatoimintojen toteuttamiseen"
+msgstr "Valitse laitteet joukkotoimintojen toteuttamiseen"
 
 #. TRANSLATORS: message announced to screen reader users when just one
 #. device is selected.
@@ -4868,7 +4868,7 @@ msgstr[1] ""
 msgid ""
 "No devices selected. Select one or more devices to perform bulk actions."
 msgstr ""
-"Ei laitteita valittuna. Valitse yksi tai useampi laite massatoimintojen "
+"Ei laitteita valittuna. Valitse yksi tai useampi laite joukkotoimintojen "
 "suorittamiseen."
 
 #. TRANSLATORS: table header for a zFCP devices table.
@@ -5165,7 +5165,7 @@ msgstr "Puuttuu"
 
 #: src/components/storage/iscsi/TargetsTable.tsx:243
 msgid "Cancel connection"
-msgstr "Keskeytä yhteys"
+msgstr "Peruuta yhteys"
 
 #: src/components/storage/iscsi/TargetsTable.tsx:343
 msgid "No targets available"
@@ -5176,11 +5176,8 @@ msgid "No targets have been discovered or configured."
 msgstr "Kohteita ei ole löydetty eikä määritetty."
 
 #: src/components/storage/iscsi/TargetsTable.tsx:349
-#, fuzzy
 msgid "Perform a discovery to find available iSCSI targets."
-msgstr ""
-"Käytä iSCSI-havaitsemistoimintoa saatavilla olevien iSCSI-kohteiden "
-"löytämiseksi."
+msgstr "Suorita iSCSI-etsintä löytääksesi käytettävissä olevat iSCSI-kohteet."
 
 #: src/components/storage/iscsi/TargetsTable.tsx:358
 msgid "No targets matches filters"
@@ -5199,8 +5196,8 @@ msgstr "Toiminnot %s:lle portaalissa %s"
 msgid ""
 "Locked targets cannot be managed from here and do not offer any actions."
 msgstr ""
-"Lukittuja kohteita ei voi hallita täältä käsin, eikä niihin voi suorittaa "
-"mitään toimintoja."
+"Lukittuja kohteita ei voi hallita täältä käsin, eivätkä ne tarjoa mitään "
+"toimintoja."
 
 #: src/components/storage/logical-volume-form/Form.tsx:188
 msgid "Logical volume could not be configured"
