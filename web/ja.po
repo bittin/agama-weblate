@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-26 03:13+0000\n"
+"PO-Revision-Date: 2026-12-06 02:13+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -2103,7 +2103,7 @@ msgstr "固定のアドレスとゲートウエイをそれぞれ設定します
 #. TRANSLATORS: description for the disabled IP configuration mode.
 #: src/components/network/connection-form/IpFields.tsx:71
 msgid "No IP configuration for this protocol"
-msgstr "このプロトコルに対して IP 設定を行いません"
+msgstr "このプロトコルに対する IP 設定はありません"
 
 #. TRANSLATORS: label for the IPv4 or IPv6 settings dropdown.
 #: src/components/network/connection-form/IpFields.tsx:103
@@ -2929,7 +2929,7 @@ msgstr "%s に対する [ライセンス] を受け入れます"
 #: src/components/product/product-selection-form/EulaCheckbox.tsx:83
 #, javascript-format
 msgid "I have read and accept the %s"
-msgstr "%s を受け入れます"
+msgstr "%s を受け入れる"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:65
