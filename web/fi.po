@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-05 19:13+0000\n"
+"PO-Revision-Date: 2026-12-07 13:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -1509,7 +1509,7 @@ msgstr "Ohjain"
 #: src/components/system/system-form/HostnameFields.tsx:125
 #: src/components/system/system-form/NtpFields.tsx:60
 msgid "Mode"
-msgstr "Toimintatila"
+msgstr "Verkkoyhteystila"
 
 #: src/components/network/ConnectionDetails.tsx:440
 msgid "IPv4"
