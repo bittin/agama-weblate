@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-12-05 19:13+0000\n"
+"PO-Revision-Date: 2026-12-07 14:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -299,7 +299,7 @@ msgid ""
 "Run subcommands (if possible) in local mode - without trying to connect to "
 "remote agama server"
 msgstr ""
-"Suorita alikomennot (jos mahdollista) paikallisessa tilassa – ilman yritystä "
+"Suorita alikomennot (jos mahdollista) paikallisessa tilassa – yrittämättä "
 "muodostaa yhteyttä etä-Agama-palvelimeen"
 
 #. TRANSLATORS: CLI help for: agama config generate
@@ -594,7 +594,7 @@ msgstr "Isäntä: "
 
 #: agama-cli/src/monitor/ui/summary.rs:48
 msgid "Model: "
-msgstr "Toimintatila: "
+msgstr "Tila: "
 
 #: agama-cli/src/monitor/ui/summary.rs:49
 msgid "Product: "
