@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-08 18:14+0000\n"
+"PO-Revision-Date: 2026-12-08 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4616,15 +4616,15 @@ msgid ""
 "Select what to do with each logical volume in order to find space for "
 "allocating the new system."
 msgstr ""
-"Valitse mitä jokaiselle loogiselle taltiolle tehdään, jotta uuden "
-"järjestelmän käyttöön vapautuisi tilaa."
+"Valitse mitä kullekin loogiselle taltiolle tehdään, jotta uuden järjestelmän "
+"käyttöön vapautuisi tilaa."
 
 #: src/components/storage/SpacePolicySelectionPage.tsx:113
 msgid ""
 "Select what to do with each partition in order to find space for allocating "
 "the new system."
 msgstr ""
-"Valitse mitä jokaiselle osiolle tehdään, jotta uuden järjestelmän käyttöön "
+"Valitse mitä kullekin osiolle tehdään, jotta uuden järjestelmän käyttöön "
 "vapautuisi tilaa."
 
 #: src/components/storage/SpacePolicySelectionPage.tsx:121
@@ -4761,9 +4761,8 @@ msgid "Active"
 msgstr "Aktiivinen"
 
 #: src/components/storage/dasd/DASDTable.tsx:124
-#, fuzzy
 msgid "Offline"
-msgstr "poiskytketty"
+msgstr "Poiskytketty"
 
 #: src/components/storage/dasd/DASDTable.tsx:125
 msgid "Read only"
@@ -4889,7 +4888,7 @@ msgstr "DIAG"
 #. TRANSLATORS: table header for a DASD devices table
 #: src/components/storage/dasd/DASDTable.tsx:553
 msgid "Partition Info"
-msgstr "Osion Tiedot"
+msgstr "Osion tiedot"
 
 #: src/components/storage/dasd/DASDTable.tsx:675
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:375
@@ -4930,7 +4929,7 @@ msgstr "Alusta nyt"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:154
 msgid "This action will destroy any data stored on the device."
-msgstr "Tämä toimenpide tuhoaa kaikki laitteelle tallennetut tiedot."
+msgstr "Tämä toiminto tuhoaa kaikki laitteelle tallennetut tiedot."
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:155
 #: src/components/storage/dasd/FormatActionHandler.tsx:188
@@ -4944,8 +4943,7 @@ msgstr "Alustetaanko valitut laitteet?"
 #: src/components/storage/dasd/FormatActionHandler.tsx:185
 msgid "This action will destroy any data stored on the devices listed below."
 msgstr ""
-"Tämä toimenpide tuhoaa kaikki alla luetelluille laitteille tallennetut "
-"tiedot."
+"Tämä toiminto tuhoaa kaikki alla luetelluille laitteille tallennetut tiedot."
 
 #: src/components/storage/dasd/TextinputFilter.tsx:92
 msgid "Clear input"
@@ -5021,7 +5019,7 @@ msgstr "Portti"
 #: src/components/storage/iscsi/TargetLoginPage.tsx:225
 #, fuzzy
 msgid "Provide authentication"
-msgstr "Tunnistautuminen"
+msgstr "Tunnistaudu"
 
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:196
 #: src/components/storage/iscsi/TargetLoginPage.tsx:226
@@ -5131,7 +5129,7 @@ msgstr "%s portaalissa %s ei ole olemassa tai sitä ei voida tavoittaa."
 #: src/components/storage/iscsi/TargetLoginPage.tsx:316
 #, fuzzy
 msgid "Go to iSCSI"
-msgstr "iSCSI"
+msgstr "Siirry iSCSI-kohtaan"
 
 #. TRANSLATORS: state of a network device that is up and running
 #: src/components/storage/iscsi/TargetsTable.tsx:161 src/utils/network.ts:90
@@ -5621,7 +5619,7 @@ msgstr "ExFAT"
 
 #: src/components/storage/utils.ts:340
 msgid "Ext2"
-msgstr ""
+msgstr "Ext2"
 
 #: src/components/storage/utils.ts:342
 msgid "Ext3"
@@ -5777,7 +5775,7 @@ msgstr "Joitain osioita saatetaan pienentää"
 #: src/components/storage/utils/drive.tsx:73
 #: src/components/storage/utils/volume-group.tsx:63
 msgid "All content not configured to be mounted will be deleted"
-msgstr "Poistetaan kaikki sisältö, jota ei ole asetettu liitettäväksi"
+msgstr "Poistetaan kaikki sisältö, jota ei ole määritetty liitettäväksi"
 
 #: src/components/storage/utils/drive.tsx:74
 #: src/components/storage/utils/volume-group.tsx:64
