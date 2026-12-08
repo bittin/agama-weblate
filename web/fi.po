@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-08 17:23+0000\n"
+"PO-Revision-Date: 2026-12-08 18:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3107,7 +3107,6 @@ msgstr "Salauksen salasana ei toiminut"
 
 #. TRANSLATORS: field label
 #: src/components/questions/LuksActivationQuestion.tsx:75
-#, fuzzy
 msgid "Encryption password"
 msgstr "Salauksen salasana"
 
@@ -3177,7 +3176,7 @@ msgstr "Jotkin AutoYaST-profiilisi osat eivät ole tuettuja."
 #: src/components/questions/UnsupportedAutoYaST.tsx:86
 #, javascript-format
 msgid "Not implemented yet (%s)"
-msgstr "Ei vielä toteutettu (%s)"
+msgstr "Ei vielä toteutettu: (%s)"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:88
 msgid "Will be supported in a future version."
@@ -3187,7 +3186,7 @@ msgstr "Tullaan tukemaan tulevassa versiossa."
 #: src/components/questions/UnsupportedAutoYaST.tsx:94
 #, javascript-format
 msgid "Not supported (%s)"
-msgstr "Ei tuettu (%s)"
+msgstr "Ei tuettu: (%s)"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:96
 msgid "No support is planned."
@@ -3226,9 +3225,8 @@ msgstr "Valittua ohjelmistoa ei ole saatavilla"
 
 #. TRANSLATORS: link to go to registration settings
 #: src/components/software/PatternSelectionUnavailable.tsx:69
-#, fuzzy
 msgid "Go to registration"
-msgstr "Rekisteröinti"
+msgstr "Rekisteröintiin"
 
 #: src/components/software/PatternSelectionUnavailable.tsx:87
 msgid ""
@@ -3394,9 +3392,8 @@ msgstr "Työpöydän valinta"
 
 #. TRANSLATORS: shown next to a category heading when the search filter excludes all its patterns
 #: src/components/software/patterns-form/Form.tsx:156
-#, fuzzy
 msgid "No patterns match the filter"
-msgstr "Yksikään ohjelmistoryhmä ei vastaa suodatinta."
+msgstr "Yksikään ohjelmistoryhmä ei vastaa suodatinta"
 
 #. TRANSLATORS: count of patterns matching the search filter in this category
 #: src/components/software/patterns-form/Form.tsx:158
@@ -3415,9 +3412,8 @@ msgstr[1] "%d ohjelmistoryhmää löytyi"
 
 #. TRANSLATORS: search results badge on the filter input when no pattern matches
 #: src/components/software/patterns-form/Form.tsx:354
-#, fuzzy
 msgid "No patterns match"
-msgstr "Yksikään ohjelmistoryhmä ei vastaa suodatinta."
+msgstr "Vastaavia ohjelmistoryhmiä ei löytynyt"
 
 #. TRANSLATORS: search results badge on the filter input.
 #. %1$d is matches found, %2$d is the total number of patterns.
@@ -3454,7 +3450,7 @@ msgstr ""
 
 #: src/components/storage/BootSection.tsx:66
 msgid "No partitions will be automatically configured for booting."
-msgstr "Mitään osioita ei määritetä automaattisesti käynnistystä varten."
+msgstr "Käynnistystä varten ei määritetä automaattisesti osioita."
 
 #. TRANSLATORS: %s is replaced by a disk name and size (eg. "sda (500GiB)")
 #: src/components/storage/BootSection.tsx:70
@@ -3583,7 +3579,6 @@ msgid "More devices"
 msgstr "Lisää laitteita"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:213
-#, fuzzy
 msgid "Choose a disk to define partitions or to mount"
 msgstr "Valitse levy osioiden määrittämiseen tai liittämiseen"
 
@@ -3775,7 +3770,7 @@ msgstr "Käytä levyä %s asennukseen"
 #: src/components/storage/DriveHeader.tsx:70
 #, javascript-format
 msgid "Use disk %s for LVM, additional partitions and booting"
-msgstr "Käytä levyä %s LVM:n käyttöön, lisäosioihin ja käynnistymiseen"
+msgstr "Käytä levyä %s LVM:n käyttöön, lisäosioihin ja käynnistykseen"
 
 #. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
 #: src/components/storage/DriveHeader.tsx:73
@@ -4003,7 +3998,7 @@ msgstr ""
 
 #: src/components/storage/LvmPage.tsx:205
 msgid "Configure Volume Group"
-msgstr "Määritä Taltioryhmä"
+msgstr "Määritä taltioryhmä"
 
 #: src/components/storage/LvmPage.tsx:211
 msgid "Check the following before continuing"
@@ -4210,7 +4205,7 @@ msgstr "Jatkaminen poistaa olemassa olevat tiedot, mukaan lukien %s"
 
 #: src/components/storage/PotentialDataLossAlert.tsx:56
 msgid "Proceeding may result in data loss"
-msgstr "Jatkaminen voi johtaa tiedon menettämiseen"
+msgstr "Jatkaminen voi johtaa tietojen menettämiseen"
 
 #. TRANSLATORS: advice shown when destructive actions are pending.
 #. The text inside [] becomes a link that navigates to the storage section.
