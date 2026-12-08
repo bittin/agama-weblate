@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-07 14:13+0000\n"
+"PO-Revision-Date: 2026-12-08 17:23+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -404,7 +404,7 @@ msgstr "Käytä näitä samoja asetuksia valitulle tuotteelle"
 
 #: src/components/core/InstallerL10nOptions.tsx:405
 msgid "Change Language"
-msgstr "Vaihda Kieltä"
+msgstr "Vaihda kieltä"
 
 #: src/components/core/InstallerL10nOptions.tsx:412
 #: src/components/core/InstallerL10nOptions.tsx:451
@@ -427,12 +427,11 @@ msgstr "Näppäimistö"
 #. keyboard layout settings
 #: src/components/core/InstallerL10nOptions.tsx:515
 msgid "Language and Keyboard"
-msgstr "Kieli ja Näppäimistö"
+msgstr "Kieli ja näppäimistö"
 
 #. TRANSLATORS: label for the button that opens the menu with additional
 #. actions (show settings, download logs, change product...)
 #: src/components/core/InstallerOptionsMenu.tsx:96
-#, fuzzy
 msgid "More options"
 msgstr "Lisää toimintoja"
 
@@ -585,12 +584,12 @@ msgstr "Virkistetään tietoja…"
 #: src/components/core/ProgressStatusMonitor.tsx:74
 #, javascript-format
 msgid "(step %s of %s)"
-msgstr "(vaihe %s / %s)"
+msgstr "(vaihe %s/%s)"
 
 #: src/components/core/ProgressReport.tsx:70
 #, javascript-format
 msgid "Step %1$d of %2$d"
-msgstr "Vaihe %1$d / %2$d"
+msgstr "Vaihe %1$d/%2$d"
 
 #: src/components/core/ProgressStatusMonitor.tsx:41
 #: src/components/overview/SoftwareSummary.tsx:161
@@ -655,7 +654,7 @@ msgstr[1] "Tila: %s aktiivista tehtävää"
 #. background tasks running
 #: src/components/core/ProgressStatusMonitor.tsx:123
 msgid "Status: Idle"
-msgstr "Tila: Joutilas"
+msgstr "Tila: joutilas"
 
 #. TRANSLATORS: header when no background tasks are running
 #: src/components/core/ProgressStatusMonitor.tsx:141
@@ -747,17 +746,17 @@ msgstr "Muuta terminaalin kokoa"
 #. TRANSLATORS: the Control key, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:60
 msgid "Ctrl"
-msgstr ""
+msgstr "Ctrl-näppäin"
 
 #. TRANSLATORS: the Shift key, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:62
 msgid "Shift"
-msgstr ""
+msgstr "Vaihtonäppäin"
 
 #. TRANSLATORS: the Enter (or Return) key, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:64
 msgid "Enter"
-msgstr ""
+msgstr "Enter-näppäin"
 
 #. TRANSLATORS: the space bar, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:66
@@ -865,7 +864,7 @@ msgstr ""
 #. TRANSLATORS: keyboard usage hint when field is empty.
 #: src/components/form/ArrayField.tsx:91
 msgid "Enter to add"
-msgstr "Lisää painikkeella Enter"
+msgstr "Lisää Enter-painikkeella"
 
 #. TRANSLATORS: screen reader announcement when a duplicate entry is skipped. %s is the entry value.
 #: src/components/form/ArrayField.tsx:363
@@ -1015,7 +1014,7 @@ msgstr "Näytetään kaikki %d arvoa."
 #: src/components/form/multi-select-field/messages.ts:114
 #, javascript-format
 msgid "Showing %d of %d values."
-msgstr "Näytetään %d / %d arvosta."
+msgstr "Näytetään %d/%d arvosta."
 
 #. TRANSLATORS: said when nothing in the list matches what the user typed.
 #: src/components/form/multi-select-field/messages.ts:121
@@ -1044,14 +1043,14 @@ msgstr "Kirjoita suodattaaksesi vaihtoehtoja."
 #. key that shows what the field offers.
 #: src/components/form/multi-select-field/messages.ts:153
 msgid "Down arrow opens the list of options."
-msgstr "Alas-nuoli avaa valintaluettelon."
+msgstr "Alas-nuolinäppäin avaa valintaluettelon."
 
 #. TRANSLATORS: read when a field taking several values gets focus, about
 #. reaching the values it already holds. %d is how many there are.
 #: src/components/form/multi-select-field/messages.ts:158
 #, javascript-format
 msgid "Left arrow reaches the %d values already added."
-msgstr "Vasen-nuoli siirtyy jo lisättyihin arvoihin (%d)."
+msgstr "Vasen-nuolinäppäin siirtyy jo lisättyihin arvoihin (%d)."
 
 #. TRANSLATORS: keyboard hint shown under a field that already holds values.
 #: src/components/form/multi-select-field/messages.ts:182
@@ -1059,13 +1058,14 @@ msgid ""
 "Down arrow for options, Enter to add, Delete to remove, arrow keys to "
 "navigate"
 msgstr ""
-"Alas-nuoli vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen, Delete-"
-"näppäin poistamiseen, nuolinäppäimet selaamiseen"
+"Alas-nuolinäppäin vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen, "
+"Delete-näppäin poistamiseen, nuolinäppäimet selaamiseen"
 
 #. TRANSLATORS: keyboard hint shown under a field taking several values.
 #: src/components/form/multi-select-field/messages.ts:185
 msgid "Down arrow for options, Enter to add"
-msgstr "Alas-nuoli vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen"
+msgstr ""
+"Alas-nuolinäppäin vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen"
 
 #. TRANSLATORS: said the first time the keyboard reaches the list of options.
 #: src/components/form/multi-select-field/messages.ts:198
@@ -1320,28 +1320,33 @@ msgstr "Ei verkkoa saatavilla"
 
 # PL
 #: src/components/network/ConnectionDetails.tsx:146 src/utils/network.ts:200
+#, fuzzy
 msgid "Bond"
 msgstr "Liitos"
 
 #: src/components/network/ConnectionDetails.tsx:147
+#, fuzzy
 msgid "Bond details"
 msgstr "Liitoksen tiedot"
 
 #. TRANSLATORS: label for the bond mode field.
 #: src/components/network/ConnectionDetails.tsx:149
 #: src/components/network/connection-form/BondFields.tsx:85
+#, fuzzy
 msgid "Bond mode"
 msgstr "Liitostila"
 
 #. TRANSLATORS: label for the bond options field.
 #: src/components/network/ConnectionDetails.tsx:155
 #: src/components/network/connection-form/BondFields.tsx:96
+#, fuzzy
 msgid "Bond options"
 msgstr "Liitosvalinnat"
 
 #. TRANSLATORS: label for the bond ports field.
 #: src/components/network/ConnectionDetails.tsx:161
 #: src/components/network/connection-form/BondFields.tsx:112
+#, fuzzy
 msgid "Bond ports"
 msgstr "Liitoksen portit"
 
@@ -1355,7 +1360,7 @@ msgstr "Sillan tiedot"
 
 #: src/components/network/ConnectionDetails.tsx:178
 msgid "STP"
-msgstr ""
+msgstr "STP"
 
 #. TRANSLATORS: authentication mode option
 #. TRANSLATORS: option label for disabling the IP configuration.
@@ -1493,6 +1498,7 @@ msgid "Edit connection settings"
 msgstr "Muokkaa yhteysasetuksia"
 
 #: src/components/network/ConnectionDetails.tsx:422
+#, fuzzy
 msgid "Binding"
 msgstr "Sidotaan"
 
@@ -1536,12 +1542,14 @@ msgid "Go to network page"
 msgstr "Mene verkko-sivulle"
 
 #: src/components/network/ConnectionsTable.tsx:111
+#, fuzzy
 msgid "(bound by name)"
-msgstr ""
+msgstr "(nimen mukaan sidottu)"
 
 #: src/components/network/ConnectionsTable.tsx:112
+#, fuzzy
 msgid "(bound by MAC)"
-msgstr ""
+msgstr "(MAC-osoitteeseen sidottu)"
 
 #. TRANSLATORS: supplementary label in the "Name" column of the network
 #. connections table for a port of a bond or a bridge. %s is replaced by
@@ -1612,7 +1620,7 @@ msgstr "Laite"
 #: src/components/network/ConnectionsTable.tsx:252
 #, javascript-format
 msgid "%1$d of %2$d connections match filters"
-msgstr "%1$d / %2$d yhteydestä vastaa suodatinta"
+msgstr "%1$d/%2$d yhteydestä vastaa suodatinta"
 
 #. TRANSLATORS: shown in the filter toolbar when no filters are active.
 #. %s is the total number of connections.
@@ -1850,9 +1858,8 @@ msgstr "Tunnista yhteyslaite sen fyysisestä osoitteesta"
 
 #. TRANSLATORS: label for the device binding dropdown.
 #: src/components/network/connection-form/BindingModeSelector.tsx:68
-#, fuzzy
 msgid "Device binding"
-msgstr "Muokkaa sidosasetuksia"
+msgstr "Laitteen sitominen"
 
 #. TRANSLATORS: label for the network interface name field.
 #. TRANSLATORS: accessible label for the device selector. MAC address refers
@@ -1881,6 +1888,7 @@ msgstr "Esim. downdelay=0, primary=eth1, miimon=100, lacp_rate=fast"
 #. TRANSLATORS: title of the dialog for picking the ports of a bond
 #. among the devices found in the system.
 #: src/components/network/connection-form/BondFields.tsx:117
+#, fuzzy
 msgid "Select bond ports"
 msgstr "Valitse liitoksen portit"
 
@@ -1932,7 +1940,7 @@ msgstr "Valitse sillan portit"
 #. TRANSLATORS: label for the bridge STP (Spanning Tree Protocol) field.
 #: src/components/network/connection-form/BridgeFields.tsx:121
 msgid "Spanning Tree Protocol (STP)"
-msgstr ""
+msgstr "Spanning Tree -protokolla (STP)"
 
 #. TRANSLATORS: label suffix indicating an optional field.
 #: src/components/network/connection-form/BridgeFields.tsx:139
@@ -1956,7 +1964,7 @@ msgstr "(valinnainen)"
 #: src/components/network/connection-form/BridgeFields.tsx:153
 msgid "Root bridge selection (0-61440). [Lower is higher priority]."
 msgstr ""
-"Root-sillan valinta (0–61440). [Pienempi luku tarkoittaa korkeampaa "
+"Juurisillan valinta (0–61440). [Pienempi luku tarkoittaa korkeampaa "
 "prioriteettia]."
 
 #. TRANSLATORS: helper text for the bridge forward delay field.
@@ -2002,8 +2010,9 @@ msgstr "Selaa lisätiedoilla..."
 #. TRANSLATORS: table column telling whether a network device has a cable
 #. plugged in and, when it does, how fast the link is.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:163
+#, fuzzy
 msgid "Link"
-msgstr "Linkki"
+msgstr "Kytketty"
 
 #. TRANSLATORS: table column telling which bond or bridge already
 #. uses a network device as one of its ports.
@@ -2089,7 +2098,7 @@ msgstr "Automaattinen ja käyttäjän määrittämä"
 #. TRANSLATORS: description for advanced automatic mode with static addresses.
 #: src/components/network/connection-form/IpFields.tsx:57
 msgid "Configuration from the network plus static addresses and gateway"
-msgstr "Määritys verkosta, sekä staattiset osoitteet ja yhdyskäytävä"
+msgstr "Määritys verkosta, sekä kiinteät osoitteet ja yhdyskäytävä"
 
 #. TRANSLATORS: option label for manual IP configuration
 #. TRANSLATORS: Network summary title when using manual/static IP configuration
@@ -2183,7 +2192,7 @@ msgstr "Käytä järjestelmän oletusta (802.1Q)."
 #. TRANSLATORS: label for the '802.1Q' VLAN protocol option.
 #: src/components/network/connection-form/VlanFields.tsx:45
 msgid "802.1Q"
-msgstr ""
+msgstr "802.1Q"
 
 #. TRANSLATORS: description for the '802.1Q' VLAN protocol option.
 #: src/components/network/connection-form/VlanFields.tsx:47
@@ -2193,7 +2202,7 @@ msgstr "Käytä nimenomaisesti 802.1Q-protokollaa."
 #. TRANSLATORS: label for the '802.1ad' VLAN protocol option.
 #: src/components/network/connection-form/VlanFields.tsx:52
 msgid "802.1ad"
-msgstr ""
+msgstr "802.1ad"
 
 #. TRANSLATORS: description for the '802.1ad' VLAN protocol option.
 #: src/components/network/connection-form/VlanFields.tsx:54
@@ -2306,19 +2315,17 @@ msgstr "Laitteen nimi vaaditaan"
 #. TRANSLATORS: validation error for the bond mode name field.
 #: src/components/network/connection-form/validations.ts:263
 msgid "Bond mode is required"
-msgstr "Liitostila vaaditaan"
+msgstr "Liitäntätila vaaditaan"
 
 #. TRANSLATORS: validation error for the bond ports field.
 #: src/components/network/connection-form/validations.ts:268
-#, fuzzy
 msgid "At least one bond port is required"
-msgstr "Ainakin yksi osoite tulee antaa valitussa tilassa"
+msgstr "Vähintään yksi liitäntäportti vaaditaan"
 
 #. TRANSLATORS: validation error for the bridge ports field.
 #: src/components/network/connection-form/validations.ts:292
-#, fuzzy
 msgid "At least one bridge port is required"
-msgstr "Ainakin yksi osoite tulee antaa valitussa tilassa"
+msgstr "Vähintään yksi siltaportti vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:301
 msgid "Priority must be between 0 and 61440"
@@ -2423,7 +2430,7 @@ msgstr "%1$s (koko %2$s)"
 #: src/components/overview/L10nSummary.tsx:70
 #, javascript-format
 msgid "%1$s keyboard - %2$s timezone"
-msgstr "Näppäimistö %1$s – aikavyöhyke %2$s"
+msgstr "Näppäimistö %1$s - aikavyöhyke %2$s"
 
 #: src/components/overview/L10nSummary.tsx:98
 msgid "Language and region"
@@ -2487,7 +2494,7 @@ msgstr "DHCP, %s"
 msgid "Configured with %d connection"
 msgid_plural "Configured with %d connections"
 msgstr[0] "Määritettiin %d yhteydellä"
-msgstr[1] "Määritettiin %d yhteyksillä"
+msgstr[1] "Määritettiin %d yhteydellä"
 
 #. TRANSLATORS: Network summary title when no network has been configured
 #: src/components/overview/NetworkSummary.tsx:118
@@ -2543,7 +2550,7 @@ msgstr "Rekisteröity ilman koodia"
 #: src/components/overview/RegistrationSummary.tsx:41
 #, javascript-format
 msgid "Using code ending in %s"
-msgstr "Käytetään koodia, joka loppuu %s"
+msgstr "Käytetään koodia, joka päättyy %s"
 
 #: src/components/overview/RegistrationSummary.tsx:72
 #: src/components/product/ProductRegistrationPage.tsx:228
@@ -2664,7 +2671,6 @@ msgid "IPs"
 msgstr "IP:t"
 
 #: src/components/overview/SystemInformationSection.tsx:109
-#, fuzzy
 msgid "System Information"
 msgstr "Järjestelmätiedot"
 
@@ -3293,7 +3299,7 @@ msgstr "Tarvittava tila: [%s]"
 #: src/components/software/patterns-form/Form.tsx:147
 #, javascript-format
 msgid "%1$d of %2$d selected"
-msgstr "%1$d / %2$d valittu"
+msgstr "%1$d/%2$d valittu"
 
 #. TRANSLATORS: shown while the software proposal is not yet available
 #: src/components/software/SoftwarePage.tsx:286
@@ -3418,7 +3424,7 @@ msgstr "Yksikään ohjelmistoryhmä ei vastaa suodatinta."
 #: src/components/software/patterns-form/Form.tsx:357
 #, javascript-format
 msgid "%1$d of %2$d patterns"
-msgstr "%1$d / %2$d ohjelmistoryhmästä"
+msgstr "%1$d/%2$d ohjelmistoryhmästä"
 
 #. TRANSLATORS: placeholder for the search field on the patterns selection page
 #: src/components/software/patterns-form/Form.tsx:394
@@ -4812,7 +4818,7 @@ msgstr "Alusta"
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:150
 #, javascript-format
 msgid "%1$d of %2$d devices match filters"
-msgstr "%1$d / %2$d laitteesta vastaa suodattimia"
+msgstr "%1$d/%2$d laitteesta vastaa suodattimia"
 
 #. TRANSLATORS: shown in the filter toolbar when no filters are active.
 #. %s is the total number of devices.
@@ -6457,14 +6463,14 @@ msgstr "Epäonnistunut"
 #: src/utils/network.ts:118
 #, javascript-format
 msgid "%d Mb/s"
-msgstr ""
+msgstr "%d Mb/s"
 
 #. TRANSLATORS: link speed of a network device in gigabits per second. %s is
 #. replaced by the number, e.g. "2.5 Gb/s".
 #: src/utils/network.ts:123
 #, javascript-format
 msgid "%s Gb/s"
-msgstr ""
+msgstr "%s Gb/s"
 
 #. TRANSLATORS: shown for a network device with no cable plugged in.
 #: src/utils/network.ts:139
