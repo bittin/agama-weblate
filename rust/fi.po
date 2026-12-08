@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-12-08 20:14+0000\n"
+"PO-Revision-Date: 2026-12-08 21:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -110,8 +110,9 @@ msgstr "Poista todennus poistamalla tunniste"
 
 #. TRANSLATORS: CLI help for: agama auth show
 #: agama-cli/src/auth.rs:93
+#, fuzzy
 msgid "Print the used token to the standard output"
-msgstr ""
+msgstr "Tulosta käytetty tunnus vakiolähtöön"
 
 #. TRANSLATORS: CLI help for: agama auth login
 #: agama-cli/src/auth.rs:99
@@ -126,6 +127,10 @@ msgid ""
 "token in .agama/agama-jwt. The token will be automatically sent to "
 "authenticate the following requests."
 msgstr ""
+"Tämä komento yrittää hakea salasanan vakiotulosta. Jos salasanaa ei löydy, "
+"se pyytää sitä käyttäjältä vuorovaikutteisesti. Kun kirjautuminen on "
+"onnistunut, se varastoi tunnuksen kansioon .agama/agama-jwt. Tunnus "
+"lähetetään automaattisesti seuraavien pyyntöjen todentamista varten."
 
 #: agama-cli/src/auth.rs:141
 msgid "Please enter the root password:"
@@ -149,6 +154,10 @@ msgid ""
 "devices, and more. The 'probe' command initiates this analysis process and "
 "returns immediately."
 msgstr ""
+"Agaman terminologiassa termi ”probing” viittaa järjestelmän ”analysointiin”. "
+"Tähän sisältyy muun muassa asennuslähteiden lukeminen ja tallennuslaitteiden "
+"analysointi. ”probe”-komento käynnistää tämän analysointiprosessin ja "
+"palauttaa tuloksen välittömästi."
 
 #. TRANSLATORS: CLI help for: agama install
 #: agama-cli/src/commands.rs:53
@@ -165,6 +174,12 @@ msgid ""
 "When the preconditions for the installation are not met, it informs the user "
 "and returns, making no changes to the system."
 msgstr ""
+"Tämä komento käynnistää asennusprosessin.  Huomaa, että kyseessä on "
+"järjestelmää muuttava toimenpide, sillä se alustaa tallennuslaitteet, "
+"asentaa paketit jne.\n"
+"\n"
+"Jos asennuksen edellytykset eivät täyty, komento ilmoittaa asiasta "
+"käyttäjälle ja palaa takaisin tekemättä muutoksia järjestelmään."
 
 #. TRANSLATORS: CLI help for: agama download
 #: agama-cli/src/commands.rs:78
@@ -180,6 +195,11 @@ msgid ""
 "autoinstallation profiles. If you want to convert an AutoYaST profile, use "
 "\"agama config generate\"."
 msgstr ""
+"Tämän komennon tarkoituksena on ladata tiedostoja AutoYaST:n tukemien "
+"skeemojen (esim. device://) avulla. Sitä voidaan käyttää lisäskripttien, "
+"asetustiedostojen ja muiden vastaavien lataamiseen. Voit käyttää sitä Agama-"
+"automaattiasennusprofiilien lataamiseen. Jos haluat muuntaa AutoYaST-"
+"profiilin, käytä komentoa ”agama config generate”."
 
 #. TRANSLATORS: CLI help for: agama download <URL>
 #: agama-cli/src/commands.rs:94
@@ -187,6 +207,8 @@ msgid ""
 "URL reference pointing to file for download. If a relative URL is provided, "
 "it will be resolved against the current working directory"
 msgstr ""
+"Ladattavaan tiedostoon viittaava URL-osoite. Jos annetaan suhteellinen URL-"
+"osoite, se tulkitaan suhteessa tämänhetkiseen työskentelyhakemistoon"
 
 #. TRANSLATORS: CLI help for: agama download <DESTINATION>
 #: agama-cli/src/commands.rs:104
