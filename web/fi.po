@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-08 19:14+0000\n"
+"PO-Revision-Date: 2026-12-08 20:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -6406,7 +6406,7 @@ msgstr "Muutokset otettu käyttöön onnistuneesti"
 
 #: src/hooks/use-form-submit.tsx:204
 msgid "No changes to apply"
-msgstr "Ei muutoksia"
+msgstr "Ei käyttöönotettavia muutoksia"
 
 #: src/hooks/use-form-submit.tsx:205
 msgid "Fix the errors below and try again"
@@ -6467,14 +6467,16 @@ msgstr "%s Gb/s"
 
 #. TRANSLATORS: shown for a network device with no cable plugged in.
 #: src/utils/network.ts:139
+#, fuzzy
 msgid "No link"
-msgstr "Ei linkkiä"
+msgstr "Ei kytketty"
 
 #. TRANSLATORS: shown for a network device that has a link but does not
 #. report how fast it is, e.g. a wireless or a virtual one.
 #: src/utils/network.ts:144
+#, fuzzy
 msgid "Link up"
-msgstr "Linkki toiminnassa"
+msgstr "Yhteys toiminnassa"
 
 #: src/utils/network.ts:197
 msgid "Ethernet"
@@ -6482,9 +6484,10 @@ msgstr "Ethernet"
 
 #: src/utils/network.ts:198
 msgid "Wi-Fi"
-msgstr ""
+msgstr "Wi-Fi"
 
 #: src/utils/network.ts:199
+#, fuzzy
 msgid "Loopback"
 msgstr "Silmukkalaite"
 
