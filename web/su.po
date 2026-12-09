@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-04 03:13+0000\n"
-"Last-Translator: nur hayati <nurhayati-@student.plai.ac.id>\n"
+"PO-Revision-Date: 2026-12-09 10:14+0000\n"
+"Last-Translator: Sendy Aditya Suryana <sendzation@gmail.com>\n"
 "Language-Team: Sundanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "su/>\n"
 "Language: su\n"
@@ -17,22 +17,22 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
 msgid "Appearance"
-msgstr ""
+msgstr "Panémbong"
 
 #. TRANSLATORS: label for the group of color scheme options (Automatic, Light, Dark)
 #: src/components/core/AppearanceSettings.tsx:65
 msgid "Color scheme"
-msgstr ""
+msgstr "Tata Warna"
 
 #. TRANSLATORS: label for the group of contrast options (Automatic, Standard, High)
 #: src/components/core/AppearanceSettings.tsx:67
 msgid "Contrast"
-msgstr ""
+msgstr "Kontras"
 
 #. TRANSLATORS: size mode option
 #. TRANSLATORS: option label for automatic IP configuration.
@@ -47,37 +47,37 @@ msgstr ""
 #: src/components/storage/shared/SizeFields.tsx:67
 #: src/components/storage/shared/SizeFields.tsx:250
 msgid "Automatic"
-msgstr ""
+msgstr "Otomatis"
 
 #. TRANSLATORS: accessible name for the color scheme option that follows the OS
 #: src/components/core/AppearanceSettings.tsx:80
 msgid "Automatic color scheme"
-msgstr ""
+msgstr "Tata warna otomatis"
 
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:86
 msgid "Light"
-msgstr ""
+msgstr "Caang"
 
 #. TRANSLATORS: accessible name for the bright color scheme option
 #: src/components/core/AppearanceSettings.tsx:88
 msgid "Light color scheme"
-msgstr ""
+msgstr "Tata warna caang"
 
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:94
 msgid "Dark"
-msgstr ""
+msgstr "Poék"
 
 #. TRANSLATORS: accessible name for the dark color scheme option
 #: src/components/core/AppearanceSettings.tsx:96
 msgid "Dark color scheme"
-msgstr ""
+msgstr "Tata warna poék"
 
 #. TRANSLATORS: accessible name for the contrast option that follows the OS
 #: src/components/core/AppearanceSettings.tsx:111
 msgid "Automatic contrast"
-msgstr ""
+msgstr "Kontras otomatis"
 
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:117
@@ -89,48 +89,48 @@ msgstr ""
 #. TRANSLATORS: accessible name for the normal contrast option
 #: src/components/core/AppearanceSettings.tsx:119
 msgid "Standard contrast"
-msgstr ""
+msgstr "Kontras standar"
 
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:125
 msgid "High"
-msgstr ""
+msgstr "Luhur"
 
 #. TRANSLATORS: accessible name for the increased contrast option
 #: src/components/core/AppearanceSettings.tsx:127
 msgid "High contrast"
-msgstr ""
+msgstr "Kontras luhur"
 
 #. TRANSLATORS: explains the "Automatic" appearance option; %s is
 #. replaced by the "Automatic" option name (shown quoted)
 #: src/components/core/AppearanceSettings.tsx:140
 #, javascript-format
 msgid "%s honors the browser and system preferences"
-msgstr ""
+msgstr "%s nuturkeun préferénsi paramban sareng sistem"
 
 #: src/components/core/Breadcrumbs.tsx:135
 msgid "Breadcrumbs"
-msgstr ""
+msgstr "Tapak jalan"
 
 #: src/components/core/ChangeProductOption.tsx:92
 #: src/components/product/ProductSelectionPage.tsx:168
 msgid "Change mode"
-msgstr ""
+msgstr "Robah modeu"
 
 #: src/components/core/ChangeProductOption.tsx:93
 #: src/components/product/ProductSelectionPage.tsx:181
 msgid "Change product or mode"
-msgstr ""
+msgstr "Robah produk atanapi modeu"
 
 #: src/components/core/ChangeProductOption.tsx:94
 #: src/components/product/ProductSelectionPage.tsx:184
 msgid "Change product"
-msgstr ""
+msgstr "Robah produk"
 
 #. TRANSLATORS: dialog title
 #: src/components/core/ConfigDialog.tsx:57
 msgid "Installation settings in JSON format"
-msgstr ""
+msgstr "Setélan pamasangan dina format JSON"
 
 #: src/components/core/ConfigDialog.tsx:65
 msgid ""
@@ -141,21 +141,21 @@ msgstr ""
 #: src/components/core/ConfigEditor.tsx:69
 #: src/components/core/ConfigEditor.tsx:70
 msgid "Copy to the clipboard"
-msgstr ""
+msgstr "Salin ka papan klip"
 
 #: src/components/core/ConfigEditor.tsx:71
 msgid "Configuration added to clipboard"
-msgstr ""
+msgstr "Konfigurasi ditambihkeun ka papan klip"
 
 #: src/components/core/ConfigEditor.tsx:72
 #: src/components/core/ConfigEditor.tsx:73
 msgid "Download configuration"
-msgstr ""
+msgstr "Unduh konfigurasi"
 
 #. TRANSLATORS: error message displayed in the JSON editor when trying to change the read-only text
 #: src/components/core/ConfigEditor.tsx:87
 msgid "The configuration is read-only."
-msgstr ""
+msgstr "Konfigurasi ieu ngan ukur tiasa dibaca."
 
 #: src/components/core/DownloadLogsFeedback.tsx:34
 #, javascript-format
@@ -163,32 +163,36 @@ msgid ""
 "The file %s contains a record of the installer activity so far, useful to "
 "diagnose installation issues."
 msgstr ""
+"Berkas %s eusina catetan kagiatan pamasangan dugi ka ayeuna, tiasa dianggo "
+"pikeun ngadiagnosis masalah nalika pamasangan."
 
 #. TRANSLATORS: alert title for installation logs download
 #: src/components/core/DownloadLogsFeedback.tsx:43
 msgid "Installation logs download"
-msgstr ""
+msgstr "Unduhan log pamasangan"
 
 #: src/components/core/DownloadLogsFeedback.tsx:56
 msgid ""
 "Data collection may take a while. The download will start automatically once "
 "the file is ready."
 msgstr ""
+"Ngumpulkeun data tiasa nyéépkeun waktos. Unduhan bakal dimimitian otomatis "
+"nalika berkas parantos sayogi."
 
 #: src/components/core/ErrorPage.tsx:86
 msgid "Retrieving error details"
-msgstr ""
+msgstr "Nyandak rincian kasalahan"
 
 #: src/components/core/ErrorPage.tsx:131
 #: src/components/storage/EncryptionSettingsPage.tsx:129
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:176
 #: src/components/storage/iscsi/TargetLoginPage.tsx:188
 msgid "Something went wrong"
-msgstr ""
+msgstr "Aya nu teu leres"
 
 #: src/components/core/ErrorPage.tsx:131
 msgid "Unexpected error"
-msgstr ""
+msgstr "Kasalahan teu disangka"
 
 #: src/components/core/ErrorPage.tsx:132
 msgid "Unknown error"
