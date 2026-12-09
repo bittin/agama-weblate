@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-12-09 15:14+0000\n"
+"PO-Revision-Date: 2026-12-09 16:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
@@ -117,21 +117,21 @@ msgstr "Käynnistyslataajaa ‘%s’ ei tueta tällä arkkitehtuurilla."
 #. @return [QuestionWithPassword]
 #: service/lib/agama/storage/callbacks/activate_luks.rb:83
 msgid "Encrypted device"
-msgstr ""
+msgstr "Salattu laite"
 
 #. Question to ask for multipath activation
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/activate_multipath.rb:74
 msgid "Multipath activation"
-msgstr ""
+msgstr "Multipath-aktivointi"
 
 #. Question to ask to continue
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/commit_error.rb:81
 msgid "Storage error"
-msgstr ""
+msgstr "Tallennustilavirhe"
 
 #. Issue when the device has several users.
 #.
@@ -139,7 +139,7 @@ msgstr ""
 #: service/lib/agama/storage/config_checkers/alias.rb:74
 #, c-format
 msgid "The device with alias '%s' is used by more than one device"
-msgstr "Aliaksella ”%s” varustettua laitetta käyttää useampi kuin yksi laite"
+msgstr "Laitetta aliaksella '%s' käyttää useampi kuin yksi laite"
 
 #. Issue when the device has both filesystem and a user.
 #.
@@ -150,7 +150,7 @@ msgid ""
 "The device with alias '%s' cannot be formatted because it is used by other "
 "device"
 msgstr ""
-"Laitetta aliaksella ”%s” ei voi alustaa koska se on toisen laitteen käytössä"
+"Laitetta aliaksella ”%s” ei voi alustaa, koska se on toisen laitteen käytössä"
 
 #. Issue when the device has both partitions and a user.
 #.
@@ -161,7 +161,7 @@ msgid ""
 "The device with alias '%s' cannot be partitioned because it is used by other "
 "device"
 msgstr ""
-"Laitetta aliaksella ”%s” ei voi osioida koska se on toisen laitteen käytössä"
+"Laitetta aliaksella ”%s” ei voi osioida, koska se on toisen laitteen käytössä"
 
 #. Error if a boot device is required and unknown.
 #.
@@ -529,6 +529,9 @@ msgid ""
 "bootloader installation completely. If you skip the bootloader installation "
 "your system might not boot."
 msgstr ""
+"Käynnistyslataajan asentaminen ei onnistunut. Voit yrittää uudelleen tai "
+"jättää käynnistyslataajan asennuksen kokonaan väliin. Jos jätät "
+"käynnistyslataajan asentamatta, järjestelmä ei välttämättä käynnisty."
 
 #. Step to finish the Y2Storage configuration
 #: service/lib/agama/storage/finisher.rb:245
