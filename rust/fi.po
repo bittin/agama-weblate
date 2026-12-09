@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-12-09 13:14+0000\n"
+"PO-Revision-Date: 2026-12-09 14:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -289,6 +289,12 @@ msgid ""
 "If you want to change any configuration value, you can load a profile "
 "(complete or partial) using the \"load\" subcommand."
 msgstr ""
+"Voit tarkastella ja muuttaa asennusasetuksia komentoriviltä. ”show”-"
+"alikomento luo ”profiilin”, joka on JSON-dokumentti, jossa kuvataan nykyiset "
+"määritykset.\n"
+"\n"
+"Jos haluat muuttaa jotakin määritysarvoa, voit ladata profiilin (kokonaan "
+"tai osittain) ”load”-alikomennolla."
 
 #. TRANSLATORS: CLI help for: agama config load
 #: agama-cli/src/config.rs:64
@@ -299,7 +305,7 @@ msgstr "Lue ja lataa profiili"
 #. TRANSLATORS: CLI help for: agama config generate <URL_OR_PATH>
 #: agama-cli/src/config.rs:70 agama-cli/src/config.rs:166
 msgid "JSON file: URL or path or `-` for standard input"
-msgstr ""
+msgstr "JSON-tiedosto: URL-osoite, polku tai `-` vakiosyötteelle"
 
 #. TRANSLATORS: CLI help for: agama config show
 #: agama-cli/src/config.rs:80
@@ -314,16 +320,23 @@ msgid ""
 "\n"
 "The output of command can be used as input for the \"agama config load\"."
 msgstr ""
+"On mahdollista, että monilla määritysasetuksilla ei ole arvoa. Kyseiset "
+"asetukset eivät sisälly tulosteeseen.\n"
+"\n"
+"Komennon tulostetta voidaan käyttää syötteenä ”agama config load” -"
+"toiminnolle."
 
 #. TRANSLATORS: CLI help for: agama config show --output <FILE_PATH>
 #: agama-cli/src/config.rs:103
 msgid "Save the output here (goes to stdout if not given)"
 msgstr ""
+"Tallenna tuloste tähän (jos kohdetta ei määritetä, ohjataan stdout-"
+"ulostuloon)"
 
 #. TRANSLATORS: CLI help for: agama config validate
 #: agama-cli/src/config.rs:110
 msgid "Validate a profile using JSON Schema"
-msgstr ""
+msgstr "Validoi profiili JSON-skeeman avulla"
 
 #. TRANSLATORS: CLI help for: agama config validate (details)
 #: agama-cli/src/config.rs:115
@@ -332,11 +345,14 @@ msgid ""
 "config.schema.json Note: validation is always done as part of all other "
 "\"agama config\" commands."
 msgstr ""
+"Skeema on saatavilla osoitteessa /usr/share/agama/openapi/nightly/schemas/"
+"config.schema.json. Huomautus: validointi suoritetaan aina kaikkien muiden ”"
+"agama config” -komentojen yhteydessä."
 
 #. TRANSLATORS: CLI help for: agama config validate <URL_OR_PATH>
 #: agama-cli/src/config.rs:129
 msgid "JSON file, URL or path or `-` for standard input"
-msgstr ""
+msgstr "JSON-tiedosto, URL-osoite tai polku, tai `-` vakiosyötettä varten"
 
 #. TRANSLATORS: CLI help for: agama config validate --local
 #: agama-cli/src/config.rs:137
@@ -353,6 +369,8 @@ msgid ""
 "Generate and print a native Agama JSON configuration from any kind and "
 "location"
 msgstr ""
+"Luo ja tulosta natiivi Agama JSON -konfiguraatio mistä tahansa lähteestä tai "
+"sijainnista"
 
 #. TRANSLATORS: CLI help for: agama config generate (details)
 #: agama-cli/src/config.rs:146
@@ -370,11 +388,23 @@ msgid ""
 "https://github.com/openSUSE/agama/blob/master/rust/agama-lib/share/examples/"
 "profile.jsonnet"
 msgstr ""
+"Tyypit:\n"
+"- JSON\n"
+"- Jsonnet, johon on lisätty laitteistotiedot\n"
+"- AutoYaST-profiili, joka sisältää ERB:n sekä sääntöjä/luokkia\n"
+"\n"
+"Sijainnit:\n"
+"- polku\n"
+"- URL-osoite (mukaan lukien AutoYaST-kohtaiset skeemat)\n"
+"\n"
+"Esimerkki Jsonnet-pohjaisesta profiilista löytyy osoitteesta\n"
+"https://github.com/openSUSE/agama/blob/master/rust/agama-lib/share/examples/"
+"profile.jsonnet"
 
 #. TRANSLATORS: CLI help for: agama config edit
 #: agama-cli/src/config.rs:172
 msgid "Edit and update installation option using an external editor"
-msgstr ""
+msgstr "Muokkaa ja päivitä asennusvaihtoehtoa ulkoisella muokkausohjelmalla"
 
 #. TRANSLATORS: CLI help for: agama config edit (details)
 #: agama-cli/src/config.rs:177
@@ -384,11 +414,15 @@ msgid ""
 "If an editor is not specified, it honors the EDITOR environment variable. It "
 "falls back to `/usr/bin/vi` as a last resort."
 msgstr ""
+"Muutoksia ei oteta käyttöön, jos editori sulkeutuu virhekoodin vuoksi.\n"
+"\n"
+"Jos editoria ei ole määritetty, ohjelma noudattaa EDITOR-ympäristömuuttujaa. "
+"Viimeisenä vaihtoehtona käytetään `/usr/bin/vi`-ohjelmaa."
 
 #. TRANSLATORS: CLI help for: agama config edit --editor <EDITOR>
 #: agama-cli/src/config.rs:194
 msgid "Editor command (including additional arguments if needed)"
-msgstr ""
+msgstr "Editor-komento (mukaan lukien tarvittaessa lisäargumentit)"
 
 #: agama-cli/src/config.rs:217
 msgid "It is not a valid JSON file"
@@ -412,8 +446,8 @@ msgid ""
 "\n"
 "Please, use the \"help\" command to learn more."
 msgstr ""
-"Tämän ohjelman avulla voi tarkastella tai muuttaa Agaman asetuksia, hallita "
-"asennusprofiileja, käynnistää asennuksen, seurata prosessia jne.\n"
+"Tämän ohjelman avulla voi tarkastella tai muuttaa Agaman asetuksia, "
+"käsitellä asennusprofiileja, käynnistää asennuksen, seurata prosessia jne.\n"
 "\n"
 "Käytä ”help”-komentoa saadaksesi lisätietoja."
 
@@ -804,7 +838,7 @@ msgstr ""
 
 #: agama-files/src/runner.rs:152
 msgid "Failed to run a script"
-msgstr ""
+msgstr "Skriptin suorittaminen epäonnistui"
 
 #. TRANSLATORS: %s is replaced by the script name.
 #: agama-files/src/service.rs:183
@@ -813,7 +847,7 @@ msgstr "Skriptiä %s ei voitu hakea. Haluatko yrittää uudelleen?"
 
 #: agama-files/src/service.rs:186
 msgid "Script fetching error"
-msgstr ""
+msgstr "Virhe skriptin noudossa"
 
 #. TRANSLATORS: %s is replaced by the script name.
 #: agama-files/src/service.rs:208
@@ -822,7 +856,7 @@ msgstr "Tiedoston %s kirjoittaminen epäonnistui. Haluatko yrittää uudelleen?"
 
 #: agama-files/src/service.rs:210
 msgid "File write error"
-msgstr ""
+msgstr "Tiedoston kirjoitusvirhe"
 
 #: agama-manager/src/actions.rs:78
 msgid "Prepare the system"
@@ -854,7 +888,7 @@ msgstr "Määritetään järjestelmän asetuksia"
 
 #: agama-manager/src/actions.rs:250
 msgid "Finishing installation"
-msgstr "Viimeistelee asennusta"
+msgstr "Viimeistellään asennusta"
 
 #: agama-manager/src/actions.rs:279
 msgid "Finalize installation"
@@ -862,7 +896,7 @@ msgstr "Viimeistele asennus"
 
 #: agama-manager/src/actions.rs:354
 msgid "Storing questions settings"
-msgstr "Tallentaan kysymysasetuksia"
+msgstr "Tallennetaan kysymysasetuksia"
 
 #: agama-manager/src/actions.rs:365
 msgid "Importing user files and scripts"
@@ -950,17 +984,16 @@ msgid "Trust"
 msgstr "Luota"
 
 #: agama-security/src/service.rs:229
-#, fuzzy
 msgid ""
 "The registration server uses a self-signed certificate. Do you want to trust "
 "the certificate?"
 msgstr ""
-"Itse allekirjoitettua varmennetta yritetään tuoda. Haluatko luottaa siihen "
-"ja rekisteröidä tuotteen?"
+"Rekisteröintipalvelin käyttää itse allekirjoitettua varmennetta. Haluatko "
+"luottaa varmenteeseen?"
 
 #: agama-security/src/service.rs:234
 msgid "Self-signed certificate"
-msgstr ""
+msgstr "Itse allekirjoitettu varmenne"
 
 #: agama-server/src/profile/web.rs:97
 msgid "Profile validation failed"
@@ -984,7 +1017,7 @@ msgstr "AutoYaST-muunnos epäonnistui"
 
 #: agama-software/src/callbacks/commit_download.rs:46
 msgid "Package download failed"
-msgstr ""
+msgstr "Paketin lataus epäonnistui"
 
 #: agama-software/src/callbacks/commit_download.rs:52
 #: agama-software/src/callbacks/install.rs:60
@@ -999,23 +1032,24 @@ msgid "Retry"
 msgstr "Yritä uudelleen"
 
 #: agama-software/src/callbacks/install.rs:55
-#, fuzzy
 msgid "Package installation error"
-msgstr "Lasketaan ohjelmistoehdotusta"
+msgstr "Paketin asennusvirhe"
 
 #: agama-software/src/callbacks/install.rs:83
 msgid ""
 "There was a problem running a package script. You can try running the script "
 "again or ignore the error and continue."
 msgstr ""
+"Pakettiskriptin suorittamisessa ilmeni ongelma. Voit yrittää suorittaa "
+"skriptin uudelleen tai ohittaa virheen ja jatkaa."
 
 #: agama-software/src/callbacks/install.rs:88
 msgid "Package script error"
-msgstr ""
+msgstr "Pakettiskriptin virhe"
 
 #: agama-software/src/callbacks/security.rs:68
 msgid "Unsigned file"
-msgstr ""
+msgstr "Allekirjoittamaton tiedosto"
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
@@ -1028,17 +1062,16 @@ msgstr ""
 
 #: agama-software/src/callbacks/security.rs:119
 #: agama-software/src/callbacks/security.rs:160
-#, fuzzy
 msgid "Unknown GPG key"
-msgstr "Tuntematon"
+msgstr "Tuntematon GPG-avain"
 
 #: agama-software/src/callbacks/security.rs:203
 msgid "Signature check failed"
-msgstr ""
+msgstr "Allekirjoituksen tarkistus epäonnistui"
 
 #: agama-software/src/callbacks/security.rs:226
 msgid "Missing checksum"
-msgstr ""
+msgstr "Tarkistussumma puuttuu"
 
 #: agama-software/src/callbacks/security.rs:248
 #, fuzzy
