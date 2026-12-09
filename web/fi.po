@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-08 20:14+0000\n"
+"PO-Revision-Date: 2026-12-09 13:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -634,7 +634,7 @@ msgstr "Verkko"
 
 #: src/components/core/ProgressStatusMonitor.tsx:44
 msgid "Localization"
-msgstr "Kotoistaminen"
+msgstr "Lokalisointi"
 
 #: src/components/core/ProgressStatusMonitor.tsx:53
 #, javascript-format
@@ -4753,6 +4753,7 @@ msgid "No DASD devices found in this machine."
 msgstr "DASD-laitteita ei löytynyt tältä koneelta."
 
 #: src/components/storage/dasd/DASDPage.tsx:72
+#, fuzzy
 msgid "DASD"
 msgstr "DASD"
 
@@ -6068,6 +6069,7 @@ msgstr "Valitse aktivoitavat zFCP-ohjaimet:"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:191
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
+#, fuzzy
 msgid "zFCP"
 msgstr "zFCP"
 
