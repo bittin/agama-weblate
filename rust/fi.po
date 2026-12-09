@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-12-08 21:14+0000\n"
+"PO-Revision-Date: 2026-12-09 10:55+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -234,11 +234,23 @@ msgid ""
 "\n"
 "   poweroff - power off the installed machine."
 msgstr ""
+"Mitä tehdä asennuksen valmistuttua. Mahdolliset arvot:\n"
+"\n"
+"   stop – ei käynnistetä uudelleen, ja Agama-taustapalvelu jatkaa "
+"toimintaansa.\n"
+"\n"
+"   reboot – käynnistetään uudelleen asennettuun järjestelmään. Tämä on "
+"oletusarvo. Sen voi ohittaa asettamalla inst.finish-ytimen "
+"komentoriviparametrin.\n"
+"\n"
+"   halt – pysäytetään asennettu kone.\n"
+"\n"
+"   poweroff – sammutetaan asennettu kone."
 
 #. TRANSLATORS: CLI help for: agama monitor
 #: agama-cli/src/commands.rs:135
 msgid "Continuously monitors the Agama service until it finishes"
-msgstr "Valvoo jatkuvasti Agama-palvelua, kunnes se päättyy"
+msgstr "Valvoo Agama-palvelua jatkuvasti, kunnes se valmistuu"
 
 #. TRANSLATORS: CLI help for: agama status
 #: agama-cli/src/commands.rs:142
