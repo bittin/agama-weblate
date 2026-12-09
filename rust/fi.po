@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-12-09 14:14+0000\n"
+"PO-Revision-Date: 2026-12-09 15:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -514,7 +514,7 @@ msgstr "Luettele kerättävät lokitiedostot"
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:41
 msgid "Bootloader"
-msgstr "Käynnistyslatain"
+msgstr "Käynnistyslataaja"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:43
@@ -956,7 +956,7 @@ msgstr "Valmistellaan tallennustilaehdotusta"
 
 #: agama-manager/src/actions.rs:705
 msgid "Storing bootloader settings"
-msgstr "Tallennetaan käynnistyslataimen asetuksia"
+msgstr "Tallennetaan käynnistyslataajan asetuksia"
 
 #: agama-manager/src/actions.rs:739
 msgid "Preparing the software proposal"
@@ -1074,13 +1074,12 @@ msgid "Missing checksum"
 msgstr "Tarkistussumma puuttuu"
 
 #: agama-software/src/callbacks/security.rs:248
-#, fuzzy
 msgid "Unknown checksum"
-msgstr "Tuntematon"
+msgstr "Tuntematon tarkistussumma"
 
 #: agama-software/src/callbacks/security.rs:267
 msgid "Wrong checksum"
-msgstr ""
+msgstr "Väärä tarkistussumma"
 
 #: agama-software/src/service.rs:297
 msgid ""
@@ -1094,11 +1093,11 @@ msgstr "Aloitetaan pakettien asennusta"
 #: agama-software/src/zypp_server.rs:313
 msgid "Packages download and installation failed. Would you like to try again?"
 msgstr ""
+"Pakettien lataaminen ja asennus epäonnistuivat. Haluatko yrittää uudelleen?"
 
 #: agama-software/src/zypp_server.rs:315
-#, fuzzy
 msgid "Packages installation failed"
-msgstr "Asenna ohjelmistoja"
+msgstr "Pakettien asennus epäonnistui"
 
 #: agama-software/src/zypp_server.rs:373
 msgid "Updating the list of repositories"
@@ -1196,7 +1195,7 @@ msgstr "Tiedot:"
 
 #: agama-utils/src/api/question.rs:252
 msgid "Question"
-msgstr ""
+msgstr "Kysymys"
 
 #: agama-utils/src/api/question.rs:357 agama-utils/src/question/start.rs:48
 msgid "No"
