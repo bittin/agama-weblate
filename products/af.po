@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-17 11:17+0000\n"
+"POT-Creation-Date: 2026-12-09 10:55+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -62,28 +62,28 @@ msgstr ""
 # TRANSLATORS: name of the installation mode for product "Leap 16.2 Alpha"
 # TRANSLATORS: name of the installation mode for product "SUSE Linux Enterprise Server 16.2 Alpha"
 # TRANSLATORS: name of the installation mode for product "SUSE Linux Enterprise Server for SAP applications 16.2 Alpha"
-#: leap_162.yaml:318 sles_162.yaml:374 sles_sap_162.yaml:361
+#: leap_162.yaml:328 sles_162.yaml:388 sles_sap_162.yaml:374
 msgid "Immutable"
 msgstr ""
 
 # TRANSLATORS: description of installation mode "Immutable" for product "Leap 16.2 Alpha"
 # TRANSLATORS: description of installation mode "Immutable" for product "SUSE Linux Enterprise Server 16.2 Alpha"
 # TRANSLATORS: description of installation mode "Immutable" for product "SUSE Linux Enterprise Server for SAP applications 16.2 Alpha"
-#: leap_162.yaml:319 sles_162.yaml:375 sles_sap_162.yaml:362
+#: leap_162.yaml:329 sles_162.yaml:389 sles_sap_162.yaml:375
 msgid "Immutable system with atomic updates"
 msgstr ""
 
 # TRANSLATORS: name of the installation mode for product "Leap 16.2 Alpha"
 # TRANSLATORS: name of the installation mode for product "SUSE Linux Enterprise Server 16.2 Alpha"
 # TRANSLATORS: name of the installation mode for product "SUSE Linux Enterprise Server for SAP applications 16.2 Alpha"
-#: leap_162.yaml:228 sles_162.yaml:282 sles_sap_162.yaml:259
+#: leap_162.yaml:238 sles_162.yaml:296 sles_sap_162.yaml:272
 msgid "Standard"
 msgstr ""
 
 # TRANSLATORS: description of installation mode "Standard" for product "Leap 16.2 Alpha"
 # TRANSLATORS: description of installation mode "Standard" for product "SUSE Linux Enterprise Server 16.2 Alpha"
 # TRANSLATORS: description of installation mode "Standard" for product "SUSE Linux Enterprise Server for SAP applications 16.2 Alpha"
-#: leap_162.yaml:229 sles_162.yaml:283 sles_sap_162.yaml:260
+#: leap_162.yaml:239 sles_162.yaml:297 sles_sap_162.yaml:273
 msgid "Standard system"
 msgstr ""
 
