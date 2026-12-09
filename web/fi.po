@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-09 15:14+0000\n"
+"PO-Revision-Date: 2026-12-09 16:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -239,14 +239,14 @@ msgstr "Sammuta"
 #: src/components/core/TerminalShell.tsx:38
 #: src/components/core/TerminalUnavailable.tsx:56
 msgid "Close terminal"
-msgstr "Sulje terminaali"
+msgstr "Sulje pääte"
 
 #. TRANSLATORS: action that opens a terminal to inspect the failed installation
 #. TRANSLATORS: menu entry that opens the terminal
 #: src/components/core/InstallationFailed.tsx:62
 #: src/components/core/InstallerOptionsMenu.tsx:159
 msgid "Open terminal"
-msgstr "Avaa terminaali"
+msgstr "Avaa pääte"
 
 #: src/components/core/InstallationFailed.tsx:69
 msgid "Installation failed"
@@ -634,7 +634,7 @@ msgstr "Verkko"
 
 #: src/components/core/ProgressStatusMonitor.tsx:44
 msgid "Localization"
-msgstr "Lokalisointi"
+msgstr "Kotoistaminen"
 
 #: src/components/core/ProgressStatusMonitor.tsx:53
 #, javascript-format
@@ -668,7 +668,7 @@ msgstr "Kaikki taustatehtävät on suoritettu"
 
 #: src/components/core/ResourceNotFound.tsx:42
 msgid "Resource not found or lost"
-msgstr "Resurssia ei löytynyt, tai se on kadonnut"
+msgstr "Resurssia ei löytynyt tai se on kadonnut"
 
 #: src/components/core/ResourceNotFound.tsx:43
 msgid "It doesn't exist or can't be reached."
@@ -716,7 +716,6 @@ msgid "Waiting for proposal"
 msgstr "Odotetaan ehdotusta"
 
 #: src/components/core/TeardownDialog.tsx:35
-#, fuzzy
 msgid "The system is rebooting"
 msgstr "Järjestelmä käynnistyy uudelleen"
 
@@ -735,13 +734,13 @@ msgstr "Voit sulkea tämän ikkunan turvallisesti."
 #. TRANSLATORS: accessible text while the terminal panel is loading
 #: src/components/core/TerminalDock.tsx:145
 msgid "Loading terminal"
-msgstr "Ladataan terminaalia"
+msgstr "Ladataan päätettä"
 
 #. TRANSLATORS: accessible name for the divider used to resize the
 #. terminal panel by dragging or with the arrow keys
 #: src/components/core/TerminalDock.tsx:162
 msgid "Resize terminal"
-msgstr "Muuta terminaalin kokoa"
+msgstr "Muuta päätteen kokoa"
 
 #. TRANSLATORS: the Control key, as labeled on the keyboard
 #: src/components/core/TerminalPane.tsx:60
@@ -781,7 +780,7 @@ msgstr "Suurenna fonttikokoa"
 #. TRANSLATORS: tooltip for the button that clears the terminal output
 #: src/components/core/TerminalPane.tsx:94
 msgid "Clear terminal"
-msgstr "Tyhjennä terminaali"
+msgstr "Tyhjennä pääte"
 
 #. TRANSLATORS: how to move the keyboard focus out of the terminal, where
 #. every key press otherwise goes to the shell. %1$s, %2$s and %3$s are the
@@ -814,19 +813,19 @@ msgstr "Sitten %1$s+%2$s+%3$s siirtyäksesi pois."
 #: src/components/core/TerminalPane.tsx:208
 #: src/components/core/TerminalShell.tsx:80
 msgid "Terminal"
-msgstr "Terminaali"
+msgstr "Pääte"
 
 #. TRANSLATORS: tooltip and accessible name for the button that collapses the
 #. terminal panel to a bar, keeping the session
 #: src/components/core/TerminalPane.tsx:310
 msgid "Minimize terminal"
-msgstr "Pienennä terminaali"
+msgstr "Pienennä pääte"
 
 #. TRANSLATORS: tooltip and accessible name for the button that expands the
 #. collapsed terminal panel back to its full size
 #: src/components/core/TerminalPane.tsx:313
 msgid "Restore terminal"
-msgstr "Palauta terminaali"
+msgstr "Palauta pääte"
 
 #. TRANSLATORS: one-line summary of what the terminal is for
 #: src/components/core/TerminalPane.tsx:317
@@ -839,12 +838,12 @@ msgstr ""
 #: src/components/core/TerminalShell.tsx:98
 #: src/components/layout/Header.tsx:191
 msgid "Skip to terminal"
-msgstr "Siirry terminaaliin"
+msgstr "Siirry päätteeseen"
 
 #. TRANSLATORS: shown when the screen is too small to use the terminal
 #: src/components/core/TerminalUnavailable.tsx:48
 msgid "The terminal requires a larger screen size"
-msgstr "Terminaali vaatii suuremman näytön"
+msgstr "Pääte vaatii suuremman näytön"
 
 #: src/components/form/ArrayField.tsx:67
 msgid ""
@@ -1407,6 +1406,7 @@ msgid "Bridge ports"
 msgstr "Sillan portit"
 
 #: src/components/network/ConnectionDetails.tsx:218 src/utils/network.ts:202
+#, fuzzy
 msgid "VLAN"
 msgstr "VLAN"
 
@@ -1417,6 +1417,7 @@ msgstr "VLAN-tiedot"
 #. TRANSLATORS: label for the VLAN ID field.
 #: src/components/network/ConnectionDetails.tsx:221
 #: src/components/network/connection-form/VlanFields.tsx:117
+#, fuzzy
 msgid "VLAN ID"
 msgstr "VLAN ID"
 
@@ -1500,7 +1501,7 @@ msgstr "Muokkaa yhteysasetuksia"
 #: src/components/network/ConnectionDetails.tsx:422
 #, fuzzy
 msgid "Binding"
-msgstr "Sidotaan"
+msgstr "Sidonta"
 
 #: src/components/network/ConnectionDetails.tsx:427
 msgid "Controller"
