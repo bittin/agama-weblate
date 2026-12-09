@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-09 16:14+0000\n"
+"PO-Revision-Date: 2026-12-09 17:17+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -1860,7 +1860,7 @@ msgstr "Tunnista yhteyslaite sen fyysisestä osoitteesta"
 #. TRANSLATORS: label for the device binding dropdown.
 #: src/components/network/connection-form/BindingModeSelector.tsx:68
 msgid "Device binding"
-msgstr "Laitteen sitominen"
+msgstr "Laitteen sidonta"
 
 #. TRANSLATORS: label for the network interface name field.
 #. TRANSLATORS: accessible label for the device selector. MAC address refers
@@ -2494,8 +2494,8 @@ msgstr "DHCP, %s"
 #, javascript-format
 msgid "Configured with %d connection"
 msgid_plural "Configured with %d connections"
-msgstr[0] "Määritettiin %d yhteydellä"
-msgstr[1] "Määritettiin %d yhteydellä"
+msgstr[0] "Määritetty %d yhteydellä"
+msgstr[1] "Määritetty %d yhteydellä"
 
 #. TRANSLATORS: Network summary title when no network has been configured
 #: src/components/overview/NetworkSummary.tsx:118
@@ -2540,7 +2540,7 @@ msgstr "Tuotetta ei löytynyt"
 msgid ""
 "The product was not found in the repositories so it is not possible to "
 "proceed with the installation."
-msgstr "Tuotetta ei löytynyt asennuslähteistä, joten asennusta ei voida jatkaa."
+msgstr "Tuotetta ei löytynyt asennuslähteistä, joten asennusta ei voi jatkaa."
 
 #: src/components/overview/RegistrationSummary.tsx:36
 msgid "Registered without a code"
@@ -2736,7 +2736,7 @@ msgstr "Järjestelmä"
 #: src/components/overview/UsersSummary.tsx:64
 #, javascript-format
 msgid "Public key provided for %s"
-msgstr "Julkinen avain annettu %s:lle"
+msgstr "Julkinen avain toimitettu %s:lle"
 
 #. TRANSLATORS: %s is either "root" or a username like 'jdoe'
 #: src/components/overview/UsersSummary.tsx:75
@@ -2758,17 +2758,18 @@ msgstr "Käytetään %s- ja %s-tilejä"
 #. TRANSLATORS: both user accounts have SSH public keys configured
 #: src/components/overview/UsersSummary.tsx:127
 msgid "Public key provided for both"
-msgstr "Julkinen avain annettu molemmille"
+msgstr "Julkinen avain toimitettu molemmille"
 
 #. TRANSLATORS: SSH public key is configured for a single account
 #: src/components/overview/UsersSummary.tsx:130
 msgid "Public key provided"
-msgstr "Julkinen avain annettu"
+msgstr "Julkinen avain toimitettu"
 
 #. TRANSLATORS: warning when root account has no SSH public key configured
 #: src/components/overview/UsersSummary.tsx:140
 msgid "No public key provided, SSH login might be restricted"
-msgstr "Julkista avainta ei ole annettu, SSH-kirjautumista voi olla rajoitettu"
+msgstr ""
+"Julkista avainta ei ole toimitettu, SSH-kirjautumista voi olla rajoitettu"
 
 #. TRANSLATORS: section title for user authentication configuration
 #: src/components/overview/UsersSummary.tsx:157
@@ -3222,7 +3223,7 @@ msgstr ""
 #. TRANSLATORS: empty state title when software cannot be selected
 #: src/components/software/PatternSelectionUnavailable.tsx:59
 msgid "Software selection is not available"
-msgstr "Valittua ohjelmistoa ei ole saatavilla"
+msgstr "Ohjelmistovalinta ei ole käytettävissä"
 
 #. TRANSLATORS: link to go to registration settings
 #: src/components/software/PatternSelectionUnavailable.tsx:69
@@ -3486,7 +3487,7 @@ msgstr ""
 
 #: src/components/storage/BootSelectionPage.tsx:228
 msgid "Choose a disk for placing the boot loader"
-msgstr "Valitse levy jolle käynnistyslatain asennetaan"
+msgstr "Valitse levy, jolle käynnistyslataaja asennetaan"
 
 #: src/components/storage/BootSelectionPage.tsx:251
 msgid "Do not configure"
@@ -3541,15 +3542,15 @@ msgstr "Kaikki saatavilla olevat levyt ovat jo käytössä"
 #, javascript-format
 msgid "Extend the installation beyond the currently selected device"
 msgid_plural "Extend the installation beyond the current %d devices"
-msgstr[0] "Laajenna asennusta käyttämään muutakin kuin nykyistä laitetta"
-msgstr[1] "Laajenna asennusta käyttämään muutakin kuin nykyisiä %d laitteita"
+msgstr[0] "Laajenna asennusta tällä hetkellä valitun laitteen ulkopuolelle"
+msgstr[1] "Laajenna asennusta nykyisen %d laitteen ulkopuolelle"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:83
 #, javascript-format
 msgid "Extend the installation beyond the currently selected disk"
 msgid_plural "Extend the installation beyond the current %d disks"
-msgstr[0] "Laajenna asennusta käyttämään muutakin kuin nykyistä levyä"
-msgstr[1] "Laajenna asennusta käyttämään muutakin kuin nykyisiä %d levyjä"
+msgstr[0] "Laajenna asennusta tällä hetkellä valitun levyn ulkopuolelle"
+msgstr[1] "Laajenna asennusta nykyisen %d levyn ulkopuolelle"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:91
 msgid "Start configuring a basic installation"
