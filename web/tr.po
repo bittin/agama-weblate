@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-08-25 15:33+0000\n"
-"Last-Translator: Efe Mert <efemert1@proton.me>\n"
+"PO-Revision-Date: 2026-12-10 14:16+0000\n"
+"Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Turkish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "tr/>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -6054,8 +6054,7 @@ msgstr "Mantıksal birimde silinecek"
 msgid ""
 "Logical volumes that are not reused will be removed and that data will be "
 "lost."
-msgstr ""
-"Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
+msgstr "Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
 
 #: src/components/storage/utils/volume-group.tsx:122
 #, fuzzy
