@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-12-09 16:14+0000\n"
+"PO-Revision-Date: 2026-12-10 17:22+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -536,7 +536,7 @@ msgstr "NTP"
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:49
 msgid "Hostname"
-msgstr "Isäntänimi"
+msgstr "Verkkonimi"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:51
@@ -916,7 +916,7 @@ msgstr "Määritetään etäyhteyttä"
 
 #: agama-manager/src/actions.rs:414
 msgid "Setting up the hostname"
-msgstr "Asetetaan isäntänimi"
+msgstr "Asetetaan verkkonimi"
 
 #: agama-manager/src/actions.rs:425
 msgid "Setting up the network proxy"
