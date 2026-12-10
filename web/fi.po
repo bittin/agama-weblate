@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-10 17:22+0000\n"
+"PO-Revision-Date: 2026-12-10 18:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -1319,35 +1319,30 @@ msgstr "Ei verkkoa saatavilla"
 
 # PL
 #: src/components/network/ConnectionDetails.tsx:146 src/utils/network.ts:200
-#, fuzzy
 msgid "Bond"
-msgstr "Liitos"
+msgstr "Sidos"
 
 #: src/components/network/ConnectionDetails.tsx:147
-#, fuzzy
 msgid "Bond details"
-msgstr "Liitoksen tiedot"
+msgstr "Sidoksen tiedot"
 
 #. TRANSLATORS: label for the bond mode field.
 #: src/components/network/ConnectionDetails.tsx:149
 #: src/components/network/connection-form/BondFields.tsx:85
-#, fuzzy
 msgid "Bond mode"
-msgstr "Liitostila"
+msgstr "Sidontatila"
 
 #. TRANSLATORS: label for the bond options field.
 #: src/components/network/ConnectionDetails.tsx:155
 #: src/components/network/connection-form/BondFields.tsx:96
-#, fuzzy
 msgid "Bond options"
-msgstr "Liitosvalinnat"
+msgstr "Sidoksen valinnat"
 
 #. TRANSLATORS: label for the bond ports field.
 #: src/components/network/ConnectionDetails.tsx:161
 #: src/components/network/connection-form/BondFields.tsx:112
-#, fuzzy
 msgid "Bond ports"
-msgstr "Liitoksen portit"
+msgstr "Sidoksen portit"
 
 #: src/components/network/ConnectionDetails.tsx:175 src/utils/network.ts:201
 msgid "Bridge"
@@ -1466,6 +1461,7 @@ msgstr "Laitteen tiedot"
 #. TRANSLATORS: table header for an iSCSI targets table
 #: src/components/network/ConnectionDetails.tsx:325
 #: src/components/storage/iscsi/TargetsTable.tsx:454
+#, fuzzy
 msgid "Interface"
 msgstr "Liitäntä"
 
@@ -1499,7 +1495,6 @@ msgid "Edit connection settings"
 msgstr "Muokkaa yhteysasetuksia"
 
 #: src/components/network/ConnectionDetails.tsx:422
-#, fuzzy
 msgid "Binding"
 msgstr "Sidonta"
 
@@ -1596,7 +1591,6 @@ msgstr "Tyyppi"
 #: src/components/network/ConnectionsTable.tsx:160
 #: src/components/network/ConnectionsTable.tsx:294
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:168
-#, fuzzy
 msgid "State"
 msgstr "Tila"
 
@@ -1722,10 +1716,10 @@ msgstr "Muuta suodattimia ja yritä uudelleen."
 #. is displayed as a link. Keep the brackets to ensure the link works
 #. correctly.
 #: src/components/network/FormattedIpsList.tsx:74
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s, %2$s and [%3$d more]"
 msgid_plural "%1$s, %2$s and [%3$d more]"
-msgstr[0] "%1$s, %2$s ja [%3$d muuta]"
+msgstr[0] "%1$s, %2$s ja [%3$d muu]"
 msgstr[1] "%1$s, %2$s ja [%3$d muuta]"
 
 #. TRANSLATORS: Displays a single IP address (either IPv4 or IPv6) with
@@ -1734,10 +1728,10 @@ msgstr[1] "%1$s, %2$s ja [%3$d muuta]"
 #. wrapped in square brackets [] is displayed as a link. Keep the brackets
 #. to ensure the link works correctly.
 #: src/components/network/FormattedIpsList.tsx:82
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s and [%2$d more]"
 msgid_plural "%1$s and [%2$d more]"
-msgstr[0] "%1$s ja [%2$d muuta]"
+msgstr[0] "%1$s ja [%2$d muu]"
 msgstr[1] "%1$s ja [%2$d muuta]"
 
 #. TRANSLATORS: Displays first IPv4 and IPv6 when both are present.
@@ -1889,9 +1883,8 @@ msgstr "Esim. downdelay=0, primary=eth1, miimon=100, lacp_rate=fast"
 #. TRANSLATORS: title of the dialog for picking the ports of a bond
 #. among the devices found in the system.
 #: src/components/network/connection-form/BondFields.tsx:117
-#, fuzzy
 msgid "Select bond ports"
-msgstr "Valitse liitoksen portit"
+msgstr "Valitse sidoksen portit"
 
 #. TRANSLATORS: NTP mode option
 #. TRANSLATORS: option for the VLAN protocol selector when no specific protocol is chosen.
@@ -2316,17 +2309,17 @@ msgstr "Laitteen nimi vaaditaan"
 #. TRANSLATORS: validation error for the bond mode name field.
 #: src/components/network/connection-form/validations.ts:263
 msgid "Bond mode is required"
-msgstr "Liitäntätila vaaditaan"
+msgstr "Sidontatila vaaditaan"
 
 #. TRANSLATORS: validation error for the bond ports field.
 #: src/components/network/connection-form/validations.ts:268
 msgid "At least one bond port is required"
-msgstr "Vähintään yksi liitäntäportti vaaditaan"
+msgstr "Vähintään yksi sidoksen portti vaaditaan"
 
 #. TRANSLATORS: validation error for the bridge ports field.
 #: src/components/network/connection-form/validations.ts:292
 msgid "At least one bridge port is required"
-msgstr "Vähintään yksi siltaportti vaaditaan"
+msgstr "Vähintään yksi sillan portti vaaditaan"
 
 #: src/components/network/connection-form/validations.ts:301
 msgid "Priority must be between 0 and 61440"
@@ -2827,7 +2820,7 @@ msgstr "Sähköposti"
 
 #: src/components/product/ProductRegistrationPage.tsx:110
 msgid "Hostname cannot be changed after registration"
-msgstr "Isäntänimeä ei voi muuttaa rekisteröinnin jälkeen"
+msgstr "Verkkonimeä ei voi muuttaa rekisteröinnin jälkeen"
 
 #. TRANSLATORS: %s will be replaced with the hostname value
 #: src/components/product/ProductRegistrationPage.tsx:119
@@ -5128,7 +5121,7 @@ msgstr "Kohdetta ei löytynyt"
 #: src/components/storage/iscsi/TargetLoginPage.tsx:312
 #, javascript-format
 msgid "%s at portal %s does not exist or cannot be reached."
-msgstr "%s portaalissa %s ei ole olemassa tai sitä ei voida tavoittaa."
+msgstr "%s portaalissa %s ei ole olemassa tai sitä ei voi tavoittaa."
 
 #: src/components/storage/iscsi/TargetLoginPage.tsx:316
 #, fuzzy
@@ -6160,7 +6153,7 @@ msgstr "Järjestelmäasetuksia ei voitu päivittää"
 #: src/components/system/system-form/HostnameFields.tsx:44
 msgid "Hostname is dynamic and [may change after a reboot or network update]."
 msgstr ""
-"Isäntänimi on dynaaminen ja [voi muuttua uudelleenkäynnistyksen tai "
+"Verkkonimi on dynaaminen ja [voi muuttua uudelleenkäynnistyksen tai "
 "verkkopäivityksen jälkeen]."
 
 #. TRANSLATORS: helper text for static hostname input.
@@ -6168,7 +6161,7 @@ msgstr ""
 #: src/components/system/system-form/HostnameFields.tsx:47
 msgid "Hostname [will remain unchanged] across reboots and network changes."
 msgstr ""
-"Isäntänimi [pysyy muuttumattomana] uudelleenkäynnistyksistä ja "
+"Verkkonimi [pysyy muuttumattomana] uudelleenkäynnistyksistä ja "
 "verkkomuutoksista huolimatta."
 
 #. TRANSLATORS: hostname mode option
@@ -6194,15 +6187,15 @@ msgstr "Aseta manuaalisesti"
 #. TRANSLATORS: alert title warning about registered hostname not changing
 #: src/components/system/system-form/HostnameFields.tsx:187
 msgid "Registered hostname will not change"
-msgstr "Rekisteröity isäntänimi ei muutu"
+msgstr "Rekisteröity verkkonimi ei muutu"
 
 #: src/components/system/system-form/HostnameFields.tsx:192
 msgid ""
 "The product is already registered. Hostname changes will not affect the "
 "hostname stored at the registration server."
 msgstr ""
-"Tuote on jo rekisteröity. Isäntänimen muutokset eivät vaikuta "
-"rekisteröintipalvelimelle tallennettuun isäntänimeen."
+"Tuote on jo rekisteröity. Verkkonimen muutokset eivät vaikuta "
+"rekisteröintipalvelimelle tallennettuun verkkonimeen."
 
 #. TRANSLATORS: fieldset legend for NTP configuration
 #: src/components/system/system-form/NtpFields.tsx:47
@@ -6237,7 +6230,7 @@ msgid ""
 "Hostnames, IP addresses, or fully qualified domain names (FQDNs). E.g., "
 "pool.ntp.org"
 msgstr ""
-"Isäntänimet, IP-osoitteet tai täysin määritellyt verkkotunnukset (FQDN). "
+"Verkkonimet, IP-osoitteet tai täysin määritellyt verkkotunnukset (FQDN). "
 "Esim. pool.ntp.org"
 
 #. TRANSLATORS: validation error for an invalid NTP server address entry
@@ -6247,11 +6240,11 @@ msgstr "Virheellinen NTP-palvelimen osoite"
 
 #: src/components/system/system-form/fields.ts:133
 msgid "Enter a hostname value."
-msgstr "Syötä isäntänimen arvo."
+msgstr "Syötä verkkonimen arvo."
 
 #: src/components/system/system-form/fields.ts:134
 msgid "Invalid hostname value."
-msgstr "Virheellinen isäntänimen arvo."
+msgstr "Virheellinen verkkonimen arvo."
 
 #. TRANSLATORS: validation error when no NTP servers are provided in custom mode
 #: src/components/system/system-form/fields.ts:151
