@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
 "PO-Revision-Date: 2026-12-10 14:19+0000\n"
-"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Lao <https://l10n.opensuse.org/projects/agama/agama-web/lo/>\n"
 "Language: lo\n"
 "MIME-Version: 1.0\n"
@@ -358,7 +358,8 @@ msgstr ""
 msgid ""
 "Once a product is selected, its language and region settings may offer more "
 "options to choose from."
-msgstr "ການຕັ້ງຄ່າ [ພາສາ ແລະ ພາກພື້ນ] ສຳລັບຜະລິດຕະພັນອາດມີຕົວເລືອກໃຫ້ເລືອກຫຼາຍຂຶ້ນ."
+msgstr ""
+"ການຕັ້ງຄ່າ [ພາສາ ແລະ ພາກພື້ນ] ສຳລັບຜະລິດຕະພັນອາດມີຕົວເລືອກໃຫ້ເລືອກຫຼາຍຂຶ້ນ."
 
 #. TRANSLATORS: button to save the localization settings
 #. TRANSLATORS: button to save system settings changes
