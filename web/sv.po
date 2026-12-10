@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-11-26 07:13+0000\n"
+"PO-Revision-Date: 2026-12-10 14:15+0000\n"
 "Last-Translator: Luna  Jernberg <bittin@opensuse.org>\n"
 "Language-Team: Swedish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -3916,8 +3916,7 @@ msgid "The configuration must be adapted to address the following issue:"
 msgid_plural ""
 "The configuration must be adapted to address the following issues:"
 msgstr[0] "Konfigurationen måste anpassas för att åtgärda följande problem:"
-msgstr[1] ""
-"Konfigurationen måste anpassas för att åtgärda dessa följande problem:"
+msgstr[1] "Konfigurationen måste anpassas för att åtgärda dessa följande problem:"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -4845,8 +4844,7 @@ msgstr "Välj enheter för att utföra massåtgärder"
 msgid "1 device selected. Use the actions toolbar to apply changes."
 msgid_plural "%s devices selected. Use the actions toolbar to apply changes."
 msgstr[0] "1 vald enhet. Använd åtgärdsfältet för att tillämpa ändringarna."
-msgstr[1] ""
-"%s valda enheter. Använd åtgärdsfältet för att tillämpa ändringarna."
+msgstr[1] "%s valda enheter. Använd åtgärdsfältet för att tillämpa ändringarna."
 
 #. TRANSLATORS: message announced to screen reader users when no devices
 #. are selected.
@@ -5287,8 +5285,7 @@ msgstr "Partition"
 #: src/components/storage/partition-form/PartitionFields.tsx:72
 #, javascript-format
 msgid "New partition. There are no available existing partitions on %s."
-msgstr ""
-"Ny partition. Det finns inga tillgängliga befintliga partitioner på %s."
+msgstr "Ny partition. Det finns inga tillgängliga befintliga partitioner på %s."
 
 #: src/components/storage/partition-form/PartitionFields.tsx:85
 msgid "New partition"
@@ -5755,8 +5752,7 @@ msgstr "Vissa partitioner kan krympas"
 #: src/components/storage/utils/drive.tsx:73
 #: src/components/storage/utils/volume-group.tsx:63
 msgid "All content not configured to be mounted will be deleted"
-msgstr ""
-"Allt innehåll som inte är konfigurerat för montering kommer att raderas"
+msgstr "Allt innehåll som inte är konfigurerat för montering kommer att raderas"
 
 #: src/components/storage/utils/drive.tsx:74
 #: src/components/storage/utils/volume-group.tsx:64
