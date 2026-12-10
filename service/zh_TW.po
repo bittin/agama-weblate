@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-06-25 09:55+0000\n"
+"PO-Revision-Date: 2026-12-10 14:17+0000\n"
 "Last-Translator: Grace Yu <grace.yu@excel-gits.com>\n"
 "Language-Team: Chinese (Taiwan) <https://l10n.opensuse.org/projects/agama/"
 "agama-service-master/zh_TW/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -285,8 +285,8 @@ msgid ""
 "The device '%{parent_name}' cannot be formatted because it is a physical "
 "volume of the reused LVM volume group '%{reused_name}'"
 msgstr ""
-"無法格式化裝置 '%{parent_name}'，因為它是複用 LVM 磁碟區群組 '%"
-"{reused_name}' 的實體磁碟區"
+"無法格式化裝置 '%{parent_name}'，因為它是複用 LVM 磁碟區群組 '%{reused_name}"
+"' 的實體磁碟區"
 
 #. Issue if the member device is deleted.
 #.
@@ -297,8 +297,7 @@ msgstr ""
 msgid ""
 "The device '%{member_name}' cannot be deleted because it is part of the "
 "reused MD RAID '%{reused_name}'"
-msgstr ""
-"無法刪除裝置 '%{member_name}'，因為它是複用 MD RAID '%{reused_name}' 的一部分"
+msgstr "無法刪除裝置 '%{member_name}'，因為它是複用 MD RAID '%{reused_name}' 的一部分"
 
 #. TRANSLATORS: %{member_name} and %{reused_name} are replaced by device names (e.g.,
 #. "/dev/vda", "/dev/md0").
@@ -356,8 +355,8 @@ msgid ""
 "The device '%{member_name}' cannot be formatted because it is a physical "
 "volume of the reused LVM volume group '%{reused_name}'"
 msgstr ""
-"無法格式化裝置 '%{member_name}'，因為它是複用 LVM 磁碟區群組 '%"
-"{reused_name}' 的實體磁碟區"
+"無法格式化裝置 '%{member_name}'，因為它是複用 LVM 磁碟區群組 '%{reused_name}"
+"' 的實體磁碟區"
 
 #. Issue if the device member is partitioned.
 #.
@@ -392,8 +391,7 @@ msgstr ""
 msgid ""
 "The device '%{member_name}' cannot be used because it is part of the reused "
 "MD RAID '%{reused_name}'"
-msgstr ""
-"無法使用裝置 '%{member_name}'，因為它是複用 MD RAID '%{reused_name}' 的一部分"
+msgstr "無法使用裝置 '%{member_name}'，因為它是複用 MD RAID '%{reused_name}' 的一部分"
 
 #. TRANSLATORS: %{member_name} and %{reused_name} are replaced by device names (e.g.,
 #. "/dev/vda", "/dev/md0").
