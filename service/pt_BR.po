@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-06-21 19:12+0000\n"
+"PO-Revision-Date: 2026-12-10 14:17+0000\n"
 "Last-Translator: Samanta Magalhaes <samanta_texttrans@outlook.com>\n"
 "Language-Team: Portuguese (Brazil) <https://l10n.opensuse.org/projects/agama/"
 "agama-service-master/pt_BR/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -201,8 +201,7 @@ msgstr "%{crypt_method} não está disponível neste sistema."
 #: service/lib/agama/storage/config_checkers/encryption.rb:112
 #, perl-brace-format
 msgid "%{crypt_method} is not suitable for a device different to swap."
-msgstr ""
-"%{crypt_method} não é adequado para trocar em um dispositivo diferente."
+msgstr "%{crypt_method} não é adequado para trocar em um dispositivo diferente."
 
 #. TRANSLATORS: %{crypt_method} is the identifier of the method to encrypt the device
 #. (e.g., "luks1", "random swap") and %{bootloader} by a bootloader name (e.g.,
