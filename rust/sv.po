@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 13:05+0000\n"
-"PO-Revision-Date: 2026-11-26 07:14+0000\n"
+"PO-Revision-Date: 2026-12-10 14:18+0000\n"
 "Last-Translator: Luna  Jernberg <bittin@opensuse.org>\n"
 "Language-Team: Swedish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: agama-autoinstall/src/auto_loader.rs:167
 msgid ""
@@ -341,8 +341,8 @@ msgid ""
 "\"agama config\" commands."
 msgstr ""
 "Schema finns tillgängligt på /usr/share/agama/openapi/nightly/schemas/"
-"config.schema.json. Obs: Validering utförs alltid som en del av alla andra "
-"”agama config\" kommandon."
+"config.schema.json. Obs: Validering utförs alltid som en del av alla andra ”"
+"agama config\" kommandon."
 
 #. TRANSLATORS: CLI help for: agama config validate <URL_OR_PATH>
 #: agama-cli/src/config.rs:129
