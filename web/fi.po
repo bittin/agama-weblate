@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-10 19:14+0000\n"
+"PO-Revision-Date: 2026-12-10 20:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3601,7 +3601,7 @@ msgstr "Määritä iSCSI"
 #: src/components/storage/ConnectedDevicesMenu.tsx:63
 #: src/components/storage/ProposalPage.tsx:166
 msgid "Activate zFCP disks"
-msgstr "Aktivoi zFCP-levyt"
+msgstr "Aktivoi zFCP-levyjä"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:65
 msgid "Configure zFCP"
@@ -6072,7 +6072,7 @@ msgstr "zFCP"
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:192
 #: src/components/storage/zfcp/ZFCPPage.tsx:104
 msgid "Activate controllers"
-msgstr "Aktivoi ohjaimet"
+msgstr "Aktivoi ohjaimia"
 
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:58 src/utils/network.ts:65
 msgid "Activated"
@@ -6133,7 +6133,7 @@ msgstr "Järjestelmässä on deaktivoitu zFCP-ohjain."
 #: src/components/storage/zfcp/ZFCPPage.tsx:81
 #, javascript-format
 msgid "There are %s deactivated zFCP controllers."
-msgstr "On olemassa deaktivoituja zFCP-ohjaimia."
+msgstr "Järjestelmässä on %s deaktivoitua zFCP-ohjainta."
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:85
 msgid "All the available zFCP controllers are already activated."
