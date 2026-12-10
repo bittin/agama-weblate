@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
 "PO-Revision-Date: 2026-12-10 14:17+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"Last-Translator: Natasha Ament <stacheldrahtje@ament-teusink.eu>\n"
 "Language-Team: Dutch <https://l10n.opensuse.org/projects/agama/agama-service-"
 "master/nl/>\n"
 "Language: nl\n"
@@ -230,8 +230,7 @@ msgstr "Ontbrekend bestandssysteem voor '%s'"
 #: service/lib/agama/storage/config_checkers/filesystem.rb:98
 #, perl-brace-format
 msgid "The file system type '%{filesystem}' is not suitable for '%{path}'"
-msgstr ""
-"Het bestandssysteemtype '%{filesystem}' is niet geschikt voor '%{path}'"
+msgstr "Het bestandssysteemtype '%{filesystem}' is niet geschikt voor '%{path}'"
 
 #. TRANSLATORS: %s is the replaced by a device alias (e.g., "pv1").
 #: service/lib/agama/storage/config_checkers/logical_volume.rb:100
