@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
 "PO-Revision-Date: 2026-12-10 14:18+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"Last-Translator: Efstathios Iosifidis <eiosifidis@yandex.com>\n"
 "Language-Team: Greek <https://l10n.opensuse.org/projects/agama/agama-web/el/>"
 "\n"
 "Language: el\n"
@@ -4426,8 +4426,8 @@ msgstr "Επαναφορά προεπιλογών"
 msgid ""
 "Changes in these settings will immediately update the 'Result' section below."
 msgstr ""
-"Οι αλλαγές σε αυτές τις ρυθμίσεις θα ενημερώσουν αμέσως την ενότητα "
-"«Αποτέλεσμα» παρακάτω."
+"Οι αλλαγές σε αυτές τις ρυθμίσεις θα ενημερώσουν αμέσως την ενότητα «"
+"Αποτέλεσμα» παρακάτω."
 
 #: src/components/storage/ProposalPage.tsx:233
 msgid "Installation devices"
@@ -4453,8 +4453,7 @@ msgstr "Αναμονή για πληροφορίες σχετικά με τη δ
 #, javascript-format
 msgid "There is %d destructive action planned affecting %s"
 msgid_plural "There are %d destructive actions planned affecting %s"
-msgstr[0] ""
-"Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
+msgstr[0] "Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
 msgstr[1] ""
 "Υπάρχουν %d προγραμματισμένες καταστροφικές ενέργειες που επηρεάζουν το %s"
 
@@ -4474,8 +4473,8 @@ msgid ""
 "Result of applying the configuration described at the 'Settings' section "
 "above."
 msgstr ""
-"Αποτέλεσμα της εφαρμογής της διαμόρφωσης που περιγράφεται στην ενότητα "
-"«Ρυθμίσεις» παραπάνω."
+"Αποτέλεσμα της εφαρμογής της διαμόρφωσης που περιγράφεται στην ενότητα «"
+"Ρυθμίσεις» παραπάνω."
 
 #: src/components/storage/ProposalResultSection.tsx:140
 msgid ""
@@ -4609,8 +4608,7 @@ msgstr "Οι κατατμήσεις που απαιτούνται για την 
 #: src/components/storage/SearchedDeviceMenu.tsx:209
 #: src/components/storage/SearchedVolumeGroupMenu.tsx:118
 msgid "Partitions needed for booting will also be adapted"
-msgstr ""
-"Οι κατατμήσεις που απαιτούνται για την εκκίνηση θα προσαρμοστούν επίσης"
+msgstr "Οι κατατμήσεις που απαιτούνται για την εκκίνηση θα προσαρμοστούν επίσης"
 
 #: src/components/storage/SearchedDeviceMenu.tsx:262
 msgid "Change device menu"
