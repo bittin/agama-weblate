@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-07-27 04:12+0000\n"
+"PO-Revision-Date: 2026-12-10 14:17+0000\n"
 "Last-Translator: Grace Yu <grace.yu@excel-gits.com>\n"
 "Language-Team: Chinese (Taiwan) <https://l10n.opensuse.org/projects/agama/"
 "agama-web/zh_TW/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.7.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -1182,8 +1182,7 @@ msgstr ""
 msgid ""
 "These are the settings for the product to install. The installer language "
 "can be adjusted using the [language] option at the top bar."
-msgstr ""
-"以下為待安裝產品的相關設定。您可以透過頂部列的[語言]選項，調整安裝程式語言。"
+msgstr "以下為待安裝產品的相關設定。您可以透過頂部列的[語言]選項，調整安裝程式語言。"
 
 #. TRANSLATORS: error message when the localization update request fails
 #: src/components/l10n/l10n-form/Form.tsx:93
@@ -3377,8 +3376,8 @@ msgid ""
 "Partitions to boot will be set up if needed at the installation disk. "
 "Currently %1$s, based on the location of the %2$s file system."
 msgstr ""
-"將視需要根據 %2$s 檔案系統所在位置，在安裝磁碟 (目前為 %1$s) 中設定開機分割"
-"區。"
+"將視需要根據 %2$s 檔案系統所在位置，在安裝磁碟 (目前為 %1$s) 中設定開機分割區"
+"。"
 
 #: src/components/storage/BootSection.tsx:66
 msgid "No partitions will be automatically configured for booting."
@@ -3395,8 +3394,7 @@ msgstr "將視需要在 %s 中設定開機分割區。"
 msgid ""
 "To ensure the new system is able to boot, the installer may need to create "
 "or configure some partitions in the appropriate disk."
-msgstr ""
-"為確保新系統能夠開機，安裝程式可能需要在適當的磁碟中建立或設定一些分割區。"
+msgstr "為確保新系統能夠開機，安裝程式可能需要在適當的磁碟中建立或設定一些分割區。"
 
 #: src/components/storage/BootSelectionPage.tsx:184
 #: src/components/storage/ProposalPage.tsx:251
@@ -4502,8 +4500,7 @@ msgstr "該儲存組態有效 (請參閱下面的結果)，但使用了此介面
 msgid ""
 "You can proceed to install with the current settings or you may want to "
 "discard the configuration and start from scratch with a simple one."
-msgstr ""
-"您可以採用目前設定繼續安裝，也可以捨棄該組態，並採用簡單的組態從頭開始。"
+msgstr "您可以採用目前設定繼續安裝，也可以捨棄該組態，並採用簡單的組態從頭開始。"
 
 #: src/components/storage/UnusedMenu.tsx:69
 msgid "Use the disk without partitions"
@@ -5313,32 +5310,28 @@ msgstr "可動態調整，考量因素包括系統中的 RAM 容量以及 Btrfs 
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "presence of a separate file system for %s."
-msgstr ""
-"可動態調整，考量因素包括系統中的 RAM 容量以及 %s 是否存在單獨的檔案系統。"
+msgstr "可動態調整，考量因素包括系統中的 RAM 容量以及 %s 是否存在單獨的檔案系統。"
 
 #: src/components/storage/shared/SizeFields.tsx:182
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "presence of separate file systems for %s."
-msgstr ""
-"可動態調整，考量因素包括系統中的 RAM 容量以及 %s 是否存在單獨的檔案系統。"
+msgstr "可動態調整，考量因素包括系統中的 RAM 容量以及 %s 是否存在單獨的檔案系統。"
 
 #: src/components/storage/shared/SizeFields.tsx:193
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of a separate file system for %s."
-msgstr ""
-"可動態調整，考量因素包括 Btrfs 快照的使用情況以及 %s 是否存在單獨的檔案系統。"
+msgstr "可動態調整，考量因素包括 Btrfs 快照的使用情況以及 %s 是否存在單獨的檔案系統。"
 
 #: src/components/storage/shared/SizeFields.tsx:203
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of separate file systems for %s."
-msgstr ""
-"可動態調整，考量因素包括 Btrfs 快照的使用情況以及 %s 是否存在單獨的檔案系統。"
+msgstr "可動態調整，考量因素包括 Btrfs 快照的使用情況以及 %s 是否存在單獨的檔案系統。"
 
 #: src/components/storage/shared/SizeFields.tsx:209
 msgid "Can be dynamically adjusted based on the usage of Btrfs snapshots."
@@ -6058,8 +6051,7 @@ msgstr "管理員帳戶"
 msgid ""
 "Sets up a main login account. It can run administrator commands using [sudo] "
 "but is separate from the root account."
-msgstr ""
-"設定主登入帳戶。該帳戶可透過 [sudo] 執行管理員指令，但與 root 帳戶相互獨立。"
+msgstr "設定主登入帳戶。該帳戶可透過 [sudo] 執行管理員指令，但與 root 帳戶相互獨立。"
 
 #. TRANSLATORS: checkbox label to enable first user definition
 #: src/components/users/authentication-form/FirstUserFields.tsx:106
