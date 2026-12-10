@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-12-10 17:22+0000\n"
+"PO-Revision-Date: 2026-12-10 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
@@ -241,7 +241,7 @@ msgstr "MD RAID -jäsenlaitetta aliaksella ”%s” ei ole"
 #. @return [Issue, nil]
 #: service/lib/agama/storage/config_checkers/md_raid.rb:115
 msgid "There is a MD RAID without level"
-msgstr "MD RAID ilman määritettyä tasoa havaittu"
+msgstr "Järjestelmässä on MD RAID ilman määritettyä tasoa"
 
 #. Issue if the MD RAID does not contain enough member devices.
 #.
@@ -444,7 +444,7 @@ msgstr "laite"
 #. @return [Issue, nil]
 #: service/lib/agama/storage/config_checkers/volume_group.rb:85
 msgid "There is a volume group without name"
-msgstr "Nimetön taltioryhmä löytynyt"
+msgstr "Järjestelmässä on nimetön taltioryhmä"
 
 #. TRANSLATORS: %s is the replaced by a device alias (e.g., "pv1").
 #: service/lib/agama/storage/config_checkers/volume_group.rb:117
