@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-10 08:14+0000\n"
+"PO-Revision-Date: 2026-12-10 17:22+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2356,7 +2356,7 @@ msgstr "VLAN ID:n on oltava välillä 0–4094"
 #: src/components/overview/HostnameSummary.tsx:47
 #: src/components/system/system-form/HostnameFields.tsx:109
 msgid "Hostname"
-msgstr "Isäntänimi"
+msgstr "Verkkonimi"
 
 #: src/components/overview/HostnameSummary.tsx:55
 msgid "Temporary name that may change after reboot or network changes"
@@ -3599,7 +3599,7 @@ msgstr "Lisää tallenustilavalintoja"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:55
 msgid "Discover and connect to iSCSI targets"
-msgstr "Löydä ja yhdistä iSCSI-kohteita"
+msgstr "Etsi ja yhdistä iSCSI-kohteita"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:57
 msgid "Configure iSCSI"
@@ -5058,7 +5058,7 @@ msgstr "Alullepanijan salasana"
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:271
 #: src/components/storage/iscsi/InitiatorSection.tsx:64
 msgid "Discover targets"
-msgstr "Löydä kohteita"
+msgstr "Etsi kohteita"
 
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:52
 msgid "The initiator name cannot be blank"
@@ -5179,7 +5179,7 @@ msgstr "Kohteita ei ole löydetty eikä määritetty."
 
 #: src/components/storage/iscsi/TargetsTable.tsx:349
 msgid "Perform a discovery to find available iSCSI targets."
-msgstr "Suorita iSCSI-etsintä löytääksesi käytettävissä olevat iSCSI-kohteet."
+msgstr "Suorita haku löytääksesi käytettävissä olevat iSCSI-kohteet."
 
 #: src/components/storage/iscsi/TargetsTable.tsx:358
 msgid "No targets matches filters"
@@ -5766,7 +5766,7 @@ msgstr "Osio saatetaan poistaa"
 
 #: src/components/storage/utils/drive.tsx:47
 msgid "Some partitions may be deleted"
-msgstr "Osioita saatetaan poistaa"
+msgstr "Joitain osioita saatetaan poistaa"
 
 #: src/components/storage/utils/drive.tsx:58
 msgid "A partition may be shrunk"
