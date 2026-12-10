@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
 "PO-Revision-Date: 2026-12-10 14:17+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"Last-Translator: Agurzil usaka <massi90.anzar@gmail.com>\n"
 "Language-Team: Kabyle <https://l10n.opensuse.org/projects/agama/agama-web/"
 "kab/>\n"
 "Language: kab\n"
@@ -2369,8 +2369,7 @@ msgstr "Isem n usenftaɣ"
 
 #: src/components/overview/HostnameSummary.tsx:55
 msgid "Temporary name that may change after reboot or network changes"
-msgstr ""
-"Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
+msgstr "Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
 
 #. TRANSLATORS: Confirmation dialog title. %s is replaced with the product name (e.g., "openSUSE Leap")
 #: src/components/overview/InstallButton.tsx:64
