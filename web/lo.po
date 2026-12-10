@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
 "PO-Revision-Date: 2026-12-10 14:19+0000\n"
-"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
+"Last-Translator: Background update <noreply-weblate-update@weblate.org>\n"
 "Language-Team: Lao <https://l10n.opensuse.org/projects/agama/agama-web/lo/>\n"
 "Language: lo\n"
 "MIME-Version: 1.0\n"
@@ -3152,7 +3152,8 @@ msgstr "ບໍ່ມີແຜນທີ່ຈະຮອງຮັບ."
 msgid ""
 "If you want to disable this check, please specify \"inst.ay_check=0\" at "
 "kernel's command-line"
-msgstr "ຖ້າທ່ານຕ້ອງການປິດການກວດສອບນີ້, ກະລຸນາລະບຸ \"inst.ay_check=0\" ທີ່ບັນທັດຄຳສັ່ງ kernel"
+msgstr ""
+"ຖ້າທ່ານຕ້ອງການປິດການກວດສອບນີ້, ກະລຸນາລະບຸ \"inst.ay_check=0\" ທີ່ບັນທັດຄຳສັ່ງ kernel"
 
 #. TRANSLATORS: label shown for patterns automatically selected as dependencies
 #: src/components/software/AutoSelectedLabel.tsx:34
