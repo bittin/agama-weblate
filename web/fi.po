@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-09 17:17+0000\n"
+"PO-Revision-Date: 2026-12-10 07:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3677,6 +3677,7 @@ msgstr "Yhtään ohjelmistopohjaista RAID-laitetta ei ole valittavissa."
 
 #: src/components/storage/DeviceSelectorModal.tsx:391
 #: src/components/storage/LvmPage.tsx:204
+#, fuzzy
 msgid "LVM"
 msgstr "LVM"
 
