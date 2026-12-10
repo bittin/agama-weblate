@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-10 18:14+0000\n"
+"PO-Revision-Date: 2026-12-10 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -1535,7 +1535,7 @@ msgstr "Yhetyttä ei löytynyt tai se on kadonnut"
 #: src/components/network/ConnectionPage.tsx:57
 #: src/components/network/connection-form/Form.tsx:388
 msgid "Go to network page"
-msgstr "Mene verkko-sivulle"
+msgstr "Siirry verkko-sivulle"
 
 #: src/components/network/ConnectionsTable.tsx:111
 #, fuzzy
@@ -2378,7 +2378,7 @@ msgstr "Vahvista ja asenna"
 msgid ""
 "Confirming starts the installation immediately with the defined settings."
 msgstr ""
-"Vahvistamalla asennus käynnistyy välittömästi määritetyillä asetuksilla."
+"Vahvistaminen käynnistää asennuksen välittömästi määritetyillä asetuksilla."
 
 #: src/components/overview/InstallButton.tsx:125
 msgid "Install"
@@ -2690,7 +2690,7 @@ msgstr "Nimi %s"
 #: src/components/overview/SystemSummary.tsx:57
 msgid "Using transient name, which may change after reboot or network changes"
 msgstr ""
-"Käytetään väliaikaista isäntänimeä, joka voi muuttua uudelleenkäynnistyksen "
+"Käytetään väliaikaista verkkonimeä, joka voi muuttua uudelleenkäynnistyksen "
 "jälkeen tai verkon muuttuessa"
 
 #. TRANSLATORS: NTP server count shown inline (transient mode). %d is the count.
@@ -2826,7 +2826,7 @@ msgstr "Verkkonimeä ei voi muuttaa rekisteröinnin jälkeen"
 #: src/components/product/ProductRegistrationPage.tsx:119
 #, javascript-format
 msgid "Configured as %s."
-msgstr "Määritetty isäntänimenä %s."
+msgstr "Määritetty verkkonimenä %s."
 
 #. TRANSLATORS: text in square brackets is the section name and will be
 #. rendered as a link. Keep the brackets
@@ -3221,7 +3221,7 @@ msgstr "Ohjelmistovalinta ei ole käytettävissä"
 #. TRANSLATORS: link to go to registration settings
 #: src/components/software/PatternSelectionUnavailable.tsx:69
 msgid "Go to registration"
-msgstr "Rekisteröintiin"
+msgstr "Siirry rekisteröintiin"
 
 #: src/components/software/PatternSelectionUnavailable.tsx:87
 msgid ""
@@ -3248,7 +3248,7 @@ msgstr "Yritä uudelleen"
 #. TRANSLATORS: link to go to network settings
 #: src/components/software/SoftwareIssueActions.tsx:107
 msgid "Go to network settings"
-msgstr "Mene verkkoasetuksiin"
+msgstr "Siirry verkkoasetuksiin"
 
 #. TRANSLATORS: empty state title for a software section with nothing selected
 #: src/components/software/SoftwarePage.tsx:86
@@ -3460,7 +3460,7 @@ msgid ""
 "or configure some partitions in the appropriate disk."
 msgstr ""
 "Jotta uusi järjestelmä pystyy käynnistymään, asennusohjelman on ehkä luotava "
-"tai määritettävä joitakin osioita kyseiselle levylle."
+"tai määritettävä joitain osioita kyseiselle levylle."
 
 #: src/components/storage/BootSelectionPage.tsx:184
 #: src/components/storage/ProposalPage.tsx:251
@@ -3617,7 +3617,7 @@ msgstr "Määritä DASD"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:80
 msgid "Update available disks and activate crypt devices"
-msgstr "Päivitä käytettävissä olevat levyt ja aktivoi salatut laitteet"
+msgstr "Päivitä käytettävissä olevat levyt ja ota salauslaitteet käyttöön"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:82
 msgid "Rescan devices"
@@ -4983,7 +4983,7 @@ msgstr "Laitetta ei ole olemassa tai se ei ole enää käytettävissä."
 #: src/components/storage/logical-volume-form/Form.tsx:290
 #: src/components/storage/partition-form/Form.tsx:311
 msgid "Go to storage page"
-msgstr "Mene tallennustilasivulle"
+msgstr "Siirry tallennustilasivulle"
 
 #: src/components/storage/formattable-device-form/validations.ts:61
 #: src/components/storage/logical-volume-form/validations.ts:79
@@ -6128,7 +6128,7 @@ msgstr "zFCP-laitteita ei löytynyt tältä koneelta."
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:80
 msgid "There is a deactivated zFCP controller."
-msgstr "On olemassa deaktivoitu zFCP-ohjain."
+msgstr "Järjestelmässä on deaktivoitu zFCP-ohjain."
 
 #: src/components/storage/zfcp/ZFCPPage.tsx:81
 #, javascript-format
