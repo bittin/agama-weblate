@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
 "PO-Revision-Date: 2026-12-10 14:19+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Lao <https://l10n.opensuse.org/projects/agama/agama-web/lo/>\n"
 "Language: lo\n"
 "MIME-Version: 1.0\n"
@@ -846,7 +846,8 @@ msgstr ""
 #: src/components/form/ArrayField.tsx:89
 #, fuzzy
 msgid "Enter to add, Backspace or Delete to remove, arrow keys to navigate"
-msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr ""
+"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: keyboard usage hint when field is empty.
 #: src/components/form/ArrayField.tsx:91
@@ -1049,7 +1050,8 @@ msgstr ""
 msgid ""
 "Down arrow for options, Enter to add, Delete to remove, arrow keys to "
 "navigate"
-msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr ""
+"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: keyboard hint shown under a field taking several values.
 #: src/components/form/multi-select-field/messages.ts:185
@@ -1084,7 +1086,8 @@ msgstr ""
 msgid ""
 "Enter takes a value back to the text box, Delete removes it, arrow keys move "
 "between values."
-msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr ""
+"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: said the first time the keyboard reaches the values a field
 #. holds, when they come from its list of options.
