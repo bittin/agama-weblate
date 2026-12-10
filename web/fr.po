@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
 "PO-Revision-Date: 2026-12-10 14:15+0000\n"
-"Last-Translator: Sophie Leroy <sophie@stoquart.com>\n"
+"Last-Translator: David D <dadu042@mailo.com>\n"
 "Language-Team: French <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fr/>\n"
 "Language: fr\n"
@@ -2344,8 +2344,7 @@ msgstr "Le délai Hello doit être compris entre 1 et 10 secondes"
 
 #: src/components/network/connection-form/validations.ts:322
 msgid "Max message age must be between 6 and 40 seconds"
-msgstr ""
-"L’ancienneté max des messages doit être comprise entre 6 et 40 secondes"
+msgstr "L’ancienneté max des messages doit être comprise entre 6 et 40 secondes"
 
 #: src/components/network/connection-form/validations.ts:340
 msgid "VLAN ID is required"
@@ -2895,8 +2894,7 @@ msgstr "Confirmez la sélection du produit."
 msgid "Select a product and confirm your choice."
 msgid_plural "Select a product and confirm your choice at the end of the list."
 msgstr[0] "Sélectionnez un produit et confirmez votre choix."
-msgstr[1] ""
-"Sélectionnez un produit et confirmez votre choix à la fin de la liste."
+msgstr[1] "Sélectionnez un produit et confirmez votre choix à la fin de la liste."
 
 #: src/components/product/ProductSelectionPage.tsx:271
 msgid ""
@@ -3570,8 +3568,7 @@ msgstr "Tous les disques disponibles sont déjà utilisés"
 #, javascript-format
 msgid "Extend the installation beyond the currently selected device"
 msgid_plural "Extend the installation beyond the current %d devices"
-msgstr[0] ""
-"Étendre l’installation au-delà du périphérique actuellement sélectionné"
+msgstr[0] "Étendre l’installation au-delà du périphérique actuellement sélectionné"
 msgstr[1] "Étendre l’installation au-delà des %d appareils actuels"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:83
@@ -3967,11 +3964,10 @@ msgstr "Modifier"
 msgid "The configuration must be adapted to address the following issue:"
 msgid_plural ""
 "The configuration must be adapted to address the following issues:"
-msgstr[0] ""
-"La configuration doit être adaptée pour résoudre le problème suivant :"
+msgstr[0] "La configuration doit être adaptée pour résoudre le problème suivant :"
 msgstr[1] ""
-"La configuration doit être adaptée pour répondre aux problématiques "
-"suivantes :"
+"La configuration doit être adaptée pour répondre aux problématiques suivantes"
+" :"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -4310,8 +4306,7 @@ msgstr "Paramètres de stockage non valides"
 msgid "The current storage configuration has the following issue:"
 msgid_plural "The current storage configuration has the following issues:"
 msgstr[0] "La configuration de stockage actuelle a le problème suivant :"
-msgstr[1] ""
-"La configuration actuelle du stockage présente les problèmes suivants :"
+msgstr[1] "La configuration actuelle du stockage présente les problèmes suivants :"
 
 #: src/components/storage/ProposalPage.tsx:100
 msgid ""
@@ -4425,8 +4420,8 @@ msgid ""
 "Result of applying the configuration described at the 'Settings' section "
 "above."
 msgstr ""
-"Résultat de l’application de la configuration décrite dans la section "
-"« Paramètres » ci-dessus."
+"Résultat de l’application de la configuration décrite dans la section « "
+"Paramètres » ci-dessus."
 
 #: src/components/storage/ProposalResultSection.tsx:140
 msgid ""
