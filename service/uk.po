@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2026-11-30 21:14+0000\n"
+"PO-Revision-Date: 2026-12-10 14:17+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/uk/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -138,8 +138,7 @@ msgstr "Помилка сховища"
 #: service/lib/agama/storage/config_checkers/alias.rb:74
 #, c-format
 msgid "The device with alias '%s' is used by more than one device"
-msgstr ""
-"Пристрій із псевдонімом «%s» використовується більш ніж одним пристроєм"
+msgstr "Пристрій із псевдонімом «%s» використовується більш ніж одним пристроєм"
 
 #. Issue when the device has both filesystem and a user.
 #.
