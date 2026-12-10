@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 12:57+0000\n"
-"PO-Revision-Date: 2025-07-02 06:59+0000\n"
-"Last-Translator: Natasha Ament <stacheldrahtje@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 14:17+0000\n"
+"Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Dutch <https://l10n.opensuse.org/projects/agama/agama-service-"
 "master/nl/>\n"
 "Language: nl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -198,8 +198,7 @@ msgstr ""
 #: service/lib/agama/storage/config_checkers/encryption.rb:95
 #, fuzzy, perl-brace-format
 msgid "%{crypt_method} is not available in this system."
-msgstr ""
-"Encryptie methode '%{crypt_method}' is niet beschikbaar op dit systeem."
+msgstr "Encryptie methode '%{crypt_method}' is niet beschikbaar op dit systeem."
 
 #. TRANSLATORS: %{crypt_method} is the identifier of the method to encrypt the device
 #. (e.g., "luks1", "random swap").
