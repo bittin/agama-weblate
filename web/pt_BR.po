@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-07-24 19:12+0000\n"
+"PO-Revision-Date: 2026-12-10 14:15+0000\n"
 "Last-Translator: Samanta Magalhaes <samanta_texttrans@outlook.com>\n"
 "Language-Team: Portuguese (Brazil) <https://l10n.opensuse.org/projects/agama/"
 "agama-web/pt_BR/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.7.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -3019,8 +3019,7 @@ msgstr[1] "Alternar para ums dos %d produtos disponíveis"
 msgid "Switch to a different mode or another product"
 msgid_plural "Switch to a different mode or to one of %d available products"
 msgstr[0] "Alternar para um modo diferente ou para o outro produto"
-msgstr[1] ""
-"Alternar para um modo diferente ou para um dos %d produtos disponíveis"
+msgstr[1] "Alternar para um modo diferente ou para um dos %d produtos disponíveis"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:79
 #, javascript-format
@@ -5535,8 +5534,7 @@ msgstr ""
 
 #: src/components/storage/shared/SizeFields.tsx:209
 msgid "Can be dynamically adjusted based on the usage of Btrfs snapshots."
-msgstr ""
-"É possível ajustar dinamicamente com base no uso de instantâneos Btrfs."
+msgstr "É possível ajustar dinamicamente com base no uso de instantâneos Btrfs."
 
 #. TRANSLATORS: %s is an already formatted mount point (eg. "/home")
 #: src/components/storage/shared/SizeFields.tsx:215
