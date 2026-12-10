@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
 "PO-Revision-Date: 2026-12-10 14:15+0000\n"
-"Last-Translator: Samanta Magalhaes <samanta_texttrans@outlook.com>\n"
+"Last-Translator: Luiz Fernando Ranghetti <elchevive68@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://l10n.opensuse.org/projects/agama/"
 "agama-web/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -3470,8 +3470,7 @@ msgstr "Nenhuma partição será configurada automaticamente para inicializaçã
 #: src/components/storage/BootSection.tsx:70
 #, javascript-format
 msgid "Partitions to boot will be set up if needed at %s."
-msgstr ""
-"As partições para inicialização serão configuradas se necessário em %s."
+msgstr "As partições para inicialização serão configuradas se necessário em %s."
 
 #: src/components/storage/BootSection.tsx:87
 #: src/components/storage/BootSelectionPage.tsx:147
@@ -3946,8 +3945,7 @@ msgid "The configuration must be adapted to address the following issue:"
 msgid_plural ""
 "The configuration must be adapted to address the following issues:"
 msgstr[0] "A configuração deve ser adaptada para resolver o seguinte problema:"
-msgstr[1] ""
-"A configuração deve ser adaptada para resolver os seguintes problemas:"
+msgstr[1] "A configuração deve ser adaptada para resolver os seguintes problemas:"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -4281,10 +4279,8 @@ msgstr "Configurações de armazenamento inválidas"
 #: src/components/storage/ProposalPage.tsx:86
 msgid "The current storage configuration has the following issue:"
 msgid_plural "The current storage configuration has the following issues:"
-msgstr[0] ""
-"A configuração de armazenamento atual apresenta o seguinte problema:"
-msgstr[1] ""
-"A configuração de armazenamento atual apresenta os seguintes problemas:"
+msgstr[0] "A configuração de armazenamento atual apresenta o seguinte problema:"
+msgstr[1] "A configuração de armazenamento atual apresenta os seguintes problemas:"
 
 #: src/components/storage/ProposalPage.tsx:100
 msgid ""
