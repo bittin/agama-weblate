@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-12-06 02:13+0000\n"
+"PO-Revision-Date: 2026-12-10 14:15+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -163,8 +163,8 @@ msgid ""
 "The file %s contains a record of the installer activity so far, useful to "
 "diagnose installation issues."
 msgstr ""
-"ファイル %s には、ここまでにインストーラが実施した処理の記録が含まれていま"
-"す。インストール時に何らかの問題が発生した場合の解析に有用です。"
+"ファイル %s には、ここまでにインストーラが実施した処理の記録が含まれています"
+"。インストール時に何らかの問題が発生した場合の解析に有用です。"
 
 #. TRANSLATORS: alert title for installation logs download
 #: src/components/core/DownloadLogsFeedback.tsx:43
@@ -204,9 +204,9 @@ msgid ""
 "system. You can reboot or shut down, but any changes made by these scripts "
 "will not be undone."
 msgstr ""
-"事前スクリプトを動作させたため、システムに修正が行われている可能性がありま"
-"す。ここからシステムを再起動したりシャットダウンしたりすることができますが、"
-"事前スクリプトが修正した内容は元には戻りません。"
+"事前スクリプトを動作させたため、システムに修正が行われている可能性があります"
+"。ここからシステムを再起動したりシャットダウンしたりすることができますが、事"
+"前スクリプトが修正した内容は元には戻りません。"
 
 #: src/components/core/ExitInstallationDialog.tsx:56
 msgid ""
@@ -270,8 +270,7 @@ msgstr "ログのダウンロード"
 
 #: src/components/core/InstallationFinished.tsx:41
 msgid "TPM sealing requires the new system to be booted directly."
-msgstr ""
-"TPM シーリングを使用するには、新しいシステムを直接起動する必要があります。"
+msgstr "TPM シーリングを使用するには、新しいシステムを直接起動する必要があります。"
 
 #: src/components/core/InstallationFinished.tsx:48
 msgid ""
@@ -289,9 +288,8 @@ msgid ""
 "the new boot loader."
 msgstr ""
 "Trusted Platform Module (TPM) の設定の最後では、新しいシステムの初回起動時に"
-"暗号化されたデバイスを自動で解除するよう設定します。これを動作させるために"
-"は、マシンが新しいブートローダを直接起動するように設定しておく必要がありま"
-"す。"
+"暗号化されたデバイスを自動で解除するよう設定します。これを動作させるためには"
+"、マシンが新しいブートローダを直接起動するように設定しておく必要があります。"
 
 #: src/components/core/InstallationFinished.tsx:68
 msgid "You can reboot the machine to log in to the new system."
@@ -830,8 +828,7 @@ msgstr "端末を復元"
 #: src/components/core/TerminalPane.tsx:317
 msgid ""
 "Linux command-line with administrative privileges on the installer system."
-msgstr ""
-"インストーラシステム内で動作し、管理者権限のある Linux コマンドラインです。"
+msgstr "インストーラシステム内で動作し、管理者権限のある Linux コマンドラインです。"
 
 #: src/components/core/TerminalShell.tsx:98
 #: src/components/layout/Header.tsx:191
@@ -874,8 +871,7 @@ msgstr "%s は既に存在しているため、読み飛ばしました。"
 #: src/components/form/ArrayField.tsx:374
 #, javascript-format
 msgid "%s added but is invalid: %s. Select to edit."
-msgstr ""
-"%s を追加しましたが、正しくありません: %s 。編集するには選択してください。"
+msgstr "%s を追加しましたが、正しくありません: %s 。編集するには選択してください。"
 
 #. TRANSLATORS: screen reader announcement when an entry is added. %s
 #. is the entry value.
@@ -964,8 +960,7 @@ msgstr "\"%s\" を使用します"
 #: src/components/form/multi-select-field/messages.ts:57
 #, javascript-format
 msgid "%s added but is invalid: %s. Select it to edit."
-msgstr ""
-"%s を追加しましたが、正しくありません: %s 。編集するには選択してください。"
+msgstr "%s を追加しましたが、正しくありません: %s 。編集するには選択してください。"
 
 #. TRANSLATORS: said when the field already holds the value the user is
 #. adding, so nothing changes. %s is the value.
@@ -1093,9 +1088,9 @@ msgid ""
 "Enter shows a chosen value in the list or takes a written one back to the "
 "text box, Delete removes it, arrow keys move between values."
 msgstr ""
-"Enter キーを押すと一覧内で選択された値を表示するか、書き込まれた内容をテキス"
-"トボックスに戻すことができます。また、 Delete キーで削除を、矢印キーで値の間"
-"を移動することができます。"
+"Enter キーを押すと一覧内で選択された値を表示するか、書き込まれた内容を"
+"テキストボックスに戻すことができます。また、 Delete キーで削除を、矢印キーで"
+"値の間を移動することができます。"
 
 #: src/components/form/multi-select-field/messages.ts:225
 msgid ""
@@ -1199,8 +1194,9 @@ msgid ""
 "and keyboard layout can be adjusted using the [language and keyboard] option "
 "at the top bar."
 msgstr ""
-"こちらはインストールする製品に対する設定です。インストーラの言語やキーボード"
-"レイアウトの設定は、上部バーの [言語とキーボード] オプションで変更できます。"
+"こちらはインストールする製品に対する設定です。インストーラの言語や"
+"キーボードレイアウトの設定は、上部バーの [言語とキーボード] オプションで変更"
+"できます。"
 
 #: src/components/l10n/L10nPage.tsx:47
 msgid ""
@@ -1746,8 +1742,7 @@ msgstr "インストールのみに使用"
 msgid ""
 "The connection will be used only during installation and not available in "
 "the installed system."
-msgstr ""
-"接続をインストール時にのみ使用するものとし、インストール後は削除します。"
+msgstr "接続をインストール時にのみ使用するものとし、インストール後は削除します。"
 
 #: src/components/network/NetworkPage.tsx:52
 msgid ""
@@ -2084,8 +2079,7 @@ msgstr "自動 + 手動"
 #. TRANSLATORS: description for advanced automatic mode with static addresses.
 #: src/components/network/connection-form/IpFields.tsx:57
 msgid "Configuration from the network plus static addresses and gateway"
-msgstr ""
-"ネットワーク側からの設定に加え、固定のアドレスとゲートウエイを設定します"
+msgstr "ネットワーク側からの設定に加え、固定のアドレスとゲートウエイを設定します"
 
 #. TRANSLATORS: option label for manual IP configuration
 #. TRANSLATORS: Network summary title when using manual/static IP configuration
@@ -2505,15 +2499,13 @@ msgstr "自動"
 msgid ""
 "Take a moment to review the installation settings below and adjust them as "
 "needed."
-msgstr ""
-"下記に示すインストール設定をご確認のうえ、必要であれば調整してください。"
+msgstr "下記に示すインストール設定をご確認のうえ、必要であれば調整してください。"
 
 #. TRANSLATORS: This hint helps users locate the install button. Text inside
 #. square brackets [] appears in bold. Keep brackets for proper formatting.
 #: src/components/overview/OverviewPage.tsx:59
 msgid "When ready, click on the [install] button at the end of the page."
-msgstr ""
-"準備ができたら、ページ末尾にある [インストール] ボタンを押してください。"
+msgstr "準備ができたら、ページ末尾にある [インストール] ボタンを押してください。"
 
 #. TRANSLATORS: empty state title when the product to install was not found
 #: src/components/overview/OverviewPage.tsx:101
@@ -3092,8 +3084,8 @@ msgid ""
 "Installing a broken package affects system stability and is a big security "
 "risk!"
 msgstr ""
-"壊れたパッケージをインストールしてしまうと、システムの安定性が損なわれるほ"
-"か、セキュリティ上のリスクにもなります！"
+"壊れたパッケージをインストールしてしまうと、システムの安定性が損なわれるほか"
+"、セキュリティ上のリスクにもなります！"
 
 #: src/components/questions/PackageErrorQuestion.tsx:49
 msgid ""
@@ -3319,8 +3311,7 @@ msgstr "この製品では追加パターンが提供されていません。"
 #. TRANSLATORS: hint shown when no additional software patterns have been chosen
 #: src/components/software/SoftwarePage.tsx:328
 msgid "Select one or more to extend the system."
-msgstr ""
-"システムの機能を拡張したい場合は、 1 つ以上のパターンを選択してください。"
+msgstr "システムの機能を拡張したい場合は、 1 つ以上のパターンを選択してください。"
 
 #. TRANSLATORS: button to go to the pattern selection page
 #: src/components/software/SoftwarePage.tsx:330
@@ -3351,8 +3342,7 @@ msgstr "追加のパターン"
 msgid ""
 "Curated sets of packages for common use cases and features to extend the "
 "system."
-msgstr ""
-"一般的な用途のほか、システムの機能拡張のために厳選したパッケージセットです。"
+msgstr "一般的な用途のほか、システムの機能拡張のために厳選したパッケージセットです。"
 
 #. TRANSLATORS: button to change the additional software selection
 #: src/components/software/SoftwarePage.tsx:366
@@ -3557,8 +3547,7 @@ msgstr "パーティションの設定またはマウントを行うディスク
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:214
 msgid "Choose a RAID device to define partitions or to mount"
-msgstr ""
-"パーティションの設定またはマウントを行う RAID デバイスを選択してください"
+msgstr "パーティションの設定またはマウントを行う RAID デバイスを選択してください"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:215
 msgid "Choose a volume group to define logical volumes"
@@ -3619,8 +3608,7 @@ msgstr "%s を維持"
 
 #: src/components/storage/DeviceSelectorModal.tsx:337
 msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
-msgstr ""
-"ディスクや RAID, LVM ボリュームグループを参照するには、タブをお使いください。"
+msgstr "ディスクや RAID, LVM ボリュームグループを参照するには、タブをお使いください。"
 
 #: src/components/storage/DeviceSelectorModal.tsx:358
 #: src/components/storage/LvmPage.tsx:220
@@ -3698,9 +3686,9 @@ msgid ""
 "of devices."
 msgstr ""
 "このパターンは、明瞭性と効率性のバランスを取った形と言えます。モーダル型の表"
-"示により簡単に選択できますし、より詳しい調査や複雑な処理を必要とする場合で"
-"あっても、フルビューへの切り替えで対応できます。特に、多数のデバイスを扱う必"
-"要がある場合に有用です。"
+"示により簡単に選択できますし、より詳しい調査や複雑な処理を必要とする場合であ"
+"っても、フルビューへの切り替えで対応できます。特に、多数のデバイスを扱う必要"
+"がある場合に有用です。"
 
 #. TRANSLATORS: %s will be replaced by a disk name and its size - "sda (20 GiB)"
 #: src/components/storage/DriveHeader.tsx:38
@@ -3864,9 +3852,9 @@ msgid ""
 "Full Disk Encryption (FDE) allows to protect the information stored at the "
 "new file systems, including data, programs, and system files."
 msgstr ""
-"完全ディスク暗号化 (Full Disk Encryption; FDE) を使用することで、データやプロ"
-"グラム、システムファイルなど、新しく作成するファイルシステム内に配置される情"
-"報への保護を行います。"
+"完全ディスク暗号化 (Full Disk Encryption; FDE) を使用することで、データや"
+"プログラム、システムファイルなど、新しく作成するファイルシステム内に配置され"
+"る情報への保護を行います。"
 
 #: src/components/storage/FilesystemMenu.tsx:42
 msgid "The device will be mounted"
@@ -3926,8 +3914,8 @@ msgid ""
 "Physical volumes may be created on some of the chosen disks based on the "
 "logical volumes total size."
 msgstr ""
-"設定した論理ボリュームの合計サイズに応じて、選択した複数のディスクに物理ボ"
-"リュームを作成します。"
+"設定した論理ボリュームの合計サイズに応じて、選択した複数のディスクに物理"
+"ボリュームを作成します。"
 
 #. TRANSLATORS: Explanation of the size option 'Use all available space'
 #: src/components/storage/LvmPage.tsx:69
@@ -3950,8 +3938,7 @@ msgstr "ボリュームグループに対する名前を入力してください
 #: src/components/storage/LvmPage.tsx:101
 #, javascript-format
 msgid "Volume group '%s' already exists. Enter a different name."
-msgstr ""
-"ボリュームグループ '%s' は既に存在しています。別の名前を入力してください。"
+msgstr "ボリュームグループ '%s' は既に存在しています。別の名前を入力してください。"
 
 #: src/components/storage/LvmPage.tsx:105
 msgid "Select at least one disk."
@@ -3963,8 +3950,8 @@ msgid ""
 "To expand it to cover all available disk space, recreate the volume group."
 msgstr ""
 "このボリュームグループは、論理ボリュームによって必要とされる領域のみを占有し"
-"ます。利用可能なディスク領域全てを使用するようにしたい場合は、ボリュームグ"
-"ループを作成し直してください。"
+"ます。利用可能なディスク領域全てを使用するようにしたい場合は、"
+"ボリュームグループを作成し直してください。"
 
 #: src/components/storage/LvmPage.tsx:205
 msgid "Configure Volume Group"
@@ -3976,8 +3963,7 @@ msgstr "続行する前に下記をご確認ください"
 
 #: src/components/storage/LvmPage.tsx:222
 msgid "LVM physical volumes will be added as partitions on the chosen disks."
-msgstr ""
-"LVM 物理ボリュームは、選択したディスク内のパーティションとして追加されます。"
+msgstr "LVM 物理ボリュームは、選択したディスク内のパーティションとして追加されます。"
 
 #: src/components/storage/LvmPage.tsx:255
 msgid "Move mount points"
@@ -4138,8 +4124,7 @@ msgstr "起動に必要なパーティションについても設定を行いま
 
 #: src/components/storage/PartitionsSection.tsx:125
 msgid "Partitions to host \"system\" will be created if needed."
-msgstr ""
-"必要に応じて、 \"システム\" を保持するためのパーティションを作成します。"
+msgstr "必要に応じて、 \"システム\" を保持するためのパーティションを作成します。"
 
 #. TRANSLATORS: ARIA (accesibility) description of an UI element. %s is a mount path.
 #: src/components/storage/PartitionsSection.tsx:162
@@ -4177,8 +4162,7 @@ msgstr "続行することによりデータ削除が発生する可能性があ
 #. The text inside [] becomes a link that navigates to the storage section.
 #: src/components/storage/PotentialDataLossAlert.tsx:71
 msgid "If unsure, cancel and review [storage] settings."
-msgstr ""
-"不安な場合はいったんキャンセルして、 [ストレージ] 設定をご確認ください。"
+msgstr "不安な場合はいったんキャンセルして、 [ストレージ] 設定をご確認ください。"
 
 #: src/components/storage/ProposalActions.tsx:66
 #, javascript-format
@@ -4250,8 +4234,8 @@ msgstr "設定を変更できませんでした"
 msgid ""
 "The storage configuration uses elements not supported by this interface."
 msgstr ""
-"現在のインターフェイスでは未サポートの要素がストレージ設定で使用されていま"
-"す。"
+"現在のインターフェイスでは未サポートの要素がストレージ設定で使用されています"
+"。"
 
 #: src/components/storage/ProposalPage.tsx:129
 msgid ""
@@ -4290,8 +4274,7 @@ msgstr "既定値に戻す"
 #: src/components/storage/ProposalPage.tsx:226
 msgid ""
 "Changes in these settings will immediately update the 'Result' section below."
-msgstr ""
-"これらの設定を変更すると、下記の '結果' セクションに即時に反映されます。"
+msgstr "これらの設定を変更すると、下記の '結果' セクションに即時に反映されます。"
 
 #: src/components/storage/ProposalPage.tsx:233
 msgid "Installation devices"
@@ -4860,13 +4843,11 @@ msgstr "選択した全てのデバイスをフォーマットできません"
 #: src/components/storage/dasd/FormatActionHandler.tsx:123
 #, javascript-format
 msgid "Below %s devices are offline and cannot be formatted."
-msgstr ""
-"下記 %s 個のデバイスがオフラインになっているため、フォーマットできません。"
+msgstr "下記 %s 個のデバイスがオフラインになっているため、フォーマットできません。"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:125
 msgid "Unselect or activate them and try it again."
-msgstr ""
-"これらのデバイスを選択から外すか、もしくは有効化してからやり直してください。"
+msgstr "これらのデバイスを選択から外すか、もしくは有効化してからやり直してください。"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:143
 #, javascript-format
@@ -4880,8 +4861,7 @@ msgstr "今すぐフォーマットする"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:154
 msgid "This action will destroy any data stored on the device."
-msgstr ""
-"この処理により、デバイス内に書き込まれている全てのデータが消去されます。"
+msgstr "この処理により、デバイス内に書き込まれている全てのデータが消去されます。"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:155
 #: src/components/storage/dasd/FormatActionHandler.tsx:188
@@ -4895,8 +4875,8 @@ msgstr "選択したデバイスをフォーマットしますか？"
 #: src/components/storage/dasd/FormatActionHandler.tsx:185
 msgid "This action will destroy any data stored on the devices listed below."
 msgstr ""
-"この処理により、下記のデバイス内に書き込まれている全てのデータが消去されま"
-"す。"
+"この処理により、下記のデバイス内に書き込まれている全てのデータが消去されます"
+"。"
 
 #: src/components/storage/dasd/TextinputFilter.tsx:92
 msgid "Clear input"
@@ -5174,8 +5154,8 @@ msgstr "論理ボリューム"
 msgid ""
 "New logical volume. There are no available existing logical volumes on %s."
 msgstr ""
-"新しい論理ボリュームです。 %s には利用可能な既存の論理ボリュームはありませ"
-"ん。"
+"新しい論理ボリュームです。 %s には利用可能な既存の論理ボリュームはありません"
+"。"
 
 #: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:100
 msgid "New logical volume"
@@ -5256,8 +5236,8 @@ msgstr "パーティション"
 #, javascript-format
 msgid "New partition. There are no available existing partitions on %s."
 msgstr ""
-"新しいパーティションです。 %s には利用可能な既存のパーティションはありませ"
-"ん。"
+"新しいパーティションです。 %s には利用可能な既存のパーティションはありません"
+"。"
 
 #: src/components/storage/partition-form/PartitionFields.tsx:85
 msgid "New partition"
@@ -5285,8 +5265,8 @@ msgstr "追加のフォーマットパラメータ"
 #, javascript-format
 msgid "This will be injected to the command to create the file system (%s)."
 msgstr ""
-"ここで設定した値は、ファイルシステムの作成コマンド (%s) にそのまま渡されま"
-"す。"
+"ここで設定した値は、ファイルシステムの作成コマンド (%s) にそのまま渡されます"
+"。"
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
 #: src/components/storage/shared/FilesystemFields.tsx:151
@@ -5764,14 +5744,12 @@ msgstr "%s - %s"
 #: src/components/storage/utils/drive.tsx:133
 msgid ""
 "Partitions that are not reused will be removed and that data will be lost."
-msgstr ""
-"再利用するように設定していないパーティションは削除され、データは失われます。"
+msgstr "再利用するように設定していないパーティションは削除され、データは失われます。"
 
 #: src/components/storage/utils/drive.tsx:134
 msgid ""
 "Any existing partition will be removed and all data in the disk will be lost."
-msgstr ""
-"全てのパーティションを削除し、ディスク内に存在するデータを全て消去します。"
+msgstr "全てのパーティションを削除し、ディスク内に存在するデータを全て消去します。"
 
 #: src/components/storage/utils/drive.tsx:138
 msgid "Partitions that are not reused will be resized as needed."
@@ -5904,8 +5882,7 @@ msgstr "現在の論理ボリュームを維持します"
 msgid ""
 "Logical volumes that are not reused will be removed and that data will be "
 "lost."
-msgstr ""
-"再利用するように設定していない論理ボリュームは削除され、データは失われます。"
+msgstr "再利用するように設定していない論理ボリュームは削除され、データは失われます。"
 
 #: src/components/storage/utils/volume-group.tsx:122
 msgid ""
@@ -6109,16 +6086,15 @@ msgstr "システム設定を更新できませんでした"
 #. Text in square brackets will be displayed in bold.
 #: src/components/system/system-form/HostnameFields.tsx:44
 msgid "Hostname is dynamic and [may change after a reboot or network update]."
-msgstr ""
-"[システムの再起動やネットワーク側の変更により変わりうる] 一時的な名前です。"
+msgstr "[システムの再起動やネットワーク側の変更により変わりうる] 一時的な名前です。"
 
 #. TRANSLATORS: helper text for static hostname input.
 #. Text in square brackets will be displayed in bold.
 #: src/components/system/system-form/HostnameFields.tsx:47
 msgid "Hostname [will remain unchanged] across reboots and network changes."
 msgstr ""
-"システムの再起動やネットワークの変更を行っても、ホスト名は [変更されませ"
-"ん] 。"
+"システムの再起動やネットワークの変更を行っても、ホスト名は [変更されません] "
+"。"
 
 #. TRANSLATORS: hostname mode option
 #: src/components/system/system-form/HostnameFields.tsx:131
@@ -6150,8 +6126,8 @@ msgid ""
 "The product is already registered. Hostname changes will not affect the "
 "hostname stored at the registration server."
 msgstr ""
-"製品は既に登録済みです。ここで変更を行っても、登録サーバ内に記録されているホ"
-"スト名は変更されません。"
+"製品は既に登録済みです。ここで変更を行っても、登録サーバ内に記録されている"
+"ホスト名は変更されません。"
 
 #. TRANSLATORS: fieldset legend for NTP configuration
 #: src/components/system/system-form/NtpFields.tsx:47
