@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-10-22 12:13+0000\n"
-"Last-Translator: Ladislav Slezák <lslezak@suse.com>\n"
+"PO-Revision-Date: 2026-12-10 14:17+0000\n"
+"Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Kabyle <https://l10n.opensuse.org/projects/agama/agama-web/"
 "kab/>\n"
 "Language: kab\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -2709,8 +2709,7 @@ msgstr "Isem"
 #: src/components/overview/SystemSummary.tsx:57
 #, fuzzy
 msgid "Using transient name, which may change after reboot or network changes"
-msgstr ""
-"Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
+msgstr "Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
 
 #. TRANSLATORS: NTP server count shown inline (transient mode). %d is the count.
 #: src/components/overview/SystemSummary.tsx:69
@@ -6226,16 +6225,14 @@ msgstr ""
 #: src/components/system/system-form/HostnameFields.tsx:44
 #, fuzzy
 msgid "Hostname is dynamic and [may change after a reboot or network update]."
-msgstr ""
-"Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
+msgstr "Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
 
 #. TRANSLATORS: helper text for static hostname input.
 #. Text in square brackets will be displayed in bold.
 #: src/components/system/system-form/HostnameFields.tsx:47
 #, fuzzy
 msgid "Hostname [will remain unchanged] across reboots and network changes."
-msgstr ""
-"Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
+msgstr "Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
 
 #. TRANSLATORS: hostname mode option
 #: src/components/system/system-form/HostnameFields.tsx:131
