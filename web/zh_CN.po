@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 20:04+0000\n"
-"PO-Revision-Date: 2026-07-27 04:12+0000\n"
+"PO-Revision-Date: 2026-12-10 14:17+0000\n"
 "Last-Translator: Grace Yu <grace.yu@excel-gits.com>\n"
 "Language-Team: Chinese (China) <https://l10n.opensuse.org/projects/agama/"
 "agama-web/zh_CN/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.7.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -1182,8 +1182,7 @@ msgstr ""
 msgid ""
 "These are the settings for the product to install. The installer language "
 "can be adjusted using the [language] option at the top bar."
-msgstr ""
-"以下为待安装产品的相关设置。您可通过顶部栏的[语言]选项调整安装程序语言。"
+msgstr "以下为待安装产品的相关设置。您可通过顶部栏的[语言]选项调整安装程序语言。"
 
 #. TRANSLATORS: error message when the localization update request fails
 #: src/components/l10n/l10n-form/Form.tsx:93
@@ -3376,8 +3375,7 @@ msgstr "引导分区将根据 %s 文件系统所在位置，在安装磁盘中�
 msgid ""
 "Partitions to boot will be set up if needed at the installation disk. "
 "Currently %1$s, based on the location of the %2$s file system."
-msgstr ""
-"引导分区将根据 %2$s 文件系统所在位置，在安装磁盘（当前为 %1$s）中按需设置。"
+msgstr "引导分区将根据 %2$s 文件系统所在位置，在安装磁盘（当前为 %1$s）中按需设置。"
 
 #: src/components/storage/BootSection.tsx:66
 msgid "No partitions will be automatically configured for booting."
@@ -3630,8 +3628,8 @@ msgid ""
 "version that provides more space for detailed views, additional columns, "
 "filters, and extended functionality."
 msgstr ""
-"如有更复杂的需求，用户可切换到此显示完整页面的专用路径版本，它提供了更多空"
-"间，可呈现详细视图、更多列、过滤器及扩展功能。"
+"如有更复杂的需求，用户可切换到此显示完整页面的专用路径版本，它提供了更多空间"
+"，可呈现详细视图、更多列、过滤器及扩展功能。"
 
 #: src/components/storage/DeviceSelectorPage.tsx:91
 msgid ""
@@ -3640,9 +3638,8 @@ msgid ""
 "deeper exploration and more complex actions, specially for users with tons "
 "of devices."
 msgstr ""
-"此模式力求在清楚具体和快捷高效之间取得平衡：模态窗口提供简单、便捷的选择界"
-"面，而完整视图则支持更深入的探索和更复杂的操作，专为拥有大量设备的用户而设"
-"计。"
+"此模式力求在清楚具体和快捷高效之间取得平衡：模态窗口提供简单、便捷的选择界面"
+"，而完整视图则支持更深入的探索和更复杂的操作，专为拥有大量设备的用户而设计。"
 
 #. TRANSLATORS: %s will be replaced by a disk name and its size - "sda (20 GiB)"
 #: src/components/storage/DriveHeader.tsx:38
@@ -3798,8 +3795,8 @@ msgid ""
 "Full Disk Encryption (FDE) allows to protect the information stored at the "
 "new file systems, including data, programs, and system files."
 msgstr ""
-"全盘加密 (FDE) 可用于保护存储在新文件系统中的信息，包括数据、程序以及系统文"
-"件。"
+"全盘加密 (FDE) 可用于保护存储在新文件系统中的信息，包括数据、程序以及系统文件"
+"。"
 
 #: src/components/storage/FilesystemMenu.tsx:42
 msgid "The device will be mounted"
@@ -3889,8 +3886,7 @@ msgstr "请至少选择一个磁盘。"
 msgid ""
 "This volume group only occupies the space required by its logical volumes. "
 "To expand it to cover all available disk space, recreate the volume group."
-msgstr ""
-"该卷组仅占用逻辑卷所需空间。如需扩展至占用所有可用磁盘空间，请重新创建卷组。"
+msgstr "该卷组仅占用逻辑卷所需空间。如需扩展至占用所有可用磁盘空间，请重新创建卷组。"
 
 #: src/components/storage/LvmPage.tsx:205
 msgid "Configure Volume Group"
@@ -4499,8 +4495,7 @@ msgstr "该存储配置有效（请参见下面的结果），但使用了此界
 msgid ""
 "You can proceed to install with the current settings or you may want to "
 "discard the configuration and start from scratch with a simple one."
-msgstr ""
-"您可以采用当前设置继续安装，也可以舍弃该配置，并采用简单的配置从头开始。"
+msgstr "您可以采用当前设置继续安装，也可以舍弃该配置，并采用简单的配置从头开始。"
 
 #: src/components/storage/UnusedMenu.tsx:69
 msgid "Use the disk without partitions"
@@ -5310,32 +5305,28 @@ msgstr "可动态调整，考量因素包括系统中的 RAM 容量以及 Btrfs 
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "presence of a separate file system for %s."
-msgstr ""
-"可动态调整，考量因素包括系统中的 RAM 容量以及 %s 是否存在单独的文件系统。"
+msgstr "可动态调整，考量因素包括系统中的 RAM 容量以及 %s 是否存在单独的文件系统。"
 
 #: src/components/storage/shared/SizeFields.tsx:182
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "presence of separate file systems for %s."
-msgstr ""
-"可动态调整，考量因素包括系统中的 RAM 容量以及 %s 是否存在单独的文件系统。"
+msgstr "可动态调整，考量因素包括系统中的 RAM 容量以及 %s 是否存在单独的文件系统。"
 
 #: src/components/storage/shared/SizeFields.tsx:193
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of a separate file system for %s."
-msgstr ""
-"可动态调整，考量因素包括 Btrfs 快照的使用情况以及 %s 是否存在单独的文件系统。"
+msgstr "可动态调整，考量因素包括 Btrfs 快照的使用情况以及 %s 是否存在单独的文件系统。"
 
 #: src/components/storage/shared/SizeFields.tsx:203
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of separate file systems for %s."
-msgstr ""
-"可动态调整，考量因素包括 Btrfs 快照的使用情况以及 %s 是否存在单独的文件系统。"
+msgstr "可动态调整，考量因素包括 Btrfs 快照的使用情况以及 %s 是否存在单独的文件系统。"
 
 #: src/components/storage/shared/SizeFields.tsx:209
 msgid "Can be dynamically adjusted based on the usage of Btrfs snapshots."
@@ -6055,8 +6046,7 @@ msgstr "管理员帐户"
 msgid ""
 "Sets up a main login account. It can run administrator commands using [sudo] "
 "but is separate from the root account."
-msgstr ""
-"设置主登录帐户。该帐户可通过 [sudo] 运行管理员命令，但与 root 帐户相互独立。"
+msgstr "设置主登录帐户。该帐户可通过 [sudo] 运行管理员命令，但与 root 帐户相互独立。"
 
 #. TRANSLATORS: checkbox label to enable first user definition
 #: src/components/users/authentication-form/FirstUserFields.tsx:106
