@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-10 14:15+0000\n"
-"Last-Translator: \"Marina J. Donis\" <marinajdonis@gmail.com>\n"
+"PO-Revision-Date: 2026-12-11 21:10+0000\n"
+"Last-Translator: Antonio Simón <antonio@trans-mission.com>\n"
 "Language-Team: Spanish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "es/>\n"
 "Language: es\n"
@@ -3604,8 +3604,7 @@ msgstr "Configurar DASD"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:80
 msgid "Update available disks and activate crypt devices"
-msgstr ""
-"Actualizar los discos disponibles y activar los dispositivos de cifrado"
+msgstr "Actualizar los discos disponibles y activar los dispositivos de cifrado"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:82
 msgid "Rescan devices"
@@ -6185,8 +6184,7 @@ msgstr "Argumentos adicionales de formato"
 #: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:72
 #, javascript-format
 msgid "This will be injected to the command to create the file system (%s)."
-msgstr ""
-"Esto se inyectará en el comando para crear el sistema de archivos (%s)."
+msgstr "Esto se inyectará en el comando para crear el sistema de archivos (%s)."
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
 #: src/components/storage/shared/form/FilesystemFields.tsx:151
@@ -6549,8 +6547,7 @@ msgstr "Configuración de almacenamiento no válida"
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:62
 msgid "The current storage configuration has the following issue:"
 msgid_plural "The current storage configuration has the following issues:"
-msgstr[0] ""
-"La configuración de almacenamiento actual tiene el problema siguiente:"
+msgstr[0] "La configuración de almacenamiento actual tiene el problema siguiente:"
 msgstr[1] ""
 "La configuración de almacenamiento actual tiene los problemas siguientes:"
 
