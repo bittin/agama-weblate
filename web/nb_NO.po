@@ -5178,8 +5178,10 @@ msgstr[1] ""
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d will be mounted."
-msgstr[0] "Alle partisjoner vil bli fjernet og alle data på diskene vil gå tapt."
-msgstr[1] "Alle partisjoner vil bli fjernet og alle data på diskene vil gå tapt."
+msgstr[0] ""
+"Alle partisjoner vil bli fjernet og alle data på diskene vil gå tapt."
+msgstr[1] ""
+"Alle partisjoner vil bli fjernet og alle data på diskene vil gå tapt."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.

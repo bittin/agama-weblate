@@ -3565,7 +3565,8 @@ msgstr "Seleccione un disco para definir particiones o para montarlo"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a RAID device to define partitions or to mount"
-msgstr "Seleccione un dispositivo RAID para definir particiones o para montarlo"
+msgstr ""
+"Seleccione un dispositivo RAID para definir particiones o para montarlo"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:245
 msgid "Choose a volume group to define logical volumes"
@@ -3603,7 +3604,8 @@ msgstr "Configurar DASD"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:80
 msgid "Update available disks and activate crypt devices"
-msgstr "Actualizar los discos disponibles y activar los dispositivos de cifrado"
+msgstr ""
+"Actualizar los discos disponibles y activar los dispositivos de cifrado"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:82
 msgid "Rescan devices"
@@ -3749,7 +3751,8 @@ msgstr "Contenido actual"
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
-msgstr[0] "La configuración debe adaptarse para solucionar el problema siguiente:"
+msgstr[0] ""
+"La configuración debe adaptarse para solucionar el problema siguiente:"
 msgstr[1] ""
 "La configuración debe adaptarse para solucionar los problemas siguientes:"
 
@@ -6182,7 +6185,8 @@ msgstr "Argumentos adicionales de formato"
 #: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:72
 #, javascript-format
 msgid "This will be injected to the command to create the file system (%s)."
-msgstr "Esto se inyectará en el comando para crear el sistema de archivos (%s)."
+msgstr ""
+"Esto se inyectará en el comando para crear el sistema de archivos (%s)."
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
 #: src/components/storage/shared/form/FilesystemFields.tsx:151
@@ -6545,7 +6549,8 @@ msgstr "Configuración de almacenamiento no válida"
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:62
 msgid "The current storage configuration has the following issue:"
 msgid_plural "The current storage configuration has the following issues:"
-msgstr[0] "La configuración de almacenamiento actual tiene el problema siguiente:"
+msgstr[0] ""
+"La configuración de almacenamiento actual tiene el problema siguiente:"
 msgstr[1] ""
 "La configuración de almacenamiento actual tiene los problemas siguientes:"
 

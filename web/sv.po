@@ -3726,7 +3726,8 @@ msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "Konfigurationen måste anpassas för att åtgärda följande problem:"
-msgstr[1] "Konfigurationen måste anpassas för att åtgärda dessa följande problem:"
+msgstr[1] ""
+"Konfigurationen måste anpassas för att åtgärda dessa följande problem:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy
@@ -4234,7 +4235,8 @@ msgstr "Välj enheter för att utföra massåtgärder"
 msgid "1 device selected. Use the actions toolbar to apply changes."
 msgid_plural "%s devices selected. Use the actions toolbar to apply changes."
 msgstr[0] "1 vald enhet. Använd åtgärdsfältet för att tillämpa ändringarna."
-msgstr[1] "%s valda enheter. Använd åtgärdsfältet för att tillämpa ändringarna."
+msgstr[1] ""
+"%s valda enheter. Använd åtgärdsfältet för att tillämpa ändringarna."
 
 #. TRANSLATORS: message announced to screen reader users when no devices
 #. are selected.
@@ -6122,7 +6124,8 @@ msgstr "Konfigurera partition"
 #: src/components/storage/partition-form/PartitionFields.tsx:72
 #, javascript-format
 msgid "New partition. There are no available existing partitions on %s."
-msgstr "Ny partition. Det finns inga tillgängliga befintliga partitioner på %s."
+msgstr ""
+"Ny partition. Det finns inga tillgängliga befintliga partitioner på %s."
 
 #: src/components/storage/partition-form/PartitionFields.tsx:85
 msgid "New partition"

@@ -10,8 +10,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: Background update <noreply-weblate-update@weblate.org>\n"
-"Language-Team: Greek <https://l10n.opensuse.org/projects/agama/agama-web/el/>"
-"\n"
+"Language-Team: Greek <https://l10n.opensuse.org/projects/agama/agama-web/el/"
+">\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2290,7 +2290,8 @@ msgstr "Όλα τα πεδία είναι υποχρεωτικά"
 #: src/components/network/connection-form/validations.ts:188
 #, fuzzy
 msgid "At least one IPv4 address is required"
-msgstr "Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
+msgstr ""
+"Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
 
 #: src/components/network/connection-form/validations.ts:189
 msgid "Some IPv4 addresses are invalid"
@@ -2307,7 +2308,8 @@ msgstr ""
 #: src/components/network/connection-form/validations.ts:204
 #, fuzzy
 msgid "At least one IPv6 address is required"
-msgstr "Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
+msgstr ""
+"Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
 
 #: src/components/network/connection-form/validations.ts:205
 msgid "Some IPv6 addresses are invalid"
@@ -2364,13 +2366,15 @@ msgstr "Όλα τα πεδία είναι υποχρεωτικά"
 #: src/components/network/connection-form/validations.ts:268
 #, fuzzy
 msgid "At least one bond port is required"
-msgstr "Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
+msgstr ""
+"Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
 
 #. TRANSLATORS: validation error for the bridge ports field.
 #: src/components/network/connection-form/validations.ts:292
 #, fuzzy
 msgid "At least one bridge port is required"
-msgstr "Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
+msgstr ""
+"Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
 
 #: src/components/network/connection-form/validations.ts:301
 msgid "Priority must be between 0 and 61440"
@@ -3257,8 +3261,8 @@ msgid ""
 "If you want to disable this check, please specify \"inst.ay_check=0\" at "
 "kernel's command-line"
 msgstr ""
-"Εάν θέλετε να απενεργοποιήσετε αυτόν τον έλεγχο, προσδιορίστε «"
-"inst.ay_check=0» στη γραμμή εντολών του πυρήνα"
+"Εάν θέλετε να απενεργοποιήσετε αυτόν τον έλεγχο, προσδιορίστε "
+"«inst.ay_check=0» στη γραμμή εντολών του πυρήνα"
 
 #. TRANSLATORS: label shown for patterns automatically selected as dependencies
 #: src/components/software/AutoSelectedLabel.tsx:34
@@ -4114,7 +4118,8 @@ msgstr[1] "Υπάρχουν %d προγραμματισμένες καταστρ
 #, fuzzy, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
+msgstr[0] ""
+"Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
 msgstr[1] ""
 "Υπάρχουν %d προγραμματισμένες καταστροφικές ενέργειες που επηρεάζουν το %s"
 
@@ -4126,7 +4131,8 @@ msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
+msgstr[0] ""
+"Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
 msgstr[1] ""
 "Υπάρχουν %d προγραμματισμένες καταστροφικές ενέργειες που επηρεάζουν το %s"
 
@@ -4147,7 +4153,8 @@ msgid ""
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
+msgstr[0] ""
+"Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
 msgstr[1] ""
 "Υπάρχουν %d προγραμματισμένες καταστροφικές ενέργειες που επηρεάζουν το %s"
 
@@ -6566,7 +6573,8 @@ msgstr "Οι κατατμήσεις που απαιτούνται για την 
 
 #: src/components/storage/shared/use-retarget.tsx:126
 msgid "Partitions needed for booting will also be adapted"
-msgstr "Οι κατατμήσεις που απαιτούνται για την εκκίνηση θα προσαρμοστούν επίσης"
+msgstr ""
+"Οι κατατμήσεις που απαιτούνται για την εκκίνηση θα προσαρμοστούν επίσης"
 
 #. TRANSLATORS: %s is a formatted mount point like '"/home"'
 #: src/components/storage/shared/use-retarget.tsx:138
@@ -7255,7 +7263,8 @@ msgstr "Εισαγάγετε ένα όνομα συστήματος."
 #: src/components/system/system-form/fields.ts:151
 #, fuzzy
 msgid "At least one NTP server is required"
-msgstr "Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
+msgstr ""
+"Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
 
 #. TRANSLATORS: validation error when some NTP server addresses are invalid
 #: src/components/system/system-form/fields.ts:153
@@ -7394,7 +7403,8 @@ msgstr ""
 #: src/components/users/authentication-form/fields.ts:183
 #, fuzzy
 msgid "At least one SSH public key is required"
-msgstr "Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
+msgstr ""
+"Πρέπει να δοθεί τουλάχιστον μία διεύθυνση για την επιλεγμένη λειτουργία"
 
 #: src/hooks/use-form-submit.tsx:30
 msgid "Unsaved changes"

@@ -133,8 +133,7 @@ msgstr "ການຕັ້ງຄ່າການຕິດຕັ້ງໃນຮູ
 msgid ""
 "Use this to reproduce this installation later using the installer command-"
 "line interface or the unattended mode."
-msgstr ""
-"ໃຊ້ສິ່ງນີ້ເພື່ອເຮັດການຕິດຕັ້ງຄືນໃໝ່ໃນພາຍຫຼັງ ໂດຍຜ່ານອິນເຕີເຟດຄຳສັ່ງ cli ຫຼື ໂໝດອັດຕະໂນມັດ."
+msgstr "ໃຊ້ສິ່ງນີ້ເພື່ອເຮັດການຕິດຕັ້ງຄືນໃໝ່ໃນພາຍຫຼັງ ໂດຍຜ່ານອິນເຕີເຟດຄຳສັ່ງ cli ຫຼື ໂໝດອັດຕະໂນມັດ."
 
 #: src/components/core/ConfigEditor.tsx:69
 #: src/components/core/ConfigEditor.tsx:70
@@ -172,8 +171,7 @@ msgstr "ດາວໂຫຼດໄຟລ໌ບັນທຶກການຕິດຕ
 msgid ""
 "Data collection may take a while. The download will start automatically once "
 "the file is ready."
-msgstr ""
-"ການລວບລວມຂໍ້ມູນອາດໃຊ້ເວລາບຶດໜຶ່ງ. ການດາວໂຫຼດຈະເລີ່ມຂຶ້ນໂດຍອັດຕະໂນມັດເມື່ອໄຟລ໌ພ້ອມແລ້ວ."
+msgstr "ການລວບລວມຂໍ້ມູນອາດໃຊ້ເວລາບຶດໜຶ່ງ. ການດາວໂຫຼດຈະເລີ່ມຂຶ້ນໂດຍອັດຕະໂນມັດເມື່ອໄຟລ໌ພ້ອມແລ້ວ."
 
 #: src/components/core/ErrorPage.tsx:86
 msgid "Retrieving error details"
@@ -275,9 +273,9 @@ msgid ""
 "of the new system. For that to work, the machine needs to boot directly to "
 "the new boot loader."
 msgstr ""
-"ຂັ້ນຕອນສຸດທ້າຍໃນການຕັ້ງຄ່າ Trusted Platform Module (TPM) ເພື່ອເປີດອຸປະກອນທີ່ຖືກເຂົ້າລະຫັດໂດຍອັດ"
-"ຕະໂນມັດ ຈະເກີດຂຶ້ນໃນລະຫວ່າງການບູດເຄື່ອງຄັ້ງທຳອິດຂອງລະບົບໃໝ່. ເພື່ອໃຫ້ສິ່ງນີ້ເຮັດວຽກໄດ້, ເຄື່ອງຈຳເປັນຕ້ອ"
-"ງບູດໂດຍກົງໄປຫາຕົວໂຫຼດບູດໃໝ່."
+"ຂັ້ນຕອນສຸດທ້າຍໃນການຕັ້ງຄ່າ Trusted Platform Module (TPM) "
+"ເພື່ອເປີດອຸປະກອນທີ່ຖືກເຂົ້າລະຫັດໂດຍອັດຕະໂນມັດ ຈະເກີດຂຶ້ນໃນລະຫວ່າງການບູດເຄື່ອງຄັ້ງທຳອິດຂອງລະບົບໃໝ່. "
+"ເພື່ອໃຫ້ສິ່ງນີ້ເຮັດວຽກໄດ້, ເຄື່ອງຈຳເປັນຕ້ອງບູດໂດຍກົງໄປຫາຕົວໂຫຼດບູດໃໝ່."
 
 #: src/components/core/InstallationFinished.tsx:68
 msgid "You can reboot the machine to log in to the new system."
@@ -344,8 +342,7 @@ msgstr "ບໍ່ມີແຜນຜັງແປ້ນພິມໃດກົງກ
 msgid ""
 "The [language and region] settings for the product may offer more options to "
 "choose from."
-msgstr ""
-"ການຕັ້ງຄ່າ [ພາສາ ແລະ ພາກພື້ນ] ສຳລັບຜະລິດຕະພັນອາດມີຕົວເລືອກໃຫ້ເລືອກຫຼາຍຂຶ້ນ."
+msgstr "ການຕັ້ງຄ່າ [ພາສາ ແລະ ພາກພື້ນ] ສຳລັບຜະລິດຕະພັນອາດມີຕົວເລືອກໃຫ້ເລືອກຫຼາຍຂຶ້ນ."
 
 #. TRANSLATORS: Shown while no product has been chosen yet, to tell users
 #. that more language and keyboard options become available, in the
@@ -357,8 +354,7 @@ msgstr ""
 msgid ""
 "Once a product is selected, its language and region settings may offer more "
 "options to choose from."
-msgstr ""
-"ການຕັ້ງຄ່າ [ພາສາ ແລະ ພາກພື້ນ] ສຳລັບຜະລິດຕະພັນອາດມີຕົວເລືອກໃຫ້ເລືອກຫຼາຍຂຶ້ນ."
+msgstr "ການຕັ້ງຄ່າ [ພາສາ ແລະ ພາກພື້ນ] ສຳລັບຜະລິດຕະພັນອາດມີຕົວເລືອກໃຫ້ເລືອກຫຼາຍຂຶ້ນ."
 
 #. TRANSLATORS: button to save the localization settings
 #. TRANSLATORS: button to save system settings changes
@@ -844,8 +840,7 @@ msgstr ""
 #: src/components/form/ArrayField.tsx:89
 #, fuzzy
 msgid "Enter to add, Backspace or Delete to remove, arrow keys to navigate"
-msgstr ""
-"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: keyboard usage hint when field is empty.
 #: src/components/form/ArrayField.tsx:91
@@ -1046,8 +1041,7 @@ msgstr ""
 msgid ""
 "Down arrow for options, Enter to add, Delete to remove, arrow keys to "
 "navigate"
-msgstr ""
-"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: keyboard hint shown under a field taking several values.
 #: src/components/form/multi-select-field/messages.ts:185
@@ -1082,8 +1076,7 @@ msgstr ""
 msgid ""
 "Enter takes a value back to the text box, Delete removes it, arrow keys move "
 "between values."
-msgstr ""
-"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: said the first time the keyboard reaches the values a field
 #. holds, when they come from its list of options.
@@ -1173,16 +1166,16 @@ msgid ""
 "and keyboard layout can be adjusted using the [language and keyboard] option "
 "at the top bar."
 msgstr ""
-"ນີ້ແມ່ນການຕັ້ງຄ່າສຳລັບຜະລິດຕະພັນທີ່ຈະຕິດຕັ້ງ. ພາສາຂອງຕົວຕິດຕັ້ງ ແລະ ຜັງແປ້ນພິມສາມາດປັບໄດ້ໂດຍໃຊ້ຕົວເລືອ"
-"ກ [ພາສາ ແລະ ແປ້ນພິມ] ຢູ່ແຖບດ້ານເທິງ."
+"ນີ້ແມ່ນການຕັ້ງຄ່າສຳລັບຜະລິດຕະພັນທີ່ຈະຕິດຕັ້ງ. ພາສາຂອງຕົວຕິດຕັ້ງ ແລະ "
+"ຜັງແປ້ນພິມສາມາດປັບໄດ້ໂດຍໃຊ້ຕົວເລືອກ [ພາສາ ແລະ ແປ້ນພິມ] ຢູ່ແຖບດ້ານເທິງ."
 
 #: src/components/l10n/L10nPage.tsx:47
 msgid ""
 "These are the settings for the product to install. The installer language "
 "can be adjusted using the [language] option at the top bar."
 msgstr ""
-"ນີ້ແມ່ນການຕັ້ງຄ່າສຳລັບຜະລິດຕະພັນທີ່ຈະຕິດຕັ້ງ. ພາສາຂອງຕົວຕິດຕັ້ງສາມາດປັບໄດ້ໂດຍໃຊ້ຕົວເລືອກ [ພາສາ] ຢູ່ແຖບ"
-"ດ້ານເທິງ."
+"ນີ້ແມ່ນການຕັ້ງຄ່າສຳລັບຜະລິດຕະພັນທີ່ຈະຕິດຕັ້ງ. ພາສາຂອງຕົວຕິດຕັ້ງສາມາດປັບໄດ້ໂດຍໃຊ້ຕົວເລືອກ [ພາສາ] "
+"ຢູ່ແຖບດ້ານເທິງ."
 
 #. TRANSLATORS: error message when the localization update request fails
 #: src/components/l10n/l10n-form/Form.tsx:97
@@ -1741,8 +1734,7 @@ msgstr "ໃຊ້ສຳລັບການຕິດຕັ້ງເທົ່ານ
 msgid ""
 "The connection will be used only during installation and not available in "
 "the installed system."
-msgstr ""
-"ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
+msgstr "ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
 
 #: src/components/network/NetworkPage.tsx:52
 msgid ""
@@ -1793,8 +1785,7 @@ msgstr "ເຄືອຂ່າຍທີ່ບໍ່ມີການປ້ອງກ
 msgid ""
 "You will connect to a public network without encryption. Your data may not "
 "be secure."
-msgstr ""
-"ເຈົ້າກຳລັງຈະເຊື່ອມຕໍ່ຫາເຄືອຂ່າຍສາທາລະນະໂດຍບໍ່ມີການເຂົ້າລະຫັດ. ຂໍ້ມູນຂອງເຈົ້າອາດຈະບໍ່ປອດໄພ."
+msgstr "ເຈົ້າກຳລັງຈະເຊື່ອມຕໍ່ຫາເຄືອຂ່າຍສາທາລະນະໂດຍບໍ່ມີການເຂົ້າລະຫັດ. ຂໍ້ມູນຂອງເຈົ້າອາດຈະບໍ່ປອດໄພ."
 
 #: src/components/network/WifiConnectionForm.tsx:138
 msgid "No Wi-Fi networks were found"
@@ -2506,8 +2497,7 @@ msgstr "ບໍ່ພົບຜະລິດຕະພັນ"
 msgid ""
 "The product was not found in the repositories so it is not possible to "
 "proceed with the installation."
-msgstr ""
-"ບໍ່ພົບຜະລິດຕະພັນໃນຄັງເກັບຊອບແວ (repositories) ສະນັ້ນຈຶ່ງບໍ່ສາມາດດຳເນີນການຕິດຕັ້ງຕໍ່ໄປໄດ້."
+msgstr "ບໍ່ພົບຜະລິດຕະພັນໃນຄັງເກັບຊອບແວ (repositories) ສະນັ້ນຈຶ່ງບໍ່ສາມາດດຳເນີນການຕິດຕັ້ງຕໍ່ໄປໄດ້."
 
 #: src/components/overview/RegistrationSummary.tsx:36
 msgid "Registered without a code"
@@ -2659,8 +2649,7 @@ msgstr "ຊື່ %s"
 #. TRANSLATORS: explanation shown when hostname is transient (not static)
 #: src/components/overview/SystemSummary.tsx:57
 msgid "Using transient name, which may change after reboot or network changes"
-msgstr ""
-"ກຳລັງໃຊ້ຊື່ຊົ່ວຄາວ, ເຊິ່ງອາດຈະປ່ຽນແປງຫຼັງຈາກເລີ່ມລະບົບໃໝ່ ຫຼື ການປ່ຽນແປງເຄືອຂ່າຍ"
+msgstr "ກຳລັງໃຊ້ຊື່ຊົ່ວຄາວ, ເຊິ່ງອາດຈະປ່ຽນແປງຫຼັງຈາກເລີ່ມລະບົບໃໝ່ ຫຼື ການປ່ຽນແປງເຄືອຂ່າຍ"
 
 #. TRANSLATORS: NTP server count shown inline (transient mode). %d is the count.
 #: src/components/overview/SystemSummary.tsx:69
@@ -3070,8 +3059,8 @@ msgid ""
 "Installing a broken package affects system stability and is a big security "
 "risk!"
 msgstr ""
-"ການຕິດຕັ້ງແພັກເກັດທີ່ມີບັນຫາຈະສົ່ງຜົນກະທົບຕໍ່ຄວາມສະຖຽນຂອງລະບົບ ແລະ ເປັນຄວາມສ່ຽງດ້ານຄວາມປອດໄພຢ່າງຫຼ"
-"ວງຫຼາຍ!"
+"ການຕິດຕັ້ງແພັກເກັດທີ່ມີບັນຫາຈະສົ່ງຜົນກະທົບຕໍ່ຄວາມສະຖຽນຂອງລະບົບ ແລະ "
+"ເປັນຄວາມສ່ຽງດ້ານຄວາມປອດໄພຢ່າງຫຼວງຫຼາຍ!"
 
 #: src/components/questions/PackageErrorQuestion.tsx:49
 msgid ""
@@ -3155,8 +3144,7 @@ msgstr "ບໍ່ມີແຜນທີ່ຈະຮອງຮັບ."
 msgid ""
 "If you want to disable this check, please specify \"inst.ay_check=0\" at "
 "kernel's command-line"
-msgstr ""
-"ຖ້າທ່ານຕ້ອງການປິດການກວດສອບນີ້, ກະລຸນາລະບຸ \"inst.ay_check=0\" ທີ່ບັນທັດຄຳສັ່ງ kernel"
+msgstr "ຖ້າທ່ານຕ້ອງການປິດການກວດສອບນີ້, ກະລຸນາລະບຸ \"inst.ay_check=0\" ທີ່ບັນທັດຄຳສັ່ງ kernel"
 
 #. TRANSLATORS: label shown for patterns automatically selected as dependencies
 #: src/components/software/AutoSelectedLabel.tsx:34
@@ -3172,8 +3160,7 @@ msgstr "ລະບົບຈະເລີ່ມຕົ້ນໄປທີ່ໜ້າ
 msgid ""
 "If that is not intended, cancel and select a desktop in the [software] "
 "settings."
-msgstr ""
-"ຖ້າຫາກບໍ່ແມ່ນສິ່ງທີ່ຕ້ອງການ, ໃຫ້ຍົກເລີກແລ້ວເລືອກເດັສທັອບໃນການຕັ້ງຄ່າ [ຊອບແວ]."
+msgstr "ຖ້າຫາກບໍ່ແມ່ນສິ່ງທີ່ຕ້ອງການ, ໃຫ້ຍົກເລີກແລ້ວເລືອກເດັສທັອບໃນການຕັ້ງຄ່າ [ຊອບແວ]."
 
 #. TRANSLATORS: empty state title when software cannot be selected
 #: src/components/software/PatternSelectionUnavailable.tsx:59
@@ -3190,8 +3177,8 @@ msgid ""
 "This product does not allow selecting software at installation time. "
 "Additional software can be added after the installation is complete."
 msgstr ""
-"ຜະລິດຕະພັນນີ້ບໍ່ອະນຸຍາດໃຫ້ເລືອກຊອບແວໃນເວລາດິດຕັ້ງ. ສາມາດເພີ່ມຊອບແວເພີ່ມເຕີມໄດ້ຫຼັງຈາກການຕິດຕັ້ງສຳເລັ"
-"ດ."
+"ຜະລິດຕະພັນນີ້ບໍ່ອະນຸຍາດໃຫ້ເລືອກຊອບແວໃນເວລາດິດຕັ້ງ. "
+"ສາມາດເພີ່ມຊອບແວເພີ່ມເຕີມໄດ້ຫຼັງຈາກການຕິດຕັ້ງສຳເລັດ."
 
 #. TRANSLATORS: shown when software selection cannot be determined
 #: src/components/software/PatternSelectionUnavailable.tsx:99
@@ -3325,8 +3312,7 @@ msgstr "ຮູບແບບເພີ່ມເຕີມ"
 msgid ""
 "Curated sets of packages for common use cases and features to extend the "
 "system."
-msgstr ""
-"ຊຸດແພັກເກັດທີ່ຄັດສັນມາສຳລັບການໃຊ້ງານທົ່ວໄປ ແລະ ຄຸນສົມບັດຕ່າງໆເພື່ອຂະຫຍາຍລະບົບ."
+msgstr "ຊຸດແພັກເກັດທີ່ຄັດສັນມາສຳລັບການໃຊ້ງານທົ່ວໄປ ແລະ ຄຸນສົມບັດຕ່າງໆເພື່ອຂະຫຍາຍລະບົບ."
 
 #. TRANSLATORS: button to change the additional software selection
 #: src/components/software/SoftwarePage.tsx:366
@@ -3393,8 +3379,7 @@ msgstr ""
 msgid ""
 "Partitions to boot will be set up if needed at the installation disk, based "
 "on the location of the %s file system."
-msgstr ""
-"ພາທິຊັນສຳລັບບູດຈະຖືກຕັ້ງຄ່າຖ້າຈຳເປັນໃນດິສກ໌ຕິດຕັ້ງ, ໂດຍອີງໃສ່ສະຖານທີ່ຂອງລະບົບໄຟລ໌ %s."
+msgstr "ພາທິຊັນສຳລັບບູດຈະຖືກຕັ້ງຄ່າຖ້າຈຳເປັນໃນດິສກ໌ຕິດຕັ້ງ, ໂດຍອີງໃສ່ສະຖານທີ່ຂອງລະບົບໄຟລ໌ %s."
 
 #: src/components/storage/BootSelectionPage.tsx:167
 #, javascript-format
@@ -3402,8 +3387,8 @@ msgid ""
 "Partitions to boot will be set up if needed at the installation disk. "
 "Currently %1$s, based on the location of the %2$s file system."
 msgstr ""
-"ພາທິຊັນສຳລັບບູດຈະຖືກຕັ້ງຄ່າຖ້າຈຳເປັນໃນດິສກ໌ຕິດຕັ້ງ. ໃນປັດຈຸບັນແມ່ນ %1$s, ໂດຍອີງໃສ່ສະຖານທີ່ຂອງລະບົບໄຟ"
-"ລ໌ %2$s."
+"ພາທິຊັນສຳລັບບູດຈະຖືກຕັ້ງຄ່າຖ້າຈຳເປັນໃນດິສກ໌ຕິດຕັ້ງ. ໃນປັດຈຸບັນແມ່ນ %1$s, "
+"ໂດຍອີງໃສ່ສະຖານທີ່ຂອງລະບົບໄຟລ໌ %2$s."
 
 #: src/components/storage/BootSelectionPage.tsx:184
 msgid "Boot options"
@@ -3429,8 +3414,7 @@ msgstr "ບໍ່ຕ້ອງກຳນົດຄ່າ"
 #: src/components/storage/BootSelectionPage.tsx:257
 msgid ""
 "No partitions will be automatically configured for booting. Use with caution."
-msgstr ""
-"ຈະບໍ່ມີພາທິຊັນໃດຖືກກຳນົດຄ່າອັດຕະໂນມັດສຳລັບການບູດ. ກະລຸນາໃຊ້ດ້ວຍຄວາມລະມັດລະວັງ."
+msgstr "ຈະບໍ່ມີພາທິຊັນໃດຖືກກຳນົດຄ່າອັດຕະໂນມັດສຳລັບການບູດ. ກະລຸນາໃຊ້ດ້ວຍຄວາມລະມັດລະວັງ."
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:59
 msgid "Select an existing device"
@@ -3622,8 +3606,7 @@ msgstr "ເລືອກອຸປະກອນ"
 msgid ""
 "The modal selector offers a simplified interface designed for quick and "
 "straightforward use, without overwhelming the user."
-msgstr ""
-"ຕົວເລືອກແບບໂມດໍ (modal) ໃຫ້ໜ້າຈໍທີ່ລຽບງ່າຍ ອອກແບບມາເພື່ອການໃຊ້ງານທີ່ໄວ ແລະ ບໍ່ສັບສົນ."
+msgstr "ຕົວເລືອກແບບໂມດໍ (modal) ໃຫ້ໜ້າຈໍທີ່ລຽບງ່າຍ ອອກແບບມາເພື່ອການໃຊ້ງານທີ່ໄວ ແລະ ບໍ່ສັບສົນ."
 
 #: src/components/storage/DeviceSelectorPage.tsx:87
 msgid ""
@@ -3631,8 +3614,8 @@ msgid ""
 "version that provides more space for detailed views, additional columns, "
 "filters, and extended functionality."
 msgstr ""
-"ສຳລັບຄວາມຕ້ອງການຂັ້ນສູງ, ຜູ້ໃຊ້ສາມາດປ່ຽນມາໃຊ້ໜ້ານີ້ທີ່ໃຫ້ພື້ນທີ່ຫຼາຍຂຶ້ນສຳລັບລາຍລະອຽດ, ຕົວຕອງ ແລະ ຟັງຊັນ"
-"ເພີ່ມເຕີມ."
+"ສຳລັບຄວາມຕ້ອງການຂັ້ນສູງ, ຜູ້ໃຊ້ສາມາດປ່ຽນມາໃຊ້ໜ້ານີ້ທີ່ໃຫ້ພື້ນທີ່ຫຼາຍຂຶ້ນສຳລັບລາຍລະອຽດ, ຕົວຕອງ ແລະ "
+"ຟັງຊັນເພີ່ມເຕີມ."
 
 #: src/components/storage/DeviceSelectorPage.tsx:92
 msgid ""
@@ -3641,9 +3624,9 @@ msgid ""
 "deeper exploration and more complex actions, specially for users with tons "
 "of devices."
 msgstr ""
-"ຮູບແບບນີ້ສ້າງຄວາມສົມດຸນລະຫວ່າງຄວາມຊັດເຈນ ແລະ ປະສິດທິພາບ: ແບບໂມດໍສຳລັບການເລືອກງ່າຍໆ, ໃນຂະນະທີ່"
-"ແບບເຕັມໜ້າຮອງຮັບການຄົ້ນຫາທີ່ເລິກເຊິ່ງ ແລະ ການເຮັດວຽກທີ່ຊັບຊ້ອນ, ໂດຍສະເພາະສຳລັບຜູ້ໃຊ້ທີ່ມີອຸປະກອນຈຳນວ"
-"ນຫຼາຍ."
+"ຮູບແບບນີ້ສ້າງຄວາມສົມດຸນລະຫວ່າງຄວາມຊັດເຈນ ແລະ ປະສິດທິພາບ: ແບບໂມດໍສຳລັບການເລືອກງ່າຍໆ, "
+"ໃນຂະນະທີ່ແບບເຕັມໜ້າຮອງຮັບການຄົ້ນຫາທີ່ເລິກເຊິ່ງ ແລະ ການເຮັດວຽກທີ່ຊັບຊ້ອນ, "
+"ໂດຍສະເພາະສຳລັບຜູ້ໃຊ້ທີ່ມີອຸປະກອນຈຳນວນຫຼາຍ."
 
 #: src/components/storage/DrivesTable.tsx:71
 #: src/components/storage/MdRaidsTable.tsx:77
@@ -3748,8 +3731,7 @@ msgstr "ເລືອກຢ່າງໜ້ອຍໜຶ່ງດິສກ໌."
 msgid ""
 "This volume group only occupies the space required by its logical volumes. "
 "To expand it to cover all available disk space, recreate the volume group."
-msgstr ""
-"ກຸ່ມວໍລຸມນີ້ໃຊ້ພື້ນທີ່ພຽງແຕ່ສ່ວນທີ່ຕ້ອງການໂດຍໂລຈິຄໍວໍລຸມຂອງມັນເທົ່ານັ້ນ."
+msgstr "ກຸ່ມວໍລຸມນີ້ໃຊ້ພື້ນທີ່ພຽງແຕ່ສ່ວນທີ່ຕ້ອງການໂດຍໂລຈິຄໍວໍລຸມຂອງມັນເທົ່ານັ້ນ."
 
 #: src/components/storage/LvmPage.tsx:211
 msgid "Configure Volume Group"
@@ -3839,8 +3821,8 @@ msgid ""
 "influenced by the usage of Btrfs snapshots and the amount of RAM in the "
 "system."
 msgstr ""
-"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມຈຳນວນ RAM ໃນລະບົບ, ການໃຊ້ Btrfs snapshots ແລະ ກາ"
-"ນມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
+"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມຈຳນວນ RAM ໃນລະບົບ, ການໃຊ້ Btrfs snapshots ແລະ "
+"ການມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:87
@@ -4165,8 +4147,7 @@ msgstr[0] "ເລືອກແລ້ວ %s ອຸປະກອນ. ໃຊ້ແຖ
 #: src/components/storage/dasd/DASDTable.tsx:416
 msgid ""
 "No devices selected. Select one or more devices to perform bulk actions."
-msgstr ""
-"ຍັງບໍ່ໄດ້ເລືອກອຸປະກອນ. ກະລຸນາເລືອກໜຶ່ງອຸປະກອນ ຫຼື ຫຼາຍກວ່າເພື່ອດຳເນີນການແບບກຸ່ມ."
+msgstr "ຍັງບໍ່ໄດ້ເລືອກອຸປະກອນ. ກະລຸນາເລືອກໜຶ່ງອຸປະກອນ ຫຼື ຫຼາຍກວ່າເພື່ອດຳເນີນການແບບກຸ່ມ."
 
 #. TRANSLATORS: table header for a zFCP devices table.
 #. TRANSLATORS: table header for a DASD devices table
@@ -4240,8 +4221,7 @@ msgstr "ຟໍແມັດອຸປະກອນທີ່ເລືອກບໍ່
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:185
 msgid "This action will destroy any data stored on the devices listed below."
-msgstr ""
-"ການດຳເນີນການນີ້ຈະທຳລາຍຂໍ້ມູນທັງໝົດທີ່ເກັບໄວ້ໃນອຸປະກອນທີ່ມີລາຍຊື່ດ້ານລຸ່ມ."
+msgstr "ການດຳເນີນການນີ້ຈະທຳລາຍຂໍ້ມູນທັງໝົດທີ່ເກັບໄວ້ໃນອຸປະກອນທີ່ມີລາຍຊື່ດ້ານລຸ່ມ."
 
 #: src/components/storage/dasd/TextinputFilter.tsx:92
 msgid "Clear input"
@@ -5164,8 +5144,7 @@ msgstr ""
 #: src/components/storage/encryption-form/EncryptionFields.tsx:58
 #, fuzzy
 msgid "Encrypt the information and use the TPM to decrypt automatically"
-msgstr ""
-"ໃຊ້ Trusted Platform Module (TPM) ເພື່ອຖອດລະຫັດອັດຕະໂນມັດໃນທຸກໆຄັ້ງທີ່ບູດ"
+msgstr "ໃຊ້ Trusted Platform Module (TPM) ເພື່ອຖອດລະຫັດອັດຕະໂນມັດໃນທຸກໆຄັ້ງທີ່ບູດ"
 
 #: src/components/storage/encryption-form/EncryptionFields.tsx:67
 msgid ""
@@ -5178,8 +5157,7 @@ msgstr ""
 #: src/components/storage/encryption-form/EncryptionFields.tsx:84
 #, fuzzy
 msgid "The settings used the TPM, which is not available on this system."
-msgstr ""
-"ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
+msgstr "ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
 
 #. TRANSLATORS: encryption mode option, TPM is a security chip (Trusted Platform Module)
 #: src/components/storage/encryption-form/EncryptionFields.tsx:133
@@ -5214,8 +5192,7 @@ msgstr "ຕັ້ງຄ່າພາກສ່ວນ (partition)"
 msgid ""
 "Protection for the information stored at the new file systems, including "
 "data, programs, and system files."
-msgstr ""
-"ການປົກປ້ອງຂໍ້ມູນທີ່ເກັບໄວ້ໃນລະບົບໄຟລ໌ໃໝ່, ລວມທັງຂໍ້ມູນ, ໂປຣແກຣມ ແລະ ໄຟລ໌ລະບົບ."
+msgstr "ການປົກປ້ອງຂໍ້ມູນທີ່ເກັບໄວ້ໃນລະບົບໄຟລ໌ໃໝ່, ລວມທັງຂໍ້ມູນ, ໂປຣແກຣມ ແລະ ໄຟລ໌ລະບົບ."
 
 #. TRANSLATORS: error shown under the encryption password field
 #: src/components/storage/encryption-form/validations.ts:50
@@ -5744,15 +5721,13 @@ msgstr "ຊື່ຕົວເລີ່ມຕົ້ນ"
 msgid ""
 "Configuration read from the iSCSI Boot Firmware Table (iBFT). Initiator "
 "cannot be changed."
-msgstr ""
-"ອ່ານການຕັ້ງຄ່າຈາກ iSCSI Boot Firmware Table (iBFT). ບໍ່ສາມາດປ່ຽນແປງຕົວເລີ່ມຕົ້ນໄດ້."
+msgstr "ອ່ານການຕັ້ງຄ່າຈາກ iSCSI Boot Firmware Table (iBFT). ບໍ່ສາມາດປ່ຽນແປງຕົວເລີ່ມຕົ້ນໄດ້."
 
 #: src/components/storage/iscsi/InitiatorSection.tsx:41
 msgid ""
 "No iSCSI Boot Firmware Table (iBFT) found. The initiator can be [configured "
 "manually.]"
-msgstr ""
-"ບໍ່ພົບ iSCSI Boot Firmware Table (iBFT). ຕົວເລີ່ມຕົ້ນສາມາດ [ຕັ້ງຄ່າໄດ້ດ້ວຍຕົນເອງ.]"
+msgstr "ບໍ່ພົບ iSCSI Boot Firmware Table (iBFT). ຕົວເລີ່ມຕົ້ນສາມາດ [ຕັ້ງຄ່າໄດ້ດ້ວຍຕົນເອງ.]"
 
 #: src/components/storage/iscsi/StatusFilter.tsx:67
 msgid "Status filter toggle"
@@ -6096,8 +6071,8 @@ msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system, the "
 "usage of Btrfs snapshots and the presence of a separate file system for %s."
 msgstr ""
-"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມຈຳນວນ RAM ໃນລະບົບ, ການໃຊ້ Btrfs snapshots ແລະ ກາ"
-"ນມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
+"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມຈຳນວນ RAM ໃນລະບົບ, ການໃຊ້ Btrfs snapshots ແລະ "
+"ການມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
 
 #: src/components/storage/shared/form/SizeFields.tsx:157
 #, javascript-format
@@ -6105,8 +6080,8 @@ msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system, the "
 "usage of Btrfs snapshots and the presence of separate file systems for %s."
 msgstr ""
-"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມຈຳນວນ RAM ໃນລະບົບ, ການໃຊ້ Btrfs snapshots ແລະ ກາ"
-"ນມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
+"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມຈຳນວນ RAM ໃນລະບົບ, ການໃຊ້ Btrfs snapshots ແລະ "
+"ການມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
 
 #: src/components/storage/shared/form/SizeFields.tsx:164
 msgid ""
@@ -6139,8 +6114,8 @@ msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of a separate file system for %s."
 msgstr ""
-"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມການໃຊ້ Btrfs snapshots ແລະ ການມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກ"
-"ສຳລັບ %s."
+"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມການໃຊ້ Btrfs snapshots ແລະ "
+"ການມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
 
 #: src/components/storage/shared/form/SizeFields.tsx:203
 #, javascript-format
@@ -6148,8 +6123,8 @@ msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of separate file systems for %s."
 msgstr ""
-"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມການໃຊ້ Btrfs snapshots ແລະ ການມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກ"
-"ສຳລັບ %s."
+"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມການໃຊ້ Btrfs snapshots ແລະ "
+"ການມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
 
 #: src/components/storage/shared/form/SizeFields.tsx:209
 msgid "Can be dynamically adjusted based on the usage of Btrfs snapshots."
@@ -6221,8 +6196,7 @@ msgstr "ຮູບແບບເລເບວ (label) ບໍ່ຖືກຕ້ອງ
 msgid ""
 "%s will still contain the configured LVM groups and any partition needed to "
 "boot"
-msgstr ""
-"%s ຈະຍັງຄົງມີກຸ່ມ LVM ທີ່ຕັ້ງຄ່າໄວ້ ແລະ ພາທິຊັນໃດໜຶ່ງທີ່ຈຳເປັນສຳລັບການບູດ"
+msgstr "%s ຈະຍັງຄົງມີກຸ່ມ LVM ທີ່ຕັ້ງຄ່າໄວ້ ແລະ ພາທິຊັນໃດໜຶ່ງທີ່ຈຳເປັນສຳລັບການບູດ"
 
 #. TRANSLATORS: %s is the name of the disk, such as "sda"
 #: src/components/storage/shared/use-retarget.tsx:98
@@ -6286,16 +6260,14 @@ msgstr "ກຸ່ມບໍລິມາດ (Volume groups) ບໍ່ສາມາ�
 msgid ""
 "The configuration will be applied during installation with potential data "
 "loss"
-msgstr ""
-"ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
+msgstr "ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
 
 #: src/components/storage/storage-page/Consequences.tsx:46
 #, fuzzy
 msgid ""
 "The configuration will be applied during installation with no expected data "
 "loss"
-msgstr ""
-"ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
+msgstr "ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
 
 #. TRANSLATORS: opens the planned storage changes in a dialog. Keep
 #. the ellipsis: it says the button opens a dialog.
@@ -6338,8 +6310,7 @@ msgstr[0] "ການຕັ້ງຄ່າການຈັດເກັບຂໍ້
 msgid ""
 "You may want to discard those settings and start from scratch with a simple "
 "configuration."
-msgstr ""
-"ທ່ານອາດຈະຕ້ອງການຍົກເລີກການຕັ້ງຄ່າເຫຼົ່ານັ້ນ ແລະ ເລີ່ມໃໝ່ດ້ວຍການຕັ້ງຄ່າງ່າຍໆ."
+msgstr "ທ່ານອາດຈະຕ້ອງການຍົກເລີກການຕັ້ງຄ່າເຫຼົ່ານັ້ນ ແລະ ເລີ່ມໃໝ່ດ້ວຍການຕັ້ງຄ່າງ່າຍໆ."
 
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:80
 #: src/components/storage/storage-page/UnknownConfigMessage.tsx:61
@@ -6475,8 +6446,7 @@ msgstr "ການຕັ້ງຄ່າການຈັດເກັບຂໍ້ມ
 msgid ""
 "You may want to discard the current settings and start from scratch with a "
 "simple configuration."
-msgstr ""
-"ທ່ານອາດຈະຕ້ອງການຍົກເລີກການຕັ້ງຄ່າປັດຈຸບັນ ແລະ ເລີ່ມໃໝ່ດ້ວຍການຕັ້ງຄ່າງ່າຍໆ."
+msgstr "ທ່ານອາດຈະຕ້ອງການຍົກເລີກການຕັ້ງຄ່າປັດຈຸບັນ ແລະ ເລີ່ມໃໝ່ດ້ວຍການຕັ້ງຄ່າງ່າຍໆ."
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:49
 msgid "Preview result"
@@ -6487,8 +6457,7 @@ msgstr ""
 msgid ""
 "The storage configuration is correct and the installation can proceed, but "
 "it uses elements not supported by this interface."
-msgstr ""
-"ການຕັ້ງຄ່າບ່ອນເກັບຂໍ້ມູນແມ່ນຖືກຕ້ອງ (ເບິ່ງຜົນລັດດ້ານລຸ່ມ) ແຕ່ມີການໃຊ້ບາງອົງປະກອບທີ່ໜ້າຈໍນີ້ບໍ່ຮອງຮັບ."
+msgstr "ການຕັ້ງຄ່າບ່ອນເກັບຂໍ້ມູນແມ່ນຖືກຕ້ອງ (ເບິ່ງຜົນລັດດ້ານລຸ່ມ) ແຕ່ມີການໃຊ້ບາງອົງປະກອບທີ່ໜ້າຈໍນີ້ບໍ່ຮອງຮັບ."
 
 #: src/components/storage/utils.ts:276
 msgid "Bcachefs"
@@ -6806,15 +6775,14 @@ msgstr "ບໍ່ສາມາດອັບເດດການຕັ້ງຄ່າ
 #: src/components/system/system-form/HostnameFields.tsx:44
 msgid "Hostname is dynamic and [may change after a reboot or network update]."
 msgstr ""
-"ຊື່ເຄື່ອງ (Hostname) ແມ່ນແບບໄດນາມິກ ແລະ [ອາດຈະປ່ຽນແປງຫຼັງຈາກການບູດເຄື່ອງໃໝ່ ຫຼື ການອັບເດດເຄືອຂ່"
-"າຍ]."
+"ຊື່ເຄື່ອງ (Hostname) ແມ່ນແບບໄດນາມິກ ແລະ [ອາດຈະປ່ຽນແປງຫຼັງຈາກການບູດເຄື່ອງໃໝ່ ຫຼື "
+"ການອັບເດດເຄືອຂ່າຍ]."
 
 #. TRANSLATORS: helper text for static hostname input.
 #. Text in square brackets will be displayed in bold.
 #: src/components/system/system-form/HostnameFields.tsx:47
 msgid "Hostname [will remain unchanged] across reboots and network changes."
-msgstr ""
-"ຊື່ເຄື່ອງ (Hostname) [ຈະຍັງຄົງຄືເກົ່າ] ເຖິງວ່າຈະມີການບູດເຄື່ອງໃໝ່ ຫຼື ການປ່ຽນແປງເຄືອຂ່າຍ."
+msgstr "ຊື່ເຄື່ອງ (Hostname) [ຈະຍັງຄົງຄືເກົ່າ] ເຖິງວ່າຈະມີການບູດເຄື່ອງໃໝ່ ຫຼື ການປ່ຽນແປງເຄືອຂ່າຍ."
 
 #. TRANSLATORS: fieldset legend for hostname configuration
 #: src/components/system/system-form/HostnameFields.tsx:109
@@ -6862,8 +6830,7 @@ msgstr "ເຊີບເວີຊິງໂຄຣໄນເວລາ"
 msgid ""
 "Configure the Network Time Protocol (NTP) servers used to set the system "
 "date and time."
-msgstr ""
-"ຕັ້ງຄ່າເຊີບເວີ Network Time Protocol (NTP) ທີ່ໃຊ້ເພື່ອຕັ້ງວັນທີ ແລະ ເວລາຂອງລະບົບ."
+msgstr "ຕັ້ງຄ່າເຊີບເວີ Network Time Protocol (NTP) ທີ່ໃຊ້ເພື່ອຕັ້ງວັນທີ ແລະ ເວລາຂອງລະບົບ."
 
 #. TRANSLATORS: description for default NTP mode
 #: src/components/system/system-form/NtpFields.tsx:68
@@ -6957,8 +6924,7 @@ msgstr "ກະແຈ SSH ບໍ່ຖືກຕ້ອງ"
 #: src/components/users/authentication-form/FirstUserFields.tsx:167
 #: src/components/users/authentication-form/RootAuthFields.tsx:179
 msgid "Paste or enter one or more public SSH keys (e.g. ssh-ed25519 AAAA...)"
-msgstr ""
-"ວາງ ຫຼື ປ້ອນກະແຈສາທາລະນະ SSH ຢ່າງໜ້ອຍໜຶ່ງອັນ (ຕົວຢ່າງ: ssh-ed25519 AAAA...)"
+msgstr "ວາງ ຫຼື ປ້ອນກະແຈສາທາລະນະ SSH ຢ່າງໜ້ອຍໜຶ່ງອັນ (ຕົວຢ່າງ: ssh-ed25519 AAAA...)"
 
 #. TRANSLATORS: description for no authentication mode
 #: src/components/users/authentication-form/RootAuthFields.tsx:78
@@ -7038,8 +7004,7 @@ msgstr "ມີການປ່ຽນແປງທີ່ຍັງບໍ່ທັນ
 
 #: src/hooks/use-form-submit.tsx:31
 msgid "There are unsaved changes. If you leave now, your changes will be lost."
-msgstr ""
-"ມີການປ່ຽນແປງທີ່ຍັງບໍ່ທັນໄດ້ບັນທຶກ. ຖ້າເຈົ້າອອກດຽວນີ້, ການປ່ຽນແປງຈະສູນຫາຍ."
+msgstr "ມີການປ່ຽນແປງທີ່ຍັງບໍ່ທັນໄດ້ບັນທຶກ. ຖ້າເຈົ້າອອກດຽວນີ້, ການປ່ຽນແປງຈະສູນຫາຍ."
 
 #: src/hooks/use-form-submit.tsx:32
 msgid "Keep editing"

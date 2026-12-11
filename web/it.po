@@ -1873,7 +1873,8 @@ msgstr "Scelto per indirizzo MAC"
 #. hardware address, persisting across interface renames.
 #: src/components/network/connection-form/BindingModeSelector.tsx:51
 msgid "Identify the connection device by its physical address"
-msgstr "Identifica il dispositivo della connessione con il suo indirizzo fisico"
+msgstr ""
+"Identifica il dispositivo della connessione con il suo indirizzo fisico"
 
 #. TRANSLATORS: label for the device binding dropdown.
 #: src/components/network/connection-form/BindingModeSelector.tsx:68
@@ -2363,7 +2364,8 @@ msgstr "Il tempo di saluto deve essere compreso tra 1 e 10 secondi"
 
 #: src/components/network/connection-form/validations.ts:322
 msgid "Max message age must be between 6 and 40 seconds"
-msgstr "La durata massima del messaggio deve essere compresa tra 6 e 40 secondi"
+msgstr ""
+"La durata massima del messaggio deve essere compresa tra 6 e 40 secondi"
 
 #: src/components/network/connection-form/validations.ts:340
 msgid "VLAN ID is required"
@@ -2414,7 +2416,8 @@ msgstr "Attendere il completamento delle operazioni in corso."
 
 #: src/components/overview/InstallButton.tsx:158
 msgid "Fix invalid settings before starting the installation."
-msgstr "Correggere le impostazioni non valide prima di avviare l'installazione."
+msgstr ""
+"Correggere le impostazioni non valide prima di avviare l'installazione."
 
 #: src/components/overview/InstallationSettings.tsx:48
 msgid "Installation settings"
@@ -2776,7 +2779,8 @@ msgstr "Chiave pubblica fornita"
 #. TRANSLATORS: warning when root account has no SSH public key configured
 #: src/components/overview/UsersSummary.tsx:140
 msgid "No public key provided, SSH login might be restricted"
-msgstr "Nessuna chiave pubblica fornita, l'accesso SSH potrebbe essere limitato"
+msgstr ""
+"Nessuna chiave pubblica fornita, l'accesso SSH potrebbe essere limitato"
 
 #. TRANSLATORS: section title for user authentication configuration
 #: src/components/overview/UsersSummary.tsx:157
@@ -2891,7 +2895,8 @@ msgstr "Confermare la selezione del prodotto."
 msgid "Select a product and confirm your choice."
 msgid_plural "Select a product and confirm your choice at the end of the list."
 msgstr[0] "Selezionare un prodotto e confermare la scelta."
-msgstr[1] "Selezionare un prodotto e confermare la scelta alla fine dell'elenco."
+msgstr[1] ""
+"Selezionare un prodotto e confermare la scelta alla fine dell'elenco."
 
 #: src/components/product/ProductSelectionPage.tsx:271
 msgid ""
@@ -3528,7 +3533,8 @@ msgstr "I dischi disponibili sono già interamente utilizzati"
 #, javascript-format
 msgid "Extend the installation beyond the currently selected device"
 msgid_plural "Extend the installation beyond the current %d devices"
-msgstr[0] "Estendi l'installazione oltre il dispositivo attualmente selezionato"
+msgstr[0] ""
+"Estendi l'installazione oltre il dispositivo attualmente selezionato"
 msgstr[1] "Estendi l'installazione oltre i %d dispositivi correnti"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:86
@@ -4323,7 +4329,8 @@ msgstr "Impossibile formattare tutti i dispositivi selezionati"
 #: src/components/storage/dasd/FormatActionHandler.tsx:123
 #, javascript-format
 msgid "Below %s devices are offline and cannot be formatted."
-msgstr "I seguenti %s dispositivi sono offline e non possono essere formattati."
+msgstr ""
+"I seguenti %s dispositivi sono offline e non possono essere formattati."
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:125
 msgid "Unselect or activate them and try it again."

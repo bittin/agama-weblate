@@ -3802,7 +3802,8 @@ msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "Kuruluma başlamadan önce aşağıdaki sorunu gidermeniz gerekmektedir:"
-msgstr[1] "Kuruluma başlamadan önce aşağıdaki sorunları gidermeniz gerekmektedir:"
+msgstr[1] ""
+"Kuruluma başlamadan önce aşağıdaki sorunları gidermeniz gerekmektedir:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy
@@ -4649,7 +4650,8 @@ msgstr "%s dosya sistemini ekle"
 msgid ""
 "LVM physical volume: [the whole volume group %s will be deleted and its data "
 "lost]."
-msgstr "Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
+msgstr ""
+"Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
@@ -5129,8 +5131,10 @@ msgstr[1] ""
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d will be mounted."
-msgstr[0] "Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
-msgstr[1] "Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
+msgstr[0] ""
+"Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
+msgstr[1] ""
+"Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.

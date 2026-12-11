@@ -2712,7 +2712,8 @@ msgstr "Isem"
 #: src/components/overview/SystemSummary.tsx:57
 #, fuzzy
 msgid "Using transient name, which may change after reboot or network changes"
-msgstr "Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
+msgstr ""
+"Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
 
 #. TRANSLATORS: NTP server count shown inline (transient mode). %d is the count.
 #: src/components/overview/SystemSummary.tsx:69
@@ -7059,14 +7060,16 @@ msgstr ""
 #: src/components/system/system-form/HostnameFields.tsx:44
 #, fuzzy
 msgid "Hostname is dynamic and [may change after a reboot or network update]."
-msgstr "Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
+msgstr ""
+"Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
 
 #. TRANSLATORS: helper text for static hostname input.
 #. Text in square brackets will be displayed in bold.
 #: src/components/system/system-form/HostnameFields.tsx:47
 #, fuzzy
 msgid "Hostname [will remain unchanged] across reboots and network changes."
-msgstr "Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
+msgstr ""
+"Isem askudan yezmer ad ibeddel seld ales usenker neɣ ibeddilen n uzeṭṭa"
 
 #. TRANSLATORS: fieldset legend for hostname configuration
 #: src/components/system/system-form/HostnameFields.tsx:109

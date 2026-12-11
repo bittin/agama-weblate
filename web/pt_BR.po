@@ -3020,7 +3020,8 @@ msgstr[1] "Alternar para ums dos %d produtos disponíveis"
 msgid "Switch to a different mode or another product"
 msgid_plural "Switch to a different mode or to one of %d available products"
 msgstr[0] "Alternar para um modo diferente ou para o outro produto"
-msgstr[1] "Alternar para um modo diferente ou para um dos %d produtos disponíveis"
+msgstr[1] ""
+"Alternar para um modo diferente ou para um dos %d produtos disponíveis"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:79
 #, javascript-format
@@ -3751,7 +3752,8 @@ msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "A configuração deve ser adaptada para resolver o seguinte problema:"
-msgstr[1] "A configuração deve ser adaptada para resolver os seguintes problemas:"
+msgstr[1] ""
+"A configuração deve ser adaptada para resolver os seguintes problemas:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy
@@ -6353,7 +6355,8 @@ msgstr ""
 
 #: src/components/storage/shared/form/SizeFields.tsx:209
 msgid "Can be dynamically adjusted based on the usage of Btrfs snapshots."
-msgstr "É possível ajustar dinamicamente com base no uso de instantâneos Btrfs."
+msgstr ""
+"É possível ajustar dinamicamente com base no uso de instantâneos Btrfs."
 
 #. TRANSLATORS: %s is an already formatted mount point (eg. "/home")
 #: src/components/storage/shared/form/SizeFields.tsx:215
@@ -6543,8 +6546,10 @@ msgstr "Configurações de armazenamento inválidas"
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:62
 msgid "The current storage configuration has the following issue:"
 msgid_plural "The current storage configuration has the following issues:"
-msgstr[0] "A configuração de armazenamento atual apresenta o seguinte problema:"
-msgstr[1] "A configuração de armazenamento atual apresenta os seguintes problemas:"
+msgstr[0] ""
+"A configuração de armazenamento atual apresenta o seguinte problema:"
+msgstr[1] ""
+"A configuração de armazenamento atual apresenta os seguintes problemas:"
 
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:76
 msgid ""

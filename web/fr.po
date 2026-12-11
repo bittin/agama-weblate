@@ -10,8 +10,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:10+0000\n"
 "Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
-"Language-Team: French <https://l10n.opensuse.org/projects/agama/agama-web/"
-"fr/>\n"
+"Language-Team: French <https://l10n.opensuse.org/projects/agama/agama-web/fr/"
+">\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2362,7 +2362,8 @@ msgstr "Le délai Hello doit être compris entre 1 et 10 secondes"
 
 #: src/components/network/connection-form/validations.ts:322
 msgid "Max message age must be between 6 and 40 seconds"
-msgstr "L’ancienneté max des messages doit être comprise entre 6 et 40 secondes"
+msgstr ""
+"L’ancienneté max des messages doit être comprise entre 6 et 40 secondes"
 
 #: src/components/network/connection-form/validations.ts:340
 msgid "VLAN ID is required"
@@ -2895,7 +2896,8 @@ msgstr "Confirmez la sélection du produit."
 msgid "Select a product and confirm your choice."
 msgid_plural "Select a product and confirm your choice at the end of the list."
 msgstr[0] "Sélectionnez un produit et confirmez votre choix."
-msgstr[1] "Sélectionnez un produit et confirmez votre choix à la fin de la liste."
+msgstr[1] ""
+"Sélectionnez un produit et confirmez votre choix à la fin de la liste."
 
 #: src/components/product/ProductSelectionPage.tsx:271
 msgid ""
@@ -3536,7 +3538,8 @@ msgstr "Tous les disques disponibles sont déjà utilisés"
 #, javascript-format
 msgid "Extend the installation beyond the currently selected device"
 msgid_plural "Extend the installation beyond the current %d devices"
-msgstr[0] "Étendre l’installation au-delà du périphérique actuellement sélectionné"
+msgstr[0] ""
+"Étendre l’installation au-delà du périphérique actuellement sélectionné"
 msgstr[1] "Étendre l’installation au-delà des %d appareils actuels"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:86
@@ -3766,10 +3769,11 @@ msgstr "Contenu actuel"
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
-msgstr[0] "La configuration doit être adaptée pour résoudre le problème suivant :"
+msgstr[0] ""
+"La configuration doit être adaptée pour résoudre le problème suivant :"
 msgstr[1] ""
-"La configuration doit être adaptée pour répondre aux problématiques suivantes"
-" :"
+"La configuration doit être adaptée pour répondre aux problématiques "
+"suivantes :"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy
@@ -6174,7 +6178,8 @@ msgstr "Configurer partition"
 #: src/components/storage/partition-form/PartitionFields.tsx:72
 #, javascript-format
 msgid "New partition. There are no available existing partitions on %s."
-msgstr "Nouvelle partition. Aucune partition existante n'est disponible sur %s."
+msgstr ""
+"Nouvelle partition. Aucune partition existante n'est disponible sur %s."
 
 #: src/components/storage/partition-form/PartitionFields.tsx:85
 msgid "New partition"
@@ -6572,7 +6577,8 @@ msgstr "Paramètres de stockage non valides"
 msgid "The current storage configuration has the following issue:"
 msgid_plural "The current storage configuration has the following issues:"
 msgstr[0] "La configuration de stockage actuelle a le problème suivant :"
-msgstr[1] "La configuration actuelle du stockage présente les problèmes suivants :"
+msgstr[1] ""
+"La configuration actuelle du stockage présente les problèmes suivants :"
 
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:76
 msgid ""

@@ -460,7 +460,8 @@ msgstr "No s'ha pogut iniciar la sessió."
 
 #: src/components/core/LoginPage.tsx:40
 msgid "Make sure that the passsword is correct and try again."
-msgstr "Assegureu-vos que la contrasenya sigui correcta i torneu-ho a intentar."
+msgstr ""
+"Assegureu-vos que la contrasenya sigui correcta i torneu-ho a intentar."
 
 #: src/components/core/LoginPage.tsx:44
 msgid "Could not authenticate against the server"
@@ -3507,7 +3508,8 @@ msgstr "Ja s'usen tots els discs disponibles"
 #, javascript-format
 msgid "Extend the installation beyond the currently selected device"
 msgid_plural "Extend the installation beyond the current %d devices"
-msgstr[0] "Amplia la instal·lació més enllà del dispositiu seleccionat actualment"
+msgstr[0] ""
+"Amplia la instal·lació més enllà del dispositiu seleccionat actualment"
 msgstr[1] "Amplia la instal·lació més enllà dels %d dispositius actuals"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:86
@@ -3591,7 +3593,8 @@ msgstr "Configuració de DASD"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:80
 msgid "Update available disks and activate crypt devices"
-msgstr "Actualitza els discs disponibles i activa els dispositius d'encriptació"
+msgstr ""
+"Actualitza els discs disponibles i activa els dispositius d'encriptació"
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:82
 msgid "Rescan devices"
@@ -3738,7 +3741,8 @@ msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "La configuració s'ha d'adaptar per solucionar el problema següent:"
-msgstr[1] "La configuració s'ha d'adaptar per solucionar els problemes següents:"
+msgstr[1] ""
+"La configuració s'ha d'adaptar per solucionar els problemes següents:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy
@@ -3985,7 +3989,8 @@ msgstr ""
 #, fuzzy, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
-msgstr "No és possible assignar espai per a la partició d'arrencada i per a %s."
+msgstr ""
+"No és possible assignar espai per a la partició d'arrencada i per a %s."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
@@ -4302,7 +4307,8 @@ msgstr "No es poden formatar tots els dispositius seleccionats."
 #: src/components/storage/dasd/FormatActionHandler.tsx:123
 #, javascript-format
 msgid "Below %s devices are offline and cannot be formatted."
-msgstr "Els dispositius següents, %s, són fora de línia i no es poden formatar."
+msgstr ""
+"Els dispositius següents, %s, són fora de línia i no es poden formatar."
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:125
 msgid "Unselect or activate them and try it again."
@@ -6183,7 +6189,8 @@ msgstr "%s (conserva'n les dades)"
 #: src/components/storage/shared/form/FilesystemSelector.tsx:67
 #, javascript-format
 msgid "Any existing data on %s will be destroyed when installation begins."
-msgstr "Qualsevol dada existent a %s es destruirà quan comenci la instal·lació."
+msgstr ""
+"Qualsevol dada existent a %s es destruirà quan comenci la instal·lació."
 
 #. TRANSLATORS: %s is a filesystem type (eg. XFS)
 #: src/components/storage/shared/form/FilesystemSelector.tsx:79
@@ -7093,8 +7100,8 @@ msgid ""
 "Hostnames, IP addresses, or fully qualified domain names (FQDNs). E.g., "
 "pool.ntp.org"
 msgstr ""
-"Noms d'amfitrió, adreces IP o noms de domini completament qualificats (FQDN)"
-". P. ex., pool.ntp.org"
+"Noms d'amfitrió, adreces IP o noms de domini completament qualificats "
+"(FQDN). P. ex., pool.ntp.org"
 
 #. TRANSLATORS: validation error for an invalid NTP server address entry
 #: src/components/system/system-form/NtpFields.tsx:97

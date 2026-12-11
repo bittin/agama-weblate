@@ -3746,9 +3746,12 @@ msgstr "Текущее содержимое"
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
-msgstr[0] "Конфигурация должна быть адаптирована для решения следующей проблемы:"
-msgstr[1] "Конфигурация должна быть адаптирована для решения следующих проблем:"
-msgstr[2] "Конфигурация должна быть адаптирована для решения следующих проблем:"
+msgstr[0] ""
+"Конфигурация должна быть адаптирована для решения следующей проблемы:"
+msgstr[1] ""
+"Конфигурация должна быть адаптирована для решения следующих проблем:"
+msgstr[2] ""
+"Конфигурация должна быть адаптирована для решения следующих проблем:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy

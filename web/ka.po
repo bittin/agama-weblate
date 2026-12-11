@@ -5947,7 +5947,8 @@ msgstr "სახელი ლოგიკური ტომისთვის.
 #, javascript-format
 msgid ""
 "New logical volume. There are no available existing logical volumes on %s."
-msgstr "ახალი ლოგიკური ტომი. %s-ზე არსებული ლოგიკური ტომები ხელმისაწვდომი არაა."
+msgstr ""
+"ახალი ლოგიკური ტომი. %s-ზე არსებული ლოგიკური ტომები ხელმისაწვდომი არაა."
 
 #: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:100
 msgid "New logical volume"
@@ -6940,8 +6941,8 @@ msgid ""
 "Hostnames, IP addresses, or fully qualified domain names (FQDNs). E.g., "
 "pool.ntp.org"
 msgstr ""
-"ჰოსტის სახელები, IP მისამართები, ან სრულად შედგენილი დომენის სახელები (FQDN)"
-". მაგ: pool.ntp.org"
+"ჰოსტის სახელები, IP მისამართები, ან სრულად შედგენილი დომენის სახელები "
+"(FQDN). მაგ: pool.ntp.org"
 
 #. TRANSLATORS: validation error for an invalid NTP server address entry
 #: src/components/system/system-form/NtpFields.tsx:97

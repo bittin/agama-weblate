@@ -3753,8 +3753,10 @@ msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "Конфігурація повинна бути адаптована для вирішення такої проблеми:"
-msgstr[1] "Конфігурація повинна бути адаптована для вирішення наступних проблем:"
-msgstr[2] "Конфігурація повинна бути адаптована для вирішення наступних проблем:"
+msgstr[1] ""
+"Конфігурація повинна бути адаптована для вирішення наступних проблем:"
+msgstr[2] ""
+"Конфігурація повинна бути адаптована для вирішення наступних проблем:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy
@@ -7351,7 +7353,8 @@ msgstr "Незбережені зміни"
 
 #: src/hooks/use-form-submit.tsx:31
 msgid "There are unsaved changes. If you leave now, your changes will be lost."
-msgstr "Є незбережені зміни. Якщо ви вийдете зараз, ваші зміни будуть втрачені."
+msgstr ""
+"Є незбережені зміни. Якщо ви вийдете зараз, ваші зміни будуть втрачені."
 
 #: src/hooks/use-form-submit.tsx:32
 msgid "Keep editing"

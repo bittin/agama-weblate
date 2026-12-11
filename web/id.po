@@ -3618,12 +3618,14 @@ msgstr "Tidak ada grup volume LVM yang tersedia untuk dipilih."
 
 #: src/components/storage/DeviceSelectorModal.tsx:433
 msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
-msgstr "Gunakan tab untuk menelusuri disk, perangkat RAID, dan grup volume LVM."
+msgstr ""
+"Gunakan tab untuk menelusuri disk, perangkat RAID, dan grup volume LVM."
 
 #: src/components/storage/DeviceSelectorModal.tsx:435
 #, fuzzy
 msgid "Use the tabs to browse the available devices."
-msgstr "Gunakan tab untuk menelusuri disk, perangkat RAID, dan grup volume LVM."
+msgstr ""
+"Gunakan tab untuk menelusuri disk, perangkat RAID, dan grup volume LVM."
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 #: src/components/storage/device-details/CurrentContentSection.tsx:546
@@ -3983,7 +3985,8 @@ msgstr[0] "Ada %d tindakan destruktif yang direncanakan"
 #, fuzzy, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
+msgstr[0] ""
+"Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
@@ -3993,7 +3996,8 @@ msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
+msgstr[0] ""
+"Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
@@ -4011,7 +4015,8 @@ msgid ""
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
+msgstr[0] ""
+"Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
@@ -6212,7 +6217,8 @@ msgstr ""
 
 #: src/components/storage/shared/form/SizeFields.tsx:209
 msgid "Can be dynamically adjusted based on the usage of Btrfs snapshots."
-msgstr "Dapat disesuaikan secara dinamis berdasarkan penggunaan snapshot Btrfs."
+msgstr ""
+"Dapat disesuaikan secara dinamis berdasarkan penggunaan snapshot Btrfs."
 
 #. TRANSLATORS: %s is an already formatted mount point (eg. "/home")
 #: src/components/storage/shared/form/SizeFields.tsx:215
@@ -6272,7 +6278,8 @@ msgstr "Pilih atau masukkan titik mount yang valid"
 #: src/components/storage/shared/form/validation-helpers.ts:77
 msgid ""
 "Select or enter a mount point that is not already assigned to another device"
-msgstr "Pilih atau masukkan titik mount yang belum ditetapkan ke perangkat lain"
+msgstr ""
+"Pilih atau masukkan titik mount yang belum ditetapkan ke perangkat lain"
 
 #: src/components/storage/shared/form/validation-helpers.ts:95
 msgid "Invalid label format"
