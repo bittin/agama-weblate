@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:14+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Lao <https://l10n.opensuse.org/projects/agama/agama-web/lo/>\n"
 "Language: lo\n"
 "MIME-Version: 1.0\n"
@@ -844,7 +844,8 @@ msgstr ""
 #: src/components/form/ArrayField.tsx:89
 #, fuzzy
 msgid "Enter to add, Backspace or Delete to remove, arrow keys to navigate"
-msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr ""
+"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: keyboard usage hint when field is empty.
 #: src/components/form/ArrayField.tsx:91
@@ -1045,7 +1046,8 @@ msgstr ""
 msgid ""
 "Down arrow for options, Enter to add, Delete to remove, arrow keys to "
 "navigate"
-msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr ""
+"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: keyboard hint shown under a field taking several values.
 #: src/components/form/multi-select-field/messages.ts:185
@@ -1080,7 +1082,8 @@ msgstr ""
 msgid ""
 "Enter takes a value back to the text box, Delete removes it, arrow keys move "
 "between values."
-msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
+msgstr ""
+"ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ, Backspace ຫຼື Delete ເພື່ອລຶບ, ປຸ່ມລູກສອນເພື່ອເລືອກ"
 
 #. TRANSLATORS: said the first time the keyboard reaches the values a field
 #. holds, when they come from its list of options.
@@ -3835,8 +3838,8 @@ msgid ""
 "influenced by the usage of Btrfs snapshots and the amount of RAM in the "
 "system."
 msgstr ""
-"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມຈຳນວນ RAM ໃນລະບົບ, ການໃຊ້ Btrfs snapshots ແລະ "
-"ການມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
+"ສາມາດປັບປ່ຽນໄດ້ໂດຍອັດຕະໂນມັດໂດຍອີງຕາມຈຳນວນ RAM ໃນລະບົບ, ການໃຊ້ Btrfs snapshots ແລະ ກາ"
+"ນມີລະບົບໄຟລ໌ແຍກຕ່າງຫາກສຳລັບ %s."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:87
@@ -5160,7 +5163,8 @@ msgstr ""
 #: src/components/storage/encryption-form/EncryptionFields.tsx:58
 #, fuzzy
 msgid "Encrypt the information and use the TPM to decrypt automatically"
-msgstr "ໃຊ້ Trusted Platform Module (TPM) ເພື່ອຖອດລະຫັດອັດຕະໂນມັດໃນທຸກໆຄັ້ງທີ່ບູດ"
+msgstr ""
+"ໃຊ້ Trusted Platform Module (TPM) ເພື່ອຖອດລະຫັດອັດຕະໂນມັດໃນທຸກໆຄັ້ງທີ່ບູດ"
 
 #: src/components/storage/encryption-form/EncryptionFields.tsx:67
 msgid ""
@@ -5173,7 +5177,8 @@ msgstr ""
 #: src/components/storage/encryption-form/EncryptionFields.tsx:84
 #, fuzzy
 msgid "The settings used the TPM, which is not available on this system."
-msgstr "ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
+msgstr ""
+"ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
 
 #. TRANSLATORS: encryption mode option, TPM is a security chip (Trusted Platform Module)
 #: src/components/storage/encryption-form/EncryptionFields.tsx:133
@@ -6280,14 +6285,16 @@ msgstr "ກຸ່ມບໍລິມາດ (Volume groups) ບໍ່ສາມາ�
 msgid ""
 "The configuration will be applied during installation with potential data "
 "loss"
-msgstr "ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
+msgstr ""
+"ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
 
 #: src/components/storage/storage-page/Consequences.tsx:46
 #, fuzzy
 msgid ""
 "The configuration will be applied during installation with no expected data "
 "loss"
-msgstr "ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
+msgstr ""
+"ການເຊື່ອມຕໍ່ນີ້ຈະຖືກໃຊ້ສະເພາະໃນລະຫວ່າງການຕິດຕັ້ງ ແລະ ຈະບໍ່ມີໃຫ້ໃຊ້ໃນລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
 
 #. TRANSLATORS: opens the planned storage changes in a dialog. Keep
 #. the ellipsis: it says the button opens a dialog.
@@ -6479,7 +6486,8 @@ msgstr ""
 msgid ""
 "The storage configuration is correct and the installation can proceed, but "
 "it uses elements not supported by this interface."
-msgstr "ການຕັ້ງຄ່າບ່ອນເກັບຂໍ້ມູນແມ່ນຖືກຕ້ອງ (ເບິ່ງຜົນລັດດ້ານລຸ່ມ) ແຕ່ມີການໃຊ້ບາງອົງປະກອບທີ່ໜ້າຈໍນີ້ບໍ່ຮອງຮັບ."
+msgstr ""
+"ການຕັ້ງຄ່າບ່ອນເກັບຂໍ້ມູນແມ່ນຖືກຕ້ອງ (ເບິ່ງຜົນລັດດ້ານລຸ່ມ) ແຕ່ມີການໃຊ້ບາງອົງປະກອບທີ່ໜ້າຈໍນີ້ບໍ່ຮອງຮັບ."
 
 #: src/components/storage/utils.ts:276
 msgid "Bcachefs"
