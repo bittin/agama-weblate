@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 13:05+0000\n"
+"POT-Creation-Date: 2026-12-11 14:57+0000\n"
 "PO-Revision-Date: 2026-12-10 14:18+0000\n"
 "Last-Translator: yakup <mtopac2027@gmail.com>\n"
 "Language-Team: Turkish <https://l10n.opensuse.org/projects/agama/agama-rust-"
@@ -58,7 +58,7 @@ msgstr ""
 
 #. TRANSLATORS: {0} is a URL
 #: agama-autoinstall/src/scripts.rs:136
-#, fuzzy
+#, fuzzy, rust-format
 msgid ""
 "It was not possible to load the script from {0}. Do you want to try again?"
 msgstr ""
@@ -120,7 +120,8 @@ msgid "Please enter the root password:"
 msgstr "Lütfen kök şifresini giriniz:"
 
 #. TRANSLATORS: {0} is a host name
-#: agama-cli/src/auth.rs:179
+#: agama-cli/src/auth.rs:191
+#, rust-format
 msgid "Not authenticated in {0}"
 msgstr ""
 
@@ -735,7 +736,8 @@ msgstr ""
 #. TRANSLATORS: %s is replaced by the script name.
 #: agama-files/src/service.rs:208
 msgid "Failed to write the file %s. Do you want to try again?"
-msgstr "%s dosyasına yazma işlemi başarısız oldu. Tekrar denemek ister misiniz?"
+msgstr ""
+"%s dosyasına yazma işlemi başarısız oldu. Tekrar denemek ister misiniz?"
 
 #: agama-files/src/service.rs:210
 #, fuzzy
@@ -941,6 +943,7 @@ msgstr ""
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
+#, rust-format
 msgid ""
 "The key {0} ({1}) with fingerprint {2} is unknown. Do you want to trust this "
 "key?"
@@ -1082,16 +1085,16 @@ msgstr "Hata:"
 msgid "Details:"
 msgstr "Detaylar:"
 
-#: agama-utils/src/api/question.rs:252
+#: agama-utils/src/api/question.rs:254
 #, fuzzy
 msgid "Question"
 msgstr "Sorular"
 
-#: agama-utils/src/api/question.rs:357 agama-utils/src/question/start.rs:48
+#: agama-utils/src/api/question.rs:359 agama-utils/src/question/start.rs:48
 msgid "No"
 msgstr "Hayır"
 
-#: agama-utils/src/api/question.rs:357 agama-utils/src/question/start.rs:48
+#: agama-utils/src/api/question.rs:359 agama-utils/src/question/start.rs:48
 msgid "Yes"
 msgstr "Evet"
 

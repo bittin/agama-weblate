@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 13:05+0000\n"
+"POT-Creation-Date: 2026-12-11 14:57+0000\n"
 "PO-Revision-Date: 2026-12-10 14:19+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-rust-"
@@ -58,6 +58,7 @@ msgstr "Elements de l'AutoYaST no admesos"
 
 #. TRANSLATORS: {0} is a URL
 #: agama-autoinstall/src/scripts.rs:136
+#, rust-format
 msgid ""
 "It was not possible to load the script from {0}. Do you want to try again?"
 msgstr "No s'ha pogut carregar l'script des de {0}. Voleu tornar-ho a provar?"
@@ -134,7 +135,8 @@ msgid "Please enter the root password:"
 msgstr "Si us plau, introduïu la contrasenya d'arrel:"
 
 #. TRANSLATORS: {0} is a host name
-#: agama-cli/src/auth.rs:179
+#: agama-cli/src/auth.rs:191
+#, rust-format
 msgid "Not authenticated in {0}"
 msgstr "No autenticat a {0}"
 
@@ -982,7 +984,8 @@ msgstr "Confia-hi"
 msgid ""
 "The registration server uses a self-signed certificate. Do you want to trust "
 "the certificate?"
-msgstr "El servidor de registre usa un certificat autosignat. Voleu confiar-hi?"
+msgstr ""
+"El servidor de registre usa un certificat autosignat. Voleu confiar-hi?"
 
 #: agama-security/src/service.rs:234
 msgid "Self-signed certificate"
@@ -1046,6 +1049,7 @@ msgstr "Fitxer no signat"
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
+#, rust-format
 msgid ""
 "The key {0} ({1}) with fingerprint {2} is unknown. Do you want to trust this "
 "key?"
@@ -1189,15 +1193,15 @@ msgstr "Error:"
 msgid "Details:"
 msgstr "Detalls:"
 
-#: agama-utils/src/api/question.rs:252
+#: agama-utils/src/api/question.rs:254
 msgid "Question"
 msgstr "Qüestió"
 
-#: agama-utils/src/api/question.rs:357 agama-utils/src/question/start.rs:48
+#: agama-utils/src/api/question.rs:359 agama-utils/src/question/start.rs:48
 msgid "No"
 msgstr "No"
 
-#: agama-utils/src/api/question.rs:357 agama-utils/src/question/start.rs:48
+#: agama-utils/src/api/question.rs:359 agama-utils/src/question/start.rs:48
 msgid "Yes"
 msgstr "Sí"
 
