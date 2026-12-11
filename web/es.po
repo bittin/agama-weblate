@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:10+0000\n"
-"Last-Translator: Antonio Simón <antonio@trans-mission.com>\n"
+"Last-Translator: \"Marina J. Donis\" <marinajdonis@gmail.com>\n"
 "Language-Team: Spanish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "es/>\n"
 "Language: es\n"
@@ -3565,8 +3565,7 @@ msgstr "Seleccione un disco para definir particiones o para montarlo"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a RAID device to define partitions or to mount"
-msgstr ""
-"Seleccione un dispositivo RAID para definir particiones o para montarlo"
+msgstr "Seleccione un dispositivo RAID para definir particiones o para montarlo"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:245
 msgid "Choose a volume group to define logical volumes"
