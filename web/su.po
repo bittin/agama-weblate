@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 20:04+0000\n"
+"POT-Creation-Date: 2026-12-11 14:57+0000\n"
 "PO-Revision-Date: 2026-12-10 14:17+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Sundanese <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -44,8 +44,8 @@ msgstr "Kontras"
 #: src/components/network/connection-form/IpFields.tsx:48
 #: src/components/storage/BootSelectionPage.tsx:203
 #: src/components/storage/iscsi/TargetLoginPage.tsx:58
-#: src/components/storage/shared/SizeFields.tsx:67
-#: src/components/storage/shared/SizeFields.tsx:250
+#: src/components/storage/shared/form/SizeFields.tsx:67
+#: src/components/storage/shared/form/SizeFields.tsx:250
 msgid "Automatic"
 msgstr "Otomatis"
 
@@ -184,7 +184,6 @@ msgid "Retrieving error details"
 msgstr "Nyandak rincian kasalahan"
 
 #: src/components/core/ErrorPage.tsx:131
-#: src/components/storage/EncryptionSettingsPage.tsx:129
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:176
 #: src/components/storage/iscsi/TargetLoginPage.tsx:188
 msgid "Something went wrong"
@@ -212,7 +211,7 @@ msgid ""
 msgstr ""
 
 #: src/components/core/ExitInstallationDialog.tsx:73
-#: src/components/core/InstallerOptionsMenu.tsx:169
+#: src/components/core/InstallerOptionsMenu.tsx:168
 msgid "Exit installation"
 msgstr ""
 
@@ -230,7 +229,7 @@ msgstr ""
 #. TRANSLATORS: tooltip and accessible name for the button that ends the
 #. terminal session
 #: src/components/core/InstallationFailed.tsx:60
-#: src/components/core/InstallerOptionsMenu.tsx:157
+#: src/components/core/InstallerOptionsMenu.tsx:156
 #: src/components/core/TerminalShell.tsx:38
 #: src/components/core/TerminalUnavailable.tsx:56
 msgid "Close terminal"
@@ -239,7 +238,7 @@ msgstr ""
 #. TRANSLATORS: action that opens a terminal to inspect the failed installation
 #. TRANSLATORS: menu entry that opens the terminal
 #: src/components/core/InstallationFailed.tsx:62
-#: src/components/core/InstallerOptionsMenu.tsx:159
+#: src/components/core/InstallerOptionsMenu.tsx:158
 msgid "Open terminal"
 msgstr ""
 
@@ -258,7 +257,7 @@ msgstr ""
 #. TRANSLATORS: action to download the installer logs as an archive
 #. TRANSLATORS: menu entry to download the installer logs as an archive
 #: src/components/core/InstallationFailed.tsx:88
-#: src/components/core/InstallerOptionsMenu.tsx:146
+#: src/components/core/InstallerOptionsMenu.tsx:145
 msgid "Download logs"
 msgstr ""
 
@@ -370,9 +369,10 @@ msgstr ""
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:224
 #: src/components/storage/dasd/FormatActionHandler.tsx:94
 #: src/components/storage/dasd/FormatActionHandler.tsx:119
+#: src/components/storage/encryption-form/Form.tsx:122
 #: src/components/storage/formattable-device-form/Form.tsx:180
-#: src/components/storage/logical-volume-form/Form.tsx:243
-#: src/components/storage/partition-form/Form.tsx:253
+#: src/components/storage/logical-volume-form/Form.tsx:251
+#: src/components/storage/partition-form/Form.tsx:262
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:161
 #: src/components/system/system-form/Form.tsx:165
 #: src/components/users/authentication-form/Form.tsx:276
@@ -416,11 +416,11 @@ msgstr ""
 
 #. TRANSLATORS: label for the button that opens the menu with additional
 #. actions (show settings, download logs, change product...)
-#: src/components/core/InstallerOptionsMenu.tsx:96
+#: src/components/core/InstallerOptionsMenu.tsx:95
 msgid "More options"
 msgstr ""
 
-#: src/components/core/InstallerOptionsMenu.tsx:130
+#: src/components/core/InstallerOptionsMenu.tsx:129
 #: src/components/storage/ConnectedDevicesMenu.tsx:86
 msgid "More"
 msgstr ""
@@ -429,7 +429,7 @@ msgstr ""
 #. configuration as a JSON file: the machine-readable
 #. representation of the same settings the UI otherwise shows
 #. as widgets across its screens.
-#: src/components/core/InstallerOptionsMenu.tsx:142
+#: src/components/core/InstallerOptionsMenu.tsx:141
 msgid "Show configuration"
 msgstr ""
 
@@ -474,6 +474,7 @@ msgstr ""
 #: src/components/core/PasswordAndConfirmationInput.tsx:96
 #: src/components/network/WifiConnectionForm.tsx:179
 #: src/components/questions/QuestionWithPassword.tsx:59
+#: src/components/storage/encryption-form/EncryptionFields.tsx:174
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:211
 #: src/components/storage/iscsi/TargetLoginPage.tsx:236
 #: src/components/users/authentication-form/FirstUserFields.tsx:50
@@ -490,7 +491,7 @@ msgstr ""
 msgid "Log in"
 msgstr ""
 
-#: src/components/core/MenuButton.tsx:81 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr ""
 
@@ -501,6 +502,7 @@ msgid "Passwords do not match"
 msgstr ""
 
 #: src/components/core/PasswordAndConfirmationInput.tsx:107
+#: src/components/storage/encryption-form/EncryptionFields.tsx:179
 #: src/components/users/authentication-form/FirstUserFields.tsx:56
 #: src/components/users/authentication-form/RootAuthFields.tsx:58
 msgid "Password confirmation"
@@ -538,7 +540,8 @@ msgstr ""
 msgid "Confirm"
 msgstr ""
 
-#: src/components/core/Popup.tsx:155
+#. TRANSLATORS: closes the panel opened beside the page
+#: src/components/core/Popup.tsx:155 src/components/core/SidePanel.tsx:230
 msgid "Close"
 msgstr ""
 
@@ -583,22 +586,22 @@ msgid "Software"
 msgstr ""
 
 #. TRANSLATORS: breadcrumb label for the storage configuration section.
+#. TRANSLATORS: breadcrumb label for the storage configuration section
 #: src/components/core/ProgressStatusMonitor.tsx:42
 #: src/components/overview/StorageSummary.tsx:191
 #: src/components/storage/BootSelectionPage.tsx:184
-#: src/components/storage/DeviceSelectorPage.tsx:76
-#: src/components/storage/EncryptionSettingsPage.tsx:122
+#: src/components/storage/DeviceSelectorPage.tsx:77
 #: src/components/storage/ISCSIPage.tsx:37
-#: src/components/storage/LvmPage.tsx:203
-#: src/components/storage/ProposalPage.tsx:304
-#: src/components/storage/SpacePolicySelectionPage.tsx:120
+#: src/components/storage/LvmPage.tsx:209
+#: src/components/storage/StoragePage.tsx:41
 #: src/components/storage/dasd/DASDPage.tsx:72
+#: src/components/storage/encryption-form/Form.tsx:146
 #: src/components/storage/formattable-device-form/Form.tsx:207
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:269
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:58
 #: src/components/storage/iscsi/TargetLoginPage.tsx:302
-#: src/components/storage/logical-volume-form/Form.tsx:269
-#: src/components/storage/partition-form/Form.tsx:287
+#: src/components/storage/logical-volume-form/Form.tsx:277
+#: src/components/storage/partition-form/Form.tsx:296
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:190
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "Storage"
@@ -656,20 +659,15 @@ msgstr ""
 msgid "It doesn't exist or can't be reached."
 msgstr ""
 
-#: src/components/core/RowActions.tsx:71
-#: src/components/storage/ProposalResultSection.tsx:136
-msgid "Actions"
-msgstr ""
-
-#: src/components/core/SelectableDataTable.tsx:401
+#: src/components/core/SelectableDataTable.tsx:415
 msgid "Row expansion"
 msgstr ""
 
-#: src/components/core/SelectableDataTable.tsx:402
+#: src/components/core/SelectableDataTable.tsx:416
 msgid "Row selection"
 msgstr ""
 
-#: src/components/core/SelectableDataTable.tsx:416
+#: src/components/core/SelectableDataTable.tsx:430
 msgid "Row actions"
 msgstr ""
 
@@ -714,13 +712,13 @@ msgid "You can safely close this window."
 msgstr ""
 
 #. TRANSLATORS: accessible text while the terminal panel is loading
-#: src/components/core/TerminalDock.tsx:145
+#: src/components/core/TerminalDock.tsx:125
 msgid "Loading terminal"
 msgstr ""
 
 #. TRANSLATORS: accessible name for the divider used to resize the
 #. terminal panel by dragging or with the arrow keys
-#: src/components/core/TerminalDock.tsx:162
+#: src/components/core/TerminalDock.tsx:142
 msgid "Resize terminal"
 msgstr ""
 
@@ -887,9 +885,7 @@ msgstr ""
 
 #: src/components/form/PreservedValueField.tsx:64
 #: src/components/product/product-selection-form/Form.tsx:66
-#: src/components/storage/BootSection.tsx:97
-#: src/components/storage/DeviceSelectorModal.tsx:296
-#: src/components/storage/EncryptionSection.tsx:59
+#: src/components/storage/DeviceSelectorModal.tsx:306
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:80
 msgid "Change"
 msgstr ""
@@ -1311,17 +1307,21 @@ msgstr ""
 msgid "STP"
 msgstr ""
 
+#. TRANSLATORS: encryption mode option
 #. TRANSLATORS: authentication mode option
 #. TRANSLATORS: option label for disabling the IP configuration.
 #. TRANSLATORS: option label for disabling bridge STP.
 #: src/components/network/ConnectionDetails.tsx:180
 #: src/components/network/connection-form/BridgeFields.tsx:53
 #: src/components/network/connection-form/IpFields.tsx:69
+#: src/components/storage/encryption-form/EncryptionFields.tsx:115
 #: src/components/users/authentication-form/RootAuthFields.tsx:76
 msgid "Disabled"
 msgstr "Ditumpurkeun"
 
+#. TRANSLATORS: encryption mode option
 #: src/components/network/ConnectionDetails.tsx:180
+#: src/components/storage/encryption-form/EncryptionFields.tsx:121
 msgid "Enabled"
 msgstr ""
 
@@ -1438,7 +1438,6 @@ msgid "Connected devices tabs"
 msgstr ""
 
 #: src/components/network/ConnectionDetails.tsx:412
-#: src/components/storage/ProposalPage.tsx:200
 msgid "Settings"
 msgstr "Setelan"
 
@@ -1514,7 +1513,7 @@ msgstr ""
 #: src/components/network/ConnectionsTable.tsx:271
 #: src/components/network/connection-form/Form.tsx:210
 #: src/components/storage/DeviceSelectorPage.tsx:56
-#: src/components/storage/LvmPage.tsx:217
+#: src/components/storage/LvmPage.tsx:223
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:66
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:75
 #: src/components/storage/iscsi/TargetsTable.tsx:285
@@ -1550,12 +1549,12 @@ msgstr ""
 #. it, the hardware identifier of its interface.
 #: src/components/network/ConnectionsTable.tsx:166
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:137
-#: src/components/storage/DrivesTable.tsx:72
+#: src/components/storage/DrivesTable.tsx:65
 #: src/components/storage/MdRaidsTable.tsx:71
-#: src/components/storage/ProposalResultTable.tsx:134
-#: src/components/storage/SpaceActionsTable.tsx:223
+#: src/components/storage/ProposalResultTable.tsx:144
 #: src/components/storage/VolumeGroupsTable.tsx:73
 #: src/components/storage/dasd/DASDTable.tsx:521
+#: src/components/storage/entries-table/columns.ts:29
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:291
 msgid "Device"
 msgstr ""
@@ -1595,9 +1594,14 @@ msgstr ""
 msgid "Clear all filters"
 msgstr ""
 
+#. TRANSLATORS: opens the details panel of a volume group
+#. TRANSLATORS: opens the details panel of a device
+#. TRANSLATORS: opens the details panel of a volume group
 #: src/components/network/ConnectionsTable.tsx:344
-#: src/components/storage/ProposalResultTable.tsx:136
-#: src/components/storage/SpaceActionsTable.tsx:227
+#: src/components/storage/ProposalResultTable.tsx:146
+#: src/components/storage/entries-table/DriveMenu.tsx:122
+#: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:93
+#: src/components/storage/entries-table/VolumeGroupMenu.tsx:108
 msgid "Details"
 msgstr ""
 
@@ -1624,10 +1628,11 @@ msgstr ""
 msgid "Disconnect"
 msgstr ""
 
+#. TRANSLATORS: action for an existing partition: remove it and its data
 #: src/components/network/ConnectionsTable.tsx:371
-#: src/components/storage/PartitionsSection.tsx:191
-#: src/components/storage/SpaceActionsTable.tsx:165
-#: src/components/storage/VolumeGroupEditor.tsx:184
+#: src/components/storage/device-details/CurrentContentSection.tsx:270
+#: src/components/storage/device-details/PlannedContentSection.tsx:242
+#: src/components/storage/device-details/partition-space.tsx:68
 #: src/components/storage/iscsi/TargetsTable.tsx:255
 msgid "Delete"
 msgstr ""
@@ -1635,6 +1640,11 @@ msgstr ""
 #. TRANSLATORS: accessible label for the connection actions toggle
 #. button. %s is replaced with the zFCP LUN, e.g. "Actions for
 #. 0x4010403200000000"
+#. TRANSLATORS: %s is the name of a partition or a logical volume, like "vda2" or "root"
+#. TRANSLATORS: %s is a mount point, like /home
+#. TRANSLATORS: %s is a volume group name, such as "system"
+#. TRANSLATORS: %s is a device name, such as "sda"
+#. TRANSLATORS: %s is a volume group name, such as "system"
 #. TRANSLATORS: accessible label for the connection actions toggle
 #. button. %s is replaced by device channel identifier, e.g. "Actions
 #. for 0.0.0150"
@@ -1643,6 +1653,12 @@ msgstr ""
 #. Ethernet 2"
 #: src/components/network/ConnectionsTable.tsx:382
 #: src/components/storage/dasd/DASDTable.tsx:669
+#: src/components/storage/device-details/CurrentContentSection.tsx:123
+#: src/components/storage/device-details/PlannedContentSection.tsx:218
+#: src/components/storage/device-details/PlannedContentSection.tsx:224
+#: src/components/storage/entries-table/DriveMenu.tsx:110
+#: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:80
+#: src/components/storage/entries-table/VolumeGroupMenu.tsx:63
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:370
 #, javascript-format
 msgid "Actions for %s"
@@ -1723,10 +1739,13 @@ msgid ""
 "system"
 msgstr ""
 
+#. TRANSLATORS: action to leave an existing partition untouched
 #. TRANSLATORS: option label meaning the connection has no specific device binding.
 #. TRANSLATORS: WiFi authentication mode
 #: src/components/network/WifiConnectionForm.tsx:49
 #: src/components/network/connection-form/BindingModeSelector.tsx:32
+#: src/components/storage/device-details/CurrentContentSection.tsx:247
+#: src/components/storage/device-details/CurrentContentSection.tsx:251
 msgid "None"
 msgstr ""
 
@@ -1830,7 +1849,7 @@ msgstr ""
 #. TRANSLATORS: option label for the bridge STP configuration to use the system default.
 #: src/components/network/connection-form/BridgeFields.tsx:39
 #: src/components/network/connection-form/VlanFields.tsx:38
-#: src/components/storage/shared/helpers.ts:60
+#: src/components/storage/shared/form/helpers.ts:60
 #: src/components/system/system-form/NtpFields.tsx:66
 msgid "Default"
 msgstr ""
@@ -1844,7 +1863,6 @@ msgstr ""
 #. TRANSLATORS: option label for enabling bridge STP.
 #: src/components/network/connection-form/BridgeFields.tsx:46
 #: src/components/product/registration-form/Form.tsx:160
-#: src/components/storage/utils.ts:72 src/components/storage/utils.ts:91
 #: src/components/system/system-form/NtpFields.tsx:73
 msgid "Custom"
 msgstr ""
@@ -1883,9 +1901,9 @@ msgstr ""
 #: src/components/network/connection-form/IpFields.tsx:160
 #: src/components/product/registration-form/Form.tsx:187
 #: src/components/product/registration-form/Form.tsx:202
-#: src/components/storage/shared/FilesystemAdditionalFields.tsx:54
-#: src/components/storage/shared/FilesystemAdditionalFields.tsx:64
-#: src/components/storage/shared/FilesystemLabelField.tsx:51
+#: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:54
+#: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:64
+#: src/components/storage/shared/form/FilesystemLabelField.tsx:51
 #: src/components/users/authentication-form/FirstUserFields.tsx:158
 msgid "(optional)"
 msgstr ""
@@ -1953,7 +1971,7 @@ msgstr ""
 #. TRANSLATORS: shown next to the disabled confirmation button
 #. of the network device dialog, when no device is picked.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:211
-#: src/components/storage/DeviceSelectorModal.tsx:310
+#: src/components/storage/DeviceSelectorModal.tsx:320
 msgid "Select a device"
 msgstr ""
 
@@ -2276,16 +2294,6 @@ msgstr ""
 msgid "VLAN ID must be between 0 and 4094"
 msgstr ""
 
-#. TRANSLATORS: fieldset legend for hostname configuration
-#: src/components/overview/HostnameSummary.tsx:47
-#: src/components/system/system-form/HostnameFields.tsx:109
-msgid "Hostname"
-msgstr ""
-
-#: src/components/overview/HostnameSummary.tsx:55
-msgid "Temporary name that may change after reboot or network changes"
-msgstr ""
-
 #. TRANSLATORS: Confirmation dialog title. %s is replaced with the product name (e.g., "openSUSE Leap")
 #: src/components/overview/InstallButton.tsx:64
 #, javascript-format
@@ -2336,15 +2344,12 @@ msgstr ""
 #. the RAID level (eg. "RAID0")
 #. TRANSLATORS: %1$s is an already formatted mount path (eg. "/"),
 #. %2$s is a size description (eg. at least 10 GiB)
-#. TRANSLATORS: %1$s is a filesystem type description (eg. "Btrfs with snapshots"),
-#. %2$s is a description of the size or the size limits (eg. "at least 10 GiB")
 #. TRANSLATORS: Summary of the selected language and territory.
 #. %1$s is the language name (e.g. "Spanish").
 #. %2$s is the territory/region name (e.g. "Spain").
 #: src/components/overview/L10nSummary.tsx:50
 #: src/components/storage/device-utils.tsx:94
 #: src/components/storage/utils/partition.tsx:41
-#: src/components/storage/utils/partition.tsx:78
 #, javascript-format
 msgid "%1$s (%2$s)"
 msgstr ""
@@ -2559,7 +2564,6 @@ msgid "Using an advanced storage configuration"
 msgstr ""
 
 #: src/components/overview/StorageSummary.tsx:132
-#: src/components/storage/ProposalFailedInfo.tsx:77
 msgid "Failed to calculate a storage layout"
 msgstr ""
 
@@ -2660,7 +2664,6 @@ msgstr ""
 
 #. TRANSLATORS: shown when no user accounts are configured yet
 #: src/components/overview/UsersSummary.tsx:88
-#: src/components/storage/UnusedMenu.tsx:33
 msgid "Not configured yet"
 msgstr ""
 
@@ -2861,7 +2864,7 @@ msgstr ""
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:65
-#: src/components/storage/DeviceSelectorModal.tsx:303
+#: src/components/storage/DeviceSelectorModal.tsx:313
 #, javascript-format
 msgid "Change to %s"
 msgstr ""
@@ -3317,7 +3320,12 @@ msgstr ""
 msgid "Filter by name and description"
 msgstr ""
 
-#: src/components/storage/BootSection.tsx:42
+#: src/components/storage/BootSelectionPage.tsx:147
+msgid ""
+"To ensure the new system is able to boot, the installer may need to create "
+"or configure some partitions in the appropriate disk."
+msgstr ""
+
 #: src/components/storage/BootSelectionPage.tsx:156
 #, javascript-format
 msgid ""
@@ -3325,7 +3333,6 @@ msgid ""
 "on the location of the %s file system."
 msgstr ""
 
-#: src/components/storage/BootSection.tsx:53
 #: src/components/storage/BootSelectionPage.tsx:167
 #, javascript-format
 msgid ""
@@ -3333,30 +3340,12 @@ msgid ""
 "Currently %1$s, based on the location of the %2$s file system."
 msgstr ""
 
-#: src/components/storage/BootSection.tsx:66
-msgid "No partitions will be automatically configured for booting."
-msgstr ""
-
-#. TRANSLATORS: %s is replaced by a disk name and size (eg. "sda (500GiB)")
-#: src/components/storage/BootSection.tsx:70
-#, javascript-format
-msgid "Partitions to boot will be set up if needed at %s."
-msgstr ""
-
-#: src/components/storage/BootSection.tsx:87
-#: src/components/storage/BootSelectionPage.tsx:147
-msgid ""
-"To ensure the new system is able to boot, the installer may need to create "
-"or configure some partitions in the appropriate disk."
-msgstr ""
-
 #: src/components/storage/BootSelectionPage.tsx:184
-#: src/components/storage/ProposalPage.tsx:251
 msgid "Boot options"
 msgstr ""
 
 #: src/components/storage/BootSelectionPage.tsx:221
-#: src/components/storage/ConfigureDeviceMenu.tsx:60
+#: src/components/storage/ConfigureDeviceMenu.tsx:63
 msgid "Select a disk"
 msgstr ""
 
@@ -3377,91 +3366,75 @@ msgid ""
 "No partitions will be automatically configured for booting. Use with caution."
 msgstr ""
 
-#: src/components/storage/ConfigEditor.tsx:36
-msgid "No devices configured yet"
-msgstr ""
-
-#: src/components/storage/ConfigEditor.tsx:39
-#, javascript-format
-msgid ""
-"Use actions below to set up your devices or click %s to start from scratch "
-"with the default configuration."
-msgstr ""
-
-#. TRANSLATORS: label for a button
-#: src/components/storage/ConfigEditor.tsx:50
-msgid "reset to defaults"
-msgstr ""
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:56
+#: src/components/storage/ConfigureDeviceMenu.tsx:59
 msgid "Select an existing device"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:57
+#: src/components/storage/ConfigureDeviceMenu.tsx:60
 msgid "Select another existing device"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:61
+#: src/components/storage/ConfigureDeviceMenu.tsx:64
 msgid "Select another disk"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:66
+#: src/components/storage/ConfigureDeviceMenu.tsx:69
 msgid "Already using all available devices"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:67
+#: src/components/storage/ConfigureDeviceMenu.tsx:70
 msgid "Already using all available disks"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:74
+#: src/components/storage/ConfigureDeviceMenu.tsx:77
 #, javascript-format
 msgid "Extend the installation beyond the currently selected device"
 msgid_plural "Extend the installation beyond the current %d devices"
 msgstr[0] ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:83
+#: src/components/storage/ConfigureDeviceMenu.tsx:86
 #, javascript-format
 msgid "Extend the installation beyond the currently selected disk"
 msgid_plural "Extend the installation beyond the current %d disks"
 msgstr[0] ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:91
+#: src/components/storage/ConfigureDeviceMenu.tsx:94
 msgid "Start configuring a basic installation"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:108
+#: src/components/storage/ConfigureDeviceMenu.tsx:111
 msgid "Add device menu"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:161
-msgid "Define a new LVM on top of one or several disks"
-msgstr ""
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:162
-msgid "Define a new LVM on the disk"
-msgstr ""
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:168
-msgid "Configure device menu"
-msgstr ""
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:189
-msgid "Add LVM volume group"
-msgstr ""
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:194
+#: src/components/storage/ConfigureDeviceMenu.tsx:139
 msgid "More devices"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:213
+#: src/components/storage/ConfigureDeviceMenu.tsx:194
+msgid "Define a new LVM on top of one or several disks"
+msgstr ""
+
+#: src/components/storage/ConfigureDeviceMenu.tsx:195
+msgid "Define a new LVM on the disk"
+msgstr ""
+
+#: src/components/storage/ConfigureDeviceMenu.tsx:201
+msgid "Configure device menu"
+msgstr ""
+
+#: src/components/storage/ConfigureDeviceMenu.tsx:221
+msgid "Add LVM volume group"
+msgstr ""
+
+#: src/components/storage/ConfigureDeviceMenu.tsx:243
 msgid "Choose a disk to define partitions or to mount"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:214
+#: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a RAID device to define partitions or to mount"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:215
+#: src/components/storage/ConfigureDeviceMenu.tsx:245
 msgid "Choose a volume group to define logical volumes"
 msgstr ""
 
@@ -3479,7 +3452,7 @@ msgid "Configure iSCSI"
 msgstr ""
 
 #: src/components/storage/ConnectedDevicesMenu.tsx:63
-#: src/components/storage/ProposalPage.tsx:166
+#: src/components/storage/storage-page/NoDevicesMessage.tsx:70
 msgid "Activate zFCP disks"
 msgstr ""
 
@@ -3503,64 +3476,69 @@ msgstr ""
 msgid "Rescan devices"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:296
+#: src/components/storage/DeviceSelectorModal.tsx:306
 msgid "Add"
 msgstr ""
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
-#: src/components/storage/DeviceSelectorModal.tsx:298
+#: src/components/storage/DeviceSelectorModal.tsx:308
 #, javascript-format
 msgid "Add %s"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:301
+#: src/components/storage/DeviceSelectorModal.tsx:311
 #, javascript-format
 msgid "Keep %s"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:337
-msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
-msgstr ""
-
-#: src/components/storage/DeviceSelectorModal.tsx:358
-#: src/components/storage/LvmPage.tsx:220
+#: src/components/storage/DeviceSelectorModal.tsx:344
+#: src/components/storage/LvmPage.tsx:226
 msgid "Disks"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:360
-msgid "No disks found"
-msgstr ""
-
-#: src/components/storage/DeviceSelectorModal.tsx:361
-msgid "No disks are available for selection."
-msgstr ""
-
-#: src/components/storage/DeviceSelectorModal.tsx:373
+#: src/components/storage/DeviceSelectorModal.tsx:345
 msgid "RAID"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:375
-msgid "No RAID devices found"
-msgstr ""
-
-#: src/components/storage/DeviceSelectorModal.tsx:378
-msgid "No software RAID devices are available for selection."
-msgstr ""
-
-#: src/components/storage/DeviceSelectorModal.tsx:391
-#: src/components/storage/LvmPage.tsx:204
+#: src/components/storage/DeviceSelectorModal.tsx:346
+#: src/components/storage/LvmPage.tsx:210
 msgid "LVM"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:393
+#: src/components/storage/DeviceSelectorModal.tsx:352
+msgid "No disks found"
+msgstr ""
+
+#: src/components/storage/DeviceSelectorModal.tsx:353
+msgid "No disks are available for selection."
+msgstr ""
+
+#: src/components/storage/DeviceSelectorModal.tsx:367
+msgid "No RAID devices found"
+msgstr ""
+
+#: src/components/storage/DeviceSelectorModal.tsx:369
+msgid "No software RAID devices are available for selection."
+msgstr ""
+
+#: src/components/storage/DeviceSelectorModal.tsx:384
 msgid "No LVM volume groups found"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:396
+#: src/components/storage/DeviceSelectorModal.tsx:386
 msgid "No LVM volume groups are available for selection."
 msgstr ""
 
+#: src/components/storage/DeviceSelectorModal.tsx:420
+msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
+msgstr ""
+
+#: src/components/storage/DeviceSelectorModal.tsx:422
+msgid "Use the tabs to browse the available devices."
+msgstr ""
+
 #: src/components/storage/DeviceSelectorPage.tsx:57
+#: src/components/storage/device-details/CurrentContentSection.tsx:546
 msgid "Content"
 msgstr "Eusi"
 
@@ -3568,24 +3546,24 @@ msgstr "Eusi"
 msgid "Filesystems"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorPage.tsx:76
+#: src/components/storage/DeviceSelectorPage.tsx:77
 msgid "Select device"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorPage.tsx:81
+#: src/components/storage/DeviceSelectorPage.tsx:82
 msgid ""
 "The modal selector offers a simplified interface designed for quick and "
 "straightforward use, without overwhelming the user."
 msgstr ""
 
-#: src/components/storage/DeviceSelectorPage.tsx:86
+#: src/components/storage/DeviceSelectorPage.tsx:87
 msgid ""
 "For more advanced needs, users can switch to this full-page, dedicated path "
 "version that provides more space for detailed views, additional columns, "
 "filters, and extended functionality."
 msgstr ""
 
-#: src/components/storage/DeviceSelectorPage.tsx:91
+#: src/components/storage/DeviceSelectorPage.tsx:92
 msgid ""
 "This pattern strikes a balance between clarity and efficiency: the modal "
 "keeps things lightweight for simple selections, while the full view supports "
@@ -3593,196 +3571,55 @@ msgid ""
 "of devices."
 msgstr ""
 
-#. TRANSLATORS: %s will be replaced by a disk name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:38
-#, javascript-format
-msgid "Mount disk %s"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by a disk name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:40
-#, javascript-format
-msgid "Format disk %s"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:52
-#, javascript-format
-msgid "Use disk %s to install, host LVM and boot"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:55
-#, javascript-format
-msgid "Use disk %s to install and host LVM"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:60
-#, javascript-format
-msgid "Use disk %s to install and boot"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:63
-#, javascript-format
-msgid "Use disk %s to install"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:70
-#, javascript-format
-msgid "Use disk %s for LVM, additional partitions and booting"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:73
-#, javascript-format
-msgid "Use disk %s for LVM and additional partitions"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:78
-#, javascript-format
-msgid "Use disk %s for additional partitions and booting"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:81
-#, javascript-format
-msgid "Use disk %s for additional partitions"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:87
-#, javascript-format
-msgid "Use disk %s to host LVM and boot"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:90
-#, javascript-format
-msgid "Use disk %s to host LVM"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:95
-#, javascript-format
-msgid "Use disk %s to configure boot partitions"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "sda (20 GiB)"
-#: src/components/storage/DriveHeader.tsx:98
-#, javascript-format
-msgid "Use disk %s"
-msgstr ""
-
-#: src/components/storage/DrivesTable.tsx:78
+#: src/components/storage/DrivesTable.tsx:71
 #: src/components/storage/MdRaidsTable.tsx:77
-#: src/components/storage/ProposalResultTable.tsx:137
-#: src/components/storage/SpaceActionsTable.tsx:231
+#: src/components/storage/ProposalResultTable.tsx:147
 #: src/components/storage/VolumeGroupsTable.tsx:79
-#: src/components/storage/shared/SizeFields.tsx:417
+#: src/components/storage/device-details/CurrentContentSection.tsx:547
+#: src/components/storage/device-details/PlannedContentSection.tsx:182
+#: src/components/storage/shared/form/SizeFields.tsx:417
 msgid "Size"
 msgstr ""
 
-#: src/components/storage/DrivesTable.tsx:83
+#: src/components/storage/DrivesTable.tsx:76
 msgid "Description"
 msgstr ""
 
-#: src/components/storage/DrivesTable.tsx:84
+#. TRANSLATORS: name of a table of what a device holds today
+#: src/components/storage/DrivesTable.tsx:77
 #: src/components/storage/MdRaidsTable.tsx:87
+#: src/components/storage/device-details/CurrentContentSection.tsx:534
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:151
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:185
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:211
 msgid "Current content"
 msgstr ""
 
-#: src/components/storage/EncryptionSection.tsx:35
-msgid "Encryption is disabled"
-msgstr ""
-
-#: src/components/storage/EncryptionSection.tsx:36
-msgid "Encryption is enabled using TPM unlocking"
-msgstr ""
-
-#: src/components/storage/EncryptionSection.tsx:38
-msgid "Encryption is enabled"
-msgstr ""
-
-#: src/components/storage/EncryptionSection.tsx:50
-msgid ""
-"Protection for the information stored at the new file systems, including "
-"data, programs, and system files."
-msgstr ""
-
-#: src/components/storage/EncryptionSettingsPage.tsx:42
-msgid ""
-"The password will not be needed to boot and access the data if the TPM can "
-"verify the integrity of the system."
-msgstr ""
-
-#: src/components/storage/EncryptionSettingsPage.tsx:50
-msgid ""
-"TPM sealing requires the new system to be booted directly on its first run."
-msgstr ""
-
-#: src/components/storage/EncryptionSettingsPage.tsx:100
-msgid "Password is empty."
-msgstr ""
-
-#. TRANSLATORS: "Trusted Platform Module" is the name of the technology and TPM its abbreviation
-#: src/components/storage/EncryptionSettingsPage.tsx:116
-msgid ""
-"Use the Trusted Platform Module (TPM) to decrypt automatically on each boot"
-msgstr ""
-
-#: src/components/storage/EncryptionSettingsPage.tsx:123
-msgid "Encryption settings"
-msgstr ""
-
-#: src/components/storage/EncryptionSettingsPage.tsx:137
-msgid "Encrypt the system"
-msgstr ""
-
-#: src/components/storage/EncryptionSettingsPage.tsx:139
-msgid ""
-"Full Disk Encryption (FDE) allows to protect the information stored at the "
-"new file systems, including data, programs, and system files."
-msgstr ""
-
-#: src/components/storage/FilesystemMenu.tsx:42
-msgid "The device will be mounted"
-msgstr ""
-
-#: src/components/storage/FilesystemMenu.tsx:43
-msgid "The device will be formatted"
-msgstr ""
-
-#. TRANSLATORS: %s is a formatted mount point (eg. '"/home'").
-#: src/components/storage/FilesystemMenu.tsx:49
-#, javascript-format
-msgid "The current file system will be mounted at %s"
-msgstr ""
-
-#. TRANSLATORS: %1$s is a filesystem type (eg. Btrfs), %2$s is a mount point (eg. '"/home"').
-#: src/components/storage/FilesystemMenu.tsx:52
-#, javascript-format
-msgid "The device will be formatted as %1$s and mounted at %2$s"
-msgstr ""
-
-#: src/components/storage/FilesystemMenu.tsx:106
-msgid "Change the file system or mount point"
-msgstr ""
-
-#: src/components/storage/FilesystemMenu.tsx:109
-#: src/components/storage/PartitionsSection.tsx:183
-#: src/components/storage/VolumeGroupEditor.tsx:176
-msgid "Edit"
-msgstr ""
-
-#: src/components/storage/FixableConfigInfo.tsx:48
-msgid "The configuration must be adapted to address the following issue:"
+#: src/components/storage/FixableConfigInfo.tsx:32
+msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
-"The configuration must be adapted to address the following issues:"
+"The configuration must be adapted to address the following issues."
 msgstr[0] ""
+
+#: src/components/storage/FixableConfigInfo.tsx:55
+#, fuzzy
+#| msgid "The configuration is read-only."
+msgid "The configuration is not valid to install the system"
+msgstr "Konfigurasi ieu ngan ukur tiasa dibaca."
+
+#. TRANSLATORS: opens a dialog listing the problems of the storage
+#. settings. Keep the ellipsis: it says the button opens a dialog.
+#: src/components/storage/FixableConfigInfo.tsx:69
+msgid "Show issues…"
+msgstr ""
+
+#. TRANSLATORS: title of the popup listing the problems of the storage
+#. settings.
+#: src/components/storage/FixableConfigInfo.tsx:72
+#, fuzzy
+#| msgid "Download configuration"
+msgid "Invalid storage configuration"
+msgstr "Unduh konfigurasi"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -3792,156 +3629,72 @@ msgid "iSCSI"
 msgstr "iSCSI"
 
 #. TRANSLATORS: Option to decide which physical volumes create for an LVM
-#: src/components/storage/LvmPage.tsx:61
+#: src/components/storage/LvmPage.tsx:62
 msgid "As required by the logical volumes"
 msgstr ""
 
 #. TRANSLATORS: Option to decide which physical volumes create for an LVM
-#: src/components/storage/LvmPage.tsx:63
+#: src/components/storage/LvmPage.tsx:64
 msgid "Use all available space"
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:66
+#: src/components/storage/LvmPage.tsx:67
 msgid ""
 "Physical volumes may be created on some of the chosen disks based on the "
 "logical volumes total size."
 msgstr ""
 
 #. TRANSLATORS: Explanation of the size option 'Use all available space'
-#: src/components/storage/LvmPage.tsx:69
+#: src/components/storage/LvmPage.tsx:70
 msgid ""
 "All the available space in the chosen disks will be used to create physical "
 "volumes."
 msgstr ""
 
 #. TRANSLATORS: Label for the form element to configure LVM extent size
-#: src/components/storage/LvmPage.tsx:71
+#: src/components/storage/LvmPage.tsx:72
 msgid "Physical extent size"
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:97
+#: src/components/storage/LvmPage.tsx:98
 msgid "Enter a name for the volume group."
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:101
+#: src/components/storage/LvmPage.tsx:102
 #, javascript-format
 msgid "Volume group '%s' already exists. Enter a different name."
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:105
+#: src/components/storage/LvmPage.tsx:106
 msgid "Select at least one disk."
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:115
+#: src/components/storage/LvmPage.tsx:116
 msgid ""
 "This volume group only occupies the space required by its logical volumes. "
 "To expand it to cover all available disk space, recreate the volume group."
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:205
+#: src/components/storage/LvmPage.tsx:211
 msgid "Configure Volume Group"
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:211
+#: src/components/storage/LvmPage.tsx:217
 msgid "Check the following before continuing"
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:222
+#: src/components/storage/LvmPage.tsx:228
 msgid "LVM physical volumes will be added as partitions on the chosen disks."
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:255
+#: src/components/storage/LvmPage.tsx:261
 msgid "Move mount points"
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:259
+#: src/components/storage/LvmPage.tsx:265
 msgid ""
 "Move the mount points currently configured at the selected disks to logical "
 "volumes of this volume group."
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by a RAID name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:38
-#, javascript-format
-msgid "Mount RAID %s"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by a RAID name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:40
-#, javascript-format
-msgid "Format RAID %s"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:52
-#, javascript-format
-msgid "Use RAID %s to install, host LVM and boot"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:55
-#, javascript-format
-msgid "Use RAID %s to install and host LVM"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:60
-#, javascript-format
-msgid "Use RAID %s to install and boot"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:63
-#, javascript-format
-msgid "Use RAID %s to install"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:70
-#, javascript-format
-msgid "Use RAID %s for LVM, additional partitions and booting"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:73
-#, javascript-format
-msgid "Use RAID %s for LVM and additional partitions"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:78
-#, javascript-format
-msgid "Use RAID %s for additional partitions and booting"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:81
-#, javascript-format
-msgid "Use RAID %s for additional partitions"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:87
-#, javascript-format
-msgid "Use RAID %s to host LVM and boot"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:90
-#, javascript-format
-msgid "Use RAID %s to host LVM"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:95
-#, javascript-format
-msgid "Use RAID %s to configure boot partitions"
-msgstr ""
-
-#. TRANSLATORS: %s will be replaced by the device name and its size - "md0 (20 GiB)"
-#: src/components/storage/MdRaidHeader.tsx:98
-#, javascript-format
-msgid "Use RAID %s"
 msgstr ""
 
 #: src/components/storage/MdRaidsTable.tsx:82
@@ -3953,82 +3706,25 @@ msgid "Members"
 msgstr ""
 
 #. TRANSLATORS: %s is the short name of a disk, like 'sda'
-#: src/components/storage/NewVgMenuOption.tsx:51
+#: src/components/storage/NewVgMenuOption.tsx:54
 #, javascript-format
 msgid "Create another LVM volume group on %s"
 msgstr ""
 
 #. TRANSLATORS: %s is the short name of a disk, like 'sda'
-#: src/components/storage/NewVgMenuOption.tsx:55
+#: src/components/storage/NewVgMenuOption.tsx:58
 #, javascript-format
 msgid "Create LVM volume group on %s"
 msgstr ""
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
 #. single mount point in the singular case).
-#: src/components/storage/NewVgMenuOption.tsx:64
-#: src/components/storage/SearchedDeviceMenu.tsx:235
+#: src/components/storage/NewVgMenuOption.tsx:67
+#: src/components/storage/shared/use-retarget.tsx:64
 #, javascript-format
 msgid "%s will be created as a logical volume"
 msgid_plural "%s will be created as logical volumes"
 msgstr[0] ""
-
-#: src/components/storage/PartitionsSection.tsx:87
-msgid "Moreover, the following partitions will be created or mounted"
-msgstr ""
-
-#: src/components/storage/PartitionsSection.tsx:91
-msgid "Moreover, the following partition will be created."
-msgid_plural "Moreover, the following partitions will be created."
-msgstr[0] ""
-
-#: src/components/storage/PartitionsSection.tsx:97
-msgid "Moreover, the following partition will be mounted."
-msgid_plural "Moreover, the following partitions will be mounted."
-msgstr[0] ""
-
-#: src/components/storage/PartitionsSection.tsx:104
-msgid "The following partitions will be created or mounted"
-msgstr ""
-
-#: src/components/storage/PartitionsSection.tsx:108
-msgid "The following partition will be created."
-msgid_plural "The following partitions will be created."
-msgstr[0] ""
-
-#: src/components/storage/PartitionsSection.tsx:114
-msgid "The following partition will be mounted."
-msgid_plural "The following partitions will be mounted."
-msgstr[0] ""
-
-#: src/components/storage/PartitionsSection.tsx:124
-msgid "Any partition needed to boot will be configured."
-msgstr ""
-
-#: src/components/storage/PartitionsSection.tsx:125
-msgid "Partitions to host \"system\" will be created if needed."
-msgstr ""
-
-#. TRANSLATORS: ARIA (accesibility) description of an UI element. %s is a mount path.
-#: src/components/storage/PartitionsSection.tsx:162
-#, javascript-format
-msgid "Partition %s"
-msgstr ""
-
-#. TRANSLATORS: ARIA (accesibility) description of an button. %s is a mount path.
-#: src/components/storage/PartitionsSection.tsx:174
-#, javascript-format
-msgid "Options for partition %s"
-msgstr ""
-
-#: src/components/storage/PartitionsSection.tsx:284
-msgid "Partitions"
-msgstr ""
-
-#: src/components/storage/PartitionsSection.tsx:304
-#: src/components/storage/UnusedMenu.tsx:84
-msgid "Add or use partition"
-msgstr ""
 
 #. TRANSLATORS: %s will be replaced by a formatted list of affected
 #. systems like "Windows and openSUSE Tumbleweed".
@@ -4059,475 +3755,205 @@ msgid "Show %d subvolume action"
 msgid_plural "Show %d subvolume actions"
 msgstr[0] ""
 
-#: src/components/storage/ProposalFailedInfo.tsx:44
-msgid ""
-"It is not possible to install the system with the current configuration. "
-"Adjust the settings below."
-msgstr ""
-
-#. TRANSLATORS: %s is a list of formatted mount points with a partition size like
-#. '"/" (at least 10 GiB), "/var" (20 GiB) and "swap" (2 GiB)'
-#: src/components/storage/ProposalFailedInfo.tsx:57
+#. TRANSLATORS: %s is the root mount point, '"/"'
+#: src/components/storage/ProposalFailedInfo.tsx:73
 #, javascript-format
-msgid "It is not possible to allocate space for the boot partition and for %s."
-msgstr ""
-
-#. TRANSLATORS: %s is a list of formatted mount points with a partition size like
-#. '"/" (at least 10 GiB), "/var" (20 GiB) and "swap" (2 GiB)'
-#: src/components/storage/ProposalFailedInfo.tsx:60
-#, javascript-format
-msgid "It is not possible to allocate space for %s."
-msgstr ""
-
-#: src/components/storage/ProposalFailedInfo.tsx:65
 msgid ""
-"Adjust the settings below to make the new system fit into the available "
-"space."
+"Bear in mind the automatically calculated sizes of the partition for %s is "
+"influenced by the usage of Btrfs snapshots and the amount of RAM in the "
+"system."
 msgstr ""
 
-#: src/components/storage/ProposalPage.tsx:79
-msgid "Invalid storage settings"
+#. TRANSLATORS: %s is the root mount point, '"/"'
+#: src/components/storage/ProposalFailedInfo.tsx:87
+#, javascript-format
+msgid ""
+"Bear in mind the automatically calculated sizes of some partitions are "
+"influenced by the amount of RAM in the system and, in the case of %s, by the "
+"usage of Btrfs snapshots."
 msgstr ""
 
-#: src/components/storage/ProposalPage.tsx:86
-msgid "The current storage configuration has the following issue:"
-msgid_plural "The current storage configuration has the following issues:"
+#. TRANSLATORS: %s is the root mount point, '"/"'
+#: src/components/storage/ProposalFailedInfo.tsx:101
+#, javascript-format
+msgid ""
+"Bear in mind that using Btrfs snapshots results in a bigger auto-calculated "
+"size of the partition for %s."
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point like "/home"
+#: src/components/storage/ProposalFailedInfo.tsx:115
+#, javascript-format
+msgid ""
+"Bear in mind the automatically calculated sizes of the partition for '%s' is "
+"influenced by the amount of RAM in the system"
+msgstr ""
+
+#: src/components/storage/ProposalFailedInfo.tsx:120
+msgid ""
+"Bear in mind the automatically calculated sizes of some partitions are "
+"influenced by the amount of RAM in the system"
+msgstr ""
+
+#: src/components/storage/ProposalFailedInfo.tsx:143
+msgid ""
+"Trying to find more space by configuring more partitions to be deleted or "
+"shrunk."
+msgstr ""
+
+#: src/components/storage/ProposalFailedInfo.tsx:148
+msgid ""
+"Installing into another disk or distributing the partitions over several "
+"disks."
+msgstr ""
+
+#: src/components/storage/ProposalFailedInfo.tsx:152
+msgid "Changing the way the partitions are distributed on the different disks."
+msgstr ""
+
+#: src/components/storage/ProposalFailedInfo.tsx:156
+msgid "Changing the partitions or adjusting its size limits."
+msgstr ""
+
+#: src/components/storage/ProposalFailedInfo.tsx:161
+msgid "Consider adjusting one or several of the following aspects."
+msgstr ""
+
+#: src/components/storage/ProposalFailedInfo.tsx:172
+msgid "Change the partitions or adjust its size limits."
+msgstr ""
+
+#. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
+#. "swap" (2 GiB)'
+#: src/components/storage/ProposalFailedInfo.tsx:191
+#, javascript-format
+msgid ""
+"Applying the configuration implies allocating the boot partition and also %s."
+msgstr ""
+
+#. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
+#. "swap" (2 GiB)'
+#: src/components/storage/ProposalFailedInfo.tsx:194
+#, fuzzy, javascript-format
+#| msgid "The configuration is read-only."
+msgid "Applying the configuration implies allocating %s."
+msgstr "Konfigurasi ieu ngan ukur tiasa dibaca."
+
+#. TRANSLATORS: shown when no storage layout can be calculated
+#: src/components/storage/ProposalFailedInfo.tsx:214
+#, fuzzy
+#| msgid "The configuration is read-only."
+msgid "The configuration cannot be applied"
+msgstr "Konfigurasi ieu ngan ukur tiasa dibaca."
+
+#. TRANSLATORS: opens a dialog explaining why no layout can be calculated. Keep the ellipsis:
+#. it signals a dialog.
+#: src/components/storage/ProposalFailedInfo.tsx:234
+msgid "Show details…"
+msgstr ""
+
+#. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
+#: src/components/storage/ProposalFailedInfo.tsx:236
+msgid "Show details about the failed storage calculation."
+msgstr ""
+
+#. TRANSLATORS: title of the dialog explaining why no layout can be calculated
+#: src/components/storage/ProposalFailedInfo.tsx:238
+msgid "Failed to plan storage changes"
+msgstr ""
+
+#: src/components/storage/ProposalHighlightedActions.tsx:38
+#, javascript-format
+msgid "Includes %d destructive action"
+msgid_plural "Includes %d destructive actions"
 msgstr[0] ""
 
-#: src/components/storage/ProposalPage.tsx:100
-msgid ""
-"You may want to discard those settings and start from scratch with a simple "
-"configuration."
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:104
-#: src/components/storage/ProposalPage.tsx:133
-#: src/components/storage/UnsupportedModelInfo.tsx:55
-msgid "Reset to the default configuration"
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:117
-#: src/components/storage/UnsupportedModelInfo.tsx:39
-msgid "Unable to modify the settings"
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:123
-msgid ""
-"The storage configuration uses elements not supported by this interface."
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:129
-msgid ""
-"You may want to discard the current settings and start from scratch with a "
-"simple configuration."
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:145
-msgid ""
-"There are not disks available for the installation. You may need to "
-"configure some device."
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:151
-msgid "No devices found"
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:160
-msgid "Connect to iSCSI targets"
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:173
-msgid "Manage DASD devices"
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:216
-msgid "Start from scratch with the default configuration"
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:218
-msgid "Reset to defaults"
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:226
-msgid ""
-"Changes in these settings will immediately update the 'Result' section below."
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:233
-msgid "Installation devices"
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:239
-msgid ""
-"Structure of the new system, including disks to use and additional devices "
-"like LVM volume groups."
-msgstr ""
-
-#: src/components/storage/ProposalPage.tsx:246
-msgid "Encryption"
-msgstr ""
-
-#: src/components/storage/ProposalResultSection.tsx:48
-msgid "Waiting for information about storage configuration"
-msgstr ""
-
-#: src/components/storage/ProposalResultSection.tsx:73
+#: src/components/storage/ProposalHighlightedActions.tsx:45
 #, javascript-format
-msgid "There is %d destructive action planned affecting %s"
-msgid_plural "There are %d destructive actions planned affecting %s"
+msgid "Includes %1$d destructive action affecting %2$s."
+msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
 msgstr[0] ""
 
-#: src/components/storage/ProposalResultSection.tsx:84
+#. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
+#. operating systems installed on them.
+#: src/components/storage/ProposalHighlightedActions.tsx:71
 #, javascript-format
-msgid "There is %d destructive action planned"
-msgid_plural "There are %d destructive actions planned"
+msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
+msgid_plural ""
+"Includes non-destructive reductions of %1$d partitions affecting at least "
+"%2$s."
 msgstr[0] ""
 
-#: src/components/storage/ProposalResultSection.tsx:130
-msgid "Result"
-msgstr ""
+#. TRANSLATORS: %d is the number of partitions being made smaller.
+#: src/components/storage/ProposalHighlightedActions.tsx:81
+#, javascript-format
+msgid "Includes a non-destructive reduction of %d partition."
+msgid_plural "Includes a non-destructive reduction of %d partitions."
+msgstr[0] ""
 
-#: src/components/storage/ProposalResultSection.tsx:132
+#. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
+#. the operating systems installed on them.
+#: src/components/storage/ProposalHighlightedActions.tsx:95
+#, javascript-format
 msgid ""
-"Result of applying the configuration described at the 'Settings' section "
-"above."
-msgstr ""
+"Includes a non-destructive reduction of %1$d logical volume affecting %2$s."
+msgid_plural ""
+"Includes non-destructive reductions of %1$d logical volumes affecting at "
+"least %2$s."
+msgstr[0] ""
 
-#: src/components/storage/ProposalResultSection.tsx:140
+#. TRANSLATORS: %d is the number of logical volumes being made smaller.
+#: src/components/storage/ProposalHighlightedActions.tsx:105
+#, javascript-format
+msgid "Includes a non-destructive reduction of %d logical volume."
+msgid_plural "Includes a non-destructive reduction of %d logical volumes."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the number of partitions and logical volumes being made smaller,
+#. counted together, %2$s a list of the operating systems installed on them.
+#: src/components/storage/ProposalHighlightedActions.tsx:119
+#, javascript-format
 msgid ""
-"The following actions will be performed in the system during installation."
+"Includes a non-destructive reduction of %1$d partition and logical volume "
+"affecting %2$s."
+msgid_plural ""
+"Includes non-destructive reductions of %1$d partitions and logical volumes "
+"affecting at least %2$s."
+msgstr[0] ""
+
+#. TRANSLATORS: %d is the number of partitions and logical volumes being made smaller,
+#. counted together.
+#: src/components/storage/ProposalHighlightedActions.tsx:130
+#, javascript-format
+msgid ""
+"Includes a non-destructive reduction of %d partition and logical volume."
+msgid_plural ""
+"Includes a non-destructive reduction of %d partitions and logical volumes."
+msgstr[0] ""
+
+#. TRANSLATORS: a device the installer creates
+#: src/components/storage/ProposalResultTable.tsx:73
+msgid "Newly created"
 msgstr ""
 
-#: src/components/storage/ProposalResultSection.tsx:146
-msgid "Final layout"
-msgstr ""
-
-#: src/components/storage/ProposalResultSection.tsx:150
-msgid "Final structure of the system after installation."
-msgstr ""
-
+#. TRANSLATORS: an existing device the installer formats, losing its data
 #: src/components/storage/ProposalResultTable.tsx:77
-msgid "New"
+msgid "Reformatted"
 msgstr ""
 
-#. TRANSLATORS: Label to indicate the device size before resizing, where %s is
-#. replaced by the original size (e.g., 3.00 GiB).
-#: src/components/storage/ProposalResultTable.tsx:108
+#. TRANSLATORS: %s is the current size of a device, such as "3.00 GiB"
+#: src/components/storage/ProposalResultTable.tsx:118
 #, javascript-format
-msgid "Before %s"
+msgid "Shrunk from %s"
 msgstr ""
 
-#: src/components/storage/ProposalResultTable.tsx:135
-msgid "Mount Point"
+#: src/components/storage/ProposalResultTable.tsx:145
+#: src/components/storage/shared/form/MountPointField.tsx:98
+msgid "Mount point"
 msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:89
-msgid "Selected disk cannot be changed"
-msgstr ""
-
-#. TRANSLATORS: %s is a formatted mount point like '"/home"'
-#: src/components/storage/SearchedDeviceMenu.tsx:94
-#, javascript-format
-msgid "Change the device to format as %s"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:101
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:83
-msgid "Change the device to configure"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:105
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:87
-msgid "Change the device to install the system"
-msgstr ""
-
-#. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
-#. single mount point in the singular case).
-#: src/components/storage/SearchedDeviceMenu.tsx:115
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:97
-#, javascript-format
-msgid "Change the device to create %s"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:138
-msgid "This uses the existing file system at the disk"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:142
-msgid "This uses existing partitions at the disk"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:150
-msgid "It is chosen for booting and for some LVM groups"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:152
-msgid "It is chosen for some LVM groups"
-msgstr ""
-
-#. TRANSLATORS: %s is the name of the LVM
-#: src/components/storage/SearchedDeviceMenu.tsx:157
-#, javascript-format
-msgid "It is chosen for booting and for the LVM group '%s'"
-msgstr ""
-
-#. TRANSLATORS: %s is the name of the LVM
-#: src/components/storage/SearchedDeviceMenu.tsx:163
-#, javascript-format
-msgid "It is chosen for the LVM group '%s'"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:168
-msgid "It is chosen for booting"
-msgstr ""
-
-#. TRANSLATORS: %s is the name of the disk (eg. sda)
-#: src/components/storage/SearchedDeviceMenu.tsx:177
-#, javascript-format
-msgid ""
-"%s will still contain the configured LVM groups and any partition needed to "
-"boot"
-msgstr ""
-
-#. TRANSLATORS: %s is the name of the disk (eg. sda)
-#: src/components/storage/SearchedDeviceMenu.tsx:183
-#, javascript-format
-msgid "The configured LVM groups will remain at %s"
-msgstr ""
-
-#. TRANSLATORS: %1$s is the name of the disk (eg. sda) and %2$s the name of the LVM
-#: src/components/storage/SearchedDeviceMenu.tsx:189
-#, javascript-format
-msgid ""
-"%1$s will still contain the LVM group '%2$s' and any partition needed to boot"
-msgstr ""
-
-#. TRANSLATORS: %1$s is the name of the LVM and %2$s the name of the disk (eg. sda)
-#: src/components/storage/SearchedDeviceMenu.tsx:197
-#, javascript-format
-msgid "The LVM group '%1$s' will remain at %2$s"
-msgstr ""
-
-#. TRANSLATORS: %s is the name of the disk (eg. sda)
-#: src/components/storage/SearchedDeviceMenu.tsx:205
-#, javascript-format
-msgid "Partitions needed for booting will remain at %s"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:209
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:118
-msgid "Partitions needed for booting will also be adapted"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:262
-msgid "Change device menu"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:295
-msgid "The disk is used for LVM and boot"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:297
-msgid "The disk is used for booting"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:301
-msgid "The disk is used for LVM"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:303
-msgid "Remove the configuration for this disk"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:315
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:188
-msgid "Do not use"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:357
-msgid "Volume groups cannot be formatted"
-msgstr ""
-
-#: src/components/storage/SearchedDeviceMenu.tsx:364
-#, javascript-format
-msgid "Device %s menu"
-msgstr ""
-
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:76
-msgid "Selected volume group cannot be changed"
-msgstr ""
-
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:114
-msgid "This uses existing logical volumes at the volume group"
-msgstr ""
-
-#. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
-#. single mount point in the singular case).
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:136
-#, javascript-format
-msgid "%s will be created as a partition"
-msgid_plural "%s will be created as partitions"
-msgstr[0] ""
-
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:159
-msgid "Change volume group menu"
-msgstr ""
-
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:184
-msgid "Remove the configuration for this volume group"
-msgstr ""
-
-#: src/components/storage/SearchedVolumeGroupMenu.tsx:253
-#, javascript-format
-msgid "Volume group %s menu"
-msgstr ""
-
-#: src/components/storage/SpaceActionsTable.tsx:73
-msgid "The device will be used by the new system."
-msgstr ""
-
-#. TRANSLATORS: %s is a mount path like "/home".
-#: src/components/storage/SpaceActionsTable.tsx:76
-#, javascript-format
-msgid "The device will be mounted at %s."
-msgstr ""
-
-#: src/components/storage/SpaceActionsTable.tsx:82
-#, javascript-format
-msgid "Up to %s can be recovered by shrinking the device."
-msgstr ""
-
-#: src/components/storage/SpaceActionsTable.tsx:91
-msgid "The device cannot be shrunk:"
-msgstr ""
-
-#: src/components/storage/SpaceActionsTable.tsx:112
-#, javascript-format
-msgid "Show information about %s"
-msgstr ""
-
-#: src/components/storage/SpaceActionsTable.tsx:152
-msgid "Do not modify"
-msgstr ""
-
-#: src/components/storage/SpaceActionsTable.tsx:158
-msgid "Allow shrinking"
-msgstr ""
-
-#: src/components/storage/SpaceActionsTable.tsx:235
-msgid "Action"
-msgstr "Tindakan"
-
-#: src/components/storage/SpacePolicySelectionPage.tsx:108
-msgid ""
-"Select what to do with each logical volume in order to find space for "
-"allocating the new system."
-msgstr ""
-
-#: src/components/storage/SpacePolicySelectionPage.tsx:113
-msgid ""
-"Select what to do with each partition in order to find space for allocating "
-"the new system."
-msgstr ""
-
-#: src/components/storage/SpacePolicySelectionPage.tsx:121
-#, javascript-format
-msgid "Find space in %s"
-msgstr ""
-
-#: src/components/storage/UnsupportedModelInfo.tsx:44
-msgid ""
-"The storage configuration is valid (see result below) but uses elements not "
-"supported by this interface."
-msgstr ""
-
-#: src/components/storage/UnsupportedModelInfo.tsx:49
-msgid ""
-"You can proceed to install with the current settings or you may want to "
-"discard the configuration and start from scratch with a simple one."
-msgstr ""
-
-#: src/components/storage/UnusedMenu.tsx:69
-msgid "Use the disk without partitions"
-msgstr ""
-
-#: src/components/storage/UnusedMenu.tsx:70
-msgid "Use the RAID without partitions"
-msgstr ""
-
-#: src/components/storage/UnusedMenu.tsx:81
-msgid "Add a partition or mount an existing one"
-msgstr ""
-
-#: src/components/storage/UnusedMenu.tsx:89
-msgid "Format the whole device or mount an existing file system"
-msgstr ""
-
-#. TRANSLATORS: %1$s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
-#. single mount point in the singular case). %2$s is a disk name like sda.
-#: src/components/storage/VolumeGroupEditor.tsx:86
-#, javascript-format
-msgid "%1$s will be created as a partition at %2$s"
-msgid_plural "%1$s will be created as partitions at %2$s"
-msgstr[0] ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:95
-msgid "The logical volume will also be deleted"
-msgid_plural "The logical volumes will also be deleted"
-msgstr[0] ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:110
-msgid "Delete volume group"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:122
-msgid "Modify settings and physical volumes"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:126
-msgid "Edit volume group"
-msgstr ""
-
-#. TRANSLATORS: ARIA (accesibility) description of an UI element. %s is a mount path.
-#: src/components/storage/VolumeGroupEditor.tsx:158
-#, javascript-format
-msgid "Volume group %s"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:205
-#, javascript-format
-msgid "Use LVM volume group %s"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:208
-#, javascript-format
-msgid "Create LVM volume group %s"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:209
-#, javascript-format
-msgid "Empty LVM volume group %s"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:293
-msgid "Add logical volume"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:293
-msgid "Add or use logical volume"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:306
-#, javascript-format
-msgid "Logical volumes for %s"
-msgstr ""
-
-#: src/components/storage/VolumeGroupEditor.tsx:326
-msgid "The following logical volume will be created"
-msgid_plural "The following logical volumes will be created"
-msgstr[0] ""
 
 #: src/components/storage/VolumeGroupsTable.tsx:85
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:114
 msgid "Logical volumes"
 msgstr ""
 
@@ -4739,8 +4165,1303 @@ msgstr ""
 msgid "Clear input"
 msgstr ""
 
+#: src/components/storage/device-details/BootStatement.tsx:50
+msgid ""
+"To boot the system, some existing partition may be used if possible and "
+"additional new partitions may be created."
+msgstr ""
+
+#: src/components/storage/device-details/BootStatement.tsx:52
+msgid "Additional partitions to boot the system may be created if needed."
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:161
+msgid "Modify how the logical volume is used"
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:162
+msgid "Modify how the partition is used"
+msgstr ""
+
+#. TRANSLATORS: verb
+#. TRANSLATORS: changes which disks a volume group is built on and
+#. what it holds
+#: src/components/storage/device-details/CurrentContentSection.tsx:165
+#: src/components/storage/device-details/PartitionableMountContent.tsx:75
+#: src/components/storage/device-details/PlannedContentSection.tsx:233
+#: src/components/storage/entries-table/VolumeGroupMenu.tsx:130
+msgid "Edit"
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:174
+msgid "Used by the new system, keeping or deleting data."
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:176
+msgid "Assign a mount point"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point, like "/home"
+#: src/components/storage/device-details/CurrentContentSection.tsx:234
+#, javascript-format
+msgid "Mount at %s"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point, like "/home"
+#: src/components/storage/device-details/CurrentContentSection.tsx:239
+#, javascript-format
+msgid "Format for %s"
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:253
+msgid "Cannot be shrunk"
+msgstr ""
+
+#. TRANSLATORS: action for an existing partition: make it smaller if room is needed, keeping
+#. its data
+#: src/components/storage/device-details/CurrentContentSection.tsx:260
+#: src/components/storage/device-details/partition-space.tsx:66
+msgid "Shrink if needed"
+msgstr ""
+
+#. TRANSLATORS: %s is a size, like "17.50 GiB"
+#: src/components/storage/device-details/CurrentContentSection.tsx:264
+#, javascript-format
+msgid "Up to %s may be freed"
+msgstr ""
+
+#. TRANSLATORS: said of a partition whose content is not recognized.
+#: src/components/storage/device-details/CurrentContentSection.tsx:323
+msgid "unrecognized"
+msgstr ""
+
+#. TRANSLATORS: marks a partition whose content is encrypted.
+#: src/components/storage/device-details/CurrentContentSection.tsx:334
+msgid "encrypted"
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:371
+msgid "Hide details of existing logical volume"
+msgid_plural "Hide details of existing logical volumes"
+msgstr[0] ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:376
+msgid "Show details of existing logical volume"
+msgid_plural "Show details of existing logical volumes"
+msgstr[0] ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:383
+msgid "Hide details of existing partition"
+msgid_plural "Hide details of existing partitions"
+msgstr[0] ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:384
+msgid "Show details of existing partition"
+msgid_plural "Show details of existing partitions"
+msgstr[0] ""
+
+#. TRANSLATORS: column header
+#: src/components/storage/device-details/CurrentContentSection.tsx:542
+#: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:85
+#: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:147
+msgid "Logical volume"
+msgstr ""
+
+#. TRANSLATORS: column header
+#. TRANSLATORS: a partition with an unknown purpose
+#: src/components/storage/device-details/CurrentContentSection.tsx:544
+#: src/components/storage/partition-form/PartitionFields.tsx:69
+#: src/components/storage/partition-form/PartitionFields.tsx:130
+#: src/components/storage/utils.ts:345
+msgid "Partition"
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:548
+#: src/components/storage/device-details/PlannedContentSection.tsx:185
+msgid "Action"
+msgstr "Tindakan"
+
+#. TRANSLATORS: column header, read by screen readers only
+#: src/components/storage/device-details/CurrentContentSection.tsx:553
+#: src/components/storage/device-details/PlannedContentSection.tsx:189
+#, fuzzy
+#| msgid "Action"
+msgid "Options"
+msgstr "Tindakan"
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:564
+msgid "Free space"
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:570
+msgid "All the content of the device will be deleted"
+msgstr ""
+
+#: src/components/storage/device-details/CurrentContentSection.tsx:572
+msgid "Use if needed"
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:74
+msgid "Logical volumes for the new system"
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:84
+msgid ""
+"Define the logical volumes, existing volumes can be deleted or reduced to "
+"make space for the new system or can be used by it."
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:88
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:99
+msgid "Current logical volumes"
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:97
+msgid "Define logical volumes for the new system."
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:100
+msgid "No logical volumes detected."
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:109
+msgid ""
+"Customize how the new volume group will be created and define its logical "
+"volumes."
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:111
+msgid "Properties"
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:124
+msgid ""
+"Customize how the system will use this disk, any current content may be "
+"affected."
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:132
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:142
+#: src/components/storage/device-details/PlannedContentSection.tsx:179
+#: src/components/storage/shared/form/FilesystemSelector.tsx:146
+#: src/components/storage/shared/form/FilesystemSelector.tsx:162
+msgid "File system"
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:146
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:172
+msgid "Current partitions"
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:166
+msgid ""
+"Customize how this disk will be used, existing partitions can be deleted or "
+"reduced to make space for the new system or can be used by it."
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:169
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:182
+msgid "Partitions for the new system"
+msgstr ""
+
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:198
+#: src/components/storage/device-details/DeviceDetailsBody.tsx:208
+msgid "Usage"
+msgstr ""
+
+#. TRANSLATORS: %s is a file system type, like "Ext4". Keep the brackets: they mark the
+#. data loss.
+#: src/components/storage/device-details/ExistingContent.tsx:61
+#, javascript-format
+msgid "%s file system: [it will be deleted and its data lost]."
+msgstr ""
+
+#. TRANSLATORS: %s is a file system type, like "Ext4"
+#: src/components/storage/device-details/ExistingContent.tsx:72
+#, javascript-format
+msgid "%s file system."
+msgstr ""
+
+#. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
+#. the data loss.
+#: src/components/storage/device-details/ExistingContent.tsx:88
+#, javascript-format
+msgid ""
+"LVM physical volume: [the whole volume group %s will be deleted and its data "
+"lost]."
+msgstr ""
+
+#. TRANSLATORS: %s is a volume group name, like "system"
+#: src/components/storage/device-details/ExistingContent.tsx:100
+#, javascript-format
+msgid "LVM physical volume for the volume group %s."
+msgstr ""
+
+#. TRANSLATORS: %s is an MD RAID name, like "md0". Keep the brackets: they mark the data
+#. loss.
+#: src/components/storage/device-details/ExistingContent.tsx:115
+#, javascript-format
+msgid "Part of a RAID: [the whole RAID %s will be deleted and its data lost]."
+msgstr ""
+
+#. TRANSLATORS: %s is an MD RAID name, like "md0".
+#: src/components/storage/device-details/ExistingContent.tsx:126
+#, javascript-format
+msgid "Part of the RAID %s."
+msgstr ""
+
+#: src/components/storage/device-details/ExistingContent.tsx:133
+msgid "No content detected."
+msgstr ""
+
+#: src/components/storage/device-details/PartitionableContent.tsx:58
+msgid "Change boot options"
+msgstr ""
+
+#: src/components/storage/device-details/PartitionableContent.tsx:83
+msgid "No new partitions planned yet."
+msgstr ""
+
+#. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
+#: src/components/storage/device-details/PartitionableMountContent.tsx:50
+#, javascript-format
+msgid "The existing %1$s file system will be mounted at %2$s."
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point, like "/home"
+#: src/components/storage/device-details/PartitionableMountContent.tsx:52
+#, javascript-format
+msgid "The existing file system will be mounted at %s."
+msgstr ""
+
+#. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
+#: src/components/storage/device-details/PartitionableMountContent.tsx:57
+#, javascript-format
+msgid "The device will be formatted as %1$s and mounted at %2$s."
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point, like "/home"
+#: src/components/storage/device-details/PartitionableMountContent.tsx:62
+#, javascript-format
+msgid "The device will be formatted and mounted at %s."
+msgstr ""
+
+#. TRANSLATORS: stops using the whole device for this file system
+#: src/components/storage/device-details/PartitionableMountContent.tsx:87
+#: src/components/storage/device-details/PlannedContentSection.tsx:242
+msgid "Stop using"
+msgstr ""
+
+#: src/components/storage/device-details/PartitionableNoContent.tsx:41
+msgid ""
+"Define some partitions to be created, mounted or formatted during "
+"instalation, or set the device to be formatted with no partitions."
+msgstr ""
+
+#: src/components/storage/device-details/PartitionableNoContent.tsx:46
+msgid "Define some partitions or format the whole device."
+msgstr ""
+
+#. TRANSLATORS: %s is a filesystem type like "Ext4" or "Btrfs"
+#: src/components/storage/device-details/PartitionableNoContent.tsx:50
+#, javascript-format
+msgid ""
+"Define some partitions, format the whole device or mount the existing %s "
+"file system."
+msgstr ""
+
+#: src/components/storage/device-details/PartitionableNoContent.tsx:69
+#: src/components/storage/device-details/PlannedActions.tsx:55
+msgid "Add partition"
+msgstr ""
+
+#: src/components/storage/device-details/PartitionableNoContent.tsx:72
+msgid "Format device"
+msgstr ""
+
+#: src/components/storage/device-details/PartitionableNoContent.tsx:72
+msgid "Format or mount"
+msgstr ""
+
+#: src/components/storage/device-details/PlannedActions.tsx:55
+msgid "Add logical volume"
+msgstr ""
+
+#. TRANSLATORS: %s is the short-name of a partition, like sda3
+#: src/components/storage/device-details/PlannedContentSection.tsx:93
+#, javascript-format
+msgid "Mount %s"
+msgstr ""
+
+#. TRANSLATORS: %s is the short-name of a partition, like sda3
+#: src/components/storage/device-details/PlannedContentSection.tsx:96
+#, javascript-format
+msgid "Format %s"
+msgstr ""
+
+#. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
+#: src/components/storage/device-details/PlannedContentSection.tsx:101
+#, javascript-format
+msgid "Create %s"
+msgstr ""
+
+#: src/components/storage/device-details/PlannedContentSection.tsx:104
+msgid "Create"
+msgstr ""
+
+#. TRANSLATORS: name of a table of partitions or logical volumes for the new system
+#: src/components/storage/device-details/PlannedContentSection.tsx:170
+msgid "Planned content"
+msgstr ""
+
+#: src/components/storage/device-details/PlannedContentSection.tsx:176
+msgid "Path"
+msgstr ""
+
+#. TRANSLATORS: %s is a list of disks, such as "vdb, vdc and vdd"
+#: src/components/storage/device-details/PropertiesSection.tsx:68
+#, javascript-format
+msgid "LVM physical volumes will be added as partitions on %s."
+msgstr ""
+
+#: src/components/storage/device-details/PropertiesSection.tsx:73
+msgid "No device chosen yet for its physical volumes."
+msgstr ""
+
+#: src/components/storage/device-details/PropertiesSection.tsx:83
+msgid "Edit the volume group"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:45
+msgid "Delete all logical volumes with no mount point"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:46
+msgid "Delete all partitions with no mount point"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:48
+msgid "Delete all logical volumes"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:48
+msgid "Delete all partitions"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:51
+msgid "Shrink logical volumes if needed and possible"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:52
+msgid "Shrink partitions if needed and possible"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:54
+msgid "Do not modify logical volumes"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:54
+msgid "Do not modify partitions"
+msgstr ""
+
+#. TRANSLATORS: description of "Delete all partitions". "Their" means the partitions or
+#. logical volumes (must fit both nouns).
+#: src/components/storage/device-details/SpaceDecision.tsx:64
+msgid "Their data will be lost and their space will be freed."
+msgstr ""
+
+#. TRANSLATORS: description of "Shrink volume groups if needed and possible".
+#: src/components/storage/device-details/SpaceDecision.tsx:68
+msgid "The size of some existing volumes may be reduced, keeping their data."
+msgstr ""
+
+#. TRANSLATORS: description of "Shrink partitions groups if needed and possible".
+#: src/components/storage/device-details/SpaceDecision.tsx:70
+msgid ""
+"The size of some existing partitions may be reduced, keeping their data."
+msgstr ""
+
+#. TRANSLATORS: description of "Do not modify logical volumes".
+#: src/components/storage/device-details/SpaceDecision.tsx:74
+msgid "Only the currently available space will be used for new volumes."
+msgstr ""
+
+#. TRANSLATORS: description of "Do not modify partitions".
+#: src/components/storage/device-details/SpaceDecision.tsx:76
+msgid "Only the currently available space will be used for new partitions."
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:113
+msgid "Actions for all logical volumes"
+msgstr ""
+
+#: src/components/storage/device-details/SpaceDecision.tsx:114
+msgid "Actions for all partitions"
+msgstr ""
+
+#. TRANSLATORS: %s is one or more LVM volume group names, like "system"
+#: src/components/storage/device-details/UsedByStatement.tsx:54
+#, javascript-format
+msgid "New partitions may be added as LVM physical volumes for %s."
+msgstr ""
+
+#: src/components/storage/device-details/VolumeGroupContent.tsx:44
+msgid "No new logical volumes planned yet."
+msgstr ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:90
+#, javascript-format
+msgid "[%1$d logical volume]: it will be kept."
+msgid_plural "[%1$d logical volumes]: all will be kept."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:95
+#, javascript-format
+msgid "[%1$d partition]: it will be kept."
+msgid_plural "[%1$d partitions]: all will be kept."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:107
+#, javascript-format
+msgid "[%1$d logical volume]: it will be deleted."
+msgid_plural "[%1$d logical volumes]: all will be deleted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:113
+#, javascript-format
+msgid "[%1$d partition]: it will be deleted."
+msgid_plural "[%1$d partitions]: all will be deleted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:125
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d will be deleted."
+msgid_plural "[%1$d logical volumes]: %2$d will be deleted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:131
+#, javascript-format
+msgid "[%1$d partition]: %2$d will be deleted."
+msgid_plural "[%1$d partitions]: %2$d will be deleted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:145
+#, javascript-format
+msgid "[%1$d logical volume]: it will be formatted."
+msgid_plural "[%1$d logical volumes]: all will be formatted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:151
+#, javascript-format
+msgid "[%1$d partition]: it will be formatted."
+msgid_plural "[%1$d partitions]: all will be formatted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
+#. text).
+#: src/components/storage/device-details/current-content-summary.ts:164
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d will be formatted."
+msgid_plural "[%1$d logical volumes]: %2$d will be formatted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
+#. text).
+#: src/components/storage/device-details/current-content-summary.ts:171
+#, javascript-format
+msgid "[%1$d partition]: %2$d will be formatted."
+msgid_plural "[%1$d partitions]: %2$d will be formatted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:185
+#, javascript-format
+msgid "[%1$d logical volume]: it may be shrunk."
+msgid_plural "[%1$d logical volumes]: all may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:191
+#, javascript-format
+msgid "[%1$d partition]: it may be shrunk."
+msgid_plural "[%1$d partitions]: all may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
+#. text).
+#: src/components/storage/device-details/current-content-summary.ts:204
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d may be shrunk."
+msgid_plural "[%1$d logical volumes]: %2$d may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
+#. text).
+#: src/components/storage/device-details/current-content-summary.ts:211
+#, javascript-format
+msgid "[%1$d partition]: %2$d may be shrunk."
+msgid_plural "[%1$d partitions]: %2$d may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
+#. as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:226
+#, javascript-format
+msgid "[%1$d logical volume]: it will be mounted."
+msgid_plural "[%1$d logical volumes]: all will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
+#. as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:233
+#, javascript-format
+msgid "[%1$d partition]: it will be mounted."
+msgid_plural "[%1$d partitions]: all will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
+#. "Mounted" means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:246
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d will be mounted."
+msgid_plural "[%1$d logical volumes]: %2$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
+#. "Mounted" means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:253
+#, javascript-format
+msgid "[%1$d partition]: %2$d will be mounted."
+msgid_plural "[%1$d partitions]: %2$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
+#. the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:268
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be formatted."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be deleted and %3$d will be formatted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
+#. the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:275
+#, javascript-format
+msgid "[%1$d partition]: %2$d will be deleted and %3$d will be formatted."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be deleted and %3$d will be formatted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
+#. the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:289
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d will be deleted and %3$d may be shrunk."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be deleted and %3$d may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
+#. the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:296
+#, javascript-format
+msgid "[%1$d partition]: %2$d will be deleted and %3$d may be shrunk."
+msgid_plural "[%1$d partitions]: %2$d will be deleted and %3$d may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
+#. the brackets (bold text). "Mounted" means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:310
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be mounted."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be deleted and %3$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
+#. the brackets (bold text). "Mounted" means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:317
+#, javascript-format
+msgid "[%1$d partition]: %2$d will be deleted and %3$d will be mounted."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be deleted and %3$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
+#. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:331
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d will be formatted and %3$d may be shrunk."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be formatted and %3$d may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
+#. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:338
+#, javascript-format
+msgid "[%1$d partition]: %2$d will be formatted and %3$d may be shrunk."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be formatted and %3$d may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
+#. the brackets (bold text). "Mounted" means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:352
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d will be formatted and %3$d will be mounted."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be formatted and %3$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
+#. the brackets (bold text). "Mounted" means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:359
+#, javascript-format
+msgid "[%1$d partition]: %2$d will be formatted and %3$d will be mounted."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be formatted and %3$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones, %3$d the mounted ones. Keep
+#. the brackets (bold text). "Mounted" means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:373
+#, javascript-format
+msgid "[%1$d logical volume]: %2$d may be shrunk and %3$d will be mounted."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d may be shrunk and %3$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones, %3$d the mounted ones. Keep
+#. the brackets (bold text). "Mounted" means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:380
+#, javascript-format
+msgid "[%1$d partition]: %2$d may be shrunk and %3$d will be mounted."
+msgid_plural "[%1$d partitions]: %2$d may be shrunk and %3$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
+#. the shrinkable ones. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:395
+#, javascript-format
+msgid ""
+"[%1$d logical volume]: %2$d will be deleted, %3$d will be formatted and %4$d "
+"may be shrunk."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted and "
+"%4$d may be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
+#. the shrinkable ones. Keep the brackets (bold text).
+#: src/components/storage/device-details/current-content-summary.ts:402
+#, javascript-format
+msgid ""
+"[%1$d partition]: %2$d will be deleted, %3$d will be formatted and %4$d may "
+"be shrunk."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be deleted, %3$d will be formatted and %4$d may "
+"be shrunk."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
+#. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
+#. its data.
+#: src/components/storage/device-details/current-content-summary.ts:417
+#, javascript-format
+msgid ""
+"[%1$d logical volume]: %2$d will be deleted, %3$d will be formatted and %4$d "
+"will be mounted."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted and "
+"%4$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
+#. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
+#. its data.
+#: src/components/storage/device-details/current-content-summary.ts:425
+#, javascript-format
+msgid ""
+"[%1$d partition]: %2$d will be deleted, %3$d will be formatted and %4$d will "
+"be mounted."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be deleted, %3$d will be formatted and %4$d "
+"will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones, %4$d
+#. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
+#. its data.
+#: src/components/storage/device-details/current-content-summary.ts:440
+#, javascript-format
+msgid ""
+"[%1$d logical volume]: %2$d will be deleted, %3$d may be shrunk and %4$d "
+"will be mounted."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be deleted, %3$d may be shrunk and %4$d "
+"will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones, %4$d
+#. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
+#. its data.
+#: src/components/storage/device-details/current-content-summary.ts:448
+#, javascript-format
+msgid ""
+"[%1$d partition]: %2$d will be deleted, %3$d may be shrunk and %4$d will be "
+"mounted."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be deleted, %3$d may be shrunk and %4$d will be "
+"mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones,
+#. %4$d the mounted ones. Keep the brackets (bold text). "Mounted" means used as is,
+#. keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:463
+#, javascript-format
+msgid ""
+"[%1$d logical volume]: %2$d will be formatted, %3$d may be shrunk and %4$d "
+"will be mounted."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be formatted, %3$d may be shrunk and %4$d "
+"will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones,
+#. %4$d the mounted ones. Keep the brackets (bold text). "Mounted" means used as is,
+#. keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:471
+#, javascript-format
+msgid ""
+"[%1$d partition]: %2$d will be formatted, %3$d may be shrunk and %4$d will "
+"be mounted."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be formatted, %3$d may be shrunk and %4$d will "
+"be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
+#. the shrinkable ones, %5$d the mounted ones. Keep the brackets (bold text). "Mounted"
+#. means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:486
+#, javascript-format
+msgid ""
+"[%1$d logical volume]: %2$d will be deleted, %3$d will be formatted, %4$d "
+"may be shrunk and %5$d will be mounted."
+msgid_plural ""
+"[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted, %4$d "
+"may be shrunk and %5$d will be mounted."
+msgstr[0] ""
+
+#. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
+#. the shrinkable ones, %5$d the mounted ones. Keep the brackets (bold text). "Mounted"
+#. means used as is, keeping its data.
+#: src/components/storage/device-details/current-content-summary.ts:494
+#, javascript-format
+msgid ""
+"[%1$d partition]: %2$d will be deleted, %3$d will be formatted, %4$d may be "
+"shrunk and %5$d will be mounted."
+msgid_plural ""
+"[%1$d partitions]: %2$d will be deleted, %3$d will be formatted, %4$d may be "
+"shrunk and %5$d will be mounted."
+msgstr[0] ""
+
+#: src/components/storage/device-details/partition-space.tsx:64
+msgid "Do not modify"
+msgstr ""
+
+#: src/components/storage/device-details/partition-space.tsx:84
+msgid "Data will be kept, not used by the new system."
+msgstr ""
+
+#. TRANSLATORS: %s is a size, such as "45 GiB".
+#: src/components/storage/device-details/partition-space.tsx:89
+#, javascript-format
+msgid "Data will be lost, %s will be freed for new logical volumes."
+msgstr ""
+
+#. TRANSLATORS: %s is a size, such as "45 GiB".
+#: src/components/storage/device-details/partition-space.tsx:96
+#, javascript-format
+msgid "Data will be lost, %s will be freed for new partitions."
+msgstr ""
+
+#: src/components/storage/device-details/partition-space.tsx:137
+msgid "This logical volume cannot be made smaller."
+msgstr ""
+
+#: src/components/storage/device-details/partition-space.tsx:140
+msgid "This partition cannot be made smaller."
+msgstr ""
+
+#. TRANSLATORS: explains keeping a partition the new system may need to boot
+#: src/components/storage/device-details/partition-space.tsx:162
+msgid "May be used to boot the new system."
+msgstr ""
+
+#. TRANSLATORS: %s is a size, such as "45 GiB".
+#: src/components/storage/device-details/partition-space.tsx:170
+#, javascript-format
+msgid "Data will be kept, up to %s may be freed for new logical volumes."
+msgstr ""
+
+#. TRANSLATORS: %s is a size, such as "45 GiB".
+#: src/components/storage/device-details/partition-space.tsx:177
+#, javascript-format
+msgid "Data will be kept, up to %s may be freed for new partitions."
+msgstr ""
+
 #: src/components/storage/device-utils.tsx:85
 msgid "Unused space"
+msgstr ""
+
+#. TRANSLATORS: description for disabled encryption mode
+#: src/components/storage/encryption-form/EncryptionFields.tsx:52
+msgid "Keep the new file systems unencrypted"
+msgstr ""
+
+#. TRANSLATORS: description for LUKS2 encryption mode
+#: src/components/storage/encryption-form/EncryptionFields.tsx:55
+msgid "Encrypt the information, the password will be requested on each boot"
+msgstr ""
+
+#. TRANSLATORS: description for LUKS2 with TPM encryption mode
+#: src/components/storage/encryption-form/EncryptionFields.tsx:58
+msgid "Encrypt the information and use the TPM to decrypt automatically"
+msgstr ""
+
+#: src/components/storage/encryption-form/EncryptionFields.tsx:67
+msgid ""
+"The Trusted Platform Module (TPM) will verify the integrity of the system on "
+"each boot and will then decrypt the information."
+msgstr ""
+
+#. TRANSLATORS: shown when the settings used the TPM to unlock the encryption, but this system
+#. has no TPM that can do it
+#: src/components/storage/encryption-form/EncryptionFields.tsx:84
+msgid "The settings used the TPM, which is not available on this system."
+msgstr ""
+
+#. TRANSLATORS: encryption mode option, TPM is a security chip (Trusted Platform Module)
+#: src/components/storage/encryption-form/EncryptionFields.tsx:133
+msgid "Enabled with TPM unlocking"
+msgstr ""
+
+#. TRANSLATORS: label for the encryption mode selector
+#: src/components/storage/encryption-form/EncryptionFields.tsx:156
+msgid "Encryption"
+msgstr ""
+
+#. TRANSLATORS: shown after the password fields when the TPM unlocks the
+#. encryption
+#: src/components/storage/encryption-form/EncryptionFields.tsx:197
+msgid "The password will be requested only if TPM unlocking fails."
+msgstr ""
+
+#. TRANSLATORS: alert title when saving the encryption fails
+#: src/components/storage/encryption-form/Form.tsx:109
+msgid "Encryption could not be configured"
+msgstr ""
+
+#. TRANSLATORS: breadcrumb label for the encryption settings form
+#: src/components/storage/encryption-form/Form.tsx:148
+msgid "Configure encryption"
+msgstr ""
+
+#: src/components/storage/encryption-form/Form.tsx:157
+msgid ""
+"Protection for the information stored at the new file systems, including "
+"data, programs, and system files."
+msgstr ""
+
+#. TRANSLATORS: error shown under the encryption password field
+#: src/components/storage/encryption-form/validations.ts:50
+msgid "Must not be empty."
+msgstr ""
+
+#. TRANSLATORS: error shown under the encryption password confirmation field
+#: src/components/storage/encryption-form/validations.ts:55
+msgid "Must match the password."
+msgstr ""
+
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:68
+msgid "This uses the existing file system at the disk"
+msgstr ""
+
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:71
+msgid "This uses existing partitions at the disk"
+msgstr ""
+
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:78
+msgid "It is chosen for booting and for some LVM groups"
+msgstr ""
+
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:80
+msgid "It is chosen for some LVM groups"
+msgstr ""
+
+#. TRANSLATORS: %s is the name of the LVM
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:85
+#, javascript-format
+msgid "It is chosen for booting and for the LVM group '%s'"
+msgstr ""
+
+#. TRANSLATORS: %s is the name of the LVM
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:91
+#, javascript-format
+msgid "It is chosen for the LVM group '%s'"
+msgstr ""
+
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:95
+msgid "It is chosen for booting"
+msgstr ""
+
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
+msgid "Change target disk"
+msgstr ""
+
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
+msgid "Selected disk cannot be changed"
+msgstr ""
+
+#: src/components/storage/entries-table/DriveMenu.tsx:61
+msgid "The disk is used for LVM and boot"
+msgstr ""
+
+#: src/components/storage/entries-table/DriveMenu.tsx:63
+msgid "The disk is used for booting"
+msgstr ""
+
+#: src/components/storage/entries-table/DriveMenu.tsx:67
+msgid "The disk is used for LVM"
+msgstr ""
+
+#: src/components/storage/entries-table/DriveMenu.tsx:69
+msgid "Remove the configuration for this disk"
+msgstr ""
+
+#: src/components/storage/entries-table/DriveMenu.tsx:82
+#: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:58
+msgid "Do not use"
+msgstr ""
+
+#: src/components/storage/entries-table/DriveMenu.tsx:118
+msgid "Customize how the disk will be used"
+msgstr ""
+
+#: src/components/storage/entries-table/EntriesTable.tsx:70
+msgid "LVM volume group"
+msgid_plural "LVM volume groups"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/EntriesTable.tsx:72
+msgid "RAID device"
+msgid_plural "RAID devices"
+msgstr[0] ""
+
+#. TRANSLATORS: heads the disks the installation uses
+#: src/components/storage/entries-table/EntriesTable.tsx:75
+msgid "Used disk"
+msgid_plural "Used disks"
+msgstr[0] ""
+
+#. TRANSLATORS: names the table of disks, RAID devices and volume groups the installation uses
+#: src/components/storage/entries-table/EntriesTable.tsx:137
+msgid "Devices of the installation"
+msgstr ""
+
+#: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:48
+msgid "Remove the configuration for this volume group"
+msgstr ""
+
+#: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:89
+#: src/components/storage/entries-table/VolumeGroupMenu.tsx:105
+msgid "Customize how the volume group will be used"
+msgstr ""
+
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
+msgid "Keep current data"
+msgstr ""
+
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
+msgid "Remove all data"
+msgstr ""
+
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:43
+msgid "The space will be available for the new system"
+msgstr ""
+
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:46
+msgid "Some logical volumes may be reduced if needed"
+msgstr ""
+
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:47
+msgid "Some partitions may be reduced if needed"
+msgstr ""
+
+#. TRANSLATORS: reason to disable the menu entry "Actions on current content"
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:56
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:84
+msgid "No content detected"
+msgstr ""
+
+#. TRANSLATORS: reason to disable the menu entry "Actions on current content"
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:62
+msgid "Already using existing logical volumes"
+msgstr ""
+
+#. TRANSLATORS: reason to disable the menu entry "Actions on current content"
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:67
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:92
+msgid "No usage defined yet"
+msgstr ""
+
+#. TRANSLATORS: reason to disable the menu entry "Actions on current content"
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:74
+#: src/components/storage/entries-table/cells.tsx:283
+#: src/components/storage/entries-table/cells.tsx:306
+#: src/components/storage/entries-table/cells.tsx:354
+msgid "The current data will be kept"
+msgstr ""
+
+#. TRANSLATORS: reason to disable the menu entry "Actions on current content"
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:97
+#: src/components/storage/entries-table/cells.tsx:315
+#: src/components/storage/entries-table/cells.tsx:349
+msgid "All disk content will be deleted"
+msgstr ""
+
+#. TRANSLATORS: reason to disable the menu entry "Actions on current content"
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:102
+msgid "Already using existing partitions"
+msgstr ""
+
+#. TRANSLATORS: column with what happens to the data on each device: kept, shrunk or deleted
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:135
+#: src/components/storage/entries-table/columns.ts:32
+msgid "Actions on current content"
+msgstr ""
+
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:138
+msgid "Configure whether to delete or shrink logical volumes"
+msgstr ""
+
+#: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:139
+msgid "Configure whether to delete or shrink partitions"
+msgstr ""
+
+#. TRANSLATORS: %1$s is a list of formatted mount points like '"/", "/var" and "swap"' (or
+#. a single mount point in the singular case). %2$s is a disk name like sda.
+#: src/components/storage/entries-table/VolumeGroupMenu.tsx:77
+#, javascript-format
+msgid "%1$s will be created as a partition at %2$s"
+msgid_plural "%1$s will be created as partitions at %2$s"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/VolumeGroupMenu.tsx:86
+msgid "The logical volume will also be deleted"
+msgid_plural "The logical volumes will also be deleted"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/VolumeGroupMenu.tsx:118
+msgid "Change how the volume group will be created"
+msgstr ""
+
+#: src/components/storage/entries-table/VolumeGroupMenu.tsx:142
+msgid "Delete volume group"
+msgstr ""
+
+#. TRANSLATORS: marks a volume group the installation creates
+#: src/components/storage/entries-table/VolumeGroupRow.tsx:56
+msgid "New"
+msgstr ""
+
+#. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
+#: src/components/storage/entries-table/cells.tsx:69
+msgid "Nothing yet (skipped)"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point, such as "/home"
+#: src/components/storage/entries-table/cells.tsx:75
+#, javascript-format
+msgid "Mounting it at %s"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point, such as "/home"
+#: src/components/storage/entries-table/cells.tsx:77
+#, javascript-format
+msgid "Formatting it for %s"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:86
+#: src/components/storage/entries-table/cells.tsx:185
+msgid "Installing the system"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:89
+msgid "Setting up the system boot"
+msgstr ""
+
+#. TRANSLATORS: %s is a list of volume group names, such as "system and data"
+#: src/components/storage/entries-table/cells.tsx:96
+#, javascript-format
+msgid "Hosting the volume group %s"
+msgid_plural "Hosting the volume groups %s"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:103
+#, javascript-format
+msgid "Hosting %d LVM volume group"
+msgid_plural "Hosting %d LVM volume groups"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:116
+#, javascript-format
+msgid "%s on an existing partition"
+msgid_plural "%s on existing partitions"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:123
+#, javascript-format
+msgid "%d existing partition"
+msgid_plural "%d existing partitions"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:137
+#, javascript-format
+msgid "%s as an additional partition"
+msgid_plural "%s as additional partitions"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:144
+#, javascript-format
+msgid "%d additional partition"
+msgid_plural "%d additional partitions"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:153
+#, javascript-format
+msgid "%s as a new partition"
+msgid_plural "%s as new partitions"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:160
+#, javascript-format
+msgid "%d new partition"
+msgid_plural "%d new partitions"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:177
+msgid "Nothing yet"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:194
+#, javascript-format
+msgid "%s on an existing logical volume"
+msgid_plural "%s on existing logical volumes"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:204
+#, javascript-format
+msgid "%d existing logical volume"
+msgid_plural "%d existing logical volumes"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:216
+#, javascript-format
+msgid "%s as a new logical volume"
+msgid_plural "%s as new logical volumes"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:226
+#, javascript-format
+msgid "%d new logical volume"
+msgid_plural "%d new logical volumes"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:264
+#, javascript-format
+msgid "%d existing logical volume will be formatted"
+msgid_plural "%d existing logical volumes will be formatted"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:272
+msgid "An existing logical volume may be shrunk"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:276
+msgid "Some existing logical volumes may be shrunk"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:280
+msgid "All volume group content will be deleted"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:285
+msgid "The current data and logical volumes will be kept"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:290
+#, javascript-format
+msgid "%d logical volume will be deleted"
+msgid_plural "%d logical volumes will be deleted"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:333
+#, javascript-format
+msgid "%d partition will be formatted"
+msgid_plural "%d partitions will be formatted"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:342
+#, javascript-format
+msgid "%d partition may be shrunk"
+msgid_plural "Up to %d partitions may be shrunk"
+msgstr[0] ""
+
+#: src/components/storage/entries-table/cells.tsx:351
+msgid "All data will be deleted"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:356
+msgid "The current data and partitions will be kept"
+msgstr ""
+
+#: src/components/storage/entries-table/cells.tsx:361
+#, javascript-format
+msgid "%d partition will be deleted"
+msgid_plural "%d partitions will be deleted"
+msgstr[0] ""
+
+#. TRANSLATORS: read by screen readers for a device with nothing planned yet
+#: src/components/storage/entries-table/cells.tsx:394
+msgid "No actions planned yet."
+msgstr ""
+
+#. TRANSLATORS: read by screen readers for a device holding nothing yet
+#: src/components/storage/entries-table/cells.tsx:406
+msgid "No existing data"
+msgstr ""
+
+#. TRANSLATORS: column with what the new system uses each device for
+#: src/components/storage/entries-table/columns.ts:35
+msgid "Used for"
+msgstr ""
+
+#: src/components/storage/entries-table/columns.ts:37
+#: src/components/storage/storage-page/PlannedChangesPopup.tsx:57
+msgid "Actions"
 msgstr ""
 
 #: src/components/storage/formattable-device-form/Form.tsx:116
@@ -4760,21 +5481,21 @@ msgstr ""
 #. TRANSLATORS: title of the page shown when the target device
 #. does not exist. Do not end with a period.
 #: src/components/storage/formattable-device-form/Form.tsx:228
-#: src/components/storage/partition-form/Form.tsx:307
+#: src/components/storage/partition-form/Form.tsx:316
 msgid "Device not found"
 msgstr ""
 
 #. TRANSLATORS: body text on the device not found page.
 #: src/components/storage/formattable-device-form/Form.tsx:230
-#: src/components/storage/partition-form/Form.tsx:309
+#: src/components/storage/partition-form/Form.tsx:318
 msgid "The device does not exist or is no longer available."
 msgstr ""
 
 #. TRANSLATORS: link text on the device not found page.
 #. TRANSLATORS: link text on the volume group not found page.
 #: src/components/storage/formattable-device-form/Form.tsx:232
-#: src/components/storage/logical-volume-form/Form.tsx:290
-#: src/components/storage/partition-form/Form.tsx:311
+#: src/components/storage/logical-volume-form/Form.tsx:298
+#: src/components/storage/partition-form/Form.tsx:320
 msgid "Go to storage page"
 msgstr ""
 
@@ -4979,24 +5700,19 @@ msgid ""
 "Locked targets cannot be managed from here and do not offer any actions."
 msgstr ""
 
-#: src/components/storage/logical-volume-form/Form.tsx:188
+#: src/components/storage/logical-volume-form/Form.tsx:196
 msgid "Logical volume could not be configured"
 msgstr ""
 
 #. TRANSLATORS: breadcrumb label for the logical volume create/edit form.
-#: src/components/storage/logical-volume-form/Form.tsx:276
-#: src/components/storage/logical-volume-form/Form.tsx:279
+#: src/components/storage/logical-volume-form/Form.tsx:284
+#: src/components/storage/logical-volume-form/Form.tsx:287
 msgid "Configure logical volume"
 msgstr ""
 
 #. TRANSLATORS: hint below the name input, with example logical volume names
 #: src/components/storage/logical-volume-form/LogicalVolumeNameField.tsx:47
 msgid "Name for the logical volume. E.g., root, home, lv0"
-msgstr ""
-
-#: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:85
-#: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:147
-msgid "Logical volume"
 msgstr ""
 
 #. TRANSLATORS: %s is a volume group name with its size (eg. "system (30 GiB)")
@@ -5065,19 +5781,14 @@ msgstr ""
 msgid "Invalid partition location"
 msgstr ""
 
-#: src/components/storage/partition-form/Form.tsx:206
+#: src/components/storage/partition-form/Form.tsx:215
 msgid "Partition could not be configured"
 msgstr ""
 
 #. TRANSLATORS: breadcrumb label for the partition create/edit form.
-#: src/components/storage/partition-form/Form.tsx:294
-#: src/components/storage/partition-form/Form.tsx:297
+#: src/components/storage/partition-form/Form.tsx:303
+#: src/components/storage/partition-form/Form.tsx:306
 msgid "Configure partition"
-msgstr ""
-
-#: src/components/storage/partition-form/PartitionFields.tsx:69
-#: src/components/storage/partition-form/PartitionFields.tsx:130
-msgid "Partition"
 msgstr ""
 
 #. TRANSLATORS: %s is a disk name with its size (eg. "sda, 10 GiB")
@@ -5095,191 +5806,182 @@ msgstr ""
 msgid "Create a new partition on %s"
 msgstr ""
 
-#: src/components/storage/shared/FilesystemAdditionalFields.tsx:54
+#: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:54
 msgid "Mount options"
 msgstr ""
 
-#: src/components/storage/shared/FilesystemAdditionalFields.tsx:55
+#: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:55
 msgid "E.g. rw, noatime, umask=0666"
 msgstr ""
 
-#: src/components/storage/shared/FilesystemAdditionalFields.tsx:65
+#: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:65
 msgid "Additional format arguments"
 msgstr ""
 
 #. TRANSLATORS: %s is replaced by "mkfs" (command used to format devices)
-#: src/components/storage/shared/FilesystemAdditionalFields.tsx:72
+#: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:72
 #, javascript-format
 msgid "This will be injected to the command to create the file system (%s)."
 msgstr ""
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
-#: src/components/storage/shared/FilesystemFields.tsx:151
+#: src/components/storage/shared/form/FilesystemFields.tsx:151
 msgid "Define more file system settings"
 msgstr ""
 
-#: src/components/storage/shared/FilesystemLabelField.tsx:51
+#: src/components/storage/shared/form/FilesystemLabelField.tsx:51
 msgid "Label"
 msgstr ""
 
 #. TRANSLATORS: %s is a filesystem (eg. XFS)
-#: src/components/storage/shared/FilesystemSelector.tsx:58
+#: src/components/storage/shared/form/FilesystemSelector.tsx:58
 #, javascript-format
 msgid "%s (keep data)"
 msgstr ""
 
 #. TRANSLATORS: %s is a device name like "/dev/vdd2"
-#: src/components/storage/shared/FilesystemSelector.tsx:67
+#: src/components/storage/shared/form/FilesystemSelector.tsx:67
 #, javascript-format
 msgid "Any existing data on %s will be destroyed when installation begins."
 msgstr ""
 
 #. TRANSLATORS: %s is a filesystem type (eg. XFS)
-#: src/components/storage/shared/FilesystemSelector.tsx:79
+#: src/components/storage/shared/form/FilesystemSelector.tsx:79
 #, javascript-format
 msgid "%s (default file system for generic mount points)"
 msgstr ""
 
 #. TRANSLATORS: %1$s is a filesystem (eg. XFS), %2$s is a mount point (eg. "/home")
-#: src/components/storage/shared/FilesystemSelector.tsx:86
+#: src/components/storage/shared/form/FilesystemSelector.tsx:86
 #, javascript-format
 msgid "%1$s (default file system for %2$s)"
 msgstr ""
 
-#: src/components/storage/shared/FilesystemSelector.tsx:146
-#: src/components/storage/shared/FilesystemSelector.tsx:162
-msgid "File system"
-msgstr ""
-
 #. TRANSLATORS: each %s is replaced by a mount point (e.g., "/home").
-#: src/components/storage/shared/MountPointField.tsx:33
+#: src/components/storage/shared/form/MountPointField.tsx:33
 #, javascript-format
 msgid "E.g., %s, %s, %s"
 msgstr ""
 
-#: src/components/storage/shared/MountPointField.tsx:98
-msgid "Mount point"
-msgstr ""
-
 #. TRANSLATORS: description for automatic size mode
-#: src/components/storage/shared/SizeFields.tsx:69
+#: src/components/storage/shared/form/SizeFields.tsx:69
 msgid "Let the installer set the size"
 msgstr ""
 
 #. TRANSLATORS: size mode option
-#: src/components/storage/shared/SizeFields.tsx:74
+#: src/components/storage/shared/form/SizeFields.tsx:74
 msgid "Fixed"
 msgstr ""
 
 #. TRANSLATORS: description for fixed size mode
-#: src/components/storage/shared/SizeFields.tsx:76
+#: src/components/storage/shared/form/SizeFields.tsx:76
 msgid "Set a specific size"
 msgstr ""
 
 #. TRANSLATORS: size mode option
-#: src/components/storage/shared/SizeFields.tsx:81
+#: src/components/storage/shared/form/SizeFields.tsx:81
 msgid "Range"
 msgstr "Rentang"
 
 #. TRANSLATORS: description for range size mode
-#: src/components/storage/shared/SizeFields.tsx:83
+#: src/components/storage/shared/form/SizeFields.tsx:83
 msgid "Set minimum and maximum"
 msgstr ""
 
 #. TRANSLATORS: size mode option
-#: src/components/storage/shared/SizeFields.tsx:88
+#: src/components/storage/shared/form/SizeFields.tsx:88
 msgid "Expand if possible"
 msgstr ""
 
 #. TRANSLATORS: description for expand size mode
-#: src/components/storage/shared/SizeFields.tsx:90
+#: src/components/storage/shared/form/SizeFields.tsx:90
 msgid "Set minimum; use more space if available"
 msgstr ""
 
 #. TRANSLATORS: %s is an already escaped path like "/home"
-#: src/components/storage/shared/SizeFields.tsx:109
+#: src/components/storage/shared/form/SizeFields.tsx:109
 #, javascript-format
 msgid "size for %s with the current settings"
 msgstr ""
 
 #. TRANSLATORS: %s is an already escaped path like "/home"
-#: src/components/storage/shared/SizeFields.tsx:113
+#: src/components/storage/shared/form/SizeFields.tsx:113
 #, javascript-format
 msgid "default size for %s"
 msgstr ""
 
 #. TRANSLATORS: %1$s is a size, %2$s is a sentence explaining why that minimum is used
-#: src/components/storage/shared/SizeFields.tsx:121
+#: src/components/storage/shared/form/SizeFields.tsx:121
 #, javascript-format
 msgid "Minimum: %1$s (%2$s)"
 msgstr ""
 
 #. TRANSLATORS: %1$s is a size, %2$s is a sentence explaining why that size is used
-#: src/components/storage/shared/SizeFields.tsx:126
+#: src/components/storage/shared/form/SizeFields.tsx:126
 #, javascript-format
 msgid "Value: %1$s (%2$s)"
 msgstr ""
 
 #. TRANSLATORS: %1$s and %2$s are sizes, %3%s is a sentence explaining why those limits are used
-#: src/components/storage/shared/SizeFields.tsx:130
+#: src/components/storage/shared/form/SizeFields.tsx:130
 #, javascript-format
 msgid "Range: %1$s - %2$s (%3$s)"
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:147
+#: src/components/storage/shared/form/SizeFields.tsx:147
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system, the "
 "usage of Btrfs snapshots and the presence of a separate file system for %s."
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:157
+#: src/components/storage/shared/form/SizeFields.tsx:157
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system, the "
 "usage of Btrfs snapshots and the presence of separate file systems for %s."
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:164
+#: src/components/storage/shared/form/SizeFields.tsx:164
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "usage of Btrfs snapshots."
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:173
+#: src/components/storage/shared/form/SizeFields.tsx:173
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "presence of a separate file system for %s."
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:182
+#: src/components/storage/shared/form/SizeFields.tsx:182
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the amount of RAM in the system and the "
 "presence of separate file systems for %s."
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:193
+#: src/components/storage/shared/form/SizeFields.tsx:193
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of a separate file system for %s."
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:203
+#: src/components/storage/shared/form/SizeFields.tsx:203
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the usage of Btrfs snapshots and the "
 "presence of separate file systems for %s."
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:209
+#: src/components/storage/shared/form/SizeFields.tsx:209
 msgid "Can be dynamically adjusted based on the usage of Btrfs snapshots."
 msgstr ""
 
 #. TRANSLATORS: %s is an already formatted mount point (eg. "/home")
-#: src/components/storage/shared/SizeFields.tsx:215
+#: src/components/storage/shared/form/SizeFields.tsx:215
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the presence of a separate file system "
@@ -5287,476 +5989,493 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: %s is an already formatted list of mount paths (eg. "/home" and "/var/lib")
-#: src/components/storage/shared/SizeFields.tsx:222
+#: src/components/storage/shared/form/SizeFields.tsx:222
 #, javascript-format
 msgid ""
 "Can be dynamically adjusted based on the presence of separate file systems "
 "for %s."
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:251
+#: src/components/storage/shared/form/SizeFields.tsx:251
 msgid "Based on the mount point"
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:351
+#: src/components/storage/shared/form/SizeFields.tsx:351
 msgid "Value"
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:362
-#: src/components/storage/shared/SizeFields.tsx:376
+#: src/components/storage/shared/form/SizeFields.tsx:362
+#: src/components/storage/shared/form/SizeFields.tsx:376
 msgid "Minimum"
 msgstr ""
 
-#: src/components/storage/shared/SizeFields.tsx:365
+#: src/components/storage/shared/form/SizeFields.tsx:365
 msgid "Maximum"
 msgstr "Maksimum"
 
-#: src/components/storage/shared/helpers.ts:70
+#: src/components/storage/shared/form/helpers.ts:70
 msgid "Current"
 msgstr "Ayeuna"
 
 #. TRANSLATORS: %s is a device name like "/dev/vdd2"
-#: src/components/storage/shared/helpers.ts:73
+#: src/components/storage/shared/form/helpers.ts:73
 #, javascript-format
 msgid "Do not format %s and keep data"
 msgstr ""
 
-#: src/components/storage/shared/validation-helpers.ts:74
+#: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
 msgstr ""
 
-#: src/components/storage/shared/validation-helpers.ts:75
+#: src/components/storage/shared/form/validation-helpers.ts:75
 msgid "Select or enter a valid mount point"
 msgstr ""
 
-#: src/components/storage/shared/validation-helpers.ts:77
+#: src/components/storage/shared/form/validation-helpers.ts:77
 msgid ""
 "Select or enter a mount point that is not already assigned to another device"
 msgstr ""
 
-#: src/components/storage/shared/validation-helpers.ts:95
+#: src/components/storage/shared/form/validation-helpers.ts:95
 msgid "Invalid label format"
 msgstr ""
 
-#: src/components/storage/utils.ts:66 src/components/storage/utils.ts:85
-msgid "Delete current content"
+#. TRANSLATORS: %s is the name of the disk, such as "sda"
+#: src/components/storage/shared/use-retarget.tsx:92
+#, javascript-format
+msgid ""
+"%s will still contain the configured LVM groups and any partition needed to "
+"boot"
 msgstr ""
 
-#: src/components/storage/utils.ts:68
-msgid "Shrink existing partitions"
+#. TRANSLATORS: %s is the name of the disk, such as "sda"
+#: src/components/storage/shared/use-retarget.tsx:98
+#, javascript-format
+msgid "The configured LVM groups will remain at %s"
 msgstr ""
 
-#: src/components/storage/utils.ts:70 src/components/storage/utils.ts:89
-msgid "Use available space"
+#. TRANSLATORS: %1$s is the name of the disk, such as "sda" and %2$s the name of the volume
+#. group
+#: src/components/storage/shared/use-retarget.tsx:105
+#, javascript-format
+msgid ""
+"%1$s will still contain the LVM group '%2$s' and any partition needed to boot"
 msgstr ""
 
-#: src/components/storage/utils.ts:87
-msgid "Shrink existing logical volumes"
+#. TRANSLATORS: %1$s is the name of the volume group and %2$s the name of the disk such as
+#. "sda"
+#: src/components/storage/shared/use-retarget.tsx:114
+#, javascript-format
+msgid "The LVM group '%1$s' will remain at %2$s"
 msgstr ""
 
-#: src/components/storage/utils.ts:330
+#. TRANSLATORS: %s is the name of the disk, such as "sda"
+#: src/components/storage/shared/use-retarget.tsx:122
+#, javascript-format
+msgid "Partitions needed for booting will remain at %s"
+msgstr ""
+
+#: src/components/storage/shared/use-retarget.tsx:126
+msgid "Partitions needed for booting will also be adapted"
+msgstr ""
+
+#. TRANSLATORS: %s is a formatted mount point like '"/home"'
+#: src/components/storage/shared/use-retarget.tsx:138
+#, javascript-format
+msgid "Choose a different device to format as %s"
+msgstr ""
+
+#: src/components/storage/shared/use-retarget.tsx:147
+msgid "Choose a different device to configure"
+msgstr ""
+
+#: src/components/storage/shared/use-retarget.tsx:151
+msgid "Choose a different device to install the system"
+msgstr ""
+
+#. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"'
+#: src/components/storage/shared/use-retarget.tsx:156
+#, javascript-format
+msgid "Choose a different device to create %s"
+msgstr ""
+
+#: src/components/storage/shared/use-retarget.tsx:202
+msgid "Volume groups cannot be formatted"
+msgstr ""
+
+#: src/components/storage/storage-page/Consequences.tsx:45
+msgid ""
+"The configuration will be applied during installation with potential data "
+"loss"
+msgstr ""
+
+#: src/components/storage/storage-page/Consequences.tsx:46
+msgid ""
+"The configuration will be applied during installation with no expected data "
+"loss"
+msgstr ""
+
+#. TRANSLATORS: opens the planned storage changes in a dialog. Keep
+#. the ellipsis: it says the button opens a dialog.
+#: src/components/storage/storage-page/Consequences.tsx:71
+msgid "Preview result…"
+msgstr ""
+
+#. TRANSLATORS: read by screen readers after "Preview result…" when the planned
+#. changes differ from the last reviewed ones
+#: src/components/storage/storage-page/Consequences.tsx:78
+msgid " (updated)"
+msgstr ""
+
+#. TRANSLATORS: "Planned" since nothing is applied until the installation starts
+#. TRANSLATORS: title of the popup with the layout the disks will have and the actions
+#. needed to get there. "Planned" because nothing is applied until the installation
+#. starts.
+#: src/components/storage/storage-page/Consequences.tsx:89
+#: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:57
+msgid "Planned storage changes"
+msgstr ""
+
+#. TRANSLATORS: adds more disks to the installation
+#: src/components/storage/storage-page/GlobalActions.tsx:37
+msgid "Add more devices"
+msgstr ""
+
+#: src/components/storage/storage-page/InvalidConfigMessage.tsx:55
+msgid "Invalid storage settings"
+msgstr ""
+
+#: src/components/storage/storage-page/InvalidConfigMessage.tsx:62
+msgid "The current storage configuration has the following issue:"
+msgid_plural "The current storage configuration has the following issues:"
+msgstr[0] ""
+
+#: src/components/storage/storage-page/InvalidConfigMessage.tsx:76
+msgid ""
+"You may want to discard those settings and start from scratch with a simple "
+"configuration."
+msgstr ""
+
+#: src/components/storage/storage-page/InvalidConfigMessage.tsx:80
+#: src/components/storage/storage-page/UnknownConfigMessage.tsx:61
+#: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:105
+msgid "Reset to the default configuration"
+msgstr ""
+
+#: src/components/storage/storage-page/NoDevicesMessage.tsx:49
+msgid ""
+"There are not disks available for the installation. You may need to "
+"configure some device."
+msgstr ""
+
+#: src/components/storage/storage-page/NoDevicesMessage.tsx:55
+msgid "No devices found"
+msgstr ""
+
+#: src/components/storage/storage-page/NoDevicesMessage.tsx:64
+msgid "Connect to iSCSI targets"
+msgstr ""
+
+#: src/components/storage/storage-page/NoDevicesMessage.tsx:77
+msgid "Manage DASD devices"
+msgstr ""
+
+#. TRANSLATORS: names the tabs with the planned actions and the final layout
+#: src/components/storage/storage-page/PlannedChangesPopup.tsx:52
+msgid "What will happen"
+msgstr ""
+
+#: src/components/storage/storage-page/PlannedChangesPopup.tsx:64
+msgid "Final layout"
+msgstr ""
+
+#. TRANSLATORS: %d is the number of actions. Keep the square brackets: their text is shown
+#. in bold.
+#: src/components/storage/storage-page/Summary.tsx:50
+#, javascript-format
+msgid ""
+"Applying the configuration will take [%d action] during final installation, "
+"[with potential data loss]."
+msgid_plural ""
+"Applying the configuration will take [%d actions] during final installation, "
+"[with potential data loss]."
+msgstr[0] ""
+
+#. TRANSLATORS: %d is the number of actions. Keep the square brackets: their text is shown
+#. in bold.
+#: src/components/storage/storage-page/Summary.tsx:57
+#, javascript-format
+msgid ""
+"Applying the configuration will take [%d action] during final installation, "
+"with no expected data loss."
+msgid_plural ""
+"Applying the configuration will take [%d actions] during final installation, "
+"with no expected data loss."
+msgstr[0] ""
+
+#. TRANSLATORS: read by screen readers when the planned storage changes differ from the ones
+#. last reviewed
+#: src/components/storage/storage-page/Summary.tsx:82
+msgid "The planned changes are different since you last reviewed them."
+msgstr ""
+
+#. TRANSLATORS: no disk is set up to boot the system. Text in square brackets is shown in bold.
+#: src/components/storage/storage-page/TopLine.tsx:56
+msgid "Boot disk: [not configured]"
+msgstr ""
+
+#. TRANSLATORS: the installer picks the boot disk. Text in square brackets is shown in bold.
+#: src/components/storage/storage-page/TopLine.tsx:61
+msgid "Boot disk: [auto]"
+msgstr ""
+
+#. TRANSLATORS: %s is the name of the boot disk, such as "sda"
+#: src/components/storage/storage-page/TopLine.tsx:71
+#, javascript-format
+msgid "Boot disk: %s"
+msgstr ""
+
+#. TRANSLATORS: a boot disk is required but not chosen yet. Text in square brackets is shown
+#. in bold.
+#: src/components/storage/storage-page/TopLine.tsx:83
+msgid "Boot disk: [not selected]"
+msgstr ""
+
+#. TRANSLATORS: the installation is not encrypted. Text in square brackets is shown in bold.
+#: src/components/storage/storage-page/TopLine.tsx:102
+msgid "Encryption: [disabled]"
+msgstr ""
+
+#. TRANSLATORS: the installation is encrypted, however it is unlocked. Text in square brackets
+#. is shown in bold.
+#: src/components/storage/storage-page/TopLine.tsx:108
+msgid "Encryption: [enabled]"
+msgstr ""
+
+#: src/components/storage/storage-page/TopLine.tsx:139
+msgid "Configure which storage devices will be used to install and how"
+msgstr ""
+
+#: src/components/storage/storage-page/TopLine.tsx:178
+#: src/components/storage/storage-page/TopLine.tsx:183
+#, fuzzy
+#| msgid "Download configuration"
+msgid "Actions for this configuration"
+msgstr "Unduh konfigurasi"
+
+#: src/components/storage/storage-page/TopLine.tsx:189
+msgid "Start from scratch with the default configuration"
+msgstr ""
+
+#: src/components/storage/storage-page/TopLine.tsx:191
+msgid "Reset to defaults"
+msgstr ""
+
+#: src/components/storage/storage-page/UnknownConfigMessage.tsx:45
+#: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:82
+msgid "Unable to modify the settings"
+msgstr ""
+
+#: src/components/storage/storage-page/UnknownConfigMessage.tsx:51
+msgid ""
+"The storage configuration uses elements not supported by this interface."
+msgstr ""
+
+#: src/components/storage/storage-page/UnknownConfigMessage.tsx:57
+#: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:96
+msgid ""
+"You may want to discard the current settings and start from scratch with a "
+"simple configuration."
+msgstr ""
+
+#: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:49
+msgid "Preview result"
+msgstr ""
+
+#: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:89
+msgid ""
+"The storage configuration is correct and the installation can proceed, but "
+"it uses elements not supported by this interface."
+msgstr ""
+
+#: src/components/storage/utils.ts:276
 msgid "Bcachefs"
 msgstr ""
 
-#: src/components/storage/utils.ts:332
+#: src/components/storage/utils.ts:278
 msgid "Btrfs"
 msgstr ""
 
-#: src/components/storage/utils.ts:334
+#: src/components/storage/utils.ts:280
 msgid "immutable Btrfs"
 msgstr ""
 
-#: src/components/storage/utils.ts:336
+#: src/components/storage/utils.ts:282
 msgid "Btrfs with snapshots"
 msgstr ""
 
-#: src/components/storage/utils.ts:338
+#: src/components/storage/utils.ts:284
 msgid "ExFAT"
 msgstr ""
 
-#: src/components/storage/utils.ts:340
+#: src/components/storage/utils.ts:286
 msgid "Ext2"
 msgstr ""
 
-#: src/components/storage/utils.ts:342
+#: src/components/storage/utils.ts:288
 msgid "Ext3"
 msgstr ""
 
-#: src/components/storage/utils.ts:344
+#: src/components/storage/utils.ts:290
 msgid "Ext4"
 msgstr ""
 
-#: src/components/storage/utils.ts:346
+#: src/components/storage/utils.ts:292
 msgid "F2FS"
 msgstr "F2FS"
 
-#: src/components/storage/utils.ts:348
+#: src/components/storage/utils.ts:294
 msgid "JFS"
 msgstr ""
 
-#: src/components/storage/utils.ts:350
+#: src/components/storage/utils.ts:296
 msgid "NFS"
 msgstr ""
 
-#: src/components/storage/utils.ts:352
+#: src/components/storage/utils.ts:298
 msgid "NILFS2"
 msgstr ""
 
-#: src/components/storage/utils.ts:354
+#: src/components/storage/utils.ts:300
 msgid "NTFS"
 msgstr ""
 
-#: src/components/storage/utils.ts:356
+#: src/components/storage/utils.ts:302
 msgid "ReiserFS"
 msgstr ""
 
-#: src/components/storage/utils.ts:358
+#: src/components/storage/utils.ts:304
 msgid "Swap"
 msgstr ""
 
-#: src/components/storage/utils.ts:360
+#: src/components/storage/utils.ts:306
 msgid "Tmpfs"
 msgstr ""
 
-#: src/components/storage/utils.ts:362
+#: src/components/storage/utils.ts:308
 msgid "FAT"
 msgstr ""
 
-#: src/components/storage/utils.ts:364
+#: src/components/storage/utils.ts:310
 msgid "XFS"
+msgstr ""
+
+#: src/components/storage/utils.ts:329
+msgid "BIOS boot partition"
+msgstr ""
+
+#: src/components/storage/utils.ts:331
+msgid "EFI system partition"
+msgstr ""
+
+#: src/components/storage/utils.ts:333
+msgid "Linux partition"
+msgstr ""
+
+#: src/components/storage/utils.ts:335
+msgid "LVM physical volume"
+msgstr ""
+
+#: src/components/storage/utils.ts:337
+msgid "PReP boot partition"
+msgstr ""
+
+#: src/components/storage/utils.ts:339
+msgid "RAID member"
+msgstr ""
+
+#: src/components/storage/utils.ts:341
+msgid "Swap partition"
 msgstr ""
 
 #. TRANSLATORS: sub-string used to represent a path like "/" or "/var". %s is replaced by the path
 #. itself, the rest of the string (quotation marks in the English case) is used to encapsulate the
 #. path in a bigger sentence like 'Create partitions for "/" and "/var"'.
-#: src/components/storage/utils.ts:398
+#: src/components/storage/utils.ts:374
 #, javascript-format
 msgid "\"%s\""
 msgstr ""
 
 #. TRANSLATORS: Size range, %1$s is the min size and %2$s is the max
-#: src/components/storage/utils.ts:409
+#: src/components/storage/utils.ts:385
 #, javascript-format
 msgid "%1$s - %2$s"
 msgstr ""
 
 #. TRANSLATORS: minimum device size, %s is replaced by size string, e.g. "17.5 GiB"
-#: src/components/storage/utils.ts:411
+#: src/components/storage/utils.ts:387
 #, javascript-format
 msgid "at least %s"
 msgstr ""
 
 #. TRANSLATORS: multipath device type
-#: src/components/storage/utils/device.tsx:33
+#: src/components/storage/utils/device.tsx:34
 msgid "Multipath"
 msgstr ""
 
 #. TRANSLATORS: %s is replaced by the device bus ID
-#: src/components/storage/utils/device.tsx:38
+#: src/components/storage/utils/device.tsx:39
 #, javascript-format
 msgid "DASD %s"
 msgstr ""
 
-#: src/components/storage/utils/device.tsx:42
+#: src/components/storage/utils/device.tsx:43
 msgid "SD Card"
 msgstr ""
 
 #. TRANSLATORS: %s is substituted by the type of disk like "iSCSI" or "SATA"
-#: src/components/storage/utils/device.tsx:48
+#: src/components/storage/utils/device.tsx:49
 #, javascript-format
 msgid "%s disk"
 msgstr ""
 
-#: src/components/storage/utils/device.tsx:49
+#: src/components/storage/utils/device.tsx:50
 msgid "Disk"
 msgstr "Diska"
 
 #. TRANSLATORS: software RAID device, %s is replaced by the RAID level, e.g. RAID-1
-#: src/components/storage/utils/device.tsx:61
+#: src/components/storage/utils/device.tsx:62
 #, javascript-format
 msgid "Software %s"
 msgstr ""
 
 #. TRANSLATORS: status message, no existing content was found on the disk,
 #. i.e. the disk is completely empty
-#: src/components/storage/utils/device.tsx:80
-#: src/components/storage/utils/device.tsx:110
+#: src/components/storage/utils/device.tsx:81
+#: src/components/storage/utils/device.tsx:114
 msgid "No content found"
 msgstr ""
 
-#: src/components/storage/utils/device.tsx:83
+#. TRANSLATORS: %s is a list of logical volume names, such as "home, root and swap"
+#: src/components/storage/utils/device.tsx:87
 #, javascript-format
 msgid "Volume %s"
-msgstr ""
-
-#: src/components/storage/utils/device.tsx:85
-#, javascript-format
-msgid "Volumes %s"
-msgstr ""
+msgid_plural "Volumes %s"
+msgstr[0] ""
 
 #. TRANSLATORS: disk partition info, %s is replaced by partition table
 #. type (MS-DOS or GPT), %d is the number of the partitions
-#: src/components/storage/utils/device.tsx:103
+#: src/components/storage/utils/device.tsx:107
 #, javascript-format
 msgid "%s with %d partitions"
 msgstr ""
 
-#: src/components/storage/utils/drive.tsx:42
-msgid "A partition will be deleted"
+#: src/components/storage/utils/device.tsx:155
+msgid "New volume group"
 msgstr ""
 
-#: src/components/storage/utils/drive.tsx:43
-msgid "At least one partition will be deleted"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:44
-msgid "Several partitions will be deleted"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:45
-msgid "A partition may be deleted"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:47
-msgid "Some partitions may be deleted"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:58
-msgid "A partition may be shrunk"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:60
-msgid "Some partitions may be shrunk"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:73
-#: src/components/storage/utils/volume-group.tsx:63
-msgid "All content not configured to be mounted will be deleted"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:74
-#: src/components/storage/utils/volume-group.tsx:64
-msgid "All content will be deleted"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:77
-msgid "Reused partitions will not be shrunk"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:78
-msgid "Some existing partitions may be shrunk"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:80
-#: src/components/storage/utils/drive.tsx:115
-msgid "Current partitions will be kept"
-msgstr ""
-
-#. TRANSLATORS: this simply concatenates the two sentences that describe what is going to happen
-#. with partitions. The first %s corresponds to deleted partitions and the second one to resized
-#. ones.
-#. TRANSLATORS: this simply concatenates the two sentences that describe what is going to happen
-#. with logical volumes. The first %s corresponds to deleted logical volumes and the second one
-#. to resized ones.
-#: src/components/storage/utils/drive.tsx:106
-#: src/components/storage/utils/volume-group.tsx:96
-#, javascript-format
-msgid "%s - %s"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:133
-msgid ""
-"Partitions that are not reused will be removed and that data will be lost."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:134
-msgid ""
-"Any existing partition will be removed and all data in the disk will be lost."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:138
-msgid "Partitions that are not reused will be resized as needed."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:140
-msgid "Partitions that are not reused would be resized if needed."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:142
-msgid "The data is kept, but the current partitions will be resized as needed."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:146
-msgid ""
-"Only reused partitions and space not assigned to any partition will be used."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:148
-msgid "Only reused partitions will be used."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:150
-msgid ""
-"The data is kept. Only the space not assigned to any partition will be used."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:152
-msgid "Select what to do with each partition."
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:162
-#, javascript-format
-msgid "The whole device will be used for %s"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:166
-msgid "A file system will be used for the whole device"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:171
-msgid "No additional partitions will be created"
-msgstr ""
-
-#: src/components/storage/utils/drive.tsx:179
-#, javascript-format
-msgid "An existing partition will be used for %s"
-msgid_plural "Existing partitions will be used for %s"
-msgstr[0] ""
-
-#: src/components/storage/utils/drive.tsx:193
-#, javascript-format
-msgid "A new partition will be created for %s"
-msgid_plural "New partitions will be created for %s"
-msgstr[0] ""
-
-#. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
-#. single mount point in the singular case).
-#: src/components/storage/utils/drive.tsx:204
-#, javascript-format
-msgid "Partitions will be used and created for %s"
-msgstr ""
-
-#. TRANSLATORS: %1$s is a filesystem type (eg. Btrfs), %2$s is a device name (eg. /dev/sda3).
-#. if (fsType) return sprintf(_("Current %1$s at %2$s"), fsType, partition.name);
-#. TRANSLATORS: %s is a device name (eg. /dev/sda3).
-#: src/components/storage/utils/partition.tsx:63
-#, javascript-format
-msgid "Current %s"
-msgstr ""
-
-#. TRANSLATORS: %1$s is a filesystem type (eg. Btrfs), %2$s is a device name (eg. /dev/sda3).
-#: src/components/storage/utils/partition.tsx:66
-#, javascript-format
-msgid "%1$s at %2$s"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:35
-msgid "A logical volume will be deleted"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:36
-msgid "At least one logical volume will be deleted"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:37
-msgid "Several logical volumes will be deleted"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:38
-msgid "A logical volume may be deleted"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:40
-msgid "Some logical volumes may be deleted"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:51
-msgid "A logical volume may be shrunk"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:53
-msgid "Some logical volumes may be shrunk"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:67
-msgid "Reused logical volumes will not be shrunk"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:68
-msgid "Some existing logical volumes may be shrunk"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:70
-#: src/components/storage/utils/volume-group.tsx:105
-msgid "Current logical volumes will be kept"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:120
-msgid ""
-"Logical volumes that are not reused will be removed and that data will be "
-"lost."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:122
-msgid ""
-"Any existing logical volume will be removed and all data in the volume group "
-"will be lost."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:127
-msgid "Logical volumes that are not reused will be resized as needed."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:129
-msgid "Logical volumes that are not reused would be resized if needed."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:131
-msgid ""
-"The data is kept, but the current logical volumes will be resized as needed."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:136
-msgid ""
-"Only reused logical volumes and space not assigned to any logical volume "
-"will be used."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:139
-msgid "Only reused logical volumes will be used."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:141
-msgid ""
-"The data is kept. Only the space not assigned to any logical volume will be "
-"used."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:143
-msgid "Select what to do with each logical volume."
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:153
-msgid "No additional logical volumes will be created"
-msgstr ""
-
-#: src/components/storage/utils/volume-group.tsx:161
-#, javascript-format
-msgid "An existing logical volume will be used for %s"
-msgid_plural "Existing logical volumes will be used for %s"
-msgstr[0] ""
-
-#: src/components/storage/utils/volume-group.tsx:175
-#, javascript-format
-msgid "A new logical volume will be created for %s"
-msgid_plural "New logical volumes will be created for %s"
-msgstr[0] ""
-
-#. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"' (or a
-#. single mount point in the singular case).
-#: src/components/storage/utils/volume-group.tsx:188
-#, javascript-format
-msgid "Logical volumes will be used and created for %s"
+#: src/components/storage/utils/device.tsx:155
+msgid "Volume group"
 msgstr ""
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:50
@@ -5891,6 +6610,11 @@ msgstr ""
 #. Text in square brackets will be displayed in bold.
 #: src/components/system/system-form/HostnameFields.tsx:47
 msgid "Hostname [will remain unchanged] across reboots and network changes."
+msgstr ""
+
+#. TRANSLATORS: fieldset legend for hostname configuration
+#: src/components/system/system-form/HostnameFields.tsx:109
+msgid "Hostname"
 msgstr ""
 
 #. TRANSLATORS: hostname mode option
