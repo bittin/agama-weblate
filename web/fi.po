@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-10 20:14+0000\n"
+"PO-Revision-Date: 2026-12-11 21:12+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -292,8 +292,7 @@ msgstr ""
 
 #: src/components/core/InstallationFinished.tsx:68
 msgid "You can reboot the machine to log in to the new system."
-msgstr ""
-"Voit käynnistää laitteen uudelleen kirjautuaksesi uuteen järjestelmään."
+msgstr "Voit käynnistää laitteen uudelleen kirjautuaksesi uuteen järjestelmään."
 
 #: src/components/core/InstallationFinished.tsx:75
 msgid "Installation complete"
@@ -3009,8 +3008,7 @@ msgstr[1] "Vaihda johonkin %d saatavilla olevasta tuotteesta"
 msgid "Switch to a different mode or another product"
 msgid_plural "Switch to a different mode or to one of %d available products"
 msgstr[0] "Vaihda toiseen tilaan tai toiseen tuotteeseen"
-msgstr[1] ""
-"Vaihda toiseen tilaan tai johonkin %d saatavilla olevasta tuotteesta"
+msgstr[1] "Vaihda toiseen tilaan tai johonkin %d saatavilla olevasta tuotteesta"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:79
 #, javascript-format
@@ -4242,8 +4240,7 @@ msgstr "Valitse laitteet joukkotoimintojen toteuttamiseen"
 #, javascript-format
 msgid "1 device selected. Use the actions toolbar to apply changes."
 msgid_plural "%s devices selected. Use the actions toolbar to apply changes."
-msgstr[0] ""
-"1 laite valittu. Käytä toiminnot-työkaluriviä muutosten vahvistamiseen."
+msgstr[0] "1 laite valittu. Käytä toiminnot-työkaluriviä muutosten vahvistamiseen."
 msgstr[1] ""
 "%s laitetta valittu. Käytä toiminnot-työkaluriviä muutosten vahvistamiseen."
 
