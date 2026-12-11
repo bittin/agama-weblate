@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-10 14:16+0000\n"
+"PO-Revision-Date: 2026-12-11 21:11+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Turkish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/tr/>\n"
@@ -305,8 +305,7 @@ msgstr ""
 msgid ""
 "The device '%{member_name}' cannot be deleted because it is part of the "
 "reused MD RAID '%{reused_name}'"
-msgstr ""
-"'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parçasıdır"
+msgstr "'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parçasıdır"
 
 #. TRANSLATORS: %{member_name} and %{reused_name} are replaced by device names (e.g.,
 #. "/dev/vda", "/dev/md0").
@@ -315,8 +314,7 @@ msgstr ""
 msgid ""
 "The device '%{member_name}' cannot be deleted because it is a physical "
 "volume of the reused LVM volume group '%{reused_name}'"
-msgstr ""
-"'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parçasıdır"
+msgstr "'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parçasıdır"
 
 #. Issue if the device member is resized.
 #.
