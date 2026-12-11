@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:57+0000\n"
-"PO-Revision-Date: 2026-12-11 17:17+0000\n"
+"PO-Revision-Date: 2026-12-11 17:41+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sk/>\n"
@@ -4522,9 +4522,9 @@ msgstr ""
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volume for the volume group %s."
-msgstr "Zadajte názov pre skupinu zväzkov."
+msgstr "Fyzický zväzok LVM pre skupinu zväzkov %s."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0". Keep the brackets: they mark the data
 #. loss.
@@ -4621,15 +4621,15 @@ msgstr ""
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:93
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount %s"
-msgstr "Nastavenie pripojenia"
+msgstr "Pripojiť %s"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format %s"
-msgstr "Formát"
+msgstr "Formátovať %s"
 
 #. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
 #: src/components/storage/device-details/PlannedContentSection.tsx:101
@@ -4662,9 +4662,8 @@ msgid "No device chosen yet for its physical volumes."
 msgstr ""
 
 #: src/components/storage/device-details/PropertiesSection.tsx:83
-#, fuzzy
 msgid "Edit the volume group"
-msgstr "Zadajte názov pre skupinu zväzkov."
+msgstr "Upraviť skupinu zväzkov."
 
 #: src/components/storage/device-details/SpaceDecision.tsx:45
 msgid "Delete all logical volumes with no mount point"
@@ -5391,12 +5390,11 @@ msgstr[1] ""
 msgstr[2] ""
 
 #: src/components/storage/entries-table/EntriesTable.tsx:72
-#, fuzzy
 msgid "RAID device"
 msgid_plural "RAID devices"
-msgstr[0] "Zariadenie"
-msgstr[1] "Zariadenie"
-msgstr[2] "Zariadenie"
+msgstr[0] "Zariadenie RAID"
+msgstr[1] "Zariadenia RAID"
+msgstr[2] "Zariadení RAID"
 
 #. TRANSLATORS: heads the disks the installation uses
 #: src/components/storage/entries-table/EntriesTable.tsx:75
@@ -5551,12 +5549,12 @@ msgstr ""
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
 #: src/components/storage/entries-table/cells.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Hosting the volume group %s"
 msgid_plural "Hosting the volume groups %s"
-msgstr[0] "Zadajte názov pre skupinu zväzkov."
-msgstr[1] "Zadajte názov pre skupinu zväzkov."
-msgstr[2] "Zadajte názov pre skupinu zväzkov."
+msgstr[0] "Hosťovanie skupiny zväzkov %s"
+msgstr[1] "Hosťovanie skupín zväzkov %s"
+msgstr[2] "Hosťovanie skupín zväzkov %s"
 
 #: src/components/storage/entries-table/cells.tsx:103
 #, javascript-format
@@ -5567,20 +5565,20 @@ msgstr[1] ""
 msgstr[2] ""
 
 #: src/components/storage/entries-table/cells.tsx:116
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s on an existing partition"
 msgid_plural "%s on existing partitions"
-msgstr[0] "%s sa zobrazuje v zozname možností."
-msgstr[1] "%s sa zobrazuje v zozname možností."
-msgstr[2] "%s sa zobrazuje v zozname možností."
+msgstr[0] "%s na existujúcom oddiele"
+msgstr[1] "%s na existujúcich oddieloch"
+msgstr[2] "%s na existujúcich oddieloch"
 
 #: src/components/storage/entries-table/cells.tsx:123
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing partition"
 msgid_plural "%d existing partitions"
-msgstr[0] "oddiel"
-msgstr[1] "oddiel"
-msgstr[2] "oddiel"
+msgstr[0] "%d existujúci oddiel"
+msgstr[1] "%d existujúce oddiely"
+msgstr[2] "%d existujúcich oddielov"
 
 #: src/components/storage/entries-table/cells.tsx:137
 #, javascript-format
@@ -5599,20 +5597,20 @@ msgstr[1] ""
 msgstr[2] ""
 
 #: src/components/storage/entries-table/cells.tsx:153
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as a new partition"
 msgid_plural "%s as new partitions"
-msgstr[0] "oddiel"
-msgstr[1] "oddiel"
-msgstr[2] "oddiel"
+msgstr[0] "%s ako nový oddiel"
+msgstr[1] "%s ako nové oddiely"
+msgstr[2] "%s ako nové oddiely"
 
 #: src/components/storage/entries-table/cells.tsx:160
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d new partition"
 msgid_plural "%d new partitions"
-msgstr[0] "oddiel"
-msgstr[1] "oddiel"
-msgstr[2] "oddiel"
+msgstr[0] "%d nový oddiel"
+msgstr[1] "%d nové oddiely"
+msgstr[2] "%d nových oddielov"
 
 #: src/components/storage/entries-table/cells.tsx:177
 msgid "Nothing yet"
@@ -6377,13 +6375,10 @@ msgid "Volume groups cannot be formatted"
 msgstr ""
 
 #: src/components/storage/storage-page/Consequences.tsx:45
-#, fuzzy
 msgid ""
 "The configuration will be applied during installation with potential data "
 "loss"
-msgstr ""
-"Pripojenie sa použije iba počas inštalácie a nebude dostupné v "
-"nainštalovanom systéme."
+msgstr "Konfigurácia sa použije počas inštalácie s možnou stratou dát"
 
 #: src/components/storage/storage-page/Consequences.tsx:46
 #, fuzzy
