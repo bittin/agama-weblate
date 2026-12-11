@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-10 14:16+0000\n"
+"PO-Revision-Date: 2026-12-11 21:11+0000\n"
 "Last-Translator: Sophie Leroy <sophie@stoquart.com>\n"
 "Language-Team: French <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fr/>\n"
@@ -231,8 +231,8 @@ msgstr "Type de système de fichiers manquant pour '%s'"
 #, perl-brace-format
 msgid "The file system type '%{filesystem}' is not suitable for '%{path}'"
 msgstr ""
-"Le type de système de fichiers '%{filesystem}' n'est pas adapté pour '%"
-"{path}'"
+"Le type de système de fichiers '%{filesystem}' n'est pas adapté pour '%{path}"
+"'"
 
 #. TRANSLATORS: %s is the replaced by a device alias (e.g., "pv1").
 #: service/lib/agama/storage/config_checkers/logical_volume.rb:100
@@ -556,8 +556,7 @@ msgstr "La configuration iSCSI est en cours d'ajustement"
 #. Step to configure the file-system snapshots
 #: service/lib/agama/storage/finisher.rb:271
 msgid "Configuring file systems snapshots"
-msgstr ""
-"Les instantanés des systèmes de fichiers sont en cours de configuration"
+msgstr "Les instantanés des systèmes de fichiers sont en cours de configuration"
 
 #. Returns an issue if there is no candidate device for installation
 #.
