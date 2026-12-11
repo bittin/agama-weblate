@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-11 17:17+0000\n"
+"PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
-"Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/sk/"
-">\n"
+"Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
+"sk/>\n"
 "Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -4664,7 +4664,7 @@ msgstr ""
 
 #: src/components/storage/device-details/PropertiesSection.tsx:83
 msgid "Edit the volume group"
-msgstr "Upraviť skupinu zväzkov."
+msgstr "Upraviť skupinu zväzkov"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:45
 msgid "Delete all logical volumes with no mount point"
@@ -5268,11 +5268,9 @@ msgstr ""
 #. TRANSLATORS: shown when the settings used the TPM to unlock the encryption, but this system
 #. has no TPM that can do it
 #: src/components/storage/encryption-form/EncryptionFields.tsx:84
-#, fuzzy
 msgid "The settings used the TPM, which is not available on this system."
 msgstr ""
-"Pripojenie sa použije iba počas inštalácie a nebude dostupné v "
-"nainštalovanom systéme."
+"V nastaveniach sa použilo TPM, ktoré v tomto systéme nie je k dispozícii."
 
 #. TRANSLATORS: encryption mode option, TPM is a security chip (Trusted Platform Module)
 #: src/components/storage/encryption-form/EncryptionFields.tsx:133
@@ -6079,7 +6077,7 @@ msgstr ""
 
 #: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:54
 msgid "Mount options"
-msgstr "Nastavenie pripojenia"
+msgstr "Možnosti pripojenia"
 
 #: src/components/storage/shared/form/FilesystemAdditionalFields.tsx:55
 msgid "E.g. rw, noatime, umask=0666"
@@ -6382,13 +6380,10 @@ msgid ""
 msgstr "Konfigurácia sa použije počas inštalácie s možnou stratou dát"
 
 #: src/components/storage/storage-page/Consequences.tsx:46
-#, fuzzy
 msgid ""
 "The configuration will be applied during installation with no expected data "
 "loss"
-msgstr ""
-"Pripojenie sa použije iba počas inštalácie a nebude dostupné v "
-"nainštalovanom systéme."
+msgstr "Konfigurácia sa použije počas inštalácie bez očakávanej straty dát"
 
 #. TRANSLATORS: opens the planned storage changes in a dialog. Keep
 #. the ellipsis: it says the button opens a dialog.
