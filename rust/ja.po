@@ -57,7 +57,6 @@ msgstr "サポートされていない AutoYaST 要素"
 
 #. TRANSLATORS: {0} is a URL
 #: agama-autoinstall/src/scripts.rs:136
-#, rust-format
 msgid ""
 "It was not possible to load the script from {0}. Do you want to try again?"
 msgstr "{0} からスクリプトを読み込むことができませんでした。再試行しますか？"
@@ -133,7 +132,6 @@ msgstr "root のパスワードを入力してください:"
 
 #. TRANSLATORS: {0} is a host name
 #: agama-cli/src/auth.rs:191
-#, rust-format
 msgid "Not authenticated in {0}"
 msgstr "{0} では認証されていません"
 
@@ -1044,7 +1042,6 @@ msgstr "未署名のファイル"
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
-#, rust-format
 msgid ""
 "The key {0} ({1}) with fingerprint {2} is unknown. Do you want to trust this "
 "key?"
