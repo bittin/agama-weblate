@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:57+0000\n"
-"PO-Revision-Date: 2026-12-10 14:19+0000\n"
+"PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/es/>\n"
@@ -1095,8 +1095,7 @@ msgstr "Iniciando instalación de paquetes"
 #: agama-software/src/zypp_server.rs:313
 #, fuzzy
 msgid "Packages download and installation failed. Would you like to try again?"
-msgstr ""
-"Error al descargar e instalar los paquetes. ¿Desea intentarlo de nuevo?"
+msgstr "Error al descargar e instalar los paquetes. ¿Desea intentarlo de nuevo?"
 
 #: agama-software/src/zypp_server.rs:315
 #, fuzzy
