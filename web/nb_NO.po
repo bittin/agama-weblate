@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 17:41+0000\n"
+"POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-04-25 16:04+0000\n"
 "Last-Translator: openSUSE Weblate user 1416 "
 "<alejoh@users.noreply.l10n.opensuse.org>\n"
@@ -930,7 +930,7 @@ msgstr ""
 
 #: src/components/form/PreservedValueField.tsx:64
 #: src/components/product/product-selection-form/Form.tsx:66
-#: src/components/storage/DeviceSelectorModal.tsx:306
+#: src/components/storage/DeviceSelectorModal.tsx:320
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:80
 msgid "Change"
 msgstr "Endre"
@@ -2068,7 +2068,7 @@ msgstr ""
 #. TRANSLATORS: shown next to the disabled confirmation button
 #. of the network device dialog, when no device is picked.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:211
-#: src/components/storage/DeviceSelectorModal.tsx:320
+#: src/components/storage/DeviceSelectorModal.tsx:333
 #, fuzzy
 msgid "Select a device"
 msgstr "Velg en disk"
@@ -3027,7 +3027,7 @@ msgstr ""
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:65
-#: src/components/storage/DeviceSelectorModal.tsx:313
+#: src/components/storage/DeviceSelectorModal.tsx:326
 #, fuzzy, javascript-format
 msgid "Change to %s"
 msgstr "Koblet til %s"
@@ -3716,69 +3716,70 @@ msgstr ""
 msgid "Rescan devices"
 msgstr "Les zFCP enheter"
 
-#: src/components/storage/DeviceSelectorModal.tsx:306
+#: src/components/storage/DeviceSelectorModal.tsx:320
 #, fuzzy
 msgid "Add"
 msgstr "Legg til DNS"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
-#: src/components/storage/DeviceSelectorModal.tsx:308
+#: src/components/storage/DeviceSelectorModal.tsx:322
 #, fuzzy, javascript-format
 msgid "Add %s"
 msgstr "Legg til DNS"
 
-#: src/components/storage/DeviceSelectorModal.tsx:311
+#. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
+#: src/components/storage/DeviceSelectorModal.tsx:324
 #, javascript-format
 msgid "Keep %s"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:344
+#: src/components/storage/DeviceSelectorModal.tsx:357
 #: src/components/storage/LvmPage.tsx:226
 msgid "Disks"
 msgstr "Disker"
 
-#: src/components/storage/DeviceSelectorModal.tsx:345
+#: src/components/storage/DeviceSelectorModal.tsx:358
 msgid "RAID"
 msgstr "RAID"
 
-#: src/components/storage/DeviceSelectorModal.tsx:346
+#: src/components/storage/DeviceSelectorModal.tsx:359
 #: src/components/storage/LvmPage.tsx:210
 msgid "LVM"
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:352
+#: src/components/storage/DeviceSelectorModal.tsx:365
 #, fuzzy
 msgid "No disks found"
 msgstr "Ingen innhold funnet"
 
-#: src/components/storage/DeviceSelectorModal.tsx:353
+#: src/components/storage/DeviceSelectorModal.tsx:366
 #, fuzzy
 msgid "No disks are available for selection."
 msgstr "Ingen produkter tilgjengelig for utvalg"
 
-#: src/components/storage/DeviceSelectorModal.tsx:367
+#: src/components/storage/DeviceSelectorModal.tsx:380
 #, fuzzy
 msgid "No RAID devices found"
 msgstr "Ingen innhold funnet"
 
-#: src/components/storage/DeviceSelectorModal.tsx:369
+#: src/components/storage/DeviceSelectorModal.tsx:382
 msgid "No software RAID devices are available for selection."
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:384
+#: src/components/storage/DeviceSelectorModal.tsx:397
 #, fuzzy
 msgid "No LVM volume groups found"
 msgstr "En ny LVM volumgruppe"
 
-#: src/components/storage/DeviceSelectorModal.tsx:386
+#: src/components/storage/DeviceSelectorModal.tsx:399
 msgid "No LVM volume groups are available for selection."
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:420
+#: src/components/storage/DeviceSelectorModal.tsx:433
 msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
 msgstr ""
 
-#: src/components/storage/DeviceSelectorModal.tsx:422
+#: src/components/storage/DeviceSelectorModal.tsx:435
 msgid "Use the tabs to browse the available devices."
 msgstr ""
 

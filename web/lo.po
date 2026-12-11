@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 17:41+0000\n"
+"POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-10 14:19+0000\n"
 "Last-Translator: Background update <noreply-weblate-update@weblate.org>\n"
 "Language-Team: Lao <https://l10n.opensuse.org/projects/agama/agama-web/lo/>\n"
@@ -894,7 +894,7 @@ msgstr "ເລືອກລາຍການເພື່ອແກ້ໄຂ ຫຼ�
 
 #: src/components/form/PreservedValueField.tsx:64
 #: src/components/product/product-selection-form/Form.tsx:66
-#: src/components/storage/DeviceSelectorModal.tsx:306
+#: src/components/storage/DeviceSelectorModal.tsx:320
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:80
 msgid "Change"
 msgstr "ປ່ຽນແປງ"
@@ -1998,7 +1998,7 @@ msgstr ""
 #. TRANSLATORS: shown next to the disabled confirmation button
 #. of the network device dialog, when no device is picked.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:211
-#: src/components/storage/DeviceSelectorModal.tsx:320
+#: src/components/storage/DeviceSelectorModal.tsx:333
 msgid "Select a device"
 msgstr "ເລືອກອຸປະກອນ"
 
@@ -2898,7 +2898,7 @@ msgstr "ຂ້ອຍໄດ້ອ່ານ ແລະ ຍອມຮັບ [ໃບ�
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:65
-#: src/components/storage/DeviceSelectorModal.tsx:313
+#: src/components/storage/DeviceSelectorModal.tsx:326
 #, javascript-format
 msgid "Change to %s"
 msgstr "ປ່ຽນເປັນ %s"
@@ -3526,64 +3526,65 @@ msgstr "ອັບເດດດິສກ໌ທີ່ມີຢູ່ ແລະ ເ�
 msgid "Rescan devices"
 msgstr "ສະແກນອຸປະກອນໃໝ່"
 
-#: src/components/storage/DeviceSelectorModal.tsx:306
+#: src/components/storage/DeviceSelectorModal.tsx:320
 msgid "Add"
 msgstr "ເພີ່ມ"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
-#: src/components/storage/DeviceSelectorModal.tsx:308
+#: src/components/storage/DeviceSelectorModal.tsx:322
 #, javascript-format
 msgid "Add %s"
 msgstr "ເພີ່ມ %s"
 
-#: src/components/storage/DeviceSelectorModal.tsx:311
+#. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
+#: src/components/storage/DeviceSelectorModal.tsx:324
 #, javascript-format
 msgid "Keep %s"
 msgstr "ເກັບ %s ໄວ້"
 
-#: src/components/storage/DeviceSelectorModal.tsx:344
+#: src/components/storage/DeviceSelectorModal.tsx:357
 #: src/components/storage/LvmPage.tsx:226
 msgid "Disks"
 msgstr "ດິສກ໌"
 
-#: src/components/storage/DeviceSelectorModal.tsx:345
+#: src/components/storage/DeviceSelectorModal.tsx:358
 msgid "RAID"
 msgstr "RAID"
 
-#: src/components/storage/DeviceSelectorModal.tsx:346
+#: src/components/storage/DeviceSelectorModal.tsx:359
 #: src/components/storage/LvmPage.tsx:210
 msgid "LVM"
 msgstr "LVM"
 
-#: src/components/storage/DeviceSelectorModal.tsx:352
+#: src/components/storage/DeviceSelectorModal.tsx:365
 msgid "No disks found"
 msgstr "ບໍ່ພົບດິສກ໌"
 
-#: src/components/storage/DeviceSelectorModal.tsx:353
+#: src/components/storage/DeviceSelectorModal.tsx:366
 msgid "No disks are available for selection."
 msgstr "ບໍ່ມີດິສກ໌ໃຫ້ເລືອກ."
 
-#: src/components/storage/DeviceSelectorModal.tsx:367
+#: src/components/storage/DeviceSelectorModal.tsx:380
 msgid "No RAID devices found"
 msgstr "ບໍ່ພົບອຸປະກອນ RAID"
 
-#: src/components/storage/DeviceSelectorModal.tsx:369
+#: src/components/storage/DeviceSelectorModal.tsx:382
 msgid "No software RAID devices are available for selection."
 msgstr "ບໍ່ມີອຸປະກອນຊອບແວ RAID ໃຫ້ເລືອກ."
 
-#: src/components/storage/DeviceSelectorModal.tsx:384
+#: src/components/storage/DeviceSelectorModal.tsx:397
 msgid "No LVM volume groups found"
 msgstr "ບໍ່ພົບກຸ່ມວໍລຸມ LVM"
 
-#: src/components/storage/DeviceSelectorModal.tsx:386
+#: src/components/storage/DeviceSelectorModal.tsx:399
 msgid "No LVM volume groups are available for selection."
 msgstr "ບໍ່ມີກຸ່ມວໍລຸມ LVM ໃຫ້ເລືອກ."
 
-#: src/components/storage/DeviceSelectorModal.tsx:420
+#: src/components/storage/DeviceSelectorModal.tsx:433
 msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
 msgstr "ໃຊ້ແທັບ (tabs) ເພື່ອເບິ່ງດິສກ໌, ອຸປະກອນ RAID ແລະ ກຸ່ມວໍລຸມ LVM."
 
-#: src/components/storage/DeviceSelectorModal.tsx:422
+#: src/components/storage/DeviceSelectorModal.tsx:435
 #, fuzzy
 msgid "Use the tabs to browse the available devices."
 msgstr "ໃຊ້ແທັບ (tabs) ເພື່ອເບິ່ງດິສກ໌, ອຸປະກອນ RAID ແລະ ກຸ່ມວໍລຸມ LVM."
