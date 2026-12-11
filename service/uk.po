@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-10 14:17+0000\n"
+"PO-Revision-Date: 2026-12-11 21:12+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/uk/>\n"
@@ -104,8 +104,7 @@ msgstr "Застосування конфігурації сховища"
 #: service/lib/agama/storage/bootloader_config_checker.rb:63
 #, c-format
 msgid "The bootloader '%s' cannot be installed on a non-EFI system."
-msgstr ""
-"Завантажувач «%s» неможливо встановити на системі, що не підтримує EFI."
+msgstr "Завантажувач «%s» неможливо встановити на системі, що не підтримує EFI."
 
 #: service/lib/agama/storage/bootloader_config_checker.rb:71
 #, c-format
@@ -139,8 +138,7 @@ msgstr "Помилка сховища"
 #: service/lib/agama/storage/config_checkers/alias.rb:74
 #, c-format
 msgid "The device with alias '%s' is used by more than one device"
-msgstr ""
-"Пристрій із псевдонімом «%s» використовується більш ніж одним пристроєм"
+msgstr "Пристрій із псевдонімом «%s» використовується більш ніж одним пристроєм"
 
 #. Issue when the device has both filesystem and a user.
 #.
