@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:10+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
 "Language: ja\n"
@@ -3623,8 +3623,7 @@ msgstr "ディスクや RAID, LVM ボリュームグループを参照するに�
 #: src/components/storage/DeviceSelectorModal.tsx:435
 #, fuzzy
 msgid "Use the tabs to browse the available devices."
-msgstr ""
-"ディスクや RAID, LVM ボリュームグループを参照するには、タブをお使いください。"
+msgstr "ディスクや RAID, LVM ボリュームグループを参照するには、タブをお使いください。"
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 #: src/components/storage/device-details/CurrentContentSection.tsx:546
@@ -4295,8 +4294,7 @@ msgstr ""
 #: src/components/storage/device-details/BootStatement.tsx:52
 #, fuzzy
 msgid "Additional partitions to boot the system may be created if needed."
-msgstr ""
-"必要に応じて、 \"システム\" を保持するためのパーティションを作成します。"
+msgstr "必要に応じて、 \"システム\" を保持するためのパーティションを作成します。"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:161
 #, fuzzy
@@ -4527,8 +4525,7 @@ msgstr "%s ファイルシステム"
 msgid ""
 "LVM physical volume: [the whole volume group %s will be deleted and its data "
 "lost]."
-msgstr ""
-"再利用するように設定していない論理ボリュームは削除され、データは失われます。"
+msgstr "再利用するように設定していない論理ボリュームは削除され、データは失われます。"
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
@@ -4669,8 +4666,7 @@ msgstr ""
 #: src/components/storage/device-details/PropertiesSection.tsx:68
 #, fuzzy, javascript-format
 msgid "LVM physical volumes will be added as partitions on %s."
-msgstr ""
-"LVM 物理ボリュームは、選択したディスク内のパーティションとして追加されます。"
+msgstr "LVM 物理ボリュームは、選択したディスク内のパーティションとして追加されます。"
 
 #: src/components/storage/device-details/PropertiesSection.tsx:73
 #, fuzzy
@@ -4986,8 +4982,7 @@ msgstr[0] ""
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d will be mounted."
-msgstr[0] ""
-"再利用するように設定していない論理ボリュームは削除され、データは失われます。"
+msgstr[0] "再利用するように設定していない論理ボリュームは削除され、データは失われます。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5226,8 +5221,7 @@ msgstr ""
 #: src/components/storage/encryption-form/EncryptionFields.tsx:84
 #, fuzzy
 msgid "The settings used the TPM, which is not available on this system."
-msgstr ""
-"接続をインストール時にのみ使用するものとし、インストール後は削除します。"
+msgstr "接続をインストール時にのみ使用するものとし、インストール後は削除します。"
 
 #. TRANSLATORS: encryption mode option, TPM is a security chip (Trusted Platform Module)
 #: src/components/storage/encryption-form/EncryptionFields.tsx:133
@@ -6357,16 +6351,14 @@ msgstr "ボリュームグループはフォーマットできません"
 msgid ""
 "The configuration will be applied during installation with potential data "
 "loss"
-msgstr ""
-"接続をインストール時にのみ使用するものとし、インストール後は削除します。"
+msgstr "接続をインストール時にのみ使用するものとし、インストール後は削除します。"
 
 #: src/components/storage/storage-page/Consequences.tsx:46
 #, fuzzy
 msgid ""
 "The configuration will be applied during installation with no expected data "
 "loss"
-msgstr ""
-"接続をインストール時にのみ使用するものとし、インストール後は削除します。"
+msgstr "接続をインストール時にのみ使用するものとし、インストール後は削除します。"
 
 #. TRANSLATORS: opens the planned storage changes in a dialog. Keep
 #. the ellipsis: it says the button opens a dialog.
