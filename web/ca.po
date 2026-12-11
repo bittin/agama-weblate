@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:11+0000\n"
-"Last-Translator: David Medina <medipas@gmail.com>\n"
+"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
 "Language: ca\n"
@@ -3738,8 +3738,7 @@ msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "La configuració s'ha d'adaptar per solucionar el problema següent:"
-msgstr[1] ""
-"La configuració s'ha d'adaptar per solucionar els problemes següents:"
+msgstr[1] "La configuració s'ha d'adaptar per solucionar els problemes següents:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy
@@ -3986,8 +3985,7 @@ msgstr ""
 #, fuzzy, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
-msgstr ""
-"No és possible assignar espai per a la partició d'arrencada i per a %s."
+msgstr "No és possible assignar espai per a la partició d'arrencada i per a %s."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
