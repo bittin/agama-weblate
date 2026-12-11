@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:11+0000\n"
-"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
+"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
 "web/id/>\n"
 "Language: id\n"
@@ -3623,8 +3623,7 @@ msgstr "Gunakan tab untuk menelusuri disk, perangkat RAID, dan grup volume LVM."
 #: src/components/storage/DeviceSelectorModal.tsx:435
 #, fuzzy
 msgid "Use the tabs to browse the available devices."
-msgstr ""
-"Gunakan tab untuk menelusuri disk, perangkat RAID, dan grup volume LVM."
+msgstr "Gunakan tab untuk menelusuri disk, perangkat RAID, dan grup volume LVM."
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 #: src/components/storage/device-details/CurrentContentSection.tsx:546
@@ -3984,8 +3983,7 @@ msgstr[0] "Ada %d tindakan destruktif yang direncanakan"
 #, fuzzy, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] ""
-"Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
+msgstr[0] "Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
@@ -3995,8 +3993,7 @@ msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] ""
-"Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
+msgstr[0] "Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
@@ -4014,8 +4011,7 @@ msgid ""
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] ""
-"Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
+msgstr[0] "Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
