@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-10 14:15+0000\n"
+"PO-Revision-Date: 2026-12-11 21:09+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
@@ -7353,8 +7353,7 @@ msgstr "Незбережені зміни"
 
 #: src/hooks/use-form-submit.tsx:31
 msgid "There are unsaved changes. If you leave now, your changes will be lost."
-msgstr ""
-"Є незбережені зміни. Якщо ви вийдете зараз, ваші зміни будуть втрачені."
+msgstr "Є незбережені зміни. Якщо ви вийдете зараз, ваші зміни будуть втрачені."
 
 #: src/hooks/use-form-submit.tsx:32
 msgid "Keep editing"
