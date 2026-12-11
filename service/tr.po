@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 12:57+0000\n"
+"POT-Creation-Date: 2026-12-11 14:58+0000\n"
 "PO-Revision-Date: 2026-12-10 14:16+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Turkish <https://l10n.opensuse.org/projects/agama/agama-"
@@ -305,7 +305,8 @@ msgstr ""
 msgid ""
 "The device '%{member_name}' cannot be deleted because it is part of the "
 "reused MD RAID '%{reused_name}'"
-msgstr "'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parçasıdır"
+msgstr ""
+"'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parçasıdır"
 
 #. TRANSLATORS: %{member_name} and %{reused_name} are replaced by device names (e.g.,
 #. "/dev/vda", "/dev/md0").
@@ -314,7 +315,8 @@ msgstr "'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parça
 msgid ""
 "The device '%{member_name}' cannot be deleted because it is a physical "
 "volume of the reused LVM volume group '%{reused_name}'"
-msgstr "'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parçasıdır"
+msgstr ""
+"'%{member}' aygıtı silinemez çünkü MD RAID %{md_raid}'in bir parçasıdır"
 
 #. Issue if the device member is resized.
 #.
@@ -478,20 +480,15 @@ msgstr ""
 #.
 #. @return [String, nil] nil if there is content or there is any other reasons.
 #: service/lib/agama/storage/device_shrinking.rb:157
-msgid ""
-"Neither a file system nor a storage system was detected on the device. In "
-"case the device does contain a file system or a storage system that is not "
-"supported, resizing will most likely cause data loss."
+msgid "No content was detected on the device."
 msgstr ""
-"Cihazda ne bir dosya sistemi ne de bir depolama sistemi algılanmadı. Cihazın "
-"desteklenmeyen bir dosya sistemi veya depolama sistemi içermesi durumunda, "
-"yeniden boyutlandırma büyük olasılıkla veri kaybına neden olacaktır."
 
 #. Text of the reason preventing to shrink because there is no valid minimum size.
 #.
 #. @return [String, nil] nil if there is a minimum size or there is any other reasons.
-#: service/lib/agama/storage/device_shrinking.rb:168
-msgid "Shrinking is not supported by this device"
+#: service/lib/agama/storage/device_shrinking.rb:166
+#, fuzzy
+msgid "Shrinking is not supported by this device."
 msgstr "Bu cihaz küçültmeyi desteklemiyor"
 
 #. Copy /etc/nvme/host* to keep NVMe working after installation, bsc#1238038
@@ -595,6 +592,16 @@ msgstr "Önyükleme aygıtı otomatik olarak seçilemez"
 #, fuzzy, c-format
 msgid "The zFCP device %s cannot be deactivated"
 msgstr "Önyükleme aygıtı otomatik olarak seçilemez"
+
+#~ msgid ""
+#~ "Neither a file system nor a storage system was detected on the device. In "
+#~ "case the device does contain a file system or a storage system that is "
+#~ "not supported, resizing will most likely cause data loss."
+#~ msgstr ""
+#~ "Cihazda ne bir dosya sistemi ne de bir depolama sistemi algılanmadı. "
+#~ "Cihazın desteklenmeyen bir dosya sistemi veya depolama sistemi içermesi "
+#~ "durumunda, yeniden boyutlandırma büyük olasılıkla veri kaybına neden "
+#~ "olacaktır."
 
 #, perl-brace-format
 #~ msgid "Found unsupported elements in the AutoYaST profile: %{keys}."
