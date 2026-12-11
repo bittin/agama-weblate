@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-10 14:18+0000\n"
+"PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: Efstathios Iosifidis <eiosifidis@yandex.com>\n"
 "Language-Team: Greek <https://l10n.opensuse.org/projects/agama/agama-service-"
 "master/el/>\n"
@@ -188,8 +188,8 @@ msgstr "Δεν υπάρχει συσκευή εκκίνησης με το ψευ
 msgid ""
 "No passphrase provided (required for using the method '%{crypt_method}')."
 msgstr ""
-"Δεν δόθηκε συνθηματικό (απαιτείται για τη χρήση της μεθόδου '%"
-"{crypt_method}')."
+"Δεν δόθηκε συνθηματικό (απαιτείται για τη χρήση της μεθόδου '%{crypt_method}"
+"')."
 
 #. TRANSLATORS: %{crypt_method} is the identifier of the method to encrypt the device
 #. (e.g., "luks1", "random swap").
