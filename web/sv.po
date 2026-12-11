@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-10 14:15+0000\n"
+"PO-Revision-Date: 2026-12-11 21:10+0000\n"
 "Last-Translator: Luna  Jernberg <bittin@opensuse.org>\n"
 "Language-Team: Swedish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sv/>\n"
@@ -4235,8 +4235,7 @@ msgstr "Välj enheter för att utföra massåtgärder"
 msgid "1 device selected. Use the actions toolbar to apply changes."
 msgid_plural "%s devices selected. Use the actions toolbar to apply changes."
 msgstr[0] "1 vald enhet. Använd åtgärdsfältet för att tillämpa ändringarna."
-msgstr[1] ""
-"%s valda enheter. Använd åtgärdsfältet för att tillämpa ändringarna."
+msgstr[1] "%s valda enheter. Använd åtgärdsfältet för att tillämpa ändringarna."
 
 #. TRANSLATORS: message announced to screen reader users when no devices
 #. are selected.
@@ -6124,8 +6123,7 @@ msgstr "Konfigurera partition"
 #: src/components/storage/partition-form/PartitionFields.tsx:72
 #, javascript-format
 msgid "New partition. There are no available existing partitions on %s."
-msgstr ""
-"Ny partition. Det finns inga tillgängliga befintliga partitioner på %s."
+msgstr "Ny partition. Det finns inga tillgängliga befintliga partitioner på %s."
 
 #: src/components/storage/partition-form/PartitionFields.tsx:85
 msgid "New partition"
