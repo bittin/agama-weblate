@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:57+0000\n"
-"PO-Revision-Date: 2026-12-10 14:18+0000\n"
+"PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: Davide Aiello <davide.aiello@novilingulists.com>\n"
 "Language-Team: Italian <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/it/>\n"
@@ -639,8 +639,7 @@ msgstr "Non è ancora stato selezionato un prodotto."
 
 #: agama-cli/src/monitor/ui/content.rs:172 agama-cli/src/status.rs:88
 msgid "Fix invalid settings before starting the installation:"
-msgstr ""
-"Correggere le impostazioni non valide prima di avviare l'installazione:"
+msgstr "Correggere le impostazioni non valide prima di avviare l'installazione:"
 
 #: agama-cli/src/monitor/ui/content.rs:193 agama-cli/src/status.rs:81
 msgid "Ready to start the installation."
