@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:13+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"Last-Translator: Efstathios Iosifidis <eiosifidis@yandex.com>\n"
 "Language-Team: Greek <https://l10n.opensuse.org/projects/agama/agama-web/el/>"
 "\n"
 "Language: el\n"
@@ -6569,8 +6569,7 @@ msgstr "Οι κατατμήσεις που απαιτούνται για την 
 
 #: src/components/storage/shared/use-retarget.tsx:126
 msgid "Partitions needed for booting will also be adapted"
-msgstr ""
-"Οι κατατμήσεις που απαιτούνται για την εκκίνηση θα προσαρμοστούν επίσης"
+msgstr "Οι κατατμήσεις που απαιτούνται για την εκκίνηση θα προσαρμοστούν επίσης"
 
 #. TRANSLATORS: %s is a formatted mount point like '"/home"'
 #: src/components/storage/shared/use-retarget.tsx:138
