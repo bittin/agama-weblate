@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
 "PO-Revision-Date: 2026-12-11 21:10+0000\n"
-"Last-Translator: Luna  Jernberg <bittin@opensuse.org>\n"
+"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Swedish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sv/>\n"
 "Language: sv\n"
@@ -3726,8 +3726,7 @@ msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "Konfigurationen måste anpassas för att åtgärda följande problem:"
-msgstr[1] ""
-"Konfigurationen måste anpassas för att åtgärda dessa följande problem:"
+msgstr[1] "Konfigurationen måste anpassas för att åtgärda dessa följande problem:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 #, fuzzy
