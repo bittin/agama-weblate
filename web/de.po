@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-10 14:16+0000\n"
+"PO-Revision-Date: 2026-12-11 21:10+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
-"Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-web/de/"
-">\n"
+"Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-web/"
+"de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1186,8 +1186,7 @@ msgstr "%d Einträge hinzugefügt, %d ungültig, %d Duplikate übersprungen."
 #: src/components/form/primitives/entry-helpers.ts:160
 #, javascript-format
 msgid "%d entries added, %d not available, %d duplicates skipped."
-msgstr ""
-"%d Einträge hinzugefügt, %d nicht verfügbar, %d Duplikate übersprungen."
+msgstr "%d Einträge hinzugefügt, %d nicht verfügbar, %d Duplikate übersprungen."
 
 #. TRANSLATORS: screen reader announcement when all invalid entries are
 #. cleared at once. %d is the number of removed entries.
@@ -3219,8 +3218,8 @@ msgid ""
 "If you want to disable this check, please specify \"inst.ay_check=0\" at "
 "kernel's command-line"
 msgstr ""
-"Wenn Sie diese Überprüfung deaktivieren möchten, geben Sie bitte "
-"„inst.ay_check=0” in der Befehlszeile des Kernels an"
+"Wenn Sie diese Überprüfung deaktivieren möchten, geben Sie bitte „"
+"inst.ay_check=0” in der Befehlszeile des Kernels an"
 
 #. TRANSLATORS: label shown for patterns automatically selected as dependencies
 #: src/components/software/AutoSelectedLabel.tsx:34
@@ -3535,8 +3534,7 @@ msgstr "Alle verfügbaren Festplatten werden bereits verwendet"
 #, javascript-format
 msgid "Extend the installation beyond the currently selected device"
 msgid_plural "Extend the installation beyond the current %d devices"
-msgstr[0] ""
-"Die Installation über das aktuell ausgewählte Gerät hinaus erweitern"
+msgstr[0] "Die Installation über das aktuell ausgewählte Gerät hinaus erweitern"
 msgstr[1] "Die Installation über die aktuellen %d Geräte hinaus erweitern"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:86
