@@ -7050,3 +7050,7 @@ msgstr "Loopback"
 #, fuzzy
 #~ msgid "Cannot apply configuration"
 #~ msgstr "Свали логовете"
+
+#, fuzzy
+#~ msgid "Change volume group menu"
+#~ msgstr "Промени продукт или режим"

@@ -10172,3 +10172,296 @@ msgstr "Loopback"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "Enter или Tab для добавления"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Монтировать диск %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Форматировать диск %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Исп. диск %s для дополнительных разделов"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Использовать диск %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Шифрование отключено"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "Шифрование используется с помощью разблокировки TPM"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Шифрование включено"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Используйте Доверенный платформенный модуль (TPM) для автоматического "
+#~ "дешифрования при каждой загрузке"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "Текущая файловая система будет смонтирована по пути %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr ""
+#~ "Устройство будет отформатировано как %1$s и смонтировано по пути %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] ""
+#~ "Конфигурация должна быть адаптирована для решения следующей проблемы:"
+#~ msgstr[1] ""
+#~ "Конфигурация должна быть адаптирована для решения следующих проблем:"
+#~ msgstr[2] ""
+#~ "Конфигурация должна быть адаптирована для решения следующих проблем:"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "Монтировать RAID-массив %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Будет смонтирован следующий раздел."
+#~ msgstr[1] "Будут смонтированы следующие разделы."
+#~ msgstr[2] "Будут смонтированы следующие разделы."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "При необходимости будут созданы разделы для размещения «system»."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Параметры для раздела %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "Невозможно выделить пространство для загрузочного раздела и для %s."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "Планируется %d разрушительное действие, затрагивающие %s"
+#~ msgstr[1] "Планируется %d разрушительных действия, затрагивающих %s"
+#~ msgstr[2] "Планируется %d разрушительных действий, затрагивающих %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Планируется %d разрушительное действие"
+#~ msgstr[1] "Планируется %d разрушительных действия"
+#~ msgstr[2] "Планируется %d разрушительных действий"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Измените устройство для форматирования как %s"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "Измените устройство для настройки"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "Измените устройство для установки системы"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Измените устройство для создания %s"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s будет создан как раздел"
+#~ msgstr[1] "%s будут созданы как разделы"
+#~ msgstr[2] "%s будут созданы как разделы"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Это устройство будет использоваться новой системой."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Устройство не может быть сокращено:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "Конфигурация хранилища правильна (см. результат ниже), но использует "
+#~ "элементы, не поддерживаемые данным интерфейсом."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr ""
+#~ "Отформатируйте всё устройство или смонтируйте существующую файловую "
+#~ "систему"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Изменение настроек и физических томов"
+
+#~ msgid "Edit volume group"
+#~ msgstr "Изменить группу томов"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Группа томов %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Использовать группу томов LVM %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "Добавить или использовать логический том"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Логические тома для %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Будет создан следующий логический том"
+#~ msgstr[1] "Будут созданы следующие логические тома"
+#~ msgstr[2] "Будут созданы следующие логические тома"
+
+#~ msgid "Delete current content"
+#~ msgstr "Удалить текущее содержимое"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Уменьшение существующих разделов"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Уменьшить существующие логические тома"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "Раздел будет удален"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "Раздел может быть удален"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Некоторые разделы могут быть удалены"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "Раздел может быть уменьшен"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Все содержимое будет удалено"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Некоторые существующие разделы могут быть уменьшены"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Текущие разделы будут сохранены"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "Всё устройство будет использовано для %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Файловая система будет использована для всего устройства"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Логический том будет удалён"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Будет удалено несколько логических томов"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Некоторые логические тома могут быть удалены"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Логический том может быть уменьшен"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "Повторно используемые логические тома не будут уменьшены"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Текущие логические тома будут сохранены"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Логические тома, которые не используются повторно, будут удалены, и "
+#~ "данные будут потеряны."
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "Для %s будет использован существующий логический том"
+#~ msgstr[1] "Для %s будут использованы существующие логические тома"
+#~ msgstr[2] "Для %s будут использованы существующие логические тома"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Зашифрованное устройство"
+
+#~ msgid "partition"
+#~ msgstr "раздел"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Ожидание точки монтирования"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Выберите или введите точку монтирования"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Используя существующий раздел"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "Используя существующий раздел"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Пользователь еще не определен."
+
+#~ msgid "Create user"
+#~ msgstr "Создать пользователя"
+
+#~ msgid "Used space"
+#~ msgstr "Используемое"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Логические тома еще не определены"
+
+#~ msgid "Install new system on"
+#~ msgstr "Установить новую систему на"
+
+#~ msgid "An existing disk"
+#~ msgstr "существующий диск"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Раздел подкачки (%s)"
+
+#~ msgid "The configuration of snapshots"
+#~ msgstr "Конфигурация моментальных снимков"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "Разделы и файловые системы"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "Сокращение разделов запрещено"
+
+#~ msgid "Planned Actions"
+#~ msgstr "Планируемые действия"
+
+#, c-format
+#~ msgid "Add %s file system"
+#~ msgstr "Добавить файловую систему %s"
+
+#~ msgid "Software issues"
+#~ msgstr "Проблемы с программным обеспечением"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Логические тома для %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Как новый раздел на %s"
+
+#~ msgid "Select booting partition"
+#~ msgstr "Выберите загрузочный раздел"

@@ -10170,3 +10170,282 @@ msgstr "ループバック"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "Enter キーまたは Tab キーで追加します"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "ディスク %s をマウントする"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "ディスク %s をフォーマットする"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "追加パーティション用にディスク %s を使用する"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "ディスク %s を使用する"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "暗号化は無効化されています"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "暗号化は TPM 解錠を利用して有効化されています"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "暗号化は有効化されています"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "毎回の起動時に Trusted Platform Module (TPM) を利用して自動的に暗号化解除"
+#~ "します"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "現在のファイルシステムを %s にマウントします"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "デバイスを %1$s でフォーマットし、 %2$s にマウントします"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] ""
+#~ "下記の問題に対応するため、何らかの設定調整を行わなければなりません:"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "下記のパーティションをマウントします。"
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr ""
+#~ "必要に応じて、 \"システム\" を保持するためのパーティションを作成します。"
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "パーティション %s のオプション"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "起動パーティションと %s に対して領域を割り当てることができません。"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "%d 個の破壊的な処理 (%s に影響) が予定されています"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "%d 個の破壊的な処理が提案されています"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "%s としてフォーマットするデバイスの変更"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "設定したいデバイスの変更"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "システムのインストール先となるデバイスの変更"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "%s を作成するデバイスの変更"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s をパーティションとして作成します"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "デバイスは新しいシステムで使用されます。"
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "デバイスは縮小できません:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "ストレージ設定は下記の結果の通り有効ではありますが、このインターフェイスで"
+#~ "はいくつかの要素がサポートされていません。"
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "デバイス全体のフォーマットまたは既存のファイルシステムのマウント"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "設定と物理ボリュームの変更"
+
+#~ msgid "Edit volume group"
+#~ msgstr "ボリュームグループの編集"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "ボリュームグループ %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "LVM ボリュームグループ %s の使用"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "論理ボリュームの追加または使用"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "%s に対する論理ボリューム"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "下記の論理ボリュームを作成します"
+
+#~ msgid "Delete current content"
+#~ msgstr "現在の内容を全て削除する"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "既存のパーティションを縮小する"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "既存の論理ボリュームを縮小する"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "パーティションを削除する"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "パーティションを削除するかもしれません"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "いくつかのパーティションを削除するかもしれません"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "パーティションを縮小するかもしれません"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "全ての内容を削除する"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "いくつかの既存パーティションを縮小する"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "現在のパーティションを維持する"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "デバイス全体を %s 向けに使用する"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "ファイルシステムはデバイス全体を使用する"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "論理ボリュームを削除します"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "複数の論理ボリュームを削除します"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "いくつかの論理ボリュームを削除するかもしれません"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "論理ボリュームを縮小するかもしれません"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "再利用した論理ボリュームについては縮小しません"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "現在の論理ボリュームを維持します"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "再利用するように設定していない論理ボリュームは削除され、データは失われま"
+#~ "す。"
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "%s に対して既存の論理ボリュームを使用します"
+
+#~ msgid "partition"
+#~ msgstr "パーティション"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "マウントポイントを待機しています"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "マウントポイントの選択または入力"
+
+#~ msgid "Using an existing logical volume"
+#~ msgstr "既存論理ボリュームの使用"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "既存パーティションの使用"
+
+#~ msgid "No user defined yet."
+#~ msgstr "ユーザを設定していません。"
+
+#~ msgid "Create user"
+#~ msgstr "ユーザの作成"
+
+#~ msgid "Used space"
+#~ msgstr "使用済み領域"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "何も論理ボリュームを設定していません"
+
+#~ msgid "Install new system on"
+#~ msgstr "新しいシステムのインストール先"
+
+#~ msgid "An existing disk"
+#~ msgstr "既存のディスク"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "スワップパーティション (%s)"
+
+#~ msgid "The configuration of snapshots"
+#~ msgstr "スナップショットの設定"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "パーティションとファイルシステム"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "パーティションの縮小を許可しません"
+
+#~ msgid "Planned Actions"
+#~ msgstr "処理の計画"
+
+#~ msgid "Software issues"
+#~ msgstr "ソフトウエアの問題"
+
+#, c-format
+#~ msgid "User %s will be created"
+#~ msgstr "ユーザ %s を作成します"
+
+#, c-format
+#~ msgid "%s file system"
+#~ msgstr "%s ファイルシステム"
+
+#, c-format
+#~ msgid "LVM physical volume of %s"
+#~ msgstr "%s の LVM 物理ボリューム"
+
+#, c-format
+#~ msgid "Member of RAID %s"
+#~ msgstr "RAID %s のメンバー"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "%s に新しい論理ボリュームとして"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "%s に新しいパーティションとして"
+
+#~ msgid "Select booting partition"
+#~ msgstr "起動パーティションの選択"

@@ -8581,3 +8581,239 @@ msgstr ""
 
 #~ msgid "Could not authenticate against the server."
 #~ msgstr "Ulamek asesteb mgal aqeddac."
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Serkeb aḍebsi %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Msel aḍebsi %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Seqdec aḍebsi %s i yiḥricen nniḍen"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Seqdec aḍebsi %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Awgelhen yensa"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "Awgelhen yermed s useqdec n tukksa n usekkeṛ TPM"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Awgelhen yermed"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Seqdec TPM (Trusted Platform Module) i tukksa n uwgelhen s wudem awurman "
+#~ "deg yal tanekra"
+
+#~ msgid "Encrypt the system"
+#~ msgstr "Wgelhen anagraw"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "Serkeb RAID %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Aḥric-agi ad yettwaserkeb."
+#~ msgstr[1] "Iḥricen-agi ad ttwaserkben."
+
+#~ msgid "Add or use partition"
+#~ msgstr "Rnu neɣ seqdec aḥric"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "Ulamek aḥerri n tallunt i uḥric usenker akked i %s."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "Tella %d n tigawt uhuddu yettwaheggan ara iḥazen %s"
+#~ msgstr[1] "Llant %d n tigawin uhuddu yettwaheggan ara iḥazen %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Tella %d n tigawt uhuddu yettwaheggan"
+#~ msgstr[1] "Llant %d n tigawin uhuddu yettwaheggan"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Fren aḍebsi"
+
+#, fuzzy
+#~ msgid "Change the device to configure"
+#~ msgstr "Ẓreg umuɣ n yibenk"
+
+#, fuzzy
+#~ msgid "Change the device to install the system"
+#~ msgstr "Fren aḍebsi"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Fren aḍebsi"
+
+#, fuzzy, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s s %d n yiḥricen"
+#~ msgstr[1] "%s s %d n yiḥricen"
+
+#, fuzzy, javascript-format
+#~ msgid "Volume group %s menu"
+#~ msgstr "Err d ilem agraw n ubleɣ LVM %s"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Ibenk ad yettuseqdec sɣur unagraw amaynut."
+
+#, javascript-format
+#~ msgid "The device will be mounted at %s."
+#~ msgstr "Ibenk ad yettwaserkeb ɣer %s."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Ibenk ur yezmir ara ad yettwasenɣes:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "Tawila n usekles d tameɣtut (wali igmaḍ ddaw) maca tesseqdac iferdisen ur "
+#~ "ttwasefraken ara deg ugrudem-agi."
+
+#, fuzzy, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Snulfu-d agraw n ubleɣ LVM %s"
+
+#, fuzzy
+#~ msgid "Add or use logical volume"
+#~ msgstr "Rnu ableɣ ameẓẓul"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Iblaɣen imeẓẓulen i %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Ableɣ-agi ameẓẓul ad d-ttwasnulfu"
+#~ msgstr[1] "Iblaɣen-agi imeẓẓulen ad d-ttwasnulfun"
+
+#~ msgid "Delete current content"
+#~ msgstr "Kkes agbur amiran"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Semẓi iḥricen yellan yakan"
+
+#, fuzzy
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Semẓi iḥricen yellan yakan"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "Yiwen n uḥric ad yettwakkes"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "Ahat yiwen n uḥric yettwakkes"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Kra n yiḥricen zemren ad ilin ttwakksen"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "Ahat yiwen n uḥric yettwasemẓi"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Akk agbur ad yettwakkes"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Yezmer dakken kra n yiḥricen yellan ad ttwasewzlen"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Iḥricen imiranen ad ttwaḥerzen"
+
+#~ msgid "Partitions that are not reused would be resized if needed."
+#~ msgstr ""
+#~ "Iḥricen ur ttwasqedcen ara tikkelt nniḍen ad ttusniflen tiddi ma ilaq."
+
+#, fuzzy
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Akk agbur ad yettwakkes"
+
+#, fuzzy
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Ddeqs n yiḥricen ara yettwakksen"
+
+#, fuzzy
+#~ msgid "A logical volume may be deleted"
+#~ msgstr "Ahat yiwen n uḥric yettwakkes"
+
+#, fuzzy
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Kra n yiḥricen zemren ad ilin ttwakksen"
+
+#, fuzzy
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Msel ableɣ ameẓẓul am"
+
+#, fuzzy
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "Iḥricen yettwasqedcen tikkelt nniḍen ur zmiren ara ad ttwasewzlen"
+
+#, fuzzy
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Iḥricen imiranen ad ttwaḥerzen"
+
+#, fuzzy
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Iḥricen ur yettwasqedcen ara tikkelt nniden ad ttwakksen yerna isefka ad "
+#~ "ruḥen."
+
+#, fuzzy, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "Ableɣ-agi ameẓẓul ad d-ttwasnulfu"
+#~ msgstr[1] "Iblaɣen-agi imeẓẓulen ad d-ttwasnulfun"
+
+#, fuzzy, javascript-format
+#~ msgid "Logical volumes will be used and created for %s"
+#~ msgstr "Iblaɣen imeẓẓulen i %s"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Ibenk yettwawgelhen"
+
+#~ msgid "partition"
+#~ msgstr "aḥric"
+
+#, fuzzy
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Sfeḍ tanqiḍt n userkeb yettwafernen"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Swel ableɣ ameẓẓul"
+
+#~ msgid "Create user"
+#~ msgstr "Snulfu-d aseqdac"
+
+#~ msgid "Use password"
+#~ msgstr "Seqdec awal n uɛeddi"
+
+#~ msgid "Used space"
+#~ msgstr "Tallunt yettwasqedcen"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Iblaɣen imeẓẓulen i %s"
+
+#, fuzzy
+#~ msgid "Default file system for generic logical volume"
+#~ msgstr "Anagraw n yifuyla amezwer i yiblaɣen imeẓẓulen s wudem imcettel"

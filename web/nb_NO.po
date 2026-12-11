@@ -9525,3 +9525,302 @@ msgstr "Loopback"
 
 #~ msgid "Show global options"
 #~ msgstr "Vis globale alternativer"
+
+#, fuzzy, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "%s disk"
+
+#, fuzzy, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "%s disk"
+
+#, fuzzy, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Krymper partisjoner"
+
+#, fuzzy, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "%s disk"
+
+#, fuzzy
+#~ msgid "Encryption is disabled"
+#~ msgstr "Krypteringspassord"
+
+#, fuzzy
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "ved hjelp av TPM opplåsing"
+
+#, fuzzy
+#~ msgid "Encryption is enabled"
+#~ msgstr "Krypteringspassord"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Bruk Trusted Platform Module (TPM) for å dekryptere automatisk ved hver "
+#~ "oppstart"
+
+#, fuzzy, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "Det nåværende filsystemet på %s er valgt for å monteres på %s."
+
+#, fuzzy, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "Den valgte enheten vil bli formatert som %s filsystem."
+
+#, fuzzy
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] "Før du starter installasjonen, må du løse følgende problemer:"
+#~ msgstr[1] "Før du starter installasjonen, må du løse følgende problemer:"
+
+#, fuzzy
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Ingen ytterligere programvare ble valgt."
+#~ msgstr[1] "Ingen ytterligere programvare ble valgt."
+
+#, fuzzy
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "Partisjoner for oppstart vil bli tildelt på installasjonsdisken."
+
+#, fuzzy, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Krymper partisjoner"
+
+#, fuzzy, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "Det er en %d destruktiv handling planlagt"
+#~ msgstr[1] "Det er flere %d destruktive handlinger planlagt"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Det er en %d destruktiv handling planlagt"
+#~ msgstr[1] "Det er flere %d destruktive handlinger planlagt"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Velg hvilken enhet å allokere filsystemet i"
+
+#, fuzzy
+#~ msgid "Change the device to configure"
+#~ msgstr "Velg hva som skal skje med hver partisjon."
+
+#, fuzzy
+#~ msgid "Change the device to install the system"
+#~ msgstr "Enhet for installering av systemet"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Velg hvilken enhet å allokere filsystemet i"
+
+#, fuzzy, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%1$s root partisjon (%2$s)"
+#~ msgstr[1] "%1$s root partisjon (%2$s)"
+
+#, fuzzy
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Den valgte enheten vil bli formatert som %s filsystem."
+
+#, fuzzy
+#~ msgid "Edit volume group"
+#~ msgstr "En ny LVM volumgruppe"
+
+#, fuzzy, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "En ny LVM volumgruppe"
+
+#, fuzzy, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Opprett en LVM Volumgruppe"
+
+#, fuzzy
+#~ msgid "Add or use logical volume"
+#~ msgstr "Logiske volum på system LVM"
+
+#, fuzzy, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Logiske volum på system LVM"
+
+#, fuzzy
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Ingen ytterligere programvare ble valgt."
+#~ msgstr[1] "Ingen ytterligere programvare ble valgt."
+
+#~ msgid "Delete current content"
+#~ msgstr "Slett gjeldende innhold"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Krymp eksisterende partisjoner"
+
+#, fuzzy
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Krymp eksisterende partisjoner"
+
+#, fuzzy
+#~ msgid "A partition will be deleted"
+#~ msgstr "%d partisjonen vil bli krympet"
+
+#, fuzzy
+#~ msgid "A partition may be deleted"
+#~ msgstr "Innholdet kan bli slettet"
+
+#, fuzzy
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Innholdet kan bli slettet"
+
+#, fuzzy
+#~ msgid "A partition may be shrunk"
+#~ msgstr "%d partisjonen vil bli krympet"
+
+#, fuzzy
+#~ msgid "All content will be deleted"
+#~ msgstr "Innholdet kan bli slettet"
+
+#, fuzzy
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Krymp eksisterende partisjoner"
+
+#, fuzzy
+#~ msgid "Current partitions will be kept"
+#~ msgstr "%d partisjonen vil bli krympet"
+
+#, fuzzy, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "Den valgte enheten vil bli formatert som %s filsystem."
+
+#, fuzzy
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Filsystemet er allokert på enheten %s."
+
+#, fuzzy
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Innholdet kan bli slettet"
+
+#, fuzzy
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Innholdet kan bli slettet"
+
+#, fuzzy
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Innholdet kan bli slettet"
+
+#, fuzzy
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Logiske volum på system LVM"
+
+#, fuzzy
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "%d partisjonen vil bli krympet"
+
+#, fuzzy
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Innholdet kan bli slettet"
+
+#, fuzzy
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Alle partisjoner vil bli fjernet og alle data på diskene vil gå tapt."
+
+#, fuzzy, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "%d partisjonen vil bli krympet"
+#~ msgstr[1] "%d partisjonen vil bli krympet"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Kryptert Enhet"
+
+#, fuzzy
+#~ msgid "partition"
+#~ msgstr "Partisjon på %s"
+
+#, fuzzy
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Venter på progresjons rapport"
+
+#, fuzzy
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Tabell med monteringspunkter"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Krymp eksisterende partisjoner"
+
+#, fuzzy
+#~ msgid "Default file system for generic logical volume"
+#~ msgstr "Filsystemer opprettes som nye partisjoner på %s"
+
+#, fuzzy
+#~ msgid "Using an existing partition"
+#~ msgstr "Krymp eksisterende partisjoner"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Ingen bruker definert ennå."
+
+#~ msgid "Create user"
+#~ msgstr "Opprett bruker"
+
+#, fuzzy
+#~ msgid "Used space"
+#~ msgstr "Ubrukt plass"
+
+#, fuzzy
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Ingen bruker definert ennå."
+
+#~ msgid "Install new system on"
+#~ msgstr "Installer nytt system på"
+
+#~ msgid "An existing disk"
+#~ msgstr "En eksisterende disk"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Swap partisjon (%s)"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "Partisjoner og filsystemer"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "Krymping av partisjoner er ikke tillatt"
+
+#~ msgid "Planned Actions"
+#~ msgstr "Planlagt Handlinger"
+
+#, c-format
+#~ msgid "Add %s file system"
+#~ msgstr "Legg til %s filsystemet"
+
+#~ msgid ""
+#~ "A new volume group will be allocated in the selected disk and the file "
+#~ "system will be created as a logical volume."
+#~ msgstr ""
+#~ "En ny volumgruppe vil bli allokert på den valgte disken og filsystemet "
+#~ "vil bli opprettet som et logisk volum."
+
+#~ msgid "Set a root password"
+#~ msgstr "Sett et root passord"
+
+#~ msgid "Software issues"
+#~ msgstr "Programvare problemer"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Logiske volum på system LVM"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Opprett en ny partisjon"
+
+#~ msgid "Select booting partition"
+#~ msgstr "Velg oppstartspartisjon"

@@ -9044,3 +9044,277 @@ msgstr "მარყუჟი"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "დასამატებლად დააჭირეთ Enter-ს, ან Tab-ს"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "%s დისკის მიმაგრება"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "დისკის %s დაფორმატება"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "%s-ის გამოყენება დამატებითი დანაყოფებისთვის"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "%s-ის გამოყენება"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "დაშიფვრა გათიშულია"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "დაშიფვრა ჩართულია TPM განბლოკვის გამოყენებით"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "დაშიფვრა ჩართულია"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Trusted Platform Module-ის (TPM) გამოყენება ავტომატურად გაშიფვრისთვის "
+#~ "თითოეული ჩატვირთვისას"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "მიმდინარე ფაილური სისტემა მიმაგრდება წერტილზე %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "მოწყობილობა დაფორმატდება, როგორც %1$s და მიმაგრდება წერტილზე %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] ""
+#~ "კონფიგურაცია უნდა შეცვალოთ ისე, რომ გადაწყვიტოთ შემდეგი პრობლემა:"
+#~ msgstr[1] ""
+#~ "კონფიგურაცია უნდა შეცვალოთ ისე, რომ გადაწყვიტოთ შემდეგი პრობლემები:"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "მიმაგრდება შემდეგი დანაყოფი."
+#~ msgstr[1] "მიმაგრდება შემდეგი დანაყოფები."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "დანაყოფები \"სისტემისთვის\" საჭიროებისამებრ შეიქმნება."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "პარამეტრები დანაყოფისთვის %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr ""
+#~ "ჩამტვირთავი დანაყოფისთვის და %s-ისთვის ადგილის გამოყოფა შეუძლებელია."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "დაგეგმილია %d დამანგრეველი ქმედება, რომელიც ეხება %s-ს"
+#~ msgstr[1] "დაგეგმილია %d დამანგრეველი ქმედება რომელიც ეხება %s-ს"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "დაგეგმილია %d გამანადგურებელი ქმედება"
+#~ msgstr[1] "დაგეგმილია %d გამანადგურებელი ქმედება"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "მოწყობილობის შეცვლა, რომ დაფორმატდეს, როგორც %s"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "შეცვალეთ დისკი მოსარგებად"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "შეცვალეთ მოწყობილობა სისტემის დასაყენებლად"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "შეცვალეთ დისკი %s-ის შესაქმნელად"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s შეიქმნება, როგორც დანაყოფი"
+#~ msgstr[1] "%s შეიქმნება, როგორც დანაყოფი"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "მოწყობილობა გამოყენებული იქნება ახალი სისტემის მიერ."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "მოწყობილობის დაპატარავება შეუძლებელია:"
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "დააფორმატეთ მთელი მოწყობილობა და მიამაგრეთ არსებული ფაილური სისტემა"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "პარამეტრების და ფიზიკური ტომების შეცვლა"
+
+#~ msgid "Edit volume group"
+#~ msgstr "ტომების ჯგუფის ჩასწორება"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "ტომების ჯგუფი %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "LVM-ის ტომების ჯგუფის %s გამოყენება"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "ლოგიკური ტომის დამატება, ან გამოყენება"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "ლოგიკური ტომები %s-სთვის"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "შეიქმნება შემდეგი ლოგიკური ტომი"
+#~ msgstr[1] "შეიქმნება შემდეგი ლოგიკური ტომები"
+
+#~ msgid "Delete current content"
+#~ msgstr "მიმდინარე შემცველობის წაშლა"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "არსებული დანაყოფების დაპატარავება"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "არსებული ლოგიკური ტომების დაპატარავება"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "დანაყოფი წაიშლება"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "დანაყოფი შეიძლება წაიშალოს"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "ზოგიერთი დანაყოფი შეიძლება წაიშალოს"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "დანაყოფი შეიძლება შემცირდეს"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "შემცველობა სრულად წაიშლება"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "ზოგიერთი არსებული დანაყოფი, შეიძლება, დაპატარავდეს"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "არსებული დანაყოფები შენარჩუნდება"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "%s-სთვის გამოყენებული იქნება მთლიანი მოწყობილობა"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "ფაილური სისტემა მთელი მოწყობილობისთვის იქნება გამოყენებული"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "წაიშლება ლოგიკური ტომი"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "წაიშლება რამდენიმე ლოგიკური ტომი"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "შეიძლება წაიშალოს რამდენიმე ლოგიკური ტომი"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "ლოგიკური ტომი, შეიძლება, დაპატარავდეს"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "თავიდან გამოყენებული დანაყოფები არ დაპატარავდება"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "არსებული ლოგიკური ტომები შენარჩუნდება"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "ლოგიკური ტომები, რომლებიც არ გამოიყენება თავიდან, წაიშლება და ზედ "
+#~ "არსებული მონაცემები დაიკარგება."
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "არსებული ლოგიკური ტომი იქნება გამოყენებული %s-სთვის"
+#~ msgstr[1] "არსებული ლოგიკური ტომები იქნება გამოყენებული %s-სთვის"
+
+#, javascript-format
+#~ msgid "Logical volumes will be used and created for %s"
+#~ msgstr ""
+#~ "ლოგიკური ტომები, რომლებიც გამოყენებული და შექმნილი იქნება '%s'-სთვის"
+
+#~ msgid "partition"
+#~ msgstr "დანაყოფი"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "მიმაგრების წერტილის მოლოდინი"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "აირჩიეთ, ან შეიყვანეთ მიმაგრების წერტილი"
+
+#~ msgid "Using an existing logical volume"
+#~ msgstr "გამოიყენება არსებული ლოგიკური ტომი"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "არსებული დანაყოფის გამოყენება"
+
+#~ msgid "No user defined yet."
+#~ msgstr "მომხმარებელი ჯერ აღწერილი არაა."
+
+#~ msgid "Create user"
+#~ msgstr "მომხმარებლის შექმნა"
+
+#~ msgid "Used space"
+#~ msgstr "გამოყენებული ადგილი"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "ლოგიკური ტომები ჯერ აღწერილი არაა"
+
+#~ msgid "Install new system on"
+#~ msgstr "ახალი სისტემის დაყენება დისკზე"
+
+#~ msgid "An existing disk"
+#~ msgstr "არსებული დისკი"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "სვოპის დანაყოფი (%s)"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "დანაყოფები და ფაილური სისტემები"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "დანაყოფების დაპატარავება დაშვებული არაა"
+
+#~ msgid "Planned Actions"
+#~ msgstr "დაგეგმილი ქმედებები"
+
+#, c-format
+#~ msgid "Add %s file system"
+#~ msgstr "%s ფაილური სისტემის დამატება"
+
+#~ msgid "Software issues"
+#~ msgstr "პროგრამული პრობლემები"
+
+#, fuzzy, c-format
+#~ msgid "Member of RAID %s"
+#~ msgstr "წევრები: %s"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "როგორც ახალი ლოგიკური ტომი %s-ზე"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "როგორც ახალი დანაყოფი %s-ზე"
+
+#~ msgid "Select booting partition"
+#~ msgstr "აირჩიეთ ჩატვირთვადი დანაყოფი"

@@ -9085,3 +9085,260 @@ msgstr "Silmukkalaite"
 
 #~ msgid "Choose device to bind by name"
 #~ msgstr "Valitse laite joka sidotaan nimellä"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Liitä levy %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Alusta levy %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Käytä levyä %s llisäosioihin"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Käytä levyä %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Salaus on pois päältä"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "Salaus on käytössä käyttäen TPM-avausta"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Salaus on käytössä"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Käytä Trusted Platform Module (TPM) -moduulia salauksen purkamiseen "
+#~ "automaattisesti jokaisen käynnistyksen yhteydessä"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "Nykyinen tiedostojärjestelmä liitetään liitospisteeseen %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr ""
+#~ "Laite alustetaan %1$s-tiedostojärjestelmällä ja liitetään "
+#~ "liitospisteeseen %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] "Määritystä on mukautettava seuraavan ongelman ratkaisemiseksi:"
+#~ msgstr[1] "Määritystä on mukautettava seuraavien ongelmien ratkaisemiseksi:"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "Liitä RAID %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Seuraava osio liitetään."
+#~ msgstr[1] "Seuraavat osiot liitetään."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "Tarvittaessa luodaan ”järjestelmän” isännöintiin tarvittavat osiot."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Osion %s valinnat"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr ""
+#~ "Käynnistysosiolle ja liitospisteelle %s ei ole mahdollista varata tilaa."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "%d tietoja tuhoava toimenpide suunniteltu kohteeseen %s"
+#~ msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu kohteeseen %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "%d tietoja tuhoava toimenpide suunniteltu"
+#~ msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Vaihda laite, joka alustetaan liitospisteeksi ”%s”"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "Vaihda määritettävä laite"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "Vaihda laite, johon järjestelmä asennetaan"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Vaihda laite, jolle luodaan %s"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s luodaan osiona"
+#~ msgstr[1] "%s luodaan osioina"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Uusi järjestelmä käyttää tätä laitetta."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Laitetta ei voi pienentää:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "Tallennustilan määritys on kelvollinen (katso tulos alta), mutta se "
+#~ "käyttää elementtejä, joita tämä liitäntä ei tue."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "Alusta koko laite tai liitä olemassa oleva tiedostojärjestelmä"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Muuta asetuksia ja fyysisiä taltioita"
+
+#~ msgid "Edit volume group"
+#~ msgstr "Muokkaa taltioryhmiä"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Taltioryhmä %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Käytä LVM-taltioryhmää %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "Lisää tai käytä loogista taltiota"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Loogiset taltiot kohteelle %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Seuraava looginen taltio luodaan"
+#~ msgstr[1] "Seuraavat loogiset taltiot luodaan"
+
+#~ msgid "Delete current content"
+#~ msgstr "Poista nykyinen sisältö"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Pienennä olemassa olevia osioita"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Pienennä olemassa olevia loogisia taltioita"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "Osio poistetaan"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "Osio saatetaan poistaa"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Joitain osioita saatetaan poistaa"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "Osiota saatetaan pienentää"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Kaikki sisältö poistetaan"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Joitain olemassa olevia osioita saatetaan pienentää"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Nykyiset osiot säilytetään"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "Koko laitetta käytetään kohteelle %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Tiedostojärjestelmää käytetään koko laitteelle"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Looginen taltio poistetaan"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Useita loogisia taltioita poistetaan"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Joitain loogisia taltioita saatetaan poistaa"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Looginen taltio saatetaan pienentää"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "Uudelleenkäytettyjä loogisia taltioita ei pienennetä"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Nykyiset loogiset taltiot säilytetään"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Loogiset taltiot, joita ei uudelleenkäytetä, poistetaan ja niiden tiedot "
+#~ "menetetään."
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "Käytetään olemassa olevaa loogista taltiota kohteelle %s"
+#~ msgstr[1] "Käytetään oemassa olevia loogisia taltioita kohteelle %s"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Salattu laite"
+
+#~ msgid "partition"
+#~ msgstr "osio"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Odotetaan liitoskohtaa"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Valitse tai syötä liitoskohta"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Käytä olemassa olevaa osioita"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "Käytä olemassa olevaa osioita"
+
+#~ msgid "There are not usable partitions"
+#~ msgstr "Käytettävissä olevia osioita ei ole"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Käyttäjää ei ole vielä määritetty."
+
+#~ msgid "Create user"
+#~ msgstr "Luo käyttäjä"
+
+#~ msgid "Used space"
+#~ msgstr "Käytetty tila"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Loogisia taltioita ei ole vielä määritetty"
+
+#~ msgid "Installing the system, please wait..."
+#~ msgstr "Asennetaan järjestelmää, ole hyvä ja odota..."
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Loogiset taltiot kohteelle %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Uutena osiona kohteelle %s"

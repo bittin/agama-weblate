@@ -7520,3 +7520,31 @@ msgstr ""
 #, fuzzy, javascript-format
 #~ msgid "Currently selected %s"
 #~ msgstr "Продолжи"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Сокриј детали"
+
+#, fuzzy
+#~ msgid "Change volume group menu"
+#~ msgstr "Промени продукт"
+
+#, fuzzy
+#~ msgid "Add or use logical volume"
+#~ msgstr "Конфигуриран само за инсталација"
+
+#, fuzzy
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Конфигуриран само за инсталација"
+
+#, fuzzy
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Конфигуриран само за инсталација"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Конфигуриран само за инсталација"
+
+#, fuzzy
+#~ msgid "Install new system on"
+#~ msgstr "Инсталирањето заврши"

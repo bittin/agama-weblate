@@ -9778,3 +9778,296 @@ msgstr "Loopback"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "Enter of Tab om toe te voegen"
+
+#, fuzzy, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "%s schijf"
+
+#, fuzzy, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "%s schijf"
+
+#, fuzzy, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "%s met %d partities"
+
+#, fuzzy, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "%s schijf"
+
+#, fuzzy
+#~ msgid "Encryption is disabled"
+#~ msgstr "Encryptie wachtwoord"
+
+#, fuzzy
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "TPM-ontgrendeling gebruiken"
+
+#, fuzzy
+#~ msgid "Encryption is enabled"
+#~ msgstr "Encryptie instellingen"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Gebruik de Trusted Platform Module (TPM) om automatisch te ontsleutelen "
+#~ "bij het opstarten"
+
+#, fuzzy
+#~ msgid "The device will be mounted"
+#~ msgstr "Het apparaat kan niet gekrompen worden:"
+
+#, fuzzy, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr ""
+#~ "Het huidige bestandssysteem op %s is geselecteerd om te worden gekoppeld "
+#~ "aan %s."
+
+#, fuzzy
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] ""
+#~ "Voordat het starten van de installatie, moeten de volgende problemen zijn "
+#~ "opgelost:"
+#~ msgstr[1] ""
+#~ "Voordat het starten van de installatie, moeten de volgende problemen zijn "
+#~ "opgelost:"
+
+#, fuzzy, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "Leden: %s"
+
+#, fuzzy
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Er werd geen extra software geselecteerd."
+#~ msgstr[1] "Er werd geen extra software geselecteerd."
+
+#, fuzzy
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "Opstart partities worden toegewezen aan de installatie disk."
+
+#, fuzzy, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "%s met %d partities"
+
+#, fuzzy, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "%s met %d partities"
+#~ msgstr[1] "%s met %d partities"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Exacte grootte voor het bestandssysteem."
+
+#, fuzzy
+#~ msgid "Change the device to configure"
+#~ msgstr "taal"
+
+#, fuzzy
+#~ msgid "Change the device to install the system"
+#~ msgstr "Exacte grootte voor het bestandssysteem."
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Exacte grootte voor het bestandssysteem."
+
+#, fuzzy, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s met %d partities"
+#~ msgstr[1] "%s met %d partities"
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Het apparaat kan niet gekrompen worden:"
+
+#, fuzzy
+#~ msgid "Edit volume group"
+#~ msgstr "Een nieuwe LVM Volume Group"
+
+#, fuzzy, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Een nieuwe LVM Volume Group"
+
+#, fuzzy, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Een nieuwe LVM Volume Group"
+
+#, fuzzy
+#~ msgid "Add or use logical volume"
+#~ msgstr "logisch volume"
+
+#, fuzzy, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "logisch volume"
+
+#, fuzzy
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Er werd geen extra software geselecteerd."
+#~ msgstr[1] "Er werd geen extra software geselecteerd."
+
+#~ msgid "Delete current content"
+#~ msgstr "Verwijder de huidige inhoud"
+
+#, fuzzy
+#~ msgid "Shrink existing partitions"
+#~ msgstr "%s met %d partities"
+
+#, fuzzy
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "%s met %d partities"
+
+#, fuzzy
+#~ msgid "A partition will be deleted"
+#~ msgstr "partitie"
+
+#, fuzzy
+#~ msgid "A partition may be deleted"
+#~ msgstr "De inhoud kan worden verwijderd"
+
+#, fuzzy
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "De inhoud kan worden verwijderd"
+
+#, fuzzy
+#~ msgid "A partition may be shrunk"
+#~ msgstr "partitie"
+
+#, fuzzy
+#~ msgid "All content will be deleted"
+#~ msgstr "De inhoud kan worden verwijderd"
+
+#, fuzzy
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "%s met %d partities"
+
+#, fuzzy
+#~ msgid "Current partitions will be kept"
+#~ msgstr "partitie"
+
+#, fuzzy
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Het bestandssysteem is toegewezen aan apparaat %s."
+
+#, fuzzy
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "De inhoud kan worden verwijderd"
+
+#, fuzzy
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "De inhoud kan worden verwijderd"
+
+#, fuzzy
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "De inhoud kan worden verwijderd"
+
+#, fuzzy
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "logisch volume"
+
+#, fuzzy
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "partitie"
+
+#, fuzzy
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "De inhoud kan worden verwijderd"
+
+#, fuzzy
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Alle partities worden verwijderd en de gegevens op de schijven zal "
+#~ "verloren gaan."
+
+#, fuzzy, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "partitie"
+#~ msgstr[1] "partitie"
+
+#, fuzzy, javascript-format
+#~ msgid "Logical volumes will be used and created for %s"
+#~ msgstr "Gebruiker %s zal worden aangemaakt"
+
+#~ msgid "partition"
+#~ msgstr "partitie"
+
+#, fuzzy
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Wacht op voortgangs rapport"
+
+#, fuzzy
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Tabel met koppelpunten"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "%s met %d partities"
+
+#, fuzzy
+#~ msgid "Default file system for generic logical volume"
+#~ msgstr "Bestandssystemen gecreëerd als nieuwe partities op %s"
+
+#, fuzzy
+#~ msgid "Using an existing partition"
+#~ msgstr "%s met %d partities"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Nog geen gebruiker gedefinieerd."
+
+#~ msgid "Create user"
+#~ msgstr "Gebruiker aanmaken"
+
+#, fuzzy
+#~ msgid "Used space"
+#~ msgstr "Lees zFCP apparaten"
+
+#, fuzzy
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Nog geen gebruiker gedefinieerd"
+
+#, fuzzy
+#~ msgid "Install new system on"
+#~ msgstr "Installatie opties"
+
+#~ msgid "An existing disk"
+#~ msgstr "Een bestaande disk"
+
+#, fuzzy, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Partitie informatie"
+
+#, fuzzy
+#~ msgid "Partitions and file systems"
+#~ msgstr "Exacte grootte voor het bestandssysteem."
+
+#, fuzzy
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "%s met %d partities"
+
+#~ msgid "Planned Actions"
+#~ msgstr "Geplande acties"
+
+#~ msgid "Software issues"
+#~ msgstr "Software problemen"
+
+#, fuzzy, c-format
+#~ msgid "%s file system"
+#~ msgstr "Voeg bestandssysteem toe"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "logisch volume"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "taal"
+
+#~ msgid "Select booting partition"
+#~ msgstr "Selecteer de opstart partitie"

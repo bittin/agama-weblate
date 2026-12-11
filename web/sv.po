@@ -10309,3 +10309,292 @@ msgstr "Loopback"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "Enter eller Tabb för att lägga till"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Montera disk %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Formatera disk %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Använd disk %s för ytterligare partitioner"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Använd disk %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Kryptering är inaktiverat"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "Kryptering är aktiverad med TPM-upplåsning"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Kryptering är aktiverat"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Använd Trusted Platform Module (TPM) för att dekryptera automatiskt vid "
+#~ "varje uppstart"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "Det nuvarande filsystemet kommer att monteras på %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "Enheten kommer att formateras som %1$s och monteras på %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] "Konfigurationen måste anpassas för att åtgärda följande problem:"
+#~ msgstr[1] ""
+#~ "Konfigurationen måste anpassas för att åtgärda dessa följande problem:"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Följande partition kommer att monteras."
+#~ msgstr[1] "Följande partitioner kommer att monteras."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr ""
+#~ "Partitioner för att vara värd för \"systemet\" kommer att skapas vid "
+#~ "behov."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Alternativ för partition %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr ""
+#~ "Det går inte att allokera utrymme för uppstartspartitionen och för %s."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "Det finns %d planerade destruktiva åtgärder som påverkar %s"
+#~ msgstr[1] ""
+#~ "Det finns flera %d planerade destruktiva åtgärder som påverkar %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Det finns en %d destruktiv åtgärd planerad"
+#~ msgstr[1] "Det finns flera %d destruktiva åtgärder planerade"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Ändra enheten till formatet %s"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "Ändra enhet som ska konfigureras"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "Ändra enhet för att installera systemet"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Ändra enhet för att skapa %s"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s kommer att skapas som en partition"
+#~ msgstr[1] "%s kommer att skapa partitioner på"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Enheten kommer att användas av det nya systemet."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Enheten kan inte krympas:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "Lagringskonfigurationen är giltig (se resultat nedan) men använder "
+#~ "element som inte stöds av detta gränssnitt."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "Formatera hela enheten eller montera ett befintligt filsystem"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Modifiera inställningar och fysiska volymer"
+
+#~ msgid "Edit volume group"
+#~ msgstr "Redigera volymgrupp"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Volymgrupp %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Använd LVM volymgrupp %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "Lägg till eller använd logisk volym"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Logiska volymer för %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Följande logiska volym kommer att skapas"
+#~ msgstr[1] "Följande logiska volymer kommer också att skapas"
+
+#~ msgid "Delete current content"
+#~ msgstr "Radera nuvarande innehåll"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Krymp existerande partitioner"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Krymp existerande logiska volymer"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "En partition kommer att raderas"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "En partition kan tas bort"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Vissa partitioner kan tas bort"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "En partition kan krympas"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Allt innehåll kommer att raderas"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Vissa befintliga partitioner kan krympas"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Nuvarande partitioner kommer att behållas"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "Hela enheten kommer att användas för %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Ett filsystem kommer att användas för hela enheten"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "En logiska volym kommer att raderas"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Flera logiska volymer kommer att raderas"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Vissa logiska volymer kan komma att raderas"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "En logisk volym kan komma att krympas"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "Återanvända logiska volymer kommer inte att krympas"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Nuvarande logiska volymer kommer att behållas"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Logiska volymer som inte återanvänds kommer att tas bort och den "
+#~ "informationen kommer att gå förlorad."
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "En existerande logisk volym kommer att användas för %s"
+#~ msgstr[1] "Flera existerande logiska volymer kommer att användas för %s"
+
+#~ msgid "partition"
+#~ msgstr "partition"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Väntar på en monteringspunkt"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Välj eller ange en monteringspunkt"
+
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Använd en befintlig logisk volym"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "Använd en befintlig partition"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Ingen användare definierad ännu."
+
+#~ msgid "Create user"
+#~ msgstr "Skapa användare"
+
+#~ msgid "Used space"
+#~ msgstr "Använt utrymme"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Inga logiska volymer är definierade ännu"
+
+#~ msgid "Install new system on"
+#~ msgstr "Installera nytt system på"
+
+#~ msgid "An existing disk"
+#~ msgstr "En existerande disk"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Swap partition (%s)"
+
+#~ msgid "The configuration of snapshots"
+#~ msgstr "Konfigurationen för ögonblicksavbilder"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "Partitioner och filsystem"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "Att krympa partitioner är inte tillåtet"
+
+#~ msgid "Planned Actions"
+#~ msgstr "Planerade åtgärder"
+
+#~ msgid "Software issues"
+#~ msgstr "Programvaruproblem"
+
+#, c-format
+#~ msgid "User %s will be created"
+#~ msgstr "Användare %s kommer att skapas"
+
+#, c-format
+#~ msgid "%s file system"
+#~ msgstr "%s filsystem"
+
+#, c-format
+#~ msgid "LVM physical volume of %s"
+#~ msgstr "LVM fysisk volym av %s"
+
+#, c-format
+#~ msgid "Member of RAID %s"
+#~ msgstr "Medlem av RAID %s"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Som en ny logisk volym på %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Som en ny partition på %s"
+
+#~ msgid "Select booting partition"
+#~ msgstr "Välj uppstartspartition"

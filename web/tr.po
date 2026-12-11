@@ -9936,3 +9936,302 @@ msgstr "Geri döngü"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "Eklemek için Enter veya Tab tuşuna basın"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "%s diski bağla"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "%s diski biçimlendir"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Ek bölümler için %s diskini kullan"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "%s diskini kullan"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Şifreleme devre dışı bırakıldı"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "Şifreleme, TPM kilidini açma kullanılarak etkinleştirildi"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Şifreleme etkinleştirildi"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Her önyüklemede kendiliğinden şifre çözümü için Güvenilir Platform "
+#~ "Modülünü (TPM) kullan"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "Mevcut dosya sistemi %s konumuna bağlanacak"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "Aygıt %1$s olarak biçimlendirilecek ve %2$s'ye bağlanacak"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] ""
+#~ "Kuruluma başlamadan önce aşağıdaki sorunu gidermeniz gerekmektedir:"
+#~ msgstr[1] ""
+#~ "Kuruluma başlamadan önce aşağıdaki sorunları gidermeniz gerekmektedir:"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "RAID %s'yi Bağla"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Aşağıdaki bölüm bağlanacak."
+#~ msgstr[1] "Aşağıdaki bölümler bağlanacak."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "\"Sistem\"i barındırmak için gerekirse bölümler oluşturulacaktır."
+
+#, fuzzy, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "%s bölümü kullanılıyor"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "Önyükleme bölümü ve %s için alan ayırmak olanaksız."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "%d planlanan yıkım askiyonu %s'i etkiliyor"
+#~ msgstr[1] "%d planlanan yıkım askiyonları %s'i etkiliyor"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "yıkıcı %d eylemi planlandı"
+#~ msgstr[1] "yıkıcı %d eylemleri planlandı"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "%s olarak biçimlendirilecek disk seç"
+
+#, fuzzy
+#~ msgid "Change the device to configure"
+#~ msgstr "Yapılandırılacak disk seç"
+
+#, fuzzy
+#~ msgid "Change the device to install the system"
+#~ msgstr "Sistemi kurmak için disk seç"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "%s oluşturmak için disk seç"
+
+#, fuzzy, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%1$s bölümü (%2$s) olarak oluşturulacak"
+#~ msgstr[1] "%1$s bölümleri (%2$s) olarak oluşturulacak"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Cihaz yeni sistemde kullanılacak."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Cihaz daraltılamaz:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "Depolama yapılandırması geçerli (aşağıdaki sonucu görün) ancak bu arayüz "
+#~ "tarafından desteklenmeyen öğeler kullanıyor."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "Tüm cihazı biçimlendirin veya mevcut bir dosya sistemini bağlayın"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Ayarları ve fiziksel birimleri değiştirin"
+
+#~ msgid "Edit volume group"
+#~ msgstr "Birim grubunu düzenle"
+
+#, fuzzy, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Boş LVM birim grubu %s"
+
+#, fuzzy, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "LVM birim grubu %s'yi oluştur"
+
+#, fuzzy
+#~ msgid "Add or use logical volume"
+#~ msgstr "Mantıksal birim ekle"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "%s için mantıksal birimler"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Aşağıdaki mantıksal birim oluşturulacak"
+#~ msgstr[1] "Aşağıdaki mantıksal birimler oluşturulacak"
+
+#~ msgid "Delete current content"
+#~ msgstr "Mevcut içeriği sil"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Mevcut bölümleri küçült"
+
+#, fuzzy
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Mevcut bölümleri küçült"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "Bir bölüm silinecek"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "Bir bölüm silinebilir"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Bazı bölümler silinebilir"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "Bir bölüm küçültülebilir"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Tüm içerik silinecek"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Mevcut bazı bölümler küçültülebilir"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Mevcut bölümler korunacaktır"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "Tüm cihaz %s için kullanılacak"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Tüm cihaz için bir dosya sistemi kullanılacak"
+
+#, fuzzy
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Mantıksal birimde silinecek"
+
+#, fuzzy
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Mantıksal birimde silinecek"
+
+#, fuzzy
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Mantıksal birimde silinecek"
+
+#, fuzzy
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Mantıksal birimi şu şekilde biçimlendir"
+
+#, fuzzy
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "Yeniden kullanılan bölümler küçültülmeyecektir"
+
+#, fuzzy
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Mantıksal birimde silinecek"
+
+#, fuzzy
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Tekrar kullanılmayan bölümler kaldırılacak ve bu veriler kaybolacaktır."
+
+#, fuzzy, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "Mevcut bölüm %s için kullanılacak"
+#~ msgstr[1] "Mevcut bölümler %s için kullanılacak"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Şifrelenmiş Aygıt"
+
+#~ msgid "partition"
+#~ msgstr "bölümleme"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Bir bağlama noktası bekleniyor"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Bir bağlama noktası seçin veya girin"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Mevcut bir bölümü kullan"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "Mevcut bir bölümü kullan"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Henüz kullanıcı tanımlı değil."
+
+#~ msgid "Create user"
+#~ msgstr "Kullanıcı oluştur"
+
+#~ msgid "Used space"
+#~ msgstr "Kullanılan alan"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Henüz mantıksal birimler tanımlanmadı"
+
+#~ msgid "Install new system on"
+#~ msgstr "Yeni sistemi buraya kur"
+
+#~ msgid "An existing disk"
+#~ msgstr "Mevcut bir disk"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Takas bölümü (%s)"
+
+#~ msgid "The configuration of snapshots"
+#~ msgstr "Anlık imajların yapılandırılması"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "Bölümler ve dosya sistemleri"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "Bölümlerin küçültülmesine izin verilmez"
+
+#~ msgid "Planned Actions"
+#~ msgstr "Planlanan Eylemler"
+
+#, c-format
+#~ msgid "Add %s file system"
+#~ msgstr "%s dosya sistemini ekle"
+
+#~ msgid ""
+#~ "A new volume group will be allocated in the selected disk and the file "
+#~ "system will be created as a logical volume."
+#~ msgstr ""
+#~ "Seçilen diskte yeni bir birim grubu tahsis edilecek ve dosya sistemi "
+#~ "mantıksal birim olarak oluşturulacaktır."
+
+#~ msgid "Software issues"
+#~ msgstr "Yazılım sorunları"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "%s için mantıksal birimler"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "%s üzerinde yeni bir bölüm olarak"
+
+#~ msgid "Select booting partition"
+#~ msgstr "Önyükleme bölümünü seçin"

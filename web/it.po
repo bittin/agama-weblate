@@ -9397,3 +9397,262 @@ msgstr "Loopback"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "Invio o Tab per aggiungere"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Monta disco %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Formatta disco %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Usa il disco %s per le partizioni aggiuntive"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Usa il dico %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Cifratura disabilitata"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "La cifratura viene abilitata mediante l'uso dello sblocco TPM"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Cifratura abilitata"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Usa il modulo TPM (Trusted Platform Module) per decifrare automaticamente "
+#~ "a ogni avvio"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "L'attuale file system sarà montato in %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "Il dispositivo sarà formattato come %1$s e montato in %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] ""
+#~ "La configurazione deve essere adattata per risolvere il seguente problema:"
+#~ msgstr[1] ""
+#~ "La configurazione deve essere adattata per risolvere i seguenti problemi:"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "Monta RAID %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "La partizione seguente sarà montata."
+#~ msgstr[1] "Le partizioni seguenti saranno montate."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr ""
+#~ "Se necessario, verranno create partizioni per ospitare il \"sistema."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Opzioni per la partizione %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "Impossibile allocare spazioni per la partizione di avvio e %s."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "Esiste %d azione distruttiva pianificata che interessa %s"
+#~ msgstr[1] "Esistono %d azioni distruttive pianificate che interessano %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Esiste %d azione distruttiva pianificata"
+#~ msgstr[1] "Esistono %d azioni distruttive pianificate"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Cambiare il dispositivo da formattare come %s"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "Cambiare il dispositivo da configurare"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "Cambiare il dispositivo su cui installare il sistema"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Cambiare il dispositivo per creare %s"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s sarà creato come partizione"
+#~ msgstr[1] "%s saranno creati come partizioni"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Il dispositivi verrà utilizzato dal nuovo sistema."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Impossibile ridurre il dispositivo:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "La configurazione di memorizzazione è valida (vedere i risultati sotto), "
+#~ "ma utilizza elementi non supportati da questa interfaccia."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "Formatta l'intero dispositivo o monta un file system esistente"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Modifica impostazioni e volumi fisici"
+
+#~ msgid "Edit volume group"
+#~ msgstr "Modifica gruppo di volumi"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Gruppo di volumi %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Usa gruppo di volumi LVM %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "Aggiungi o usa volume logico"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Volumi logici per %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Sarà creato il seguente volume logico"
+#~ msgstr[1] "Saranno creati i seguenti volumi logici"
+
+#~ msgid "Delete current content"
+#~ msgstr "Elimina contenuti attuali"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Riduci partizioni esistenti"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Comprimi i volumi logici esistenti"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "Una partizione verrà eliminata"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "Una partizione potrebbe essere eliminata"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Alcune partizioni potrebbero essere eliminate"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "Una partizione potrebbe essere ridotta"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Tutti i contenuti saranno eliminati"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Alcune partizioni esistenti potrebbero essere ridotte"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Le attuali partizioni saranno mantenute"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "L'intero dispositivo verrà utilizzato per %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Verrà utilizzato un file system per l'intero dispositivo"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Un volume logico sarà eliminato"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Diversi volumi logici saranno eliminati"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Alcuni volumi logici potrebbero essere eliminati"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Un volume logico potrebbe essere compresso"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "I volumi logici riutilizzati non saranno compressi"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "I volumi logici attuali saranno mantenuti"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "I volumi logici non riutilizzati saranno rimossi e i dati andranno persi."
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "Sarà utilizzato un volume logico esistente per %s"
+#~ msgstr[1] "Saranno utilizzati i volumi logici esistenti per %s"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Dispositivo criptato"
+
+#~ msgid "partition"
+#~ msgstr "partizione"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "In attesa di un punto di mount"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Selezionare o immettere un punto di montaggio"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Utilizza la partizione esistente"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "Utilizza la partizione esistente"
+
+#~ msgid "There are not usable partitions"
+#~ msgstr "Non ci sono partizioni utilizzabili"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Non è stato ancora definito alcun utente."
+
+#~ msgid "Create user"
+#~ msgstr "Crea utente"
+
+#~ msgid "Used space"
+#~ msgstr "Spazio utilizzato"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Non è stato ancora definito alcun volume logico"
+
+#~ msgid "Install new system on"
+#~ msgstr "Installa il nuovo sistema su"
+
+#~ msgid "An existing disk"
+#~ msgstr "Un disco esistente"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Volumi logici per %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Come una nuova partizione su %s"

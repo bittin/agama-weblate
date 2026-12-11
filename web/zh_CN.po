@@ -9617,3 +9617,271 @@ msgstr "回环"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "按 Enter 或 Tab 可添加条目"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "挂载磁盘 %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "格式化磁盘 %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "将磁盘 %s 用于附加分区"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "使用磁盘 %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "已禁用加密功能"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "已通过 TPM 解锁机制启用加密功能"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "已启用加密功能"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr "使用可信平台模块 (TPM) 在每次启动时自动解密"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "当前文件系统将挂载到 %s 上"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "该设备将格式化为 %1$s 并挂载到 %2$s 上"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] "必须调整配置，以解决以下问题："
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "将会挂载以下分区。"
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "如需托管 \"system\"，将自动创建相应分区。"
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "分区 %s 的选项"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "无法为引导分区和 %s 分配空间。"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "已计划执行 %d 个会影响 %s 的破坏性操作"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "已计划执行 %d 个具有破坏性的操作"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "更改要格式化为 %s 的设备"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "更改要配置的设备"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "更改用于安装系统的设备"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "更改用于创建 %s 的设备"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s 将创建为分区"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "新系统将使用该设备。"
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "无法缩小该设备："
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr "该存储配置有效（请参见下面的结果），但使用了此界面不支持的元素。"
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "格式化整个设备或挂载现有文件系统"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "修改设置和物理卷"
+
+#~ msgid "Edit volume group"
+#~ msgstr "编辑卷组"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "卷组 %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "使用 LVM 卷组 %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "添加或使用逻辑卷"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "%s 的逻辑卷"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "将会创建以下逻辑卷"
+
+#~ msgid "Delete current content"
+#~ msgstr "删除当前内容"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "缩小现有分区"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "缩小现有逻辑卷"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "将删除某个分区"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "可能会删除某个分区"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "可能会删除某些分区"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "可能会缩小某个分区"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "所有内容都将被删除"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "可能会缩小部分现有分区"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "将保留当前分区"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "整个设备将用于 %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "一个文件系统将用于整个设备"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "将删除一个逻辑卷"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "将删除多个逻辑卷"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "可能会删除部分逻辑卷"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "可能会缩小一个逻辑卷"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "将不缩小复用的逻辑卷"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "将保留当前逻辑卷"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr "将去除不复用的逻辑卷，其中的数据将会丢失。"
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "将会为 %s 使用现有逻辑卷"
+
+#~ msgid "partition"
+#~ msgstr "分区"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "正在等待挂载点"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "选择或输入挂载点"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "使用现有分区"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "使用现有分区"
+
+#~ msgid "No user defined yet."
+#~ msgstr "尚未设定用户。"
+
+#~ msgid "Create user"
+#~ msgstr "创建用户"
+
+#~ msgid "Used space"
+#~ msgstr "已用空间"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "尚未定义逻辑卷"
+
+#~ msgid "Install new system on"
+#~ msgstr "安装新系统到"
+
+#~ msgid "An existing disk"
+#~ msgstr "现存磁盘"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Swap 分区 (%s)"
+
+#~ msgid "The configuration of snapshots"
+#~ msgstr "快照配置"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "分区与文件系统"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "不允许缩小分区"
+
+#~ msgid "Planned Actions"
+#~ msgstr "计划执行的操作"
+
+#~ msgid "Software issues"
+#~ msgstr "软件问题"
+
+#, c-format
+#~ msgid "%s file system"
+#~ msgstr "%s 文件系统"
+
+#, c-format
+#~ msgid "LVM physical volume of %s"
+#~ msgstr "%s 中的 LVM 逻辑卷"
+
+#, c-format
+#~ msgid "Member of RAID %s"
+#~ msgstr "RAID %s 的成员"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "%s 的逻辑卷"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "作为 %s 上的新分区"
+
+#~ msgid "Select booting partition"
+#~ msgstr "选择启动分区"

@@ -10299,3 +10299,290 @@ msgstr "Bucle"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "Premeu Retorn o Tabulador per afegir"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Munta el disc %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Formata el disc %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Usa el disc %s per a les particions addicionals"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Usa el disc %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "L'encriptació està inhabilitada"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "L'encriptació s'habilita amb el desblocatge de TPM"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "L'encriptació està habilitada"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Useu el mòdul de plataforma de confiança (TPM) per fer-ne la "
+#~ "desencriptació automàticament a cada arrencada."
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "El sistema de fitxers actual es muntarà a %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "El dispositiu es formatarà com a %1$s i es muntarà a %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] ""
+#~ "La configuració s'ha d'adaptar per solucionar el problema següent:"
+#~ msgstr[1] ""
+#~ "La configuració s'ha d'adaptar per solucionar els problemes següents:"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Es muntarà la partició següent:"
+#~ msgstr[1] "Es muntaran les particions següents:"
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "Si cal, es crearan particions per allotjar-hi el sistema."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Opcions per a la partició %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr ""
+#~ "No és possible assignar espai per a la partició d'arrencada i per a %s."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "Hi ha %d acció destructiva planificada que afecta %s"
+#~ msgstr[1] "Hi ha %d accions destructives planificades que afecten %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Hi ha %d acció destructiva planificada."
+#~ msgstr[1] "Hi ha %d accions destructives planificades."
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Canvieu el dispositiu per formatar com a %s"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "Canvieu el dispositiu per configurar"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "Canvieu el dispositiu per instal·lar-hi el sistema"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Canvieu el dispositiu per crear-hi %s"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s es crearà com a partició"
+#~ msgstr[1] "%s es crearan com a particions"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "El sistema nou usarà el dispositiu."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "El dispositiu no es pot encongir:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "La configuració d'emmagatzematge és vàlida (vegeu-ne el resultat a "
+#~ "continuació) però usa elements no compatibles amb aquesta interfície."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "Formateu tot el dispositiu o munteu un sistema de fitxers existent"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Modifica la configuració i els volums físics"
+
+#~ msgid "Edit volume group"
+#~ msgstr "Edita el grup de volums"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Grup de volums %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Usa el grup de volums d'LVM %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "Afegeix o usa un volum lògic"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Volums lògics per a %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Es crearà el volum lògic següent:"
+#~ msgstr[1] "Es crearan els volums lògics següents:"
+
+#~ msgid "Delete current content"
+#~ msgstr "Suprimeix el contingut actual"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Encongeix les particions existents"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Encongeix els volums lògics existents"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "Se suprimirà una partició"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "Es pot suprimir una partició"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Algunes particions es poden suprimir"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "Una partició es pot encongir"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Se'n suprimirà tot el contingut"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Algunes particions existents es poden encongir"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Es conservaran les particions actuals"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "S'usarà el dispositiu sencer per a %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "S'usarà un sistema de fitxers per al dispositiu sencer"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Se suprimirà un volum lògic"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Se suprimiran diversos volums lògics"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Alguns volums lògics es poden suprimir"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Es pot encongir un volum lògic"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "No s'encongiran els volums lògics reutilitzats"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Es mantindran els volums lògics actuals"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Els volums lògics que no es reutilitzin se suprimiran i se'n perdran les "
+#~ "dades."
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "S'usarà un volum lògic existent per a %s"
+#~ msgstr[1] "S'usaran els volums lògics existents per a %s"
+
+#~ msgid "partition"
+#~ msgstr "partició"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "S'espera un punt de muntatge"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Seleccioneu o introduïu un punt de muntatge"
+
+#~ msgid "Using an existing logical volume"
+#~ msgstr "S'usa un volum lògic existent"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "S'usa una partició existent"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Encara no s'ha definit cap usuari."
+
+#~ msgid "Create user"
+#~ msgstr "Crea un usuari"
+
+#~ msgid "Used space"
+#~ msgstr "Espai usat"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Encara no s'ha definit cap volum lògic"
+
+#~ msgid "Install new system on"
+#~ msgstr "Instal·la el sistema nou"
+
+#~ msgid "An existing disk"
+#~ msgstr "un disc existent"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Partició d'intercanvi (%s)"
+
+#~ msgid "The configuration of snapshots"
+#~ msgstr "La configuració de les instantànies"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "Particions i sistemes de fitxers"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "No es permet encongir particions."
+
+#~ msgid "Planned Actions"
+#~ msgstr "Accions planificades"
+
+#~ msgid "Software issues"
+#~ msgstr "Problemes de programari"
+
+#, c-format
+#~ msgid "User %s will be created"
+#~ msgstr "Es crearà l'usuari %s"
+
+#, c-format
+#~ msgid "%s file system"
+#~ msgstr "Sistema de fitxers %s"
+
+#, c-format
+#~ msgid "LVM physical volume of %s"
+#~ msgstr "Volum físic d'LVM %s"
+
+#, c-format
+#~ msgid "Member of RAID %s"
+#~ msgstr "Membre de la RAID %s"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Com a volum lògic nou a %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Com a partició nova a %s"
+
+#~ msgid "Select booting partition"
+#~ msgstr "Seleccioneu la partició d'arrencada"

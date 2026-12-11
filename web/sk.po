@@ -7249,3 +7249,9 @@ msgstr "Loopback"
 
 #~ msgid "Could not authenticate against the server."
 #~ msgstr "Nepodarilo sa vám overiť na serveri."
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Šifrované zariadenie"
+
+#~ msgid "partition"
+#~ msgstr "oddiel"

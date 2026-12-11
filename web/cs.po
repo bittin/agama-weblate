@@ -9978,3 +9978,312 @@ msgstr "Loopback"
 
 #~ msgid "Could not authenticate against the server."
 #~ msgstr "Nezdařilo se ověření vůči serveru."
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Připojit disk %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Formátovat disk %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Použít disk %s pro další oddíly"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Použít disk %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Šifrování je vypnuto"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "Šifrování je zapnuto s odemykáním čipem TPM"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Šifrování je zapnuto"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Použití modulu TPM (Trusted Platform Module) k automatickému dešifrování "
+#~ "při každém spuštění systému"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "Aktuální souborový systém bude připojen na %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "Zařízení bude formátováno jako %1$s a připojeno na %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] "Před zahájením instalace vyřešte tento problém:"
+#~ msgstr[1] "Před zahájením instalace vyřešte tyto problémy:"
+#~ msgstr[2] "Před zahájením instalace vyřešte tyto problémy:"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "Připojit RAID %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Následující oddíl bude připojen."
+#~ msgstr[1] "Následující oddíly budou připojeny."
+#~ msgstr[2] "Následující oddíly budou připojeny."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "V případě potřeby budou vytvořeny oddíly pro systém."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Možnosti pro oddíl %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "Není možné vyhradit místo pro spuštěcí oddíl a pro %s."
+
+#, fuzzy, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Destruktivní akce jsou povoleny"
+#~ msgstr[1] "Destruktivní akce jsou povoleny"
+#~ msgstr[2] "Destruktivní akce jsou povoleny"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Vyberte, ve kterém zařízení se má vytvořit systém souborů"
+
+#, fuzzy
+#~ msgid "Change the device to configure"
+#~ msgstr "Vyberte, co se má s jednotlivými oddíly dělat."
+
+#, fuzzy
+#~ msgid "Change the device to install the system"
+#~ msgstr "Vyberte, ve kterém zařízení se má vytvořit systém souborů"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Vyberte, ve kterém zařízení se má vytvořit systém souborů"
+
+#, fuzzy, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%1$s kořenový oddíl (%2$s)"
+#~ msgstr[1] "%1$s kořenový oddíl (%2$s)"
+#~ msgstr[2] "%1$s kořenový oddíl (%2$s)"
+
+#, fuzzy
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Vybrané zařízení bude formátováno jako souborový systém %s."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Zařízení nelze zmenšit:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "Konfigurace úložiště je platná (viz výsledek níže), ale používá prvky, "
+#~ "které nejsou tímto rozhraním podporovány."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "Naformátovat celé zařízení nebo připojit stávající systém souborů"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Upravit nastavení a fyzické svazky"
+
+#, fuzzy
+#~ msgid "Edit volume group"
+#~ msgstr "Nová skupina svazků LVM"
+
+#, fuzzy, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Nová skupina svazků LVM"
+
+#, fuzzy, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Nová skupina svazků LVM"
+
+#, fuzzy
+#~ msgid "Add or use logical volume"
+#~ msgstr "Přidat logický svazek"
+
+#, fuzzy, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Logický svazek na systému LVM"
+
+#, fuzzy
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Nebyl vybrán žádný další software."
+#~ msgstr[1] "Nebyl vybrán žádný další software."
+#~ msgstr[2] "Nebyl vybrán žádný další software."
+
+#~ msgid "Delete current content"
+#~ msgstr "Odstranit aktuální obsah"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Zmenšit stávající oddíly"
+
+#, fuzzy
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Zmenšit stávající oddíly"
+
+#, fuzzy
+#~ msgid "A partition will be deleted"
+#~ msgstr "%d oddíl bude zmenšen"
+
+#, fuzzy
+#~ msgid "A partition may be deleted"
+#~ msgstr "Obsah může být smazán"
+
+#, fuzzy
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Obsah může být smazán"
+
+#, fuzzy
+#~ msgid "A partition may be shrunk"
+#~ msgstr "%d oddíl bude zmenšen"
+
+#, fuzzy
+#~ msgid "All content will be deleted"
+#~ msgstr "Obsah může být smazán"
+
+#, fuzzy
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Zmenšit stávající oddíly"
+
+#, fuzzy
+#~ msgid "Current partitions will be kept"
+#~ msgstr "%d oddíl bude zmenšen"
+
+#, fuzzy, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "Vybrané zařízení bude formátováno jako souborový systém %s."
+
+#, fuzzy
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Souborový systém je přidělen na zařízení %s."
+
+#, fuzzy
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Obsah může být smazán"
+
+#, fuzzy
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Obsah může být smazán"
+
+#, fuzzy
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Obsah může být smazán"
+
+#, fuzzy
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Formátovat logický svazek jako"
+
+#, fuzzy
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "%d oddíl bude zmenšen"
+
+#, fuzzy
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Obsah může být smazán"
+
+#, fuzzy
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Všechny oddíly budou odstraněny a veškerá data na discích budou ztracena."
+
+#, fuzzy, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "%d oddíl bude zmenšen"
+#~ msgstr[1] "%d oddíl bude zmenšen"
+#~ msgstr[2] "%d oddíl bude zmenšen"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Šifrované zařízení"
+
+#~ msgid "partition"
+#~ msgstr "oddíl"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Čekám na přípojný bod"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Vyberte nebo zadejte přípojný bod"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Použít stávající oddíl"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "Použít stávající oddíl"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Zatím není definován žádný uživatel."
+
+#~ msgid "Create user"
+#~ msgstr "Vytvořit uživatele"
+
+#~ msgid "Used space"
+#~ msgstr "Využitý prostor"
+
+#, fuzzy
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Zatím není definován žádný uživatel."
+
+#~ msgid "Install new system on"
+#~ msgstr "Instalace nového systému na"
+
+#~ msgid "An existing disk"
+#~ msgstr "Existující disk"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Přepnout oddíl (%s)"
+
+#~ msgid "The configuration of snapshots"
+#~ msgstr "Konfigurace snímků"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "Oddíly a souborové systémy"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "Zmenšování oddílů není povoleno"
+
+#~ msgid "Planned Actions"
+#~ msgstr "Plánované akce"
+
+#, c-format
+#~ msgid "Add %s file system"
+#~ msgstr "Přidání souborového systému %s"
+
+#~ msgid ""
+#~ "A new volume group will be allocated in the selected disk and the file "
+#~ "system will be created as a logical volume."
+#~ msgstr ""
+#~ "Na vybraném disku bude vytvořena nová skupina svazků a systém souborů "
+#~ "bude vytvořen jako logický svazek."
+
+#~ msgid "Set a root password"
+#~ msgstr "Nastavte heslo roota"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Logický svazek na systému LVM"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Jako nový oddíl na %s"
+
+#~ msgid "Select booting partition"
+#~ msgstr "Výběr zaváděcího oddílu"

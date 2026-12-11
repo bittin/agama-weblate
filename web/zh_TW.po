@@ -8763,3 +8763,244 @@ msgstr "迴路"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "按 Enter 或 Tab 鍵可新增項目"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "掛接磁碟 %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "格式化磁碟 %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "將磁碟 %s 用於其他分割區"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "使用磁碟 %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "已停用加密功能"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "已透過 TPM 解鎖機制啟用加密功能"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "已啟用加密功能"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr "使用可信平台模組 (TPM) 在每次開機時自動解密"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "目前的檔案系統將掛接到 %s 上"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "該裝置將格式化為 %1$s 並掛接到 %2$s 上"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] "必須調整組態，以解決下列問題："
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "掛接 RAID %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "將掛接以下分割區。"
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "如需代管 \"system\"，將自動建立相應分割區。"
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "分割區 %s 的選項"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "無法為開機分割區和 %s 配置空間。"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "已規劃執行 %d 個會影響 %s 的破壞性動作"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "已規劃執行 %d 個破壞性動作"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "變更要格式化為 %s 的裝置"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "變更要設定的裝置"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "變更用於安裝系統的裝置"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "變更用於建立 %s 的裝置"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s 將建立為分割區"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "新系統將使用該裝置。"
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "無法縮小該裝置："
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr "該儲存組態有效 (請參閱下面的結果)，但使用了此介面不支援的元素。"
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "格式化整部裝置或掛接現有檔案系統"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "修改設定和實體磁碟區"
+
+#~ msgid "Edit volume group"
+#~ msgstr "編輯磁碟區群組"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "磁碟區群組 %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "使用 LVM 磁碟區群組 %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "新增或使用邏輯磁碟區"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "%s 的邏輯磁碟區"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "將建立以下邏輯磁碟區"
+
+#~ msgid "Delete current content"
+#~ msgstr "刪除目前內容"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "縮小現有分割區"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "縮小現有邏輯磁碟區"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "將刪除某個分割區"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "可能會刪除某個分割區"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "可能會刪除某些分割區"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "可能會縮小某個分割區"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "將刪除所有內容"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "可能會縮小部分現有分割區"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "將保留目前的分割區"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "整部裝置將用於 %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "一個檔案系統將用於整部裝置"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "將刪除一個邏輯磁碟區"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "將刪除多個邏輯磁碟區"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "可能會刪除部分邏輯磁碟區"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "可能會縮小一個邏輯磁碟區"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "將不縮小複用的邏輯磁碟區"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "將保留目前的邏輯磁碟區"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr "將移除不復用的邏輯磁碟區，其中的資料將會遺失。"
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "將會為 %s 使用現有邏輯磁碟區"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "加密的裝置"
+
+#~ msgid "partition"
+#~ msgstr "分割區"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "正在等待掛接點"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "選取或輸入掛接點"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "使用現有分割區"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "使用現有分割區"
+
+#~ msgid "There are not usable partitions"
+#~ msgstr "沒有可使用的分割區"
+
+#~ msgid "No user defined yet."
+#~ msgstr "尚未定義使用者。"
+
+#~ msgid "Create user"
+#~ msgstr "建立使用者"
+
+#~ msgid "Used space"
+#~ msgstr "已用空間"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "尚未定義邏輯磁碟區"
+
+#~ msgid "Installing the system, please wait..."
+#~ msgstr "正在安裝系統，請稍候..."
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "%s 的邏輯磁碟區"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "做為 %s 上的新分割區"

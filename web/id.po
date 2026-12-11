@@ -10024,3 +10024,273 @@ msgstr "Loopback"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "Masukkan atau tekan Tab untuk menambah"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Kait diska %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Format disk %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Gunakan disk %s untuk partisi tambahan"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Gunakan disk %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Enkripsi dinonaktifkan"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "Enkripsi diaktifkan menggunakan pembukaan kunci TPM"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Enkripsi diaktifkan"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Gunakan Modul Platform Tepercaya (TPM) untuk mendekripsi secara otomatis "
+#~ "pada setiap boot"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "Sistem berkas saat ini akan di-mount di %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "Perangkat akan diformat sebagai %1$s dan di-mount di %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] "Konfigurasi harus disesuaikan untuk mengatasi masalah berikut:"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "Mount RAID %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Partisi berikut akan di-mount."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "Partisi untuk menampung “sistem” akan dibuat jika diperlukan."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Opsi untuk partisi %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "Tidak mungkin mengalokasikan ruang untuk partisi boot dan untuk %s."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] ""
+#~ "Ada %d tindakan destruktif yang direncanakan yang akan mempengaruhi %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Ada %d tindakan destruktif yang direncanakan"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Ubah perangkat untuk diformat sebagai %s"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "Ubah perangkat untuk dikonfigurasi"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "Ubah perangkat untuk menginstal sistem"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Ubah perangkat untuk membuat %s"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s akan dibuat sebagai partisi"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Perangkat tersebut akan digunakan oleh sistem baru."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Perangkat tidak dapat dikecilkan:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "Konfigurasi penyimpanan valid (lihat hasil di bawah) tetapi menggunakan "
+#~ "elemen yang tidak didukung oleh antarmuka ini."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "Memformat seluruh perangkat atau mount sistem berkas yang ada"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Ubah pengaturan dan volume fisik"
+
+#~ msgid "Edit volume group"
+#~ msgstr "Edit grup volume"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Grup volume %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Gunakan grup volume LVM %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "Tambahkan atau gunakan volume logis"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Volume logis untuk %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Volume logis berikut akan dibuat"
+
+#~ msgid "Delete current content"
+#~ msgstr "Hapus konten saat ini"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Perkecil partisi yang ada"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Perkecil volume logis yang sudah ada"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "Partisi akan dihapus"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "Sebuah partisi dapat dihapus"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Beberapa partisi mungkin dihapus"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "Partisi dapat diperkecil"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Semua konten akan dihapus"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Beberapa partisi yang sudah ada mungkin akan diperkecil"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Partisi saat ini akan tetap dipertahankan"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "Seluruh perangkat akan digunakan untuk %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Sistem berkas akan digunakan untuk seluruh perangkat"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Sebuah volume logis akan dihapus"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Beberapa volume logis akan dihapus"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Beberapa volume logis mungkin akan dihapus"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Sebuah volume logis mungkin akan diperkecil"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "Volume logis yang digunakan kembali tidak akan diperkecil"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Volume logis saat ini akan dipertahankan"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Volume logis yang tidak digunakan kembali akan dihapus dan datanya akan "
+#~ "hilang."
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "Volume logis yang sudah ada akan digunakan untuk %s"
+
+#~ msgid "partition"
+#~ msgstr "partisi"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Menunggu titik mount"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Pilih atau masukkan titik mount"
+
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Menggunakan volume logis yang sudah ada"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "Menggunakan partisi yang sudah ada"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Belum ada pengguna yang ditetapkan."
+
+#~ msgid "Create user"
+#~ msgstr "Membuat pengguna"
+
+#~ msgid "Used space"
+#~ msgstr "Ruang yang digunakan"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Belum ada volume logis yang didefinisikan"
+
+#~ msgid "Install new system on"
+#~ msgstr "Instal sistem baru pada"
+
+#~ msgid "An existing disk"
+#~ msgstr "Disk yang ada"
+
+#, c-format
+#~ msgid "Swap partition (%s)"
+#~ msgstr "Partisi swap (%s)"
+
+#~ msgid "The configuration of snapshots"
+#~ msgstr "Konfigurasi snapshot"
+
+#~ msgid "Partitions and file systems"
+#~ msgstr "Partisi dan sistem file"
+
+#~ msgid "Shrinking partitions is not allowed"
+#~ msgstr "Menyusutkan partisi tidak diizinkan"
+
+#~ msgid "Planned Actions"
+#~ msgstr "Tindakan yang Direncanakan"
+
+#~ msgid "Software issues"
+#~ msgstr "Masalah perangkat lunak"
+
+#, fuzzy, c-format
+#~ msgid "%s file system"
+#~ msgstr "Tambahkan sistem berkas"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Sebagai volume logis baru pada %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Sebagai partisi baru di %s"
+
+#~ msgid "Select booting partition"
+#~ msgstr "Pilih partisi booting"

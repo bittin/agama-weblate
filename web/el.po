@@ -9047,3 +9047,284 @@ msgstr "Loopback"
 
 #~ msgid "Could not authenticate against the server."
 #~ msgstr "Αδυναμία πιστοποίησης στον διακομιστή."
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "Προσάρτηση δίσκου %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "Διαμόρφωση δίσκου %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "Χρήση δίσκου %s για πρόσθετες κατατμήσεις"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "Χρήση δίσκου %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "Η κρυπτογράφηση είναι απενεργοποιημένη"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "Η κρυπτογράφηση είναι ενεργοποιημένη με χρήση ξεκλειδώματος TPM"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "Η κρυπτογράφηση είναι ενεργοποιημένη"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr ""
+#~ "Χρήση του Trusted Platform Module (TPM) για αυτόματη αποκρυπτογράφηση σε "
+#~ "κάθε εκκίνηση"
+
+#~ msgid "Encrypt the system"
+#~ msgstr "Κρυπτογράφηση του συστήματος"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "Το τρέχον σύστημα αρχείων θα προσαρτηθεί στο %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "Η συσκευή θα διαμορφωθεί ως %1$s και θα προσαρτηθεί στο %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] ""
+#~ "Η διαμόρφωση πρέπει να προσαρμοστεί για την επίλυση του ακόλουθου "
+#~ "ζητήματος:"
+#~ msgstr[1] ""
+#~ "Η διαμόρφωση πρέπει να προσαρμοστεί για την επίλυση των ακόλουθων "
+#~ "ζητημάτων:"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "Προσάρτηση RAID %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "Η ακόλουθη κατάτμηση θα προσαρτηθεί."
+#~ msgstr[1] "Οι ακόλουθες κατατμήσεις θα προσαρτηθούν."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr ""
+#~ "Κατατμήσεις για τη φιλοξενία του \"συστήματος\" θα δημιουργηθούν εάν "
+#~ "απαιτείται."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "Επιλογές για την κατάτμηση %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr ""
+#~ "Δεν είναι δυνατή η δέσμευση χώρου για την κατάτμηση εκκίνησης (boot) και "
+#~ "για το %s."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] ""
+#~ "Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια που επηρεάζει το %s"
+#~ msgstr[1] ""
+#~ "Υπάρχουν %d προγραμματισμένες καταστροφικές ενέργειες που επηρεάζουν το %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "Υπάρχει %d προγραμματισμένη καταστροφική ενέργεια"
+#~ msgstr[1] "Υπάρχουν %d προγραμματισμένες καταστροφικές ενέργειες"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "Αλλαγή του δίσκου προς διαμόρφωση ως %s"
+
+#, fuzzy
+#~ msgid "Change the device to configure"
+#~ msgstr "Αλλαγή του δίσκου προς ρύθμιση"
+
+#, fuzzy
+#~ msgid "Change the device to install the system"
+#~ msgstr "Αλλαγή του δίσκου για την εγκατάσταση του συστήματος"
+
+#, fuzzy, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "Αλλαγή του δίσκου για τη δημιουργία %s"
+
+#, fuzzy, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "Το %1$s θα δημιουργηθεί ως κατάτμηση στο %2$s"
+#~ msgstr[1] "Τα %1$s θα δημιουργηθούν ως κατατμήσεις στο %2$s"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "Η συσκευή θα χρησιμοποιηθεί από το νέο σύστημα."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "Η συσκευή δεν μπορεί να συρρικνωθεί:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "Η διαμόρφωση αποθήκευσης είναι έγκυρη (δείτε το αποτέλεσμα παρακάτω) αλλά "
+#~ "χρησιμοποιεί στοιχεία που δεν υποστηρίζονται από αυτή τη διεπαφή."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr ""
+#~ "Διαμόρφωση ολόκληρης της συσκευής ή προσάρτηση ενός υπάρχοντος συστήματος "
+#~ "αρχείων"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "Τροποποίηση ρυθμίσεων και φυσικών τόμων"
+
+#~ msgid "Edit volume group"
+#~ msgstr "Επεξεργασία ομάδας τόμων"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "Ομάδα τόμων %s"
+
+#, fuzzy, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "Δημιουργία ομάδας τόμων LVM %s"
+
+#, fuzzy
+#~ msgid "Add or use logical volume"
+#~ msgstr "Προσθήκη λογικού τόμου"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "Λογικοί τόμοι για %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "Ο ακόλουθος λογικός τόμος θα δημιουργηθεί"
+#~ msgstr[1] "Οι ακόλουθοι λογικοί τόμοι θα δημιουργηθούν"
+
+#~ msgid "Delete current content"
+#~ msgstr "Διαγραφή τρέχοντος περιεχομένου"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "Συρρίκνωση υπαρχουσών κατατμήσεων"
+
+#, fuzzy
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "Συρρίκνωση υπαρχουσών κατατμήσεων"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "Μια κατάτμηση θα διαγραφεί"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "Μια κατάτμηση ενδέχεται να διαγραφεί"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "Ορισμένες κατατμήσεις ενδέχεται να διαγραφούν"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "Μια κατάτμηση ενδέχεται να συρρικνωθεί"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "Όλο το περιεχόμενο θα διαγραφεί"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "Ορισμένες υπάρχουσες κατατμήσεις ενδέχεται να συρρικνωθούν"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "Οι τρέχουσες κατατμήσεις θα διατηρηθούν"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "Ολόκληρη η συσκευή θα χρησιμοποιηθεί για %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "Θα χρησιμοποιηθεί ένα σύστημα αρχείων για ολόκληρη τη συσκευή"
+
+#, fuzzy
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "Ο λογικός τόμος θα διαγραφεί επίσης"
+
+#, fuzzy
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "Ο λογικός τόμος θα διαγραφεί επίσης"
+
+#, fuzzy
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "Ο λογικός τόμος θα διαγραφεί επίσης"
+
+#, fuzzy
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "Διαμόρφωση λογικού τόμου ως"
+
+#, fuzzy
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "Οι επαναχρησιμοποιούμενες κατατμήσεις δεν θα συρρικνωθούν"
+
+#, fuzzy
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "Ο λογικός τόμος θα διαγραφεί επίσης"
+
+#, fuzzy
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Οι κατατμήσεις που δεν επαναχρησιμοποιούνται θα αφαιρεθούν και τα "
+#~ "δεδομένα θα χαθούν."
+
+#, fuzzy, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "Θα χρησιμοποιηθεί μια υπάρχουσα κατάτμηση για %s"
+#~ msgstr[1] "Θα χρησιμοποιηθούν υπάρχουσες κατατμήσεις για %s"
+
+#, fuzzy, javascript-format
+#~ msgid "Logical volumes will be used and created for %s"
+#~ msgstr "Θα χρησιμοποιηθούν και θα δημιουργηθούν κατατμήσεις για %s"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "Κρυπτογραφημένη συσκευή"
+
+#~ msgid "partition"
+#~ msgstr "κατάτμηση"
+
+#~ msgid "Waiting for a mount point"
+#~ msgstr "Αναμονή για σημείο προσάρτησης"
+
+#~ msgid "Select or enter a mount point"
+#~ msgstr "Επιλέξτε ή εισαγάγετε ένα σημείο προσάρτησης"
+
+#, fuzzy
+#~ msgid "Using an existing logical volume"
+#~ msgstr "Χρήση υπάρχουσας κατάτμησης"
+
+#~ msgid "Using an existing partition"
+#~ msgstr "Χρήση υπάρχουσας κατάτμησης"
+
+#~ msgid "There are not usable partitions"
+#~ msgstr "Δεν υπάρχουν χρησιμοποιήσιμες κατατμήσεις"
+
+#~ msgid "No user defined yet."
+#~ msgstr "Δεν έχει οριστεί χρήστης ακόμη."
+
+#~ msgid "Create user"
+#~ msgstr "Δημιουργία χρήστη"
+
+#~ msgid "Used space"
+#~ msgstr "Χρησιμοποιούμενος χώρος"
+
+#~ msgid "No logical volumes are defined yet"
+#~ msgstr "Δεν έχουν οριστεί ακόμη λογικοί τόμοι"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Λογικοί τόμοι για %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Ως νέα κατάτμηση στο %s"

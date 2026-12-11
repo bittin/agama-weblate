@@ -7817,3 +7817,209 @@ msgstr "Loopback"
 
 #~ msgid "Enter or Tab to add"
 #~ msgstr "ກົດ Enter ຫຼື Tab ເພື່ອເພີ່ມ"
+
+#, javascript-format
+#~ msgid "Mount disk %s"
+#~ msgstr "ເມົາທ໌ດິສກ໌ %s"
+
+#, javascript-format
+#~ msgid "Format disk %s"
+#~ msgstr "ຟໍແມັດດິສກ໌ %s"
+
+#, javascript-format
+#~ msgid "Use disk %s for additional partitions"
+#~ msgstr "ໃຊ້ດິສກ໌ %s ສຳລັບ ພາທິຊັນເພີ່ມເຕີມ"
+
+#, javascript-format
+#~ msgid "Use disk %s"
+#~ msgstr "ໃຊ້ດິສກ໌ %s"
+
+#~ msgid "Encryption is disabled"
+#~ msgstr "ການເຂົ້າລະຫັດຖືກປິດໃຊ້ງານ"
+
+#~ msgid "Encryption is enabled using TPM unlocking"
+#~ msgstr "ການເຂົ້າລະຫັດຖືກເປີດໃຊ້ງານໂດຍໃຊ້ການປົດລັອກ TPM"
+
+#~ msgid "Encryption is enabled"
+#~ msgstr "ການເຂົ້າລະຫັດຖືກເປີດໃຊ້ງານ"
+
+#~ msgid ""
+#~ "Use the Trusted Platform Module (TPM) to decrypt automatically on each "
+#~ "boot"
+#~ msgstr "ໃຊ້ Trusted Platform Module (TPM) ເພື່ອຖອດລະຫັດອັດຕະໂນມັດໃນທຸກໆຄັ້ງທີ່ບູດ"
+
+#~ msgid "Encrypt the system"
+#~ msgstr "ເຂົ້າລະຫັດລະບົບ"
+
+#, javascript-format
+#~ msgid "The current file system will be mounted at %s"
+#~ msgstr "ລະບົບໄຟລ໌ປັດຈຸບັນຈະຖືກເມົາທ໌ທີ່ %s"
+
+#, javascript-format
+#~ msgid "The device will be formatted as %1$s and mounted at %2$s"
+#~ msgstr "ອຸປະກອນຈະຖືກຟໍແມັດເປັນ %1$s ແລະ ເມົາທ໌ທີ່ %2$s"
+
+#~ msgid "The configuration must be adapted to address the following issue:"
+#~ msgid_plural ""
+#~ "The configuration must be adapted to address the following issues:"
+#~ msgstr[0] "ຕ້ອງໄດ້ປັບປຸງການຕັ້ງຄ່າເພື່ອແກ້ໄຂບັນຫາຕໍ່ໄປນີ້:"
+
+#, javascript-format
+#~ msgid "Mount RAID %s"
+#~ msgstr "ເມົາທ໌ RAID %s"
+
+#~ msgid "The following partition will be mounted."
+#~ msgid_plural "The following partitions will be mounted."
+#~ msgstr[0] "ພາທິຊັນຕໍ່ໄປນີ້ຈະຖືກເມົາທ໌."
+
+#~ msgid "Partitions to host \"system\" will be created if needed."
+#~ msgstr "ພາທິຊັນສຳລັບເກັບ \"ລະບົບ\" ຈະຖືກສ້າງຂຶ້ນຖ້າຈຳເປັນ."
+
+#, javascript-format
+#~ msgid "Options for partition %s"
+#~ msgstr "ຕົວເລືອກສຳລັບພາທິຊັນ %s"
+
+#, javascript-format
+#~ msgid ""
+#~ "It is not possible to allocate space for the boot partition and for %s."
+#~ msgstr "ບໍ່ສາມາດຈັດສັນພື້ນທີ່ສຳລັບພາທິຊັນບູດ ແລະ ສຳລັບ %s ໄດ້."
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned affecting %s"
+#~ msgid_plural "There are %d destructive actions planned affecting %s"
+#~ msgstr[0] "ມີ %d ການດຳເນີນການທີ່ຈະລຶບຂໍ້ມູນ ເຊິ່ງມີຜົນກະທົບຕໍ່ %s"
+
+#, javascript-format
+#~ msgid "There is %d destructive action planned"
+#~ msgid_plural "There are %d destructive actions planned"
+#~ msgstr[0] "ມີ %d ການດຳເນີນການທີ່ຈະລຶບຂໍ້ມູນຖືກວາງແຜນໄວ້"
+
+#, javascript-format
+#~ msgid "Change the device to format as %s"
+#~ msgstr "ປ່ຽນອຸປະກອນທີ່ຈະຟໍແມັດເປັນ %s"
+
+#~ msgid "Change the device to configure"
+#~ msgstr "ປ່ຽນອຸປະກອນທີ່ຈະຕັ້ງຄ່າ"
+
+#~ msgid "Change the device to install the system"
+#~ msgstr "ປ່ຽນອຸປະກອນທີ່ຈະຕິດຕັ້ງລະບົບ"
+
+#, javascript-format
+#~ msgid "Change the device to create %s"
+#~ msgstr "ປ່ຽນອຸປະກອນທີ່ຈະສ້າງ %s"
+
+#, javascript-format
+#~ msgid "%s will be created as a partition"
+#~ msgid_plural "%s will be created as partitions"
+#~ msgstr[0] "%s ຈະຖືກສ້າງເປັນພາກສ່ວນ (partition)"
+
+#~ msgid "The device will be used by the new system."
+#~ msgstr "ອຸປະກອນຈະຖືກໃຊ້ໂດຍລະບົບໃໝ່."
+
+#~ msgid "The device cannot be shrunk:"
+#~ msgstr "ອຸປະກອນບໍ່ສາມາດຫຍໍ້ຂະໜາດໄດ້:"
+
+#~ msgid ""
+#~ "The storage configuration is valid (see result below) but uses elements "
+#~ "not supported by this interface."
+#~ msgstr ""
+#~ "ການຕັ້ງຄ່າບ່ອນເກັບຂໍ້ມູນແມ່ນຖືກຕ້ອງ (ເບິ່ງຜົນລັດດ້ານລຸ່ມ) ແຕ່ມີການໃຊ້ບາງອົງປະກອບທີ່ໜ້າຈໍນີ້ບໍ່ຮອງຮັບ."
+
+#~ msgid "Format the whole device or mount an existing file system"
+#~ msgstr "ຟໍແມັດອຸປະກອນທັງໝົດ ຫຼື ເມົາທ໌ລະບົບໄຟລ໌ທີ່ມີຢູ່ແລ້ວ"
+
+#~ msgid "Modify settings and physical volumes"
+#~ msgstr "ແກ້ໄຂການຕັ້ງຄ່າ ແລະ physical volumes"
+
+#~ msgid "Edit volume group"
+#~ msgstr "ແກ້ໄຂກຸ່ມວໍລຸມ"
+
+#, javascript-format
+#~ msgid "Volume group %s"
+#~ msgstr "ກຸ່ມບໍລິມາດ %s"
+
+#, javascript-format
+#~ msgid "Use LVM volume group %s"
+#~ msgstr "ໃຊ້ກຸ່ມບໍລິມາດ LVM %s"
+
+#~ msgid "Add or use logical volume"
+#~ msgstr "ເພີ່ມ ຫຼື ໃຊ້ບໍລິມາດໂລຈິກ"
+
+#, javascript-format
+#~ msgid "Logical volumes for %s"
+#~ msgstr "ໂລຈິຄໍວໍລຸມສຳລັບ %s"
+
+#~ msgid "The following logical volume will be created"
+#~ msgid_plural "The following logical volumes will be created"
+#~ msgstr[0] "ໂລຈິຄໍວໍລຸມຕໍ່ໄປນີ້ຈະຖືກສ້າງຂຶ້ນ"
+
+#~ msgid "Delete current content"
+#~ msgstr "ລຶບເນື້ອຫາປັດຈຸບັນ"
+
+#~ msgid "Shrink existing partitions"
+#~ msgstr "ຫຍໍ້ຂະໜາດພາທິຊັນທີ່ມີຢູ່ແລ້ວ"
+
+#~ msgid "Shrink existing logical volumes"
+#~ msgstr "ຫຍໍ້ຂະໜາດບໍລິມາດໂລຈິກທີ່ມີຢູ່ແລ້ວ"
+
+#~ msgid "A partition will be deleted"
+#~ msgstr "ພາທິຊັນໜຶ່ງຈະຖືກລຶບ"
+
+#~ msgid "A partition may be deleted"
+#~ msgstr "ພາທິຊັນໜຶ່ງອາດຈະຖືກລຶບ"
+
+#~ msgid "Some partitions may be deleted"
+#~ msgstr "ບາງພາທິຊັນອາດຈະຖືກລຶບ"
+
+#~ msgid "A partition may be shrunk"
+#~ msgstr "ພາທິຊັນໜຶ່ງອາດຈະຖືກຫຍໍ້ຂະໜາດ"
+
+#~ msgid "All content will be deleted"
+#~ msgstr "ເນື້ອຫາທັງໝົດຈະຖືກລຶບ"
+
+#~ msgid "Some existing partitions may be shrunk"
+#~ msgstr "ບາງພາທິຊັນທີ່ມີຢູ່ແລ້ວອາດຈະຖືກຫຍໍ້ຂະໜາດ"
+
+#~ msgid "Current partitions will be kept"
+#~ msgstr "ຈະເກັບພາທິຊັນປັດຈຸບັນໄວ້"
+
+#, javascript-format
+#~ msgid "The whole device will be used for %s"
+#~ msgstr "ອຸປະກອນທັງໝົດຈະຖືກໃຊ້ສຳລັບ %s"
+
+#~ msgid "A file system will be used for the whole device"
+#~ msgstr "ລະບົບໄຟລ໌ຈະຖືກໃຊ້ສຳລັບອຸປະກອນທັງໝົດ"
+
+#~ msgid "A logical volume will be deleted"
+#~ msgstr "ບໍລິມາດໂລຈິກໜຶ່ງຈະຖືກລຶບ"
+
+#~ msgid "Several logical volumes will be deleted"
+#~ msgstr "ບໍລິມາດໂລຈິກຈຳນວນໜຶ່ງຈະຖືກລຶບ"
+
+#~ msgid "Some logical volumes may be deleted"
+#~ msgstr "ບາງບໍລິມາດໂລຈິກອາດຈະຖືກລຶບ"
+
+#~ msgid "A logical volume may be shrunk"
+#~ msgstr "ບໍລິມາດໂລຈິກໜຶ່ງອາດຈະຖືກຫຍໍ້ຂະໜາດ"
+
+#~ msgid "Reused logical volumes will not be shrunk"
+#~ msgstr "ບໍລິມາດໂລຈິກທີ່ຖືກນຳມາໃຊ້ຄືນຈະບໍ່ຖືກຫຍໍ້ຂະໜາດ"
+
+#~ msgid "Current logical volumes will be kept"
+#~ msgstr "ຈະເກັບບໍລິມາດໂລຈິກປັດຈຸບັນໄວ້"
+
+#~ msgid ""
+#~ "Logical volumes that are not reused will be removed and that data will be "
+#~ "lost."
+#~ msgstr "ບໍລິມາດໂລຈິກທີ່ບໍ່ໄດ້ຖືກນຳມາໃຊ້ຄືນຈະຖືກລຶບອອກ ແລະ ຂໍ້ມູນຈະສູນຫາຍ."
+
+#, javascript-format
+#~ msgid "An existing logical volume will be used for %s"
+#~ msgid_plural "Existing logical volumes will be used for %s"
+#~ msgstr[0] "ບໍລິມາດໂລຈິກທີ່ມີຢູ່ແລ້ວຈະຖືກໃຊ້ສຳລັບ %s"
+
+#~ msgid "Encrypted Device"
+#~ msgstr "ອຸປະກອນທີ່ຖືກເຂົ້າລະຫັດ"
+
+#~ msgid "partition"
+#~ msgstr "ພາທິຊັນ (partition)"
