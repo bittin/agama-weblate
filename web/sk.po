@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:57+0000\n"
-"PO-Revision-Date: 2026-12-10 17:22+0000\n"
+"PO-Revision-Date: 2026-12-11 17:17+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
-"Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/sk/"
-">\n"
+"Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
+"sk/>\n"
 "Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -3700,16 +3700,14 @@ msgstr[1] ""
 msgstr[2] ""
 
 #: src/components/storage/FixableConfigInfo.tsx:55
-#, fuzzy
 msgid "The configuration is not valid to install the system"
-msgstr "Konfigurácia je len na čítanie."
+msgstr "Táto konfigurácia nie je platná pre inštaláciu systému"
 
 #. TRANSLATORS: opens a dialog listing the problems of the storage
 #. settings. Keep the ellipsis: it says the button opens a dialog.
 #: src/components/storage/FixableConfigInfo.tsx:69
-#, fuzzy
 msgid "Show issues…"
-msgstr "Zobraziť menej"
+msgstr "Zobraziť problémy…"
 
 #. TRANSLATORS: title of the popup listing the problems of the storage
 #. settings.
@@ -3937,22 +3935,20 @@ msgstr ""
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Applying the configuration implies allocating %s."
-msgstr "Konfigurácia je len na čítanie."
+msgstr "Použitie konfigurácie znamená alokáciu %s."
 
 #. TRANSLATORS: shown when no storage layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:214
-#, fuzzy
 msgid "The configuration cannot be applied"
-msgstr "Konfigurácia je len na čítanie."
+msgstr "Konfiguráciu nie je možné použiť"
 
 #. TRANSLATORS: opens a dialog explaining why no layout can be calculated. Keep the ellipsis:
 #. it signals a dialog.
 #: src/components/storage/ProposalFailedInfo.tsx:234
-#, fuzzy
 msgid "Show details…"
-msgstr "Podrobnosti prepojenia"
+msgstr "Zobraziť podrobnosti…"
 
 #. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
 #: src/components/storage/ProposalFailedInfo.tsx:236
@@ -4325,15 +4321,15 @@ msgstr ""
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:234
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount at %s"
-msgstr "Nastavenie pripojenia"
+msgstr "Pripojiť k %s"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:239
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format for %s"
-msgstr "Formát"
+msgstr "Formát pre %s"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:253
 msgid "Cannot be shrunk"
@@ -4511,9 +4507,9 @@ msgstr ""
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s file system."
-msgstr "Súborové systémy"
+msgstr "Súborový systém %s."
 
 #. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
 #. the data loss.
