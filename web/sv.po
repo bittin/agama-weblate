@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-11 21:10+0000\n"
-"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
+"PO-Revision-Date: 2026-12-12 07:14+0000\n"
+"Last-Translator: Luna  Jernberg <bittin@opensuse.org>\n"
 "Language-Team: Swedish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sv/>\n"
 "Language: sv\n"
@@ -3648,11 +3648,8 @@ msgstr ""
 "volymgrupper."
 
 #: src/components/storage/DeviceSelectorModal.tsx:435
-#, fuzzy
 msgid "Use the tabs to browse the available devices."
-msgstr ""
-"Använd flikarna för att bläddra bland diskar, RAID-enheter och LVM-"
-"volymgrupper."
+msgstr "Använd flikarna för att bläddra bland tillgängliga enheter."
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 #: src/components/storage/device-details/CurrentContentSection.tsx:546
@@ -3721,25 +3718,21 @@ msgid "Current content"
 msgstr "Nuvarande innehåll"
 
 #: src/components/storage/FixableConfigInfo.tsx:32
-#, fuzzy
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
-msgstr[0] "Konfigurationen måste anpassas för att åtgärda följande problem:"
-msgstr[1] ""
-"Konfigurationen måste anpassas för att åtgärda dessa följande problem:"
+msgstr[0] "Konfigurationen måste anpassas för att åtgärda följande problem."
+msgstr[1] "Konfigurationerna måste anpassas för att åtgärda följande problem."
 
 #: src/components/storage/FixableConfigInfo.tsx:55
-#, fuzzy
 msgid "The configuration is not valid to install the system"
-msgstr "Ändra enhet för att installera systemet"
+msgstr "Konfigurationen är inte giltig för installation av systemet"
 
 #. TRANSLATORS: opens a dialog listing the problems of the storage
 #. settings. Keep the ellipsis: it says the button opens a dialog.
 #: src/components/storage/FixableConfigInfo.tsx:69
-#, fuzzy
 msgid "Show issues…"
-msgstr "Programvaruproblem"
+msgstr "Visa problem…"
 
 #. TRANSLATORS: title of the popup listing the problems of the storage
 #. settings.
