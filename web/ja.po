@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-11 21:10+0000\n"
-"Last-Translator: Carina Hagl <vistatec_pm@sunflare.co.jp>\n"
+"PO-Revision-Date: 2026-12-12 08:14+0000\n"
+"Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
 "Language: ja\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -3633,10 +3633,8 @@ msgstr ""
 "ディスクや RAID, LVM ボリュームグループを参照するには、タブをお使いください。"
 
 #: src/components/storage/DeviceSelectorModal.tsx:435
-#, fuzzy
 msgid "Use the tabs to browse the available devices."
-msgstr ""
-"ディスクや RAID, LVM ボリュームグループを参照するには、タブをお使いください。"
+msgstr "利用可能なデバイスを参照するには、タブをお使いください。"
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 #: src/components/storage/device-details/CurrentContentSection.tsx:546
@@ -3706,30 +3704,26 @@ msgid "Current content"
 msgstr "現在の内容"
 
 #: src/components/storage/FixableConfigInfo.tsx:32
-#, fuzzy
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
-msgstr[0] "下記の問題に対応するため、何らかの設定調整を行わなければなりません:"
+msgstr[0] "下記の問題に対応するため、何らかの設定調整を行わなければなりません。"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
-#, fuzzy
 msgid "The configuration is not valid to install the system"
-msgstr "システムのインストール先となるデバイスの変更"
+msgstr "この設定はシステムのインストールを行うには不適切です"
 
 #. TRANSLATORS: opens a dialog listing the problems of the storage
 #. settings. Keep the ellipsis: it says the button opens a dialog.
 #: src/components/storage/FixableConfigInfo.tsx:69
-#, fuzzy
 msgid "Show issues…"
-msgstr "ソフトウエアの問題"
+msgstr "問題点の表示…"
 
 #. TRANSLATORS: title of the popup listing the problems of the storage
 #. settings.
 #: src/components/storage/FixableConfigInfo.tsx:72
-#, fuzzy
 msgid "Invalid storage configuration"
-msgstr "高度なストレージ設定を使用します"
+msgstr "ストレージ設定が正しくありません"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -3879,25 +3873,27 @@ msgstr[0] "%d 個のサブボリューム処理を表示"
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:73
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of the partition for %s is "
 "influenced by the usage of Btrfs snapshots and the amount of RAM in the "
 "system."
 msgstr ""
-"システムのメモリサイズと btrfs スナップショットの使用可否、そして %s 向けの個"
-"別ファイルシステムの存在に応じて、サイズを動的に調整することができます。"
+"%s に対するパーティションサイズを自動計算する場合、 btrfs スナップショットの"
+"利用可否とシステムに搭載されたメモリ量が計算結果に影響することに注意してくだ"
+"さい。"
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system and, in the case of %s, by the "
 "usage of Btrfs snapshots."
 msgstr ""
-"システムのメモリサイズと btrfs スナップショットの使用可否に応じて、サイズを動"
-"的に調整することができます。"
+"いくつかのパーティションサイズを自動計算する場合、システムに搭載されたメモリ"
+"量が計算結果に影響するほか、 %s に関しては btrfs スナップショットの利用可否が"
+"結果に影響することに注意してください。"
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:101
@@ -3906,6 +3902,8 @@ msgid ""
 "Bear in mind that using Btrfs snapshots results in a bigger auto-calculated "
 "size of the partition for %s."
 msgstr ""
+"btrfs スナップショット機能を使用する場合、 %s に対するパーティションサイズの"
+"自動計算結果が大きくなることに注意してください。"
 
 #. TRANSLATORS: %s is a mount point like "/home"
 #: src/components/storage/ProposalFailedInfo.tsx:115
@@ -3914,24 +3912,32 @@ msgid ""
 "Bear in mind the automatically calculated sizes of the partition for '%s' is "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"'%s' に対するパーティションサイズを自動計算する場合、システムに搭載された"
+"メモリ量が計算結果に影響することに注意してください"
 
 #: src/components/storage/ProposalFailedInfo.tsx:120
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"いくつかのパーティションサイズを自動計算する場合、システムに搭載されたメモリ"
+"量が計算結果に影響することに注意してください"
 
 #: src/components/storage/ProposalFailedInfo.tsx:143
 msgid ""
 "Trying to find more space by configuring more partitions to be deleted or "
 "shrunk."
 msgstr ""
+"より多くの領域を確保するため、さらにパーティションを削除もしくは縮小しようと"
+"しています。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:148
 msgid ""
 "Installing into another disk or distributing the partitions over several "
 "disks."
 msgstr ""
+"別のディスクへのインストール、もしくは複数のディスクにまたがって"
+"パーティションを配置しようとしています。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:152
 msgid "Changing the way the partitions are distributed on the different disks."
