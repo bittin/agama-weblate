@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-12 07:14+0000\n"
+"PO-Revision-Date: 2026-12-12 08:14+0000\n"
 "Last-Translator: Luna  Jernberg <bittin@opensuse.org>\n"
 "Language-Team: Swedish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -3737,9 +3737,8 @@ msgstr "Visa problem…"
 #. TRANSLATORS: title of the popup listing the problems of the storage
 #. settings.
 #: src/components/storage/FixableConfigInfo.tsx:72
-#, fuzzy
 msgid "Invalid storage configuration"
-msgstr "Använder en avancerad konfiguration"
+msgstr "Ogiltig lagringskonfiguration"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -3891,25 +3890,27 @@ msgstr[1] "Visa %d undervolymer åtgärder"
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:73
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of the partition for %s is "
 "influenced by the usage of Btrfs snapshots and the amount of RAM in the "
 "system."
 msgstr ""
-"Kan justeras dynamiskt baserat på mängden RAM i systemet, användningen av "
-"Btrfs-ögonblicksavbilder och förekomsten av separata filsystem för %s."
+"Tänk på att de automatiskt beräknade storlekarna för partitionen för %s "
+"påverkas av användningen av Btrfs-ögonblicksavbilder och mängden RAM-minne i "
+"systemet."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system and, in the case of %s, by the "
 "usage of Btrfs snapshots."
 msgstr ""
-"Kan justeras dynamiskt baserat på mängden RAM i systemet och användningen av "
-"Btrfs-ögonblicksavbilder."
+"Tänk på att de automatiskt beräknade storlekarna för vissa partitioner "
+"påverkas av mängden RAM-minne i systemet och, när det gäller %s, av "
+"användningen av Btrfs-ögonblicksavbilder."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:101
@@ -3918,6 +3919,8 @@ msgid ""
 "Bear in mind that using Btrfs snapshots results in a bigger auto-calculated "
 "size of the partition for %s."
 msgstr ""
+"Tänk på att användning av Btrfs-ögonblicksavbilder leder till en större, "
+"automatiskt beräknad storlek på partitionen för %s."
 
 #. TRANSLATORS: %s is a mount point like "/home"
 #: src/components/storage/ProposalFailedInfo.tsx:115
@@ -3926,132 +3929,146 @@ msgid ""
 "Bear in mind the automatically calculated sizes of the partition for '%s' is "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"Tänk på att de automatiskt beräknade storlekarna för partitionen för ”%s” "
+"påverkas av mängden RAM-minne i systemet"
 
 #: src/components/storage/ProposalFailedInfo.tsx:120
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"Tänk på att de automatiskt beräknade storlekarna för vissa partitioner "
+"påverkas av mängden RAM-minne i systemet"
 
 #: src/components/storage/ProposalFailedInfo.tsx:143
 msgid ""
 "Trying to find more space by configuring more partitions to be deleted or "
 "shrunk."
 msgstr ""
+"Försöker frigöra mer utrymme genom att konfigurera fler partitioner för "
+"borttagning eller krympning."
 
 #: src/components/storage/ProposalFailedInfo.tsx:148
 msgid ""
 "Installing into another disk or distributing the partitions over several "
 "disks."
 msgstr ""
+"Installation på en annan disk eller fördelning av partitionerna över flera "
+"diskar."
 
 #: src/components/storage/ProposalFailedInfo.tsx:152
 msgid "Changing the way the partitions are distributed on the different disks."
-msgstr ""
+msgstr "Att ändra hur partitionerna är fördelade på de olika diskarna."
 
 #: src/components/storage/ProposalFailedInfo.tsx:156
 msgid "Changing the partitions or adjusting its size limits."
-msgstr ""
+msgstr "Ändring av partitioner eller justering av deras storleksgränser."
 
 #: src/components/storage/ProposalFailedInfo.tsx:161
 msgid "Consider adjusting one or several of the following aspects."
-msgstr ""
+msgstr "Överväg att justera en eller flera av följande aspekter."
 
 #: src/components/storage/ProposalFailedInfo.tsx:172
 msgid "Change the partitions or adjust its size limits."
-msgstr ""
+msgstr "Ändra partitionerna eller justera deras storleksgränser."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
-msgstr "Det går inte att allokera utrymme för uppstartspartitionen och för %s."
+msgstr ""
+"Att tillämpa konfigurationen innebär att allokera uppstartpartitionen samt "
+"%s."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Applying the configuration implies allocating %s."
-msgstr "Konfigurationen är skrivskyddad."
+msgstr "Att tillämpa konfigurationen innebär att allokera %s."
 
 #. TRANSLATORS: shown when no storage layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:214
-#, fuzzy
 msgid "The configuration cannot be applied"
-msgstr "Konfigurationen för ögonblicksavbilder"
+msgstr "Konfigurationen kan inte tillämpas"
 
 #. TRANSLATORS: opens a dialog explaining why no layout can be calculated. Keep the ellipsis:
 #. it signals a dialog.
 #: src/components/storage/ProposalFailedInfo.tsx:234
-#, fuzzy
 msgid "Show details…"
-msgstr "Bond detaljer"
+msgstr "Visa detaljer…"
 
 #. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
 #: src/components/storage/ProposalFailedInfo.tsx:236
 msgid "Show details about the failed storage calculation."
-msgstr ""
+msgstr "Visa detaljer om den misslyckade lagringsberäkningen."
 
 #. TRANSLATORS: title of the dialog explaining why no layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:238
-#, fuzzy
 msgid "Failed to plan storage changes"
-msgstr "Misslyckades att beräkna en lagringslayout"
+msgstr "Misslyckades med att planera lagringsändringar"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:38
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %d destructive action"
 msgid_plural "Includes %d destructive actions"
-msgstr[0] "Det finns en %d destruktiv åtgärd planerad"
-msgstr[1] "Det finns flera %d destruktiva åtgärder planerade"
+msgstr[0] "Inkluderar %d destruktiv åtgärd"
+msgstr[1] "Inkluderar %d destruktiva åtgärder"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:45
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "Det finns %d planerade destruktiva åtgärder som påverkar %s"
-msgstr[1] "Det finns flera %d planerade destruktiva åtgärder som påverkar %s"
+msgstr[0] "Inkluderar %d destruktiv åtgärd som påverkar %s"
+msgstr[1] "Inkluderar %d destruktiva åtgärder som påverkar %s"
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "Det finns %d planerade destruktiva åtgärder som påverkar %s"
-msgstr[1] "Det finns flera %d planerade destruktiva åtgärder som påverkar %s"
+msgstr[0] ""
+"Inkluderar en icke-förstörande minskning av partition %1$d som påverkar %2$s."
+msgstr[1] ""
+"Inkluderar flera icke-förstörande minskningar av partitioner %1$d som "
+"påverkar %2$s."
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d partition."
 msgid_plural "Includes a non-destructive reduction of %d partitions."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Inkluderar en icke-förstörande minskning av %d partitionen."
+msgstr[1] "Inkluderar en icke-förstörande minskning av %d partitioner."
 
 #. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
 #. the operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Includes a non-destructive reduction of %1$d logical volume affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "Det finns %d planerade destruktiva åtgärder som påverkar %s"
-msgstr[1] "Det finns flera %d planerade destruktiva åtgärder som påverkar %s"
+msgstr[0] ""
+"Innefattar en icke-förstörande minskning av den logiska volymen som påverkar "
+"%2$s."
+msgstr[1] ""
+"Innefattar en icke-förstörande minskning av de logiska volymerna som "
+"påverkar %2$s."
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d logical volume."
 msgid_plural "Includes a non-destructive reduction of %d logical volumes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Innefattar en icke-förstörande minskning av %d logisk volym."
+msgstr[1] "Innefattar en icke-förstörande minskning av %d logiska volymer."
 
 #. TRANSLATORS: %1$d is the number of partitions and logical volumes being made smaller,
 #. counted together, %2$s a list of the operating systems installed on them.
@@ -4064,7 +4081,11 @@ msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions and logical volumes "
 "affecting at least %2$s."
 msgstr[0] ""
+"Innefattar en icke-förstörande minskning av partitionen och den logiska "
+"volymen %1$d, vilket påverkar %2$s."
 msgstr[1] ""
+"Innefattar en icke-förstörande minskning av partionerna och dom logiska "
+"volymerna %1$d, vilket påverkar %2$s."
 
 #. TRANSLATORS: %d is the number of partitions and logical volumes being made smaller,
 #. counted together.
@@ -4075,25 +4096,27 @@ msgid ""
 msgid_plural ""
 "Includes a non-destructive reduction of %d partitions and logical volumes."
 msgstr[0] ""
+"Inkluderar en icke-förstörande minskning av partitionen och den logiska "
+"volymen %d."
 msgstr[1] ""
+"Inkluderar en icke-förstörande minskning av partitionerna och dom logiska "
+"volymerna %d."
 
 #. TRANSLATORS: a device the installer creates
 #: src/components/storage/ProposalResultTable.tsx:73
-#, fuzzy
 msgid "Newly created"
-msgstr "Användare %s kommer att skapas"
+msgstr "Nyligen skapad"
 
 #. TRANSLATORS: an existing device the installer formats, losing its data
 #: src/components/storage/ProposalResultTable.tsx:77
-#, fuzzy
 msgid "Reformatted"
-msgstr "Formaterad"
+msgstr "Omformaterad"
 
 #. TRANSLATORS: %s is the current size of a device, such as "3.00 GiB"
 #: src/components/storage/ProposalResultTable.tsx:118
 #, javascript-format
 msgid "Shrunk from %s"
-msgstr ""
+msgstr "Krympt från %s"
 
 #: src/components/storage/ProposalResultTable.tsx:145
 #: src/components/storage/shared/form/MountPointField.tsx:98
@@ -4324,21 +4347,20 @@ msgid ""
 "To boot the system, some existing partition may be used if possible and "
 "additional new partitions may be created."
 msgstr ""
+"För att starta systemet kan en befintlig partition användas om möjligt, och "
+"ytterligare nya partitioner kan skapas."
 
 #: src/components/storage/device-details/BootStatement.tsx:52
-#, fuzzy
 msgid "Additional partitions to boot the system may be created if needed."
-msgstr ""
-"Partitioner för att vara värd för \"systemet\" kommer att skapas vid behov."
+msgstr "Ytterligare partitioner för att starta systemet kan skapas vid behov."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:161
-#, fuzzy
 msgid "Modify how the logical volume is used"
-msgstr "Lägg till eller använd logisk volym"
+msgstr "Modifera hur den logiska volymen används"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:162
 msgid "Modify how the partition is used"
-msgstr ""
+msgstr "Modifera hur partitionen används"
 
 #. TRANSLATORS: verb
 #. TRANSLATORS: changes which disks a volume group is built on and
@@ -4352,47 +4374,45 @@ msgstr "Redigera"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:174
 msgid "Used by the new system, keeping or deleting data."
-msgstr ""
+msgstr "Används av det nya systemet, för att behålla eller radera data."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:176
-#, fuzzy
 msgid "Assign a mount point"
-msgstr "Väntar på en monteringspunkt"
+msgstr "Tilldela en monteringspunkt"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:234
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount at %s"
-msgstr "Montera disk %s"
+msgstr "Montera på %s"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:239
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format for %s"
-msgstr "Formatera disk %s"
+msgstr "Formatera för %s"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:253
-#, fuzzy
 msgid "Cannot be shrunk"
-msgstr "Enheten kan inte krympas:"
+msgstr "Kan inte krympas"
 
 #. TRANSLATORS: action for an existing partition: make it smaller if room is needed, keeping
 #. its data
 #: src/components/storage/device-details/CurrentContentSection.tsx:260
 #: src/components/storage/device-details/partition-space.tsx:66
 msgid "Shrink if needed"
-msgstr ""
+msgstr "Krymp vid behov"
 
 #. TRANSLATORS: %s is a size, like "17.50 GiB"
 #: src/components/storage/device-details/CurrentContentSection.tsx:264
 #, javascript-format
 msgid "Up to %s may be freed"
-msgstr ""
+msgstr "Upp till %s kan frigöras"
 
 #. TRANSLATORS: said of a partition whose content is not recognized.
 #: src/components/storage/device-details/CurrentContentSection.tsx:323
 msgid "unrecognized"
-msgstr ""
+msgstr "oigenkänd"
 
 #. TRANSLATORS: marks a partition whose content is encrypted.
 #: src/components/storage/device-details/CurrentContentSection.tsx:334
@@ -4400,32 +4420,28 @@ msgid "encrypted"
 msgstr "krypterad"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:371
-#, fuzzy
 msgid "Hide details of existing logical volume"
 msgid_plural "Hide details of existing logical volumes"
-msgstr[0] "Använd en befintlig logisk volym"
-msgstr[1] "Använd en befintlig logisk volym"
+msgstr[0] "Dölj detaljer för befintlig logisk volym"
+msgstr[1] "Dölj detaljer för befintliga logiska volymer"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:376
-#, fuzzy
 msgid "Show details of existing logical volume"
 msgid_plural "Show details of existing logical volumes"
-msgstr[0] "Krymp existerande logiska volymer"
-msgstr[1] "Krymp existerande logiska volymer"
+msgstr[0] "Visa detaljer för befintlig logisk volym"
+msgstr[1] "Visa detaljer för befintliga logiska volymer"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:383
-#, fuzzy
 msgid "Hide details of existing partition"
 msgid_plural "Hide details of existing partitions"
-msgstr[0] "Använd en befintlig partition"
-msgstr[1] "Använd en befintlig partition"
+msgstr[0] "Dölj detaljer för befintlig partition"
+msgstr[1] "Dölj detaljer för befintliga partitioner"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:384
-#, fuzzy
 msgid "Show details of existing partition"
 msgid_plural "Show details of existing partitions"
-msgstr[0] "Krymp existerande partitioner"
-msgstr[1] "Krymp existerande partitioner"
+msgstr[0] "Visa detaljer för befintlig partition"
+msgstr[1] "Visa detaljer för befintliga partitioner"
 
 #. TRANSLATORS: column header
 #: src/components/storage/device-details/CurrentContentSection.tsx:542
@@ -4451,67 +4467,66 @@ msgstr "Åtgärd"
 #. TRANSLATORS: column header, read by screen readers only
 #: src/components/storage/device-details/CurrentContentSection.tsx:553
 #: src/components/storage/device-details/PlannedContentSection.tsx:189
-#, fuzzy
 msgid "Options"
-msgstr "Åtgärder"
+msgstr "Alternativ"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:564
-#, fuzzy
 msgid "Free space"
-msgstr "Använt utrymme"
+msgstr "Ledigt utrymme"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:570
-#, fuzzy
 msgid "All the content of the device will be deleted"
-msgstr "Allt innehåll kommer att raderas"
+msgstr "Allt innehåll på enheten kommer att raderas"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:572
 msgid "Use if needed"
-msgstr ""
+msgstr "Använd vid behov"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:74
-#, fuzzy
 msgid "Logical volumes for the new system"
-msgstr "Logiska volymer för %s"
+msgstr "Logiska volymer för det nya systemet"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:84
 msgid ""
 "Define the logical volumes, existing volumes can be deleted or reduced to "
 "make space for the new system or can be used by it."
 msgstr ""
+"Definiera de logiska volymerna; befintliga volymer kan tas bort eller "
+"minskas för att frigöra utrymme åt det nya systemet, eller så kan de "
+"användas av detta."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:88
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:99
-#, fuzzy
 msgid "Current logical volumes"
-msgstr "Konfigurera logisk volym"
+msgstr "Nuvarande logiska volymer"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:97
-#, fuzzy
 msgid "Define logical volumes for the new system."
-msgstr "Inga logiska volymer är definierade ännu"
+msgstr "Definiera logiska volymer för det nya systemet."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:100
-#, fuzzy
 msgid "No logical volumes detected."
-msgstr "Vissa logiska volymer kan komma att raderas"
+msgstr "Inga logiska volymer hittades."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:109
-#, fuzzy
 msgid ""
 "Customize how the new volume group will be created and define its logical "
 "volumes."
-msgstr "Välj en volymgrupp för att definera dess logiska volymer"
+msgstr ""
+"Anpassa hur den nya volymgruppen ska skapas och definiera dess logiska "
+"volymer."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
-msgstr ""
+msgstr "Egenskaper"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:124
 msgid ""
 "Customize how the system will use this disk, any current content may be "
 "affected."
 msgstr ""
+"Anpassa hur systemet ska använda den här disken; befintligt innehåll kan "
+"komma att påverkas."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:132
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:142
@@ -4523,21 +4538,22 @@ msgstr "Filsystem"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:146
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:172
-#, fuzzy
 msgid "Current partitions"
-msgstr "Konfigurera partition"
+msgstr "Nuvarande partitioner"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:166
 msgid ""
 "Customize how this disk will be used, existing partitions can be deleted or "
 "reduced to make space for the new system or can be used by it."
 msgstr ""
+"Anpassa hur den här disken ska användas, befintliga partitioner kan tas bort "
+"eller minskas för att skapa utrymme för det nya systemet eller användas av "
+"det."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:169
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:182
-#, fuzzy
 msgid "Partitions for the new system"
-msgstr "Partitioner och filsystem"
+msgstr "Partitioner för det nya systemet"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:198
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:208
@@ -4549,30 +4565,30 @@ msgstr "Användning"
 #: src/components/storage/device-details/ExistingContent.tsx:61
 #, javascript-format
 msgid "%s file system: [it will be deleted and its data lost]."
-msgstr ""
+msgstr "%s filsystem: [det kommer att raderas och dess data går förlorad]."
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s file system."
-msgstr "%s filsystem"
+msgstr "%s filsystem."
 
 #. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
 #. the data loss.
 #: src/components/storage/device-details/ExistingContent.tsx:88
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "LVM physical volume: [the whole volume group %s will be deleted and its data "
 "lost]."
 msgstr ""
-"Logiska volymer som inte återanvänds kommer att tas bort och den "
-"informationen kommer att gå förlorad."
+"LVM-fysisk volym: [hela volymgruppen %s kommer att raderas och dess data går "
+"förlorad]."
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volume for the volume group %s."
-msgstr "LVM fysisk volym av %s"
+msgstr "LVM-fysisk volym för volymgruppen %s."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0". Keep the brackets: they mark the data
 #. loss.
@@ -4580,91 +4596,91 @@ msgstr "LVM fysisk volym av %s"
 #, javascript-format
 msgid "Part of a RAID: [the whole RAID %s will be deleted and its data lost]."
 msgstr ""
+"Del av en RAID: [hela RAID-enheten %s kommer att raderas och dess data går "
+"förlorad]."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0".
 #: src/components/storage/device-details/ExistingContent.tsx:126
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Part of the RAID %s."
-msgstr "Medlem av RAID %s"
+msgstr "Del av RAID %s."
 
 #: src/components/storage/device-details/ExistingContent.tsx:133
-#, fuzzy
 msgid "No content detected."
-msgstr "Inget innehåll hittades"
+msgstr "Inget innehåll hittades."
 
 #: src/components/storage/device-details/PartitionableContent.tsx:58
 msgid "Change boot options"
 msgstr "Ändra uppstartsalternativ"
 
 #: src/components/storage/device-details/PartitionableContent.tsx:83
-#, fuzzy
 msgid "No new partitions planned yet."
-msgstr "Inget stöd är planerat."
+msgstr "Inga nya partitioner planerade än."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing %1$s file system will be mounted at %2$s."
-msgstr "Det nuvarande filsystemet kommer att monteras på %s"
+msgstr "Det nuvarande filsystemet %1$s kommer att monteras på %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:52
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing file system will be mounted at %s."
-msgstr "Det nuvarande filsystemet kommer att monteras på %s"
+msgstr "Det nuvarande filsystemet kommer att monteras på %s."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:57
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted as %1$s and mounted at %2$s."
-msgstr "Enheten kommer att formateras som %1$s och monteras på %2$s"
+msgstr "Enheten kommer att formateras som %1$s och monteras på %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:62
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted and mounted at %s."
-msgstr "Enheten kommer att formateras som %1$s och monteras på %2$s"
+msgstr "Enheten kommer att formateras som och monteras på %s."
 
 #. TRANSLATORS: stops using the whole device for this file system
 #: src/components/storage/device-details/PartitionableMountContent.tsx:87
 #: src/components/storage/device-details/PlannedContentSection.tsx:242
 msgid "Stop using"
-msgstr ""
+msgstr "Sluta använda"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:41
 msgid ""
 "Define some partitions to be created, mounted or formatted during "
 "instalation, or set the device to be formatted with no partitions."
 msgstr ""
+"Definiera partitioner som ska skapas, monteras eller formateras under "
+"installationen, eller ange att enheten ska formateras utan partitioner."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:46
-#, fuzzy
 msgid "Define some partitions or format the whole device."
-msgstr "Ett filsystem kommer att användas för hela enheten"
+msgstr "Definiera några partitioner eller formatera hela enheten."
 
 #. TRANSLATORS: %s is a filesystem type like "Ext4" or "Btrfs"
 #: src/components/storage/device-details/PartitionableNoContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Define some partitions, format the whole device or mount the existing %s "
 "file system."
-msgstr "Formatera hela enheten eller montera ett befintligt filsystem"
+msgstr ""
+"Definiera partitioner, formatera hela enheten eller montera det befintliga "
+"filsystemet %s."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:69
 #: src/components/storage/device-details/PlannedActions.tsx:55
-#, fuzzy
 msgid "Add partition"
-msgstr "partition"
+msgstr "Lägg till partition"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format device"
-msgstr "Formatera enhet %s"
+msgstr "Formatera enhet"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format or mount"
-msgstr "Formatera nu"
+msgstr "Formatera eller montera"
 
 #: src/components/storage/device-details/PlannedActions.tsx:55
 msgid "Add logical volume"
@@ -4672,308 +4688,299 @@ msgstr "Lägg till logisk volym"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:93
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount %s"
-msgstr "Montera disk %s"
+msgstr "Montera %s"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format %s"
-msgstr "Formatera"
+msgstr "Formatera %s"
 
 #. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
 #: src/components/storage/device-details/PlannedContentSection.tsx:101
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Create %s"
-msgstr "Skapa användare"
+msgstr "Skapa %s"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:104
-#, fuzzy
 msgid "Create"
-msgstr "Skapa användare"
+msgstr "Skapa"
 
 #. TRANSLATORS: name of a table of partitions or logical volumes for the new system
 #: src/components/storage/device-details/PlannedContentSection.tsx:170
-#, fuzzy
 msgid "Planned content"
-msgstr "Planerade åtgärder"
+msgstr "Planerat innehåll"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:176
 msgid "Path"
-msgstr ""
+msgstr "Sökväg"
 
 #. TRANSLATORS: %s is a list of disks, such as "vdb, vdc and vdd"
 #: src/components/storage/device-details/PropertiesSection.tsx:68
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volumes will be added as partitions on %s."
-msgstr ""
-"LVM fysiska volymer kommer att läggas till som partitioner på de valda "
-"diskarna."
+msgstr "Fysiska LVM-volymer kommer att läggas till som partitioner på %s."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:73
-#, fuzzy
 msgid "No device chosen yet for its physical volumes."
-msgstr "Modifiera inställningar och fysiska volymer"
+msgstr "Ingen enhet har ännu valts för dess fysiska volymer."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:83
-#, fuzzy
 msgid "Edit the volume group"
-msgstr "Redigera volymgrupp"
+msgstr "Redigera volymgruppen"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:45
-#, fuzzy
 msgid "Delete all logical volumes with no mount point"
-msgstr "Återanvända logiska volymer kommer inte att krympas"
+msgstr "Ta bort alla logiska volymer som saknar monteringspunkt"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:46
-#, fuzzy
 msgid "Delete all partitions with no mount point"
-msgstr "Välj eller ange en monteringspunkt"
+msgstr "Ta bort alla partitioner utan monteringspunkt"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all logical volumes"
-msgstr "Ny logisk volym"
+msgstr "Ta bort alla logiska volymer"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all partitions"
-msgstr "Välj uppstartspartition"
+msgstr "Ta bort alla partitioner"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:51
-#, fuzzy
 msgid "Shrink logical volumes if needed and possible"
-msgstr "Flera logiska volymer kommer att raderas"
+msgstr "Krymp logiska volymer om det behövs och är möjligt"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:52
-#, fuzzy
 msgid "Shrink partitions if needed and possible"
-msgstr "Att krympa partitioner är inte tillåtet"
+msgstr "Krymp partitioner om det behövs och är möjligt"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify logical volumes"
-msgstr "Lägg till logisk volym"
+msgstr "Modifera inte logiska volymer"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify partitions"
-msgstr "Modifiera inte"
+msgstr "Modifiera inte partitioner"
 
 #. TRANSLATORS: description of "Delete all partitions". "Their" means the partitions or
 #. logical volumes (must fit both nouns).
 #: src/components/storage/device-details/SpaceDecision.tsx:64
 msgid "Their data will be lost and their space will be freed."
 msgstr ""
+"Deras data kommer att gå förlorad och deras utrymme kommer att frigöras."
 
 #. TRANSLATORS: description of "Shrink volume groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:68
 msgid "The size of some existing volumes may be reduced, keeping their data."
 msgstr ""
+"Storleken på vissa befintliga volymer kan minskas, samtidigt som deras data "
+"bevaras."
 
 #. TRANSLATORS: description of "Shrink partitions groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:70
-#, fuzzy
 msgid ""
 "The size of some existing partitions may be reduced, keeping their data."
-msgstr "Vissa befintliga partitioner kan krympas"
+msgstr ""
+"Storleken på vissa befintliga partitioner kan minskas, varvid deras data "
+"bevaras."
 
 #. TRANSLATORS: description of "Do not modify logical volumes".
 #: src/components/storage/device-details/SpaceDecision.tsx:74
-#, fuzzy
 msgid "Only the currently available space will be used for new volumes."
 msgstr ""
-"Allt tillgängligt utrymme på de valda diskarna kommer att användas för att "
-"skapa fysiska volymer."
+"Endast det utrymme som för närvarande finns tillgängligt kommer att användas "
+"för nya volymer."
 
 #. TRANSLATORS: description of "Do not modify partitions".
 #: src/components/storage/device-details/SpaceDecision.tsx:76
 msgid "Only the currently available space will be used for new partitions."
 msgstr ""
+"Endast det för närvarande tillgängliga utrymmet kommer att användas för nya "
+"partitioner."
 
 #: src/components/storage/device-details/SpaceDecision.tsx:113
-#, fuzzy
 msgid "Actions for all logical volumes"
-msgstr "Lägg till eller använd logisk volym"
+msgstr "Åtgärder för alla logiska volymer"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:114
-#, fuzzy
 msgid "Actions for all partitions"
-msgstr "Alternativ för partition %s"
+msgstr "Åtgärder för alla partitioner"
 
 #. TRANSLATORS: %s is one or more LVM volume group names, like "system"
 #: src/components/storage/device-details/UsedByStatement.tsx:54
 #, javascript-format
 msgid "New partitions may be added as LVM physical volumes for %s."
-msgstr ""
+msgstr "Nya partitioner kan läggas till som fysiska LVM-volymer för %s."
 
 #: src/components/storage/device-details/VolumeGroupContent.tsx:44
-#, fuzzy
 msgid "No new logical volumes planned yet."
-msgstr "Inga logiska volymer är definierade ännu"
+msgstr "Inga nya logiska volymer planerade än."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:90
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be kept."
 msgid_plural "[%1$d logical volumes]: all will be kept."
-msgstr[0] "Nuvarande logiska volymer kommer att behållas"
-msgstr[1] "Nuvarande logiska volymer kommer att behållas"
+msgstr[0] "[%1$d logisk volym]: den kommer att behållas."
+msgstr[1] "[%1$d logiska volymer]: dom kommer att behållas."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be kept."
 msgid_plural "[%1$d partitions]: all will be kept."
-msgstr[0] "Nuvarande partitioner kommer att behållas"
-msgstr[1] "Nuvarande partitioner kommer att behållas"
+msgstr[0] "[%1$d partition]: den kommer att behållas."
+msgstr[1] "[%1$d partitioner]: dom kommer att behållas."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:107
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be deleted."
 msgid_plural "[%1$d logical volumes]: all will be deleted."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] "[%1$d logisk volym]: den kommer att tas bort."
+msgstr[1] "[%1$d logiska volymer]: dom kommer att tas bort."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:113
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be deleted."
 msgid_plural "[%1$d partitions]: all will be deleted."
-msgstr[0] "En partition kommer att raderas"
-msgstr[1] "En partition kommer att raderas"
+msgstr[0] "[%1$d-partition]: den kommer att raderas."
+msgstr[1] "[%1$d-partitioner]: dom kommer att raderas."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:125
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted."
 msgid_plural "[%1$d logical volumes]: %2$d will be deleted."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] "[%1$d logisk volym]: %2$d kommer att tas bort"
+msgstr[1] "[%1$d logiska volymer]: %2$d dom kommer att tas bort"
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:131
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be deleted."
 msgid_plural "[%1$d partitions]: %2$d will be deleted."
-msgstr[0] "En partition kommer att raderas"
-msgstr[1] "En partition kommer att raderas"
+msgstr[0] "[%1$d partition]:%2$d kommer att raderas."
+msgstr[1] "[%1$d partitioner]:%2$d kommer att raderas."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:145
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be formatted."
 msgid_plural "[%1$d logical volumes]: all will be formatted."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] "[%1$d logisk volym]: den kommer att formateras."
+msgstr[1] "[%1$d logiska volymer]: dom kommer att formateras."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:151
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be formatted."
 msgid_plural "[%1$d partitions]: all will be formatted."
-msgstr[0] "En partition kommer att raderas"
-msgstr[1] "En partition kommer att raderas"
+msgstr[0] "[%1$d partition]: den kommer att formateras."
+msgstr[1] "[%1$d partitioner]: dom kommer att formateras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:164
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted."
 msgid_plural "[%1$d logical volumes]: %2$d will be formatted."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] "[%1$d logisk volym]: %2$d kommer att formateras"
+msgstr[1] "[%1$d logisk volymer]: %2$d kommer att formateras"
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:171
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be formatted."
 msgid_plural "[%1$d partitions]: %2$d will be formatted."
-msgstr[0] "En partition kommer att raderas"
-msgstr[1] "En partition kommer att raderas"
+msgstr[0] "[%1$d partition]: %2$d kommer att formateras."
+msgstr[1] "[%1$d partitioner]: %2$d kommer att formateras."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:185
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it may be shrunk."
 msgid_plural "[%1$d logical volumes]: all may be shrunk."
-msgstr[0] "En logisk volym kan komma att krympas"
-msgstr[1] "En logisk volym kan komma att krympas"
+msgstr[0] "[%1$d logisk volym]: den kan krympas."
+msgstr[1] "[%1$d logiska volymer]: dom kan krympas."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it may be shrunk."
 msgid_plural "[%1$d partitions]: all may be shrunk."
-msgstr[0] "En partition kan krympas"
-msgstr[1] "En partition kan krympas"
+msgstr[0] "[%1$d partition]: den kan ha krympts."
+msgstr[1] "[%1$d partitioner]: dom kan ha krympts."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:204
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d may be shrunk."
 msgid_plural "[%1$d logical volumes]: %2$d may be shrunk."
-msgstr[0] "En logisk volym kan komma att krympas"
-msgstr[1] "En logisk volym kan komma att krympas"
+msgstr[0] "[%1$d logisk volym]: %2$d kan krympas."
+msgstr[1] "[%1$d logisk volymer]: %2$d kan krympas."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:211
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d may be shrunk."
-msgstr[0] "En partition kan krympas"
-msgstr[1] "En partition kan krympas"
+msgstr[0] "[%1$d-partition]: %2$d kan krympas."
+msgstr[1] "[%1$d-partitioner]: %2$d kan krympas."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:226
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be mounted."
 msgid_plural "[%1$d logical volumes]: all will be mounted."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] "[%1$d logisk volym]: den kommer att monteras."
+msgstr[1] "[%1$d logisk volymer]: dom kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:233
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be mounted."
 msgid_plural "[%1$d partitions]: all will be mounted."
-msgstr[0] "Följande partition kommer att monteras."
-msgstr[1] "Följande partitioner kommer att monteras."
+msgstr[0] "[%1$d partition]: den kommer att monteras."
+msgstr[1] "[%1$d partitioner]: dom kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:246
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be mounted."
 msgid_plural "[%1$d logical volumes]: %2$d will be mounted."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] "[%1$d logisk volym]: %2$d kommer att monteras."
+msgstr[1] "[%1$d logiska volymer]: %2$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:253
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be mounted."
 msgid_plural "[%1$d partitions]: %2$d will be mounted."
-msgstr[0] "Följande partition kommer att monteras."
-msgstr[1] "Följande partitioner kommer att monteras."
+msgstr[0] "[%1$d partition]: %2$d kommer att monteras."
+msgstr[1] "[%1$d partitioner]: %2$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:268
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be formatted."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att tas bort och %3$d kommer att formateras."
+msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att tas bort och %3$d kommer att "
+"formateras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
@@ -4983,17 +4990,22 @@ msgid "[%1$d partition]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted and %3$d will be formatted."
 msgstr[0] ""
+"[%1$d partition]: %2$d kommer att raderas och %3$d kommer att formateras."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att raderas och %3$d kommer att formateras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:289
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d may be shrunk."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att tas bort och %3$d kan komma att krympas."
+msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att tas bort och %3$d kan komma att "
+"krympas."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
@@ -5002,17 +5014,22 @@ msgstr[1] "En logiska volym kommer att raderas"
 msgid "[%1$d partition]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d will be deleted and %3$d may be shrunk."
 msgstr[0] ""
+"[%1$d partition] :%2$d kommer att tas bort och %3$d kan komma att krympas."
 msgstr[1] ""
+"[%1$d partitioner] :%2$d kommer att tas bort och %3$d kan komma att krympas."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:310
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be mounted."
-msgstr[0] "En logiska volym kommer att raderas"
-msgstr[1] "En logiska volym kommer att raderas"
+msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att tas bort och %3$d kommer att monteras."
+msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att tas bort och %3$d kommer att "
+"monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5021,18 +5038,23 @@ msgstr[1] "En logiska volym kommer att raderas"
 msgid "[%1$d partition]: %2$d will be deleted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted and %3$d will be mounted."
-msgstr[0] ""
+msgstr[0] "[%1$d partition]: %2$d kommer att raderas och %3$d kommer att monteras."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att raderas och %3$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
 #. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:331
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d may be shrunk."
-msgstr[0] "Återanvända logiska volymer kommer inte att krympas"
-msgstr[1] "Återanvända logiska volymer kommer inte att krympas"
+msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att formateras och %3$d kan komma att "
+"krympas."
+msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att formateras och %3$d kan komma att "
+"krympas."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
 #. Keep the brackets (bold text).
@@ -5042,21 +5064,23 @@ msgid "[%1$d partition]: %2$d will be formatted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be formatted and %3$d may be shrunk."
 msgstr[0] ""
+"[%1$d partition]: %2$d kommer att formateras och %3$d kan komma att krympas."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att formateras och %3$d kan komma att "
+"krympas."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:352
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d will be mounted."
 msgstr[0] ""
-"Logiska volymer som inte återanvänds kommer att tas bort och den "
-"informationen kommer att gå förlorad."
+"[%1$d logisk volym]: %2$d kommer att formateras och %3$d kommer att monteras."
 msgstr[1] ""
-"Logiska volymer som inte återanvänds kommer att tas bort och den "
-"informationen kommer att gå förlorad."
+"[%1$d logiska volymer]: %2$d kommer att formateras och %3$d kommer att "
+"monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5066,7 +5090,9 @@ msgid "[%1$d partition]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be formatted and %3$d will be mounted."
 msgstr[0] ""
+"[%1$d partition]: %2$d kommer att formateras och %3$d kommer att monteras."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att formateras och %3$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5075,8 +5101,8 @@ msgstr[1] ""
 msgid "[%1$d logical volume]: %2$d may be shrunk and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d may be shrunk and %3$d will be mounted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d logisk volym]: %2$d kan krympas och %3$d kommer att monteras."
+msgstr[1] "[%1$d logiska volymer]: %2$d kan krympas och %3$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5084,8 +5110,8 @@ msgstr[1] ""
 #, javascript-format
 msgid "[%1$d partition]: %2$d may be shrunk and %3$d will be mounted."
 msgid_plural "[%1$d partitions]: %2$d may be shrunk and %3$d will be mounted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d-partition]: %2$d kan krympas och %3$d kommer att monteras."
+msgstr[1] "[%1$d-partitioner]: %2$d kan krympas och %3$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the shrinkable ones. Keep the brackets (bold text).
@@ -5098,7 +5124,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted and "
 "%4$d may be shrunk."
 msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att tas bort, %3$d kommer att formateras "
+"och %4$d kan komma att krympas."
 msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att tas bort, %3$d kommer att formateras "
+"och %4$d kan komma att krympas."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the shrinkable ones. Keep the brackets (bold text).
@@ -5111,7 +5141,11 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted, %3$d will be formatted and %4$d may "
 "be shrunk."
 msgstr[0] ""
+"[%1$d partition]: %2$d kommer att tas bort, %3$d kommer att formateras och "
+"%4$d kan komma att krympas."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att tas bort, %3$d kommer att formateras och "
+"%4$d kan komma att krympas."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
@@ -5125,7 +5159,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted and "
 "%4$d will be mounted."
 msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att tas bort, %3$d kommer att formateras "
+"och %4$d kommer att monteras."
 msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att tas bort, %3$d kommer att formateras "
+"och %4$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
@@ -5139,7 +5177,11 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted, %3$d will be formatted and %4$d "
 "will be mounted."
 msgstr[0] ""
+"[%1$d partition]: %2$d kommer att tas bort, %3$d kommer att formateras och "
+"%4$d kommer att monteras."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att tas bort, %3$d kommer att formateras och "
+"%4$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones, %4$d
 #. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
@@ -5153,7 +5195,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted, %3$d may be shrunk and %4$d "
 "will be mounted."
 msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att tas bort, %3$d kan komma att krympas "
+"och %4$d kommer att monteras."
 msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att tas bort, %3$d kan komma att krympas "
+"och %4$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones, %4$d
 #. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
@@ -5167,7 +5213,11 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted, %3$d may be shrunk and %4$d will be "
 "mounted."
 msgstr[0] ""
+"[%1$d partition]: %2$d kommer att tas bort, %3$d kan komma att krympas och "
+"%4$d kommer att monteras."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att tas bort, %3$d kan komma att krympas och "
+"%4$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones,
 #. %4$d the mounted ones. Keep the brackets (bold text). "Mounted" means used as is,
@@ -5181,7 +5231,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted, %3$d may be shrunk and %4$d "
 "will be mounted."
 msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att formateras, %3$d kan komma att krympas "
+"och %4$d kommer att monteras."
 msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att formateras, %3$d kan komma att "
+"krympas och %4$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones,
 #. %4$d the mounted ones. Keep the brackets (bold text). "Mounted" means used as is,
@@ -5195,7 +5249,11 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be formatted, %3$d may be shrunk and %4$d will "
 "be mounted."
 msgstr[0] ""
+"[%1$d partition]: %2$d kommer att formateras, %3$d kan komma att krympas och "
+"%4$d kommer att monteras."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att formateras, %3$d kan komma att krympas "
+"och %4$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the shrinkable ones, %5$d the mounted ones. Keep the brackets (bold text). "Mounted"
@@ -5209,7 +5267,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted, %4$d "
 "may be shrunk and %5$d will be mounted."
 msgstr[0] ""
+"[%1$d logisk volym]: %2$d kommer att tas bort, %3$d kommer att formateras, "
+"%4$d kan komma att krympas och %5$d kommer att monteras."
 msgstr[1] ""
+"[%1$d logiska volymer]: %2$d kommer att tas bort, %3$d kommer att "
+"formateras, %4$d kan komma att krympas och %5$d kommer att monteras."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the shrinkable ones, %5$d the mounted ones. Keep the brackets (bold text). "Mounted"
@@ -5223,56 +5285,59 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted, %3$d will be formatted, %4$d may be "
 "shrunk and %5$d will be mounted."
 msgstr[0] ""
+"[%1$d partition]: %2$d kommer att tas bort, %3$d kommer att formateras, %4$d "
+"kan komma att krympas och %5$d kommer att monteras."
 msgstr[1] ""
+"[%1$d partitioner]: %2$d kommer att tas bort, %3$d kommer att formateras, "
+"%4$d kan komma att krympas och %5$d kommer att monteras."
 
 #: src/components/storage/device-details/partition-space.tsx:64
 msgid "Do not modify"
 msgstr "Modifiera inte"
 
 #: src/components/storage/device-details/partition-space.tsx:84
-#, fuzzy
 msgid "Data will be kept, not used by the new system."
-msgstr "Enheten kommer att användas av det nya systemet."
+msgstr "Data kommer att bevaras, men inte användas av det nya systemet."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data will be lost, %s will be freed for new logical volumes."
-msgstr "%s kommer att skapas som en logisk volym"
+msgstr ""
+"Data kommer att gå förlorad, %s kommer att frigöras för nya logiska volymer."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data will be lost, %s will be freed for new partitions."
-msgstr "%s kommer att skapas som en partition"
+msgstr ""
+"Data kommer att gå förlorad, %s kommer att frigöras för nya partitioner."
 
 #: src/components/storage/device-details/partition-space.tsx:137
-#, fuzzy
 msgid "This logical volume cannot be made smaller."
-msgstr "Den logiska volymen kommer också att raderas"
+msgstr "Denna logiska volym kan inte göras mindre."
 
 #: src/components/storage/device-details/partition-space.tsx:140
-#, fuzzy
 msgid "This partition cannot be made smaller."
-msgstr "En partition kan tas bort"
+msgstr "Den här partitionen kan inte göras mindre."
 
 #. TRANSLATORS: explains keeping a partition the new system may need to boot
 #: src/components/storage/device-details/partition-space.tsx:162
-#, fuzzy
 msgid "May be used to boot the new system."
-msgstr "Enheten kommer att användas av det nya systemet."
+msgstr "Kan användas för att starta det nya systemet."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:170
 #, javascript-format
 msgid "Data will be kept, up to %s may be freed for new logical volumes."
 msgstr ""
+"Data kommer att behållas; upp till %s kan frigöras för nya logiska volymer."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:177
 #, javascript-format
 msgid "Data will be kept, up to %s may be freed for new partitions."
-msgstr ""
+msgstr "Data kommer att bevaras; upp till %s kan frigöras för nya partitioner."
 
 #: src/components/storage/device-utils.tsx:85
 msgid "Unused space"
@@ -5280,43 +5345,39 @@ msgstr "Oanvänt utrymme"
 
 #. TRANSLATORS: description for disabled encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:52
-#, fuzzy
 msgid "Keep the new file systems unencrypted"
-msgstr "Välj en filsystemtyp"
+msgstr "Håll de nya filsystemen okrypterade"
 
 #. TRANSLATORS: description for LUKS2 encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:55
 msgid "Encrypt the information, the password will be requested on each boot"
 msgstr ""
+"Kryptera informationen; lösenordet kommer att efterfrågas vid varje uppstart"
 
 #. TRANSLATORS: description for LUKS2 with TPM encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:58
-#, fuzzy
 msgid "Encrypt the information and use the TPM to decrypt automatically"
-msgstr ""
-"Använd Trusted Platform Module (TPM) för att dekryptera automatiskt vid "
-"varje uppstart"
+msgstr "Kryptera informationen och använd TPM för att dekryptera automatiskt"
 
 #: src/components/storage/encryption-form/EncryptionFields.tsx:67
 msgid ""
 "The Trusted Platform Module (TPM) will verify the integrity of the system on "
 "each boot and will then decrypt the information."
 msgstr ""
+"TPM (Trusted Platform Module) verifierar systemets integritet vid varje "
+"uppstart och dekrypterar sedan informationen."
 
 #. TRANSLATORS: shown when the settings used the TPM to unlock the encryption, but this system
 #. has no TPM that can do it
 #: src/components/storage/encryption-form/EncryptionFields.tsx:84
-#, fuzzy
 msgid "The settings used the TPM, which is not available on this system."
 msgstr ""
-"Anslutningen kommer endast att användas under installationen och är inte "
-"tillgänglig i det installerade systemet."
+"Inställningarna använde TPM, vilket inte är tillgängligt på det här systemet."
 
 #. TRANSLATORS: encryption mode option, TPM is a security chip (Trusted Platform Module)
 #: src/components/storage/encryption-form/EncryptionFields.tsx:133
-#, fuzzy
 msgid "Enabled with TPM unlocking"
-msgstr "Kryptering är aktiverad med TPM-upplåsning"
+msgstr "Aktiverat med TPM-upplåsning"
 
 #. TRANSLATORS: label for the encryption mode selector
 #: src/components/storage/encryption-form/EncryptionFields.tsx:156
@@ -5327,19 +5388,17 @@ msgstr "Kryptering"
 #. encryption
 #: src/components/storage/encryption-form/EncryptionFields.tsx:197
 msgid "The password will be requested only if TPM unlocking fails."
-msgstr ""
+msgstr "Lösenordet efterfrågas endast om upplåsning via TPM misslyckas."
 
 #. TRANSLATORS: alert title when saving the encryption fails
 #: src/components/storage/encryption-form/Form.tsx:108
-#, fuzzy
 msgid "Encryption could not be configured"
-msgstr "Partition kunde inte konfigureras"
+msgstr "Kryptering kunde inte konfigureras"
 
 #. TRANSLATORS: breadcrumb label for the encryption settings form
 #: src/components/storage/encryption-form/Form.tsx:147
-#, fuzzy
 msgid "Configure encryption"
-msgstr "Konfigurera partition"
+msgstr "Konfigurera kryptering"
 
 #: src/components/storage/encryption-form/Form.tsx:156
 msgid ""
@@ -5352,13 +5411,12 @@ msgstr ""
 #. TRANSLATORS: error shown under the encryption password field
 #: src/components/storage/encryption-form/validations.ts:50
 msgid "Must not be empty."
-msgstr ""
+msgstr "Får inte vara tom."
 
 #. TRANSLATORS: error shown under the encryption password confirmation field
 #: src/components/storage/encryption-form/validations.ts:55
-#, fuzzy
 msgid "Must match the password."
-msgstr "Använder ett hashat lösenord."
+msgstr "Måste matcha lösenordet."
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:68
 msgid "This uses the existing file system at the disk"
@@ -5393,9 +5451,8 @@ msgid "It is chosen for booting"
 msgstr "Den är vald för uppstart"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
-#, fuzzy
 msgid "Change target disk"
-msgstr "Ändra till %s"
+msgstr "Ändra måldisk"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
 msgid "Selected disk cannot be changed"
@@ -5424,35 +5481,31 @@ msgstr "Använd inte"
 
 #: src/components/storage/entries-table/DriveMenu.tsx:118
 msgid "Customize how the disk will be used"
-msgstr ""
+msgstr "Anpassa hur disken ska användas"
 
 #: src/components/storage/entries-table/EntriesTable.tsx:70
-#, fuzzy
 msgid "LVM volume group"
 msgid_plural "LVM volume groups"
-msgstr[0] "Lägg till LVM volymgrupp"
-msgstr[1] "Lägg till LVM volymgrupp"
+msgstr[0] "LVM volymgrupp"
+msgstr[1] "LVM volymgrupper"
 
 #: src/components/storage/entries-table/EntriesTable.tsx:72
-#, fuzzy
 msgid "RAID device"
 msgid_plural "RAID devices"
-msgstr[0] "Enhet"
-msgstr[1] "Enhet"
+msgstr[0] "RAID enhet"
+msgstr[1] "RAID enheter"
 
 #. TRANSLATORS: heads the disks the installation uses
 #: src/components/storage/entries-table/EntriesTable.tsx:75
-#, fuzzy
 msgid "Used disk"
 msgid_plural "Used disks"
-msgstr[0] "Använd disk %s"
-msgstr[1] "Använd disk %s"
+msgstr[0] "Använd disk"
+msgstr[1] "Använda diskar"
 
 #. TRANSLATORS: names the table of disks, RAID devices and volume groups the installation uses
 #: src/components/storage/entries-table/EntriesTable.tsx:137
-#, fuzzy
 msgid "Devices of the installation"
-msgstr "Avsluta installation"
+msgstr "Installationens enheter"
 
 #: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:48
 msgid "Remove the configuration for this volume group"
@@ -5460,92 +5513,79 @@ msgstr "Ta bort konfigurationen för den här volymgruppen"
 
 #: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:89
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:105
-#, fuzzy
 msgid "Customize how the volume group will be used"
-msgstr "Skapa LVM volymgrupp på %s"
+msgstr "Anpassa hur volymgruppen ska användas"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
-#, fuzzy
 msgid "Keep current data"
-msgstr "Använd nuvarande %s"
+msgstr "Behåll nuvarande data"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
 msgid "Remove all data"
-msgstr ""
+msgstr "Ta bort all data"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:43
-#, fuzzy
 msgid "The space will be available for the new system"
-msgstr "Enheten kommer att användas av det nya systemet."
+msgstr "Utrymmet kommer att finnas tillgängligt för det nya systemet."
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:46
-#, fuzzy
 msgid "Some logical volumes may be reduced if needed"
-msgstr "Vissa logiska volymer kan komma att raderas"
+msgstr "Vissa logiska volymer kan minskas vid behov"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:47
-#, fuzzy
 msgid "Some partitions may be reduced if needed"
-msgstr "Vissa partitioner kan tas bort"
+msgstr "Vissa partitioner kan minskas vid behov"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:56
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:84
-#, fuzzy
 msgid "No content detected"
-msgstr "Inget valt"
+msgstr "Inget innehåll upptäckt"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:62
-#, fuzzy
 msgid "Already using existing logical volumes"
-msgstr "Krymp existerande logiska volymer"
+msgstr "Använder redan befintliga logiska volymer"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:67
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:92
-#, fuzzy
 msgid "No usage defined yet"
-msgstr "Ingen användare definierad ännu."
+msgstr "Ingen användning definierad än"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:74
 #: src/components/storage/entries-table/cells.tsx:283
 #: src/components/storage/entries-table/cells.tsx:306
 #: src/components/storage/entries-table/cells.tsx:354
-#, fuzzy
 msgid "The current data will be kept"
-msgstr "Nuvarande partitioner kommer att behållas"
+msgstr "Nuvarande data kommer att sparas"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:97
 #: src/components/storage/entries-table/cells.tsx:315
 #: src/components/storage/entries-table/cells.tsx:349
-#, fuzzy
 msgid "All disk content will be deleted"
-msgstr "Allt innehåll kommer att raderas"
+msgstr "Allt innehåll på disken kommer att raderas"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:102
-#, fuzzy
 msgid "Already using existing partitions"
-msgstr "Krymp existerande partitioner"
+msgstr "Använder redan befintliga partitioner"
 
 #. TRANSLATORS: column with what happens to the data on each device: kept, shrunk or deleted
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:135
 #: src/components/storage/entries-table/columns.ts:32
-#, fuzzy
 msgid "Actions on current content"
-msgstr "Radera nuvarande innehåll"
+msgstr "Åtgärder för nuvarande innehåll"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:138
-#, fuzzy
 msgid "Configure whether to delete or shrink logical volumes"
-msgstr "Konfigurera logisk volym"
+msgstr "Konfigurera huruvida logiska volymer ska tas bort eller krympas"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:139
 msgid "Configure whether to delete or shrink partitions"
-msgstr ""
+msgstr "Konfigurera huruvida partitioner ska tas bort eller krympas"
 
 #. TRANSLATORS: %1$s is a list of formatted mount points like '"/", "/var" and "swap"' (or
 #. a single mount point in the singular case). %2$s is a disk name like sda.
