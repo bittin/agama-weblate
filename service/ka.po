@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-12 16:14+0000\n"
+"PO-Revision-Date: 2026-12-13 04:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/ka/>\n"
@@ -30,7 +30,7 @@ msgstr "კითხვა"
 #. NOTE: implement confirm if needed
 #: service/lib/agama/autoyast/report_patching.rb:101
 msgid "Password"
-msgstr ""
+msgstr "პაროლი"
 
 #. Implementation for the API method #Probe.
 #: service/lib/agama/dbus/storage/dasd.rb:65
@@ -115,21 +115,21 @@ msgstr ""
 #. @return [QuestionWithPassword]
 #: service/lib/agama/storage/callbacks/activate_luks.rb:83
 msgid "Encrypted device"
-msgstr ""
+msgstr "დაშიფრული მოწყობილობა"
 
 #. Question to ask for multipath activation
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/activate_multipath.rb:74
 msgid "Multipath activation"
-msgstr ""
+msgstr "მრავალბილიკიანობის გააქტიურება"
 
 #. Question to ask to continue
 #.
 #. @return [Question]
 #: service/lib/agama/storage/callbacks/commit_error.rb:81
 msgid "Storage error"
-msgstr ""
+msgstr "საცავის შეცდომა"
 
 #. Issue when the device has several users.
 #.
@@ -453,7 +453,7 @@ msgstr ""
 #. @return [String, nil] nil if there is content or there is any other reasons.
 #: service/lib/agama/storage/device_shrinking.rb:157
 msgid "No content was detected on the device."
-msgstr ""
+msgstr "მოწყობილობაზე მონაცემები აღმოჩენილი არაა."
 
 #. Text of the reason preventing to shrink because there is no valid minimum size.
 #.
