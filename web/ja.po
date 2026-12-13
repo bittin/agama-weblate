@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-13 05:14+0000\n"
+"PO-Revision-Date: 2026-12-13 06:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -3415,8 +3415,8 @@ msgid ""
 "To ensure the new system is able to boot, the installer may need to create "
 "or configure some partitions in the appropriate disk."
 msgstr ""
-"システムを起動できるようにするため、インストーラは適切なディスク内にいくつか"
-"の追加パーティションを作成もしくは設定する必要があるかもしれません。"
+"新しいシステムを起動できるようにするため、インストーラは適切なディスク内にい"
+"くつかの追加パーティションを作成もしくは設定する必要があるかもしれません。"
 
 #: src/components/storage/BootSelectionPage.tsx:156
 #, javascript-format
@@ -4341,7 +4341,7 @@ msgstr "編集"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:174
 msgid "Used by the new system, keeping or deleting data."
-msgstr "新規のシステムで使用し、データの保持や削除を行います。"
+msgstr "新しいシステムで使用し、データの保持や削除を行います。"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:176
 msgid "Assign a mount point"
@@ -4447,46 +4447,48 @@ msgstr "必要に応じて使用"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:74
 msgid "Logical volumes for the new system"
-msgstr "新規システム向けの論理ボリューム"
+msgstr "新しいシステム向けの論理ボリューム"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:84
 msgid ""
 "Define the logical volumes, existing volumes can be deleted or reduced to "
 "make space for the new system or can be used by it."
 msgstr ""
+"論理ボリュームを設定します。新しくシステムをインストールするため、既存の"
+"ボリュームを削除したり縮小したりできるほか、そのまま使用することもできます。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:88
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:99
-#, fuzzy
 msgid "Current logical volumes"
-msgstr "論理ボリュームの設定"
+msgstr "現在の論理ボリューム"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:97
-#, fuzzy
 msgid "Define logical volumes for the new system."
-msgstr "何も論理ボリュームを設定していません"
+msgstr "新しいシステム向けの論理ボリュームを設定してください。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:100
-#, fuzzy
 msgid "No logical volumes detected."
-msgstr "いくつかの論理ボリュームを削除するかもしれません"
+msgstr "論理ボリュームが検出されませんでした。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:109
-#, fuzzy
 msgid ""
 "Customize how the new volume group will be created and define its logical "
 "volumes."
-msgstr "論理ボリュームを設定するボリュームグループを選択してください"
+msgstr ""
+"新しいボリュームグループの作成方法のほか、論理ボリュームの設定方法を"
+"カスタマイズします。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
-msgstr ""
+msgstr "プロパティ"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:124
 msgid ""
 "Customize how the system will use this disk, any current content may be "
 "affected."
 msgstr ""
+"システムでのディスクの使用方法をカスタマイズします。ディスク内の既存"
+"コンテンツに影響する場合があります。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:132
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:142
@@ -4498,21 +4500,21 @@ msgstr "ファイルシステム"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:146
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:172
-#, fuzzy
 msgid "Current partitions"
-msgstr "パーティションの設定"
+msgstr "現在のパーティション"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:166
 msgid ""
 "Customize how this disk will be used, existing partitions can be deleted or "
 "reduced to make space for the new system or can be used by it."
 msgstr ""
+"ディスクの使用方法を設定します。既存のパーティションを削除したり縮小したりで"
+"きるほか、そのまま使用することもできます。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:169
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:182
-#, fuzzy
 msgid "Partitions for the new system"
-msgstr "パーティションとファイルシステム"
+msgstr "新しいシステム向けのパーティション"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:198
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:208
@@ -4524,121 +4526,121 @@ msgstr "用途"
 #: src/components/storage/device-details/ExistingContent.tsx:61
 #, javascript-format
 msgid "%s file system: [it will be deleted and its data lost]."
-msgstr ""
+msgstr "%s ファシルシステム: [削除 (データ喪失) が予定されています] 。"
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s file system."
-msgstr "%s ファイルシステム"
+msgstr "%s ファイルシステムです。"
 
 #. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
 #. the data loss.
 #: src/components/storage/device-details/ExistingContent.tsx:88
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "LVM physical volume: [the whole volume group %s will be deleted and its data "
 "lost]."
 msgstr ""
-"再利用するように設定していない論理ボリュームは削除され、データは失われます。"
+"LVM 物理ボリューム: [ボリュームグループ %s 全体の削除 (データ喪失) が予定され"
+"ています] 。"
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volume for the volume group %s."
-msgstr "%s の LVM 物理ボリューム"
+msgstr "LVM ボリュームグループ %s の物理ボリュームです。"
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0". Keep the brackets: they mark the data
 #. loss.
 #: src/components/storage/device-details/ExistingContent.tsx:115
 #, javascript-format
 msgid "Part of a RAID: [the whole RAID %s will be deleted and its data lost]."
-msgstr ""
+msgstr "RAID の一部: [RAID %s 全体の削除 (データ喪失) が予定されています] 。"
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0".
 #: src/components/storage/device-details/ExistingContent.tsx:126
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Part of the RAID %s."
-msgstr "RAID %s のメンバー"
+msgstr "RAID %s のメンバーです。"
 
 #: src/components/storage/device-details/ExistingContent.tsx:133
-#, fuzzy
 msgid "No content detected."
-msgstr "ストレージには何も記録されていないようです"
+msgstr "コンテンツは何も検出されませんでした。"
 
 #: src/components/storage/device-details/PartitionableContent.tsx:58
 msgid "Change boot options"
 msgstr "起動オプションの変更"
 
 #: src/components/storage/device-details/PartitionableContent.tsx:83
-#, fuzzy
 msgid "No new partitions planned yet."
-msgstr "サポートを提供する計画はありません。"
+msgstr "新しいパーティションは予定されていません。"
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing %1$s file system will be mounted at %2$s."
-msgstr "現在のファイルシステムを %s にマウントします"
+msgstr "既存の %1$s ファイルシステムを %2$s にマウントします。"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:52
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing file system will be mounted at %s."
-msgstr "現在のファイルシステムを %s にマウントします"
+msgstr "既存のファイルシステムを %s にマウントします。"
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:57
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted as %1$s and mounted at %2$s."
-msgstr "デバイスを %1$s でフォーマットし、 %2$s にマウントします"
+msgstr "デバイスを %1$s でフォーマットし、 %2$s にマウントします。"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:62
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted and mounted at %s."
-msgstr "デバイスを %1$s でフォーマットし、 %2$s にマウントします"
+msgstr "デバイスをフォーマットし、 %s にマウントします。"
 
 #. TRANSLATORS: stops using the whole device for this file system
 #: src/components/storage/device-details/PartitionableMountContent.tsx:87
 #: src/components/storage/device-details/PlannedContentSection.tsx:242
 msgid "Stop using"
-msgstr ""
+msgstr "使用の停止"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:41
 msgid ""
 "Define some partitions to be created, mounted or formatted during "
 "instalation, or set the device to be formatted with no partitions."
 msgstr ""
+"インストール時に作成やフォーマット、もしくはそのままマウントする"
+"パーティションを設定してください。なお、パーティション無しでフォーマットする"
+"こともできます。"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:46
-#, fuzzy
 msgid "Define some partitions or format the whole device."
-msgstr "ファイルシステムはデバイス全体を使用する"
+msgstr "パーティションを設定するか、デバイス全体をフォーマットしてください。"
 
 #. TRANSLATORS: %s is a filesystem type like "Ext4" or "Btrfs"
 #: src/components/storage/device-details/PartitionableNoContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Define some partitions, format the whole device or mount the existing %s "
 "file system."
-msgstr "デバイス全体のフォーマットまたは既存のファイルシステムのマウント"
+msgstr ""
+"パーティションを設定するか、デバイス全体をフォーマットするか、もしくは既存の "
+"%s ファイルシステムをマウントしてください。"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:69
 #: src/components/storage/device-details/PlannedActions.tsx:55
-#, fuzzy
 msgid "Add partition"
-msgstr "パーティション"
+msgstr "パーティションの追加"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format device"
-msgstr "デバイス %s のフォーマット"
+msgstr "デバイスのフォーマット"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format or mount"
-msgstr "今すぐフォーマットする"
+msgstr "フォーマットまたはマウント"
 
 #: src/components/storage/device-details/PlannedActions.tsx:55
 msgid "Add logical volume"
@@ -4646,173 +4648,155 @@ msgstr "論理ボリュームの追加"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:93
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount %s"
-msgstr "ディスク %s をマウントする"
+msgstr "%s のマウント"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format %s"
-msgstr "フォーマット"
+msgstr "%s のフォーマット"
 
 #. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
 #: src/components/storage/device-details/PlannedContentSection.tsx:101
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Create %s"
-msgstr "ユーザの作成"
+msgstr "%s の作成"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:104
-#, fuzzy
 msgid "Create"
-msgstr "ユーザの作成"
+msgstr "作成"
 
 #. TRANSLATORS: name of a table of partitions or logical volumes for the new system
 #: src/components/storage/device-details/PlannedContentSection.tsx:170
-#, fuzzy
 msgid "Planned content"
-msgstr "処理の計画"
+msgstr "処理結果予定"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:176
 msgid "Path"
-msgstr ""
+msgstr "パス"
 
 #. TRANSLATORS: %s is a list of disks, such as "vdb, vdc and vdd"
 #: src/components/storage/device-details/PropertiesSection.tsx:68
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volumes will be added as partitions on %s."
-msgstr ""
-"LVM 物理ボリュームは、選択したディスク内のパーティションとして追加されます。"
+msgstr "%s 内のパーティションとして LVM 物理ボリュームを追加します。"
 
 #: src/components/storage/device-details/PropertiesSection.tsx:73
-#, fuzzy
 msgid "No device chosen yet for its physical volumes."
-msgstr "設定と物理ボリュームの変更"
+msgstr "物理ボリューム向けのデバイスが選択されていません。"
 
 #: src/components/storage/device-details/PropertiesSection.tsx:83
-#, fuzzy
 msgid "Edit the volume group"
 msgstr "ボリュームグループの編集"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:45
-#, fuzzy
 msgid "Delete all logical volumes with no mount point"
-msgstr "再利用した論理ボリュームについては縮小しません"
+msgstr "マウントポイントのないすべての論理ボリュームを削除します"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:46
-#, fuzzy
 msgid "Delete all partitions with no mount point"
-msgstr "マウントポイントの選択または入力"
+msgstr "マウントポイントのないすべてのパーティションを削除します"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all logical volumes"
-msgstr "新しい論理ボリューム"
+msgstr "すべての論理ボリュームを削除します"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all partitions"
-msgstr "起動パーティションの選択"
+msgstr "すべてのパーティションを削除します"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:51
-#, fuzzy
 msgid "Shrink logical volumes if needed and possible"
-msgstr "複数の論理ボリュームを削除します"
+msgstr "必要に応じて、および可能な範囲で論理ボリュームを縮小します"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:52
-#, fuzzy
 msgid "Shrink partitions if needed and possible"
-msgstr "パーティションの縮小を許可しません"
+msgstr "必要に応じて、および可能な範囲でパーティションを縮小します"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify logical volumes"
-msgstr "論理ボリュームの追加"
+msgstr "論理ボリュームを変更しません"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify partitions"
-msgstr "変更しない"
+msgstr "パーティションを変更しません"
 
 #. TRANSLATORS: description of "Delete all partitions". "Their" means the partitions or
 #. logical volumes (must fit both nouns).
 #: src/components/storage/device-details/SpaceDecision.tsx:64
 msgid "Their data will be lost and their space will be freed."
-msgstr ""
+msgstr "中のデータはすべて失われ、使用されていた領域が解放されます。"
 
 #. TRANSLATORS: description of "Shrink volume groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:68
 msgid "The size of some existing volumes may be reduced, keeping their data."
-msgstr ""
+msgstr "既存ボリュームのサイズを縮小しますが、データは失われません。"
 
 #. TRANSLATORS: description of "Shrink partitions groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:70
-#, fuzzy
 msgid ""
 "The size of some existing partitions may be reduced, keeping their data."
-msgstr "いくつかの既存パーティションを縮小する"
+msgstr "既存パーティションのサイズを縮小しますが、データは失われません。"
 
 #. TRANSLATORS: description of "Do not modify logical volumes".
 #: src/components/storage/device-details/SpaceDecision.tsx:74
-#, fuzzy
 msgid "Only the currently available space will be used for new volumes."
-msgstr ""
-"物理ボリュームを作成するため、選択したディスク内で利用可能な領域を全て使用し"
-"ます。"
+msgstr "新しいボリュームに対しては、現時点で利用可能な領域のみを使用します。"
 
 #. TRANSLATORS: description of "Do not modify partitions".
 #: src/components/storage/device-details/SpaceDecision.tsx:76
 msgid "Only the currently available space will be used for new partitions."
-msgstr ""
+msgstr "新しいパーティションに対しては、現時点で利用可能な領域のみを使用します。"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:113
-#, fuzzy
 msgid "Actions for all logical volumes"
-msgstr "論理ボリュームの追加または使用"
+msgstr "すべての論理ボリュームに対する操作"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:114
-#, fuzzy
 msgid "Actions for all partitions"
-msgstr "パーティション %s のオプション"
+msgstr "すべてのパーティションに対する操作"
 
 #. TRANSLATORS: %s is one or more LVM volume group names, like "system"
 #: src/components/storage/device-details/UsedByStatement.tsx:54
 #, javascript-format
 msgid "New partitions may be added as LVM physical volumes for %s."
 msgstr ""
+"新しいパーティションを %s 向けの LVM 物理ボリュームとして追加するかもしれませ"
+"ん。"
 
 #: src/components/storage/device-details/VolumeGroupContent.tsx:44
-#, fuzzy
 msgid "No new logical volumes planned yet."
-msgstr "何も論理ボリュームを設定していません"
+msgstr "新しい論理ボリュームは予定されていません。"
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:90
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be kept."
 msgid_plural "[%1$d logical volumes]: all will be kept."
-msgstr[0] "現在の論理ボリュームを維持します"
+msgstr[0] "[%1$d 個の論理ボリューム]: 全てそのままにします。"
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be kept."
 msgid_plural "[%1$d partitions]: all will be kept."
-msgstr[0] "現在のパーティションを維持する"
+msgstr[0] "[%1$d 個のパーティション]: 全てそのままにします。"
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:107
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be deleted."
 msgid_plural "[%1$d logical volumes]: all will be deleted."
-msgstr[0] "論理ボリュームを削除します"
+msgstr[0] "[%1$d 個の論理ボリューム]: すべて削除します。"
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:113
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be deleted."
 msgid_plural "[%1$d partitions]: all will be deleted."
-msgstr[0] "パーティションを削除する"
+msgstr[0] "[%1$d 個のパーティション]: すべて削除します。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:125
@@ -5160,9 +5144,8 @@ msgid "Do not modify"
 msgstr "変更しない"
 
 #: src/components/storage/device-details/partition-space.tsx:84
-#, fuzzy
 msgid "Data will be kept, not used by the new system."
-msgstr "デバイスは新しいシステムで使用されます。"
+msgstr "データはそのまま保持され、新しいシステムでは使用しません。"
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:89
@@ -5188,9 +5171,8 @@ msgstr "パーティションを削除するかもしれません"
 
 #. TRANSLATORS: explains keeping a partition the new system may need to boot
 #: src/components/storage/device-details/partition-space.tsx:162
-#, fuzzy
 msgid "May be used to boot the new system."
-msgstr "デバイスは新しいシステムで使用されます。"
+msgstr "デバイスは新しいシステムで使用されるかもしれません。"
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:170
@@ -5400,9 +5382,8 @@ msgid "Remove all data"
 msgstr ""
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:43
-#, fuzzy
 msgid "The space will be available for the new system"
-msgstr "デバイスは新しいシステムで使用されます。"
+msgstr "領域は新しいシステムのために利用可能になります"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:46
 #, fuzzy
@@ -5666,9 +5647,8 @@ msgstr[0] "パーティションを削除する"
 
 #. TRANSLATORS: read by screen readers for a device with nothing planned yet
 #: src/components/storage/entries-table/cells.tsx:394
-#, fuzzy
 msgid "No actions planned yet."
-msgstr "サポートを提供する計画はありません。"
+msgstr "何も操作を予定していません。"
 
 #. TRANSLATORS: read by screen readers for a device holding nothing yet
 #: src/components/storage/entries-table/cells.tsx:406
@@ -6398,9 +6378,8 @@ msgstr ""
 #. starts.
 #: src/components/storage/storage-page/Consequences.tsx:89
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:57
-#, fuzzy
 msgid "Planned storage changes"
-msgstr "未保存の変更点"
+msgstr "ストレージ設定の変更計画"
 
 #. TRANSLATORS: adds more disks to the installation
 #: src/components/storage/storage-page/GlobalActions.tsx:37
@@ -6486,7 +6465,7 @@ msgstr[0] ""
 #. last reviewed
 #: src/components/storage/storage-page/Summary.tsx:82
 msgid "The planned changes are different since you last reviewed them."
-msgstr ""
+msgstr "以前に参照した時点から変更計画が変わっています。"
 
 #. TRANSLATORS: no disk is set up to boot the system. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:56
