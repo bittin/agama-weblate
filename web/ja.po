@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-13 07:14+0000\n"
+"PO-Revision-Date: 2026-12-13 08:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -4487,8 +4487,8 @@ msgid ""
 "Customize how the system will use this disk, any current content may be "
 "affected."
 msgstr ""
-"システムでのディスクの使用方法をカスタマイズします。ディスク内の既存"
-"コンテンツに影響する場合があります。"
+"システムでのディスクの使用方法をカスタマイズします。ディスク内にある内容に影"
+"響する場合があります。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:132
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:142
@@ -4566,7 +4566,7 @@ msgstr "RAID %s のメンバーです。"
 
 #: src/components/storage/device-details/ExistingContent.tsx:133
 msgid "No content detected."
-msgstr "コンテンツは何も検出されませんでした。"
+msgstr "内容が何も検出されませんでした。"
 
 #: src/components/storage/device-details/PartitionableContent.tsx:58
 msgid "Change boot options"
@@ -5184,25 +5184,23 @@ msgstr "データはそのまま保持され、新しいシステムでは使用
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data will be lost, %s will be freed for new logical volumes."
-msgstr "%s を論理ボリューム内に作成します"
+msgstr "データは失われ、新しい論理ボリューム向けに %s が解放されます。"
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data will be lost, %s will be freed for new partitions."
-msgstr "%s をパーティションとして作成します"
+msgstr "データは失われ、新しいパーティション向けに %s が解放されます。"
 
 #: src/components/storage/device-details/partition-space.tsx:137
-#, fuzzy
 msgid "This logical volume cannot be made smaller."
-msgstr "論理ボリュームについても削除します"
+msgstr "この論理ボリュームは小さくできません。"
 
 #: src/components/storage/device-details/partition-space.tsx:140
-#, fuzzy
 msgid "This partition cannot be made smaller."
-msgstr "パーティションを削除するかもしれません"
+msgstr "このパーティションは小さくできません。"
 
 #. TRANSLATORS: explains keeping a partition the new system may need to boot
 #: src/components/storage/device-details/partition-space.tsx:162
@@ -5213,13 +5211,13 @@ msgstr "デバイスは新しいシステムで使用されるかもしれませ
 #: src/components/storage/device-details/partition-space.tsx:170
 #, javascript-format
 msgid "Data will be kept, up to %s may be freed for new logical volumes."
-msgstr ""
+msgstr "データは保持され、新しい論理ボリューム向けに %s が解放されます。"
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:177
 #, javascript-format
 msgid "Data will be kept, up to %s may be freed for new partitions."
-msgstr ""
+msgstr "データは保持され、新しいパーティション向けに %s が解放されます。"
 
 #: src/components/storage/device-utils.tsx:85
 msgid "Unused space"
@@ -5227,42 +5225,39 @@ msgstr "未使用の領域"
 
 #. TRANSLATORS: description for disabled encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:52
-#, fuzzy
 msgid "Keep the new file systems unencrypted"
-msgstr "ファイルシステムの種類を選択"
+msgstr "新しいファイルシステムは暗号化しないままにします"
 
 #. TRANSLATORS: description for LUKS2 encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:55
 msgid "Encrypt the information, the password will be requested on each boot"
 msgstr ""
+"情報を暗号化します。これにより、起動時に毎回パスワード入力が求められるように"
+"なります"
 
 #. TRANSLATORS: description for LUKS2 with TPM encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:58
-#, fuzzy
 msgid "Encrypt the information and use the TPM to decrypt automatically"
-msgstr ""
-"毎回の起動時に Trusted Platform Module (TPM) を利用して自動的に暗号化解除しま"
-"す"
+msgstr "情報を暗号化します。暗号解読は TPM を使用して自動的に行います"
 
 #: src/components/storage/encryption-form/EncryptionFields.tsx:67
 msgid ""
 "The Trusted Platform Module (TPM) will verify the integrity of the system on "
 "each boot and will then decrypt the information."
 msgstr ""
+"Trusted Platform Module (TPM) が起動時に毎回システムの完全性を確認し、問題が"
+"なければ情報の解読を行います。"
 
 #. TRANSLATORS: shown when the settings used the TPM to unlock the encryption, but this system
 #. has no TPM that can do it
 #: src/components/storage/encryption-form/EncryptionFields.tsx:84
-#, fuzzy
 msgid "The settings used the TPM, which is not available on this system."
-msgstr ""
-"接続をインストール時にのみ使用するものとし、インストール後は削除します。"
+msgstr "この設定には TPM が必要ですが、このシステムには搭載されていません。"
 
 #. TRANSLATORS: encryption mode option, TPM is a security chip (Trusted Platform Module)
 #: src/components/storage/encryption-form/EncryptionFields.tsx:133
-#, fuzzy
 msgid "Enabled with TPM unlocking"
-msgstr "暗号化は TPM 解錠を利用して有効化されています"
+msgstr "TPM 解錠を有効化する"
 
 #. TRANSLATORS: label for the encryption mode selector
 #: src/components/storage/encryption-form/EncryptionFields.tsx:156
@@ -5273,19 +5268,17 @@ msgstr "暗号化"
 #. encryption
 #: src/components/storage/encryption-form/EncryptionFields.tsx:197
 msgid "The password will be requested only if TPM unlocking fails."
-msgstr ""
+msgstr "TPM による解錠が失敗した場合にのみパスワード入力が求められます。"
 
 #. TRANSLATORS: alert title when saving the encryption fails
 #: src/components/storage/encryption-form/Form.tsx:108
-#, fuzzy
 msgid "Encryption could not be configured"
-msgstr "パーティションを設定できませんでした"
+msgstr "暗号化を設定できませんでした"
 
 #. TRANSLATORS: breadcrumb label for the encryption settings form
 #: src/components/storage/encryption-form/Form.tsx:147
-#, fuzzy
 msgid "Configure encryption"
-msgstr "パーティションの設定"
+msgstr "暗号化の設定"
 
 #: src/components/storage/encryption-form/Form.tsx:156
 msgid ""
@@ -5298,13 +5291,12 @@ msgstr ""
 #. TRANSLATORS: error shown under the encryption password field
 #: src/components/storage/encryption-form/validations.ts:50
 msgid "Must not be empty."
-msgstr ""
+msgstr "何らかの値を設定しなければいけません。"
 
 #. TRANSLATORS: error shown under the encryption password confirmation field
 #: src/components/storage/encryption-form/validations.ts:55
-#, fuzzy
 msgid "Must match the password."
-msgstr "ハッシュ化されたパスワードを使用します。"
+msgstr "パスワードが合致しなければいけません。"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:68
 msgid "This uses the existing file system at the disk"
@@ -5339,9 +5331,8 @@ msgid "It is chosen for booting"
 msgstr "起動用に選択済み"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
-#, fuzzy
 msgid "Change target disk"
-msgstr "%s に変更"
+msgstr "対象のディスクを変更"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
 msgid "Selected disk cannot be changed"
@@ -5370,32 +5361,28 @@ msgstr "使用しない"
 
 #: src/components/storage/entries-table/DriveMenu.tsx:118
 msgid "Customize how the disk will be used"
-msgstr ""
+msgstr "ディスクの使用方法のカスタマイズ"
 
 #: src/components/storage/entries-table/EntriesTable.tsx:70
-#, fuzzy
 msgid "LVM volume group"
 msgid_plural "LVM volume groups"
-msgstr[0] "新規 LVM ボリュームグループの追加"
+msgstr[0] "LVM ボリュームグループ"
 
 #: src/components/storage/entries-table/EntriesTable.tsx:72
-#, fuzzy
 msgid "RAID device"
 msgid_plural "RAID devices"
-msgstr[0] "デバイス"
+msgstr[0] "RAID デバイス"
 
 #. TRANSLATORS: heads the disks the installation uses
 #: src/components/storage/entries-table/EntriesTable.tsx:75
-#, fuzzy
 msgid "Used disk"
 msgid_plural "Used disks"
-msgstr[0] "ディスク %s を使用する"
+msgstr[0] "使用済みディスク"
 
 #. TRANSLATORS: names the table of disks, RAID devices and volume groups the installation uses
 #: src/components/storage/entries-table/EntriesTable.tsx:137
-#, fuzzy
 msgid "Devices of the installation"
-msgstr "インストールの終了"
+msgstr "インストールのデバイス"
 
 #: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:48
 msgid "Remove the configuration for this volume group"
@@ -5403,91 +5390,79 @@ msgstr "このボリュームグループに対する設定の削除"
 
 #: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:89
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:105
-#, fuzzy
 msgid "Customize how the volume group will be used"
-msgstr "%s 内に他の LVM ボリュームグループを作成"
+msgstr "ボリュームグループの使用方法のカスタマイズ"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
-#, fuzzy
 msgid "Keep current data"
-msgstr "現在の %s を使用"
+msgstr "既存のデータを維持"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
 msgid "Remove all data"
-msgstr ""
+msgstr "全てのデータを削除"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:43
 msgid "The space will be available for the new system"
 msgstr "領域は新しいシステムのために利用可能になります"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:46
-#, fuzzy
 msgid "Some logical volumes may be reduced if needed"
-msgstr "いくつかの論理ボリュームを削除するかもしれません"
+msgstr "いくつかの論理ボリュームを必要に応じて縮小する"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:47
-#, fuzzy
 msgid "Some partitions may be reduced if needed"
-msgstr "いくつかのパーティションを削除するかもしれません"
+msgstr "いくつかのパーティションを必要に応じて縮小する"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:56
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:84
-#, fuzzy
 msgid "No content detected"
-msgstr "何も選択していません"
+msgstr "内容が何も検出されていません"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:62
-#, fuzzy
 msgid "Already using existing logical volumes"
-msgstr "既存の論理ボリュームを縮小する"
+msgstr "すでに既存の論理ボリュームを使用しています"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:67
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:92
-#, fuzzy
 msgid "No usage defined yet"
-msgstr "ユーザを設定していません。"
+msgstr "使用方法を設定していません"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:74
 #: src/components/storage/entries-table/cells.tsx:283
 #: src/components/storage/entries-table/cells.tsx:306
 #: src/components/storage/entries-table/cells.tsx:354
-#, fuzzy
 msgid "The current data will be kept"
-msgstr "現在のパーティションを維持する"
+msgstr "現在のデータを維持します"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:97
 #: src/components/storage/entries-table/cells.tsx:315
 #: src/components/storage/entries-table/cells.tsx:349
-#, fuzzy
 msgid "All disk content will be deleted"
-msgstr "全ての内容を削除する"
+msgstr "ディスクの内容を全て削除します"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:102
-#, fuzzy
 msgid "Already using existing partitions"
-msgstr "既存のパーティションを縮小する"
+msgstr "すでに既存のパーティションを使用しています"
 
 #. TRANSLATORS: column with what happens to the data on each device: kept, shrunk or deleted
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:135
 #: src/components/storage/entries-table/columns.ts:32
-#, fuzzy
 msgid "Actions on current content"
-msgstr "現在の内容を全て削除する"
+msgstr "現在の内容に対する操作"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:138
-#, fuzzy
 msgid "Configure whether to delete or shrink logical volumes"
-msgstr "論理ボリュームの設定"
+msgstr "論理ボリュームの削除や縮小を行うかどうかの設定"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:139
 msgid "Configure whether to delete or shrink partitions"
-msgstr ""
+msgstr "パーティションの削除や縮小を行うかどうかの設定"
 
 #. TRANSLATORS: %1$s is a list of formatted mount points like '"/", "/var" and "swap"' (or
 #. a single mount point in the singular case). %2$s is a disk name like sda.
@@ -5503,9 +5478,8 @@ msgid_plural "The logical volumes will also be deleted"
 msgstr[0] "論理ボリュームについても削除します"
 
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:118
-#, fuzzy
 msgid "Change how the volume group will be created"
-msgstr "下記の論理ボリュームを作成します"
+msgstr "ボリュームグループの作成方法の変更"
 
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:142
 msgid "Delete volume group"
@@ -5519,188 +5493,179 @@ msgstr "新規"
 #. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
 #: src/components/storage/entries-table/cells.tsx:69
 msgid "Nothing yet (skipped)"
-msgstr ""
+msgstr "何もありません"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:75
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mounting it at %s"
-msgstr "ディスク %s をマウントする"
+msgstr "%s にマウントしています"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:77
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Formatting it for %s"
-msgstr "デバイスをフォーマットしています"
+msgstr "%s 向けにフォーマットしています"
 
 #: src/components/storage/entries-table/cells.tsx:86
 #: src/components/storage/entries-table/cells.tsx:185
-#, fuzzy
 msgid "Installing the system"
-msgstr "新しいシステムのインストール先"
+msgstr "システムをインストールしています"
 
 #: src/components/storage/entries-table/cells.tsx:89
 msgid "Setting up the system boot"
-msgstr ""
+msgstr "システムの起動を設定しています"
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
 #: src/components/storage/entries-table/cells.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Hosting the volume group %s"
 msgid_plural "Hosting the volume groups %s"
-msgstr[0] "LVM ボリュームグループ %s の使用"
+msgstr[0] "ボリュームグループ %s を提供しています"
 
 #: src/components/storage/entries-table/cells.tsx:103
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Hosting %d LVM volume group"
 msgid_plural "Hosting %d LVM volume groups"
-msgstr[0] "新規 LVM ボリュームグループの追加"
+msgstr[0] "%d 個の LVM ボリュームグループを提供しています"
 
 #: src/components/storage/entries-table/cells.tsx:116
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s on an existing partition"
 msgid_plural "%s on existing partitions"
-msgstr[0] "既存パーティションの使用"
+msgstr[0] "既存のパーティション内の %s"
 
 #: src/components/storage/entries-table/cells.tsx:123
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing partition"
 msgid_plural "%d existing partitions"
-msgstr[0] "既存のパーティションを縮小する"
+msgstr[0] "%d 個の既存パーティション"
 
 #: src/components/storage/entries-table/cells.tsx:137
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as an additional partition"
 msgid_plural "%s as additional partitions"
-msgstr[0] "追加パーティション用にディスク %s を使用する"
+msgstr[0] "追加パーティションとして %s"
 
 #: src/components/storage/entries-table/cells.tsx:144
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d additional partition"
 msgid_plural "%d additional partitions"
-msgstr[0] "%d 個の追加パターンを使用します"
+msgstr[0] "%d 個の追加パーティション"
 
 #: src/components/storage/entries-table/cells.tsx:153
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as a new partition"
 msgid_plural "%s as new partitions"
-msgstr[0] "%s に新しいパーティションとして"
+msgstr[0] "新しいパーティションとして %s"
 
 #: src/components/storage/entries-table/cells.tsx:160
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d new partition"
 msgid_plural "%d new partitions"
-msgstr[0] "新しいパーティション"
+msgstr[0] "%d 個の新しいパーティション"
 
 #: src/components/storage/entries-table/cells.tsx:177
-#, fuzzy
 msgid "Nothing yet"
-msgstr "まだ設定していません"
+msgstr "まだ何もありません"
 
 #: src/components/storage/entries-table/cells.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s on an existing logical volume"
 msgid_plural "%s on existing logical volumes"
-msgstr[0] "既存論理ボリュームの使用"
+msgstr[0] "既存の論理ボリュームとして %s"
 
 #: src/components/storage/entries-table/cells.tsx:204
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing logical volume"
 msgid_plural "%d existing logical volumes"
-msgstr[0] "既存の論理ボリュームを縮小する"
+msgstr[0] "%d 個の既存の論理ボリューム"
 
 #: src/components/storage/entries-table/cells.tsx:216
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as a new logical volume"
 msgid_plural "%s as new logical volumes"
-msgstr[0] "%s に新しい論理ボリュームとして"
+msgstr[0] "新しい論理ボリュームとして %s"
 
 #: src/components/storage/entries-table/cells.tsx:226
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d new logical volume"
 msgid_plural "%d new logical volumes"
-msgstr[0] "新しい論理ボリューム"
+msgstr[0] "%d 個の新しい論理ボリューム"
 
 #: src/components/storage/entries-table/cells.tsx:264
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing logical volume will be formatted"
 msgid_plural "%d existing logical volumes will be formatted"
-msgstr[0] "%s に対して既存の論理ボリュームを使用します"
+msgstr[0] "%d 個の既存の論理ボリュームをフォーマットします"
 
 #: src/components/storage/entries-table/cells.tsx:272
-#, fuzzy
 msgid "An existing logical volume may be shrunk"
-msgstr "いくつかの既存の論理ボリュームを縮小するかもしれません"
+msgstr "既存の論理ボリュームを必要に応じて縮小します"
 
 #: src/components/storage/entries-table/cells.tsx:276
 msgid "Some existing logical volumes may be shrunk"
-msgstr "いくつかの既存の論理ボリュームを縮小するかもしれません"
+msgstr "いくつかの既存の論理ボリュームを必要に応じて縮小します"
 
 #: src/components/storage/entries-table/cells.tsx:280
-#, fuzzy
 msgid "All volume group content will be deleted"
-msgstr "全ての内容を削除する"
+msgstr "全てのボリュームグループを削除します"
 
 #: src/components/storage/entries-table/cells.tsx:285
-#, fuzzy
 msgid "The current data and logical volumes will be kept"
-msgstr "現在の論理ボリュームを維持します"
+msgstr "現時点でのデータと論理ボリュームを維持します"
 
 #: src/components/storage/entries-table/cells.tsx:290
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d logical volume will be deleted"
 msgid_plural "%d logical volumes will be deleted"
-msgstr[0] "論理ボリュームを削除します"
+msgstr[0] "%d 個の論理ボリュームを削除します"
 
 #: src/components/storage/entries-table/cells.tsx:333
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition will be formatted"
 msgid_plural "%d partitions will be formatted"
-msgstr[0] "パーティションを削除する"
+msgstr[0] "%d 個のパーティションをフォーマットします"
 
 #: src/components/storage/entries-table/cells.tsx:342
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition may be shrunk"
 msgid_plural "Up to %d partitions may be shrunk"
-msgstr[0] "パーティションを縮小するかもしれません"
+msgstr[0] "最大で %d 個のパーティションを必要に応じて縮小します"
 
 #: src/components/storage/entries-table/cells.tsx:351
-#, fuzzy
 msgid "All data will be deleted"
-msgstr "全ての内容を削除する"
+msgstr "全てのデータを削除します"
 
 #: src/components/storage/entries-table/cells.tsx:356
-#, fuzzy
 msgid "The current data and partitions will be kept"
-msgstr "現在のパーティションを維持する"
+msgstr "現時点でのデータとパーティションを維持します"
 
 #: src/components/storage/entries-table/cells.tsx:361
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition will be deleted"
 msgid_plural "%d partitions will be deleted"
-msgstr[0] "パーティションを削除する"
+msgstr[0] "%d 個のパーティションを削除します"
 
 #. TRANSLATORS: read by screen readers for a device with nothing planned yet
 #: src/components/storage/entries-table/cells.tsx:394
 msgid "No actions planned yet."
-msgstr "何も操作を予定していません。"
+msgstr "操作は何も予定していません。"
 
 #. TRANSLATORS: read by screen readers for a device holding nothing yet
 #: src/components/storage/entries-table/cells.tsx:406
-#, fuzzy
 msgid "No existing data"
-msgstr "既存のディスク"
+msgstr "既存のデータはありません"
 
 #. TRANSLATORS: column with what the new system uses each device for
 #: src/components/storage/entries-table/columns.ts:35
-#, fuzzy
 msgid "Used for"
-msgstr "使用済み"
+msgstr "使用先"
 
 #: src/components/storage/entries-table/columns.ts:37
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:57
 msgid "Actions"
-msgstr "処理"
+msgstr "操作"
 
 #: src/components/storage/formattable-device-form/Form.tsx:115
 msgid "Invalid device location"
@@ -6087,7 +6052,7 @@ msgstr "ラベル"
 #: src/components/storage/shared/form/FilesystemSelector.tsx:58
 #, javascript-format
 msgid "%s (keep data)"
-msgstr "%s (データを保持する)"
+msgstr "%s (データを維持する)"
 
 #. TRANSLATORS: %s is a device name like "/dev/vdd2"
 #: src/components/storage/shared/form/FilesystemSelector.tsx:67
@@ -6355,57 +6320,51 @@ msgstr "起動に必要なパーティションについても調整を行いま
 
 #. TRANSLATORS: %s is a formatted mount point like '"/home"'
 #: src/components/storage/shared/use-retarget.tsx:138
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose a different device to format as %s"
-msgstr "%s としてフォーマットするデバイスの変更"
+msgstr "%s としてフォーマットする別のデバイスを選択"
 
 #: src/components/storage/shared/use-retarget.tsx:147
-#, fuzzy
 msgid "Choose a different device to configure"
-msgstr "設定したいデバイスの変更"
+msgstr "設定したい別のデバイスを選択"
 
 #: src/components/storage/shared/use-retarget.tsx:151
-#, fuzzy
 msgid "Choose a different device to install the system"
-msgstr "システムのインストール先となるデバイスの変更"
+msgstr "システムのインストールを行う別のデバイスを選択"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"'
 #: src/components/storage/shared/use-retarget.tsx:156
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose a different device to create %s"
-msgstr "%s を作成するデバイスの変更"
+msgstr "%s を作成するための別のデバイスを選択"
 
 #: src/components/storage/shared/use-retarget.tsx:202
 msgid "Volume groups cannot be formatted"
 msgstr "ボリュームグループはフォーマットできません"
 
 #: src/components/storage/storage-page/Consequences.tsx:45
-#, fuzzy
 msgid ""
 "The configuration will be applied during installation with potential data "
 "loss"
-msgstr ""
-"接続をインストール時にのみ使用するものとし、インストール後は削除します。"
+msgstr "潜在的なデータ喪失を含む設定は、インストール処理内で適用されます"
 
 #: src/components/storage/storage-page/Consequences.tsx:46
-#, fuzzy
 msgid ""
 "The configuration will be applied during installation with no expected data "
 "loss"
-msgstr ""
-"接続をインストール時にのみ使用するものとし、インストール後は削除します。"
+msgstr "潜在的なデータ喪失を含まない設定は、インストール処理内で適用されます"
 
 #. TRANSLATORS: opens the planned storage changes in a dialog. Keep
 #. the ellipsis: it says the button opens a dialog.
 #: src/components/storage/storage-page/Consequences.tsx:71
 msgid "Preview result…"
-msgstr ""
+msgstr "結果のプレビュー…"
 
 #. TRANSLATORS: read by screen readers after "Preview result…" when the planned
 #. changes differ from the last reviewed ones
 #: src/components/storage/storage-page/Consequences.tsx:78
 msgid " (updated)"
-msgstr ""
+msgstr " (更新済み)"
 
 #. TRANSLATORS: "Planned" since nothing is applied until the installation starts
 #. TRANSLATORS: title of the popup with the layout the disks will have and the actions
@@ -6418,9 +6377,8 @@ msgstr "ストレージ設定の変更計画"
 
 #. TRANSLATORS: adds more disks to the installation
 #: src/components/storage/storage-page/GlobalActions.tsx:37
-#, fuzzy
 msgid "Add more devices"
-msgstr "その他のデバイス"
+msgstr "さらなるデバイスの追加"
 
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:55
 msgid "Invalid storage settings"
@@ -6466,7 +6424,7 @@ msgstr "DASD デバイスの管理"
 #. TRANSLATORS: names the tabs with the planned actions and the final layout
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:52
 msgid "What will happen"
-msgstr ""
+msgstr "起こること"
 
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:64
 msgid "Final layout"
@@ -6483,6 +6441,8 @@ msgid_plural ""
 "Applying the configuration will take [%d actions] during final installation, "
 "[with potential data loss]."
 msgstr[0] ""
+"[%d 個の処理] を含む設定 ([潜在的なデータ喪失を含む]) は最終的なインストール"
+"時に適用されます。"
 
 #. TRANSLATORS: %d is the number of actions. Keep the square brackets: their text is shown
 #. in bold.
@@ -6495,6 +6455,8 @@ msgid_plural ""
 "Applying the configuration will take [%d actions] during final installation, "
 "with no expected data loss."
 msgstr[0] ""
+"[%d 個の処理] を含む設定 ([潜在的なデータ喪失を含まない]) は最終的な"
+"インストール時に適用されます。"
 
 #. TRANSLATORS: read by screen readers when the planned storage changes differ from the ones
 #. last reviewed
@@ -6504,51 +6466,45 @@ msgstr "以前に参照した時点から変更計画が変わっています。
 
 #. TRANSLATORS: no disk is set up to boot the system. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:56
-#, fuzzy
 msgid "Boot disk: [not configured]"
-msgstr "設定しない"
+msgstr "起動ディスク: [未設定]"
 
 #. TRANSLATORS: the installer picks the boot disk. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:61
 msgid "Boot disk: [auto]"
-msgstr ""
+msgstr "起動ディスク: [自動]"
 
 #. TRANSLATORS: %s is the name of the boot disk, such as "sda"
 #: src/components/storage/storage-page/TopLine.tsx:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Boot disk: %s"
-msgstr "ディスク %s をマウントする"
+msgstr "起動ディスク: %s"
 
 #. TRANSLATORS: a boot disk is required but not chosen yet. Text in square brackets is shown
 #. in bold.
 #: src/components/storage/storage-page/TopLine.tsx:83
-#, fuzzy
 msgid "Boot disk: [not selected]"
-msgstr "デスクトップ環境を選択していません"
+msgstr "起動ディスク: [未選択]"
 
 #. TRANSLATORS: the installation is not encrypted. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:102
-#, fuzzy
 msgid "Encryption: [disabled]"
-msgstr "暗号化は無効化されています"
+msgstr "暗号化: [無効]"
 
 #. TRANSLATORS: the installation is encrypted, however it is unlocked. Text in square brackets
 #. is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:108
-#, fuzzy
 msgid "Encryption: [enabled]"
-msgstr "暗号化は有効化されています"
+msgstr "暗号化: [有効]"
 
 #: src/components/storage/storage-page/TopLine.tsx:139
-#, fuzzy
 msgid "Configure which storage devices will be used to install and how"
-msgstr "デバイス全体を %s 向けに使用する"
+msgstr "インストールに使用するストレージデバイスとその使用方法の設定"
 
 #: src/components/storage/storage-page/TopLine.tsx:178
 #: src/components/storage/storage-page/TopLine.tsx:183
-#, fuzzy
 msgid "Actions for this configuration"
-msgstr "設定のダウンロード"
+msgstr "この設定に対する操作"
 
 #: src/components/storage/storage-page/TopLine.tsx:189
 msgid "Start from scratch with the default configuration"
@@ -6579,16 +6535,15 @@ msgstr "現在の設定を破棄してシンプルな設定からやり直すこ
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:49
 msgid "Preview result"
-msgstr ""
+msgstr "結果のプレビュー"
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:89
-#, fuzzy
 msgid ""
 "The storage configuration is correct and the installation can proceed, but "
 "it uses elements not supported by this interface."
 msgstr ""
-"ストレージ設定は下記の結果の通り有効ではありますが、このインターフェイスでは"
-"いくつかの要素がサポートされていません。"
+"ストレージ設定は正しく、インストールに進むことができますが、この"
+"インターフェイスではサポートしていない要素を使用しています。"
 
 #: src/components/storage/utils.ts:276
 msgid "Bcachefs"
@@ -6663,38 +6618,32 @@ msgid "XFS"
 msgstr "XFS"
 
 #: src/components/storage/utils.ts:329
-#, fuzzy
 msgid "BIOS boot partition"
-msgstr "起動パーティションの選択"
+msgstr "BIOS 起動パーティション"
 
 #: src/components/storage/utils.ts:331
-#, fuzzy
 msgid "EFI system partition"
-msgstr "新しいパーティション"
+msgstr "EFI システムパーティション"
 
 #: src/components/storage/utils.ts:333
-#, fuzzy
 msgid "Linux partition"
-msgstr "パーティション"
+msgstr "Linux パーティション"
 
 #: src/components/storage/utils.ts:335
-#, fuzzy
 msgid "LVM physical volume"
-msgstr "%s の LVM 物理ボリューム"
+msgstr "LVM 物理ボリューム"
 
 #: src/components/storage/utils.ts:337
-#, fuzzy
 msgid "PReP boot partition"
-msgstr "起動パーティションの選択"
+msgstr "PReP 起動パーティション"
 
 #: src/components/storage/utils.ts:339
 msgid "RAID member"
-msgstr ""
+msgstr "RAID メンバー"
 
 #: src/components/storage/utils.ts:341
-#, fuzzy
 msgid "Swap partition"
-msgstr "スワップパーティション (%s)"
+msgstr "スワップパーティション"
 
 #. TRANSLATORS: sub-string used to represent a path like "/" or "/var". %s is replaced by the path
 #. itself, the rest of the string (quotation marks in the English case) is used to encapsulate the
@@ -6756,7 +6705,7 @@ msgstr "ストレージには何も記録されていないようです"
 
 #. TRANSLATORS: %s is a list of logical volume names, such as "home, root and swap"
 #: src/components/storage/utils/device.tsx:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volume %s"
 msgid_plural "Volumes %s"
 msgstr[0] "ボリューム %s"
@@ -6769,14 +6718,12 @@ msgid "%s with %d partitions"
 msgstr "%s (%d 個のパーティション)"
 
 #: src/components/storage/utils/device.tsx:155
-#, fuzzy
 msgid "New volume group"
-msgstr "ボリュームグループの削除"
+msgstr "新しいボリュームグループ"
 
 #: src/components/storage/utils/device.tsx:155
-#, fuzzy
 msgid "Volume group"
-msgstr "ボリュームグループ %s"
+msgstr "ボリュームグループ"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:50
 msgid "No controllers available"
