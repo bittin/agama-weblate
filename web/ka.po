@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-13 03:14+0000\n"
+"PO-Revision-Date: 2026-12-13 04:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ka/>\n"
@@ -3101,7 +3101,7 @@ msgstr "ბუფერში კოპირება"
 
 #: src/components/questions/TechnicalDetails.tsx:72
 msgid "Copied"
-msgstr ""
+msgstr "დაკოპირდა"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:80
 msgid "Some of the elements in your AutoYaST profile are not supported."
@@ -3901,7 +3901,7 @@ msgstr "დეტალების ჩვენება…"
 #. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
 #: src/components/storage/ProposalFailedInfo.tsx:236
 msgid "Show details about the failed storage calculation."
-msgstr ""
+msgstr "დეტალების ჩვენება ჩავარდნილი საცავის გამოთვლის შესახებ."
 
 #. TRANSLATORS: title of the dialog explaining why no layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:238
@@ -3995,7 +3995,7 @@ msgstr[1] ""
 #. TRANSLATORS: a device the installer creates
 #: src/components/storage/ProposalResultTable.tsx:73
 msgid "Newly created"
-msgstr ""
+msgstr "ახლად შექმნილი"
 
 #. TRANSLATORS: an existing device the installer formats, losing its data
 #: src/components/storage/ProposalResultTable.tsx:77
@@ -4006,7 +4006,7 @@ msgstr "თავიდან დაფორმატებული"
 #: src/components/storage/ProposalResultTable.tsx:118
 #, javascript-format
 msgid "Shrunk from %s"
-msgstr ""
+msgstr "შემცირდა %s-დან"
 
 #: src/components/storage/ProposalResultTable.tsx:145
 #: src/components/storage/shared/form/MountPointField.tsx:98
@@ -4202,7 +4202,7 @@ msgstr "მოხსენით მონიშვნა, ან გააა�
 #: src/components/storage/dasd/FormatActionHandler.tsx:143
 #, javascript-format
 msgid "Format device %s"
-msgstr "%s-ის დაფორმატება"
+msgstr "დაფორმატება მოწყობილობის %s"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:147
 #: src/components/storage/dasd/FormatActionHandler.tsx:177
@@ -4250,7 +4250,7 @@ msgstr "შეცვლა, როგორ გამოიყენება �
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:162
 msgid "Modify how the partition is used"
-msgstr ""
+msgstr "შეცვლა, როგორ გამოიყენება დანაყოფი"
 
 #. TRANSLATORS: verb
 #. TRANSLATORS: changes which disks a volume group is built on and
@@ -4274,7 +4274,7 @@ msgstr "მიმაგრების წერტილის მინიჭ�
 #: src/components/storage/device-details/CurrentContentSection.tsx:234
 #, javascript-format
 msgid "Mount at %s"
-msgstr "მიმაგრება %s-ზე"
+msgstr "მიმაგრება საქაღალდეზე %s"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:239
@@ -4291,18 +4291,18 @@ msgstr "დაპატარავება შეუძლებელია"
 #: src/components/storage/device-details/CurrentContentSection.tsx:260
 #: src/components/storage/device-details/partition-space.tsx:66
 msgid "Shrink if needed"
-msgstr ""
+msgstr "დაპატარავება, თუ საჭიროა"
 
 #. TRANSLATORS: %s is a size, like "17.50 GiB"
 #: src/components/storage/device-details/CurrentContentSection.tsx:264
 #, javascript-format
 msgid "Up to %s may be freed"
-msgstr ""
+msgstr "შეიძლება, გათავისუფლდეს %s-მდე"
 
 #. TRANSLATORS: said of a partition whose content is not recognized.
 #: src/components/storage/device-details/CurrentContentSection.tsx:323
 msgid "unrecognized"
-msgstr ""
+msgstr "ამოუცნობი"
 
 #. TRANSLATORS: marks a partition whose content is encrypted.
 #: src/components/storage/device-details/CurrentContentSection.tsx:334
@@ -4370,7 +4370,7 @@ msgstr "მოწყობილობის სრული შემცვე�
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:572
 msgid "Use if needed"
-msgstr ""
+msgstr "გამოყენება, თუ საჭიროა"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:74
 msgid "Logical volumes for the new system"
@@ -4405,7 +4405,7 @@ msgstr ""
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
-msgstr ""
+msgstr "თვისებები"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:124
 msgid ""
@@ -4525,7 +4525,7 @@ msgstr "მოწყობილობა დაფორმატდება �
 #: src/components/storage/device-details/PartitionableMountContent.tsx:87
 #: src/components/storage/device-details/PlannedContentSection.tsx:242
 msgid "Stop using"
-msgstr ""
+msgstr "გამოყენების შეწყვეტა"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:41
 msgid ""
@@ -4593,7 +4593,7 @@ msgstr "დაგეგმილი შემცველობა"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:176
 msgid "Path"
-msgstr ""
+msgstr "ბილიკი"
 
 #. TRANSLATORS: %s is a list of disks, such as "vdb, vdc and vdd"
 #: src/components/storage/device-details/PropertiesSection.tsx:68
@@ -4717,8 +4717,8 @@ msgstr[1] "[%1$d ლოგიკური ტომი]: ისინი წა�
 #, javascript-format
 msgid "[%1$d partition]: it will be deleted."
 msgid_plural "[%1$d partitions]: all will be deleted."
-msgstr[0] "[%1$d დანაყოფი]: ის წაიშლება"
-msgstr[1] "[%1$d დანაყოფი]: ისინი წაიშლება"
+msgstr[0] "[%1$d დანაყოფი]: ის წაიშლება."
+msgstr[1] "[%1$d დანაყოფი]: ისინი წაიშლება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:125
@@ -5207,7 +5207,7 @@ msgstr ""
 #. TRANSLATORS: error shown under the encryption password field
 #: src/components/storage/encryption-form/validations.ts:50
 msgid "Must not be empty."
-msgstr ""
+msgstr "ცარიელი არ უნდა იყოს."
 
 #. TRANSLATORS: error shown under the encryption password confirmation field
 #: src/components/storage/encryption-form/validations.ts:55
@@ -5318,7 +5318,7 @@ msgstr "მიმდინარე მონაცემების შენ�
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
 msgid "Remove all data"
-msgstr ""
+msgstr "მონაცემების სრული წაშლა"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:43
 msgid "The space will be available for the new system"
@@ -5381,7 +5381,7 @@ msgstr "მოირგეთ, წაიშლება, თუ შემცი�
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:139
 msgid "Configure whether to delete or shrink partitions"
-msgstr ""
+msgstr "მორგება, მოხდება თუ არა დანაყოფების წაშლა ან შემცირება"
 
 #. TRANSLATORS: %1$s is a list of formatted mount points like '"/", "/var" and "swap"' (or
 #. a single mount point in the singular case). %2$s is a disk name like sda.
@@ -5414,7 +5414,7 @@ msgstr "ახალი"
 #. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
 #: src/components/storage/entries-table/cells.tsx:69
 msgid "Nothing yet (skipped)"
-msgstr ""
+msgstr "ჯერ არაფერი (გამოტოვებულია)"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:75
@@ -5435,7 +5435,7 @@ msgstr "მიმდინარეობს სისტემის დაყ�
 
 #: src/components/storage/entries-table/cells.tsx:89
 msgid "Setting up the system boot"
-msgstr ""
+msgstr "სისტემის ჩატვირთვის მორგება"
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
 #: src/components/storage/entries-table/cells.tsx:96
@@ -6273,13 +6273,13 @@ msgstr ""
 #. the ellipsis: it says the button opens a dialog.
 #: src/components/storage/storage-page/Consequences.tsx:71
 msgid "Preview result…"
-msgstr ""
+msgstr "შედეგის გადახედვა…"
 
 #. TRANSLATORS: read by screen readers after "Preview result…" when the planned
 #. changes differ from the last reviewed ones
 #: src/components/storage/storage-page/Consequences.tsx:78
 msgid " (updated)"
-msgstr ""
+msgstr " (განახლდა)"
 
 #. TRANSLATORS: "Planned" since nothing is applied until the installation starts
 #. TRANSLATORS: title of the popup with the layout the disks will have and the actions
@@ -6338,7 +6338,7 @@ msgstr "DASD მოწყობილობების მართვა"
 #. TRANSLATORS: names the tabs with the planned actions and the final layout
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:52
 msgid "What will happen"
-msgstr ""
+msgstr "რა მოხდება"
 
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:64
 msgid "Final layout"
@@ -6384,7 +6384,7 @@ msgstr "ჩატვირთვადი დისკი: [მორგებ�
 #. TRANSLATORS: the installer picks the boot disk. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:61
 msgid "Boot disk: [auto]"
-msgstr ""
+msgstr "ჩატვირთვადი დისკი [ავტო]"
 
 #. TRANSLATORS: %s is the name of the boot disk, such as "sda"
 #: src/components/storage/storage-page/TopLine.tsx:71
@@ -6447,7 +6447,7 @@ msgstr ""
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:49
 msgid "Preview result"
-msgstr ""
+msgstr "შედეგის მიმოხილვა"
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:89
 msgid ""
@@ -6551,7 +6551,7 @@ msgstr "PReP ჩატვირთვადი დანაყოფი"
 
 #: src/components/storage/utils.ts:339
 msgid "RAID member"
-msgstr ""
+msgstr "RAID-ის წევრი"
 
 #: src/components/storage/utils.ts:341
 msgid "Swap partition"
