@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-12 19:14+0000\n"
+"PO-Revision-Date: 2026-12-13 03:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ka/>\n"
@@ -3874,10 +3874,11 @@ msgstr ""
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
-msgstr "ჩამტვირთავი დანაყოფისთვის და %s-ისთვის ადგილის გამოყოფა შეუძლებელია."
+msgstr ""
+"კონფიგურაციის გადატარება გულისხმობ ჩატვირთვის დანაყოფისა და %s-ის გამოყოფას."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
@@ -3915,22 +3916,25 @@ msgstr[0] "შეიცავს %d გამანადგურებელ �
 msgstr[1] "შეიცავს %d გამანადგურებელ ქმედებას"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:45
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "დაგეგმილია %d დამანგრეველი ქმედება, რომელიც ეხება %s-ს"
-msgstr[1] "დაგეგმილია %d დამანგრეველი ქმედება რომელიც ეხება %s-ს"
+msgstr[0] "შეიცავს %1$d დამანგრეველი ქმედებას, რომელიც ეხება %2$s-ს."
+msgstr[1] "შეიცავს %1$d დამანგრეველი ქმედებას, რომელიც ეხება, სულ ცოტა, %2$s-ს."
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "დაგეგმილია %d დამანგრეველი ქმედება, რომელიც ეხება %s-ს"
-msgstr[1] "დაგეგმილია %d დამანგრეველი ქმედება რომელიც ეხება %s-ს"
+msgstr[0] ""
+"შეიცავს %1$d დანაყოფის არაგამანადგურებელ შემცირებას, რომელიც ეხება %2$s-ს."
+msgstr[1] ""
+"შეიცავს %1$d დანაყოფის არაგამანადგურებელ შემცირებას, რომელიც, სულ ცოტა, "
+"ეხება %2$s-ს."
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
@@ -3943,14 +3947,18 @@ msgstr[1] ""
 #. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
 #. the operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Includes a non-destructive reduction of %1$d logical volume affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "დაგეგმილია %d დამანგრეველი ქმედება, რომელიც ეხება %s-ს"
-msgstr[1] "დაგეგმილია %d დამანგრეველი ქმედება რომელიც ეხება %s-ს"
+msgstr[0] ""
+"შეიცავს %1$d ლოგიკური ტომის არაგამანადგურებელ შემცირებას, რომელიც ეხება %2$s-"
+"ს."
+msgstr[1] ""
+"შეიცავს %1$d ლოგიკური ტომის არაგამანადგურებელ შემცირებას, რომელიც, სულ ცოტა, "
+"ეხება %2$s-ს."
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
@@ -4231,9 +4239,10 @@ msgid ""
 msgstr ""
 
 #: src/components/storage/device-details/BootStatement.tsx:52
-#, fuzzy
 msgid "Additional partitions to boot the system may be created if needed."
-msgstr "დანაყოფები \"სისტემისთვის\" საჭიროებისამებრ შეიქმნება."
+msgstr ""
+"საჭიროების შემთხვევაში შეიქმნება სისტემის ჩასატვირთად აუცილებელი დამატებითი "
+"დანაყოფები."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:161
 msgid "Modify how the logical volume is used"
@@ -4301,25 +4310,22 @@ msgid "encrypted"
 msgstr "დაშიფრულია"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:371
-#, fuzzy
 msgid "Hide details of existing logical volume"
 msgid_plural "Hide details of existing logical volumes"
-msgstr[0] "გამოიყენება არსებული ლოგიკური ტომი"
-msgstr[1] "გამოიყენება არსებული ლოგიკური ტომი"
+msgstr[0] "არსებული ლოგიკური ტომის დეტალების დამალვა"
+msgstr[1] "არსებული ლოგიკური ტომების დეტალების დამალვა"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:376
-#, fuzzy
 msgid "Show details of existing logical volume"
 msgid_plural "Show details of existing logical volumes"
-msgstr[0] "არსებული ლოგიკური ტომების დაპატარავება"
-msgstr[1] "არსებული ლოგიკური ტომების დაპატარავება"
+msgstr[0] "დეტალების ჩვენება არსებული ლოგიკური ტომის შესახებ"
+msgstr[1] "დეტალების ჩვენება არსებული ლოგიკური ტომების შესახებ"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:383
-#, fuzzy
 msgid "Hide details of existing partition"
 msgid_plural "Hide details of existing partitions"
-msgstr[0] "არსებული დანაყოფის გამოყენება"
-msgstr[1] "არსებული დანაყოფის გამოყენება"
+msgstr[0] "არსებული დანაყოფის დეტალების დამალვა"
+msgstr[1] "არსებული დანაყოფების დეტალების დამალვა"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:384
 msgid "Show details of existing partition"
@@ -4390,11 +4396,12 @@ msgid "No logical volumes detected."
 msgstr "ლოგიკური ტომები აღმოჩენილი არაა."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:109
-#, fuzzy
 msgid ""
 "Customize how the new volume group will be created and define its logical "
 "volumes."
-msgstr "აირჩიეთ ტომების ჯგუფი ლოგიკური ტომების აღსაწერად"
+msgstr ""
+"მოირგეთ, როგორ მოხდება ახალი ტომების ჯგუფის შექმნა და აღწერეთ მისი ლოგიკური "
+"ტომები."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
@@ -4451,13 +4458,13 @@ msgstr "ფაილური სისტემა %s."
 #. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
 #. the data loss.
 #: src/components/storage/device-details/ExistingContent.tsx:88
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "LVM physical volume: [the whole volume group %s will be deleted and its data "
 "lost]."
 msgstr ""
-"ლოგიკური ტომები, რომლებიც არ გამოიყენება თავიდან, წაიშლება და ზედ არსებული "
-"მონაცემები დაიკარგება."
+"LVM-ის ფიზიკური ტომი: [წაიშლება მთელი ტომების ჯგუფი %s და მასზე არსებული "
+"მონაცემები დაიკარგება]."
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
@@ -4492,9 +4499,9 @@ msgstr "ჯერ ახალი დანაყოფები დაგეგ
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing %1$s file system will be mounted at %2$s."
-msgstr "მიმდინარე ფაილური სისტემა მიმაგრდება წერტილზე %s"
+msgstr "არსებული ფაილური სისტემა %1$s მიმაგრებული იქნება ბილიკზე %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:52
@@ -4504,9 +4511,9 @@ msgstr "არსებული ფაილური სისტემა მ
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:57
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted as %1$s and mounted at %2$s."
-msgstr "მოწყობილობა დაფორმატდება, როგორც %1$s და მიმაგრდება წერტილზე %2$s"
+msgstr "მოწყობილობა დაფორმატდება, როგორც %1$s და მიმაგრდება წერტილზე %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:62
@@ -4532,11 +4539,13 @@ msgstr "აღწერეთ რამდენიმე დანაყოფ�
 
 #. TRANSLATORS: %s is a filesystem type like "Ext4" or "Btrfs"
 #: src/components/storage/device-details/PartitionableNoContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Define some partitions, format the whole device or mount the existing %s "
 "file system."
-msgstr "დააფორმატეთ მთელი მოწყობილობა და მიამაგრეთ არსებული ფაილური სისტემა"
+msgstr ""
+"აღწერეთ რამდენიმე დანაყოფი, დააფორმატეთ მთელი მოწყობილობა, ან მიამაგრეთ "
+"არსებული ფაილური სისტემა %s."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:69
 #: src/components/storage/device-details/PlannedActions.tsx:55
@@ -4645,10 +4654,11 @@ msgstr ""
 
 #. TRANSLATORS: description of "Shrink partitions groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:70
-#, fuzzy
 msgid ""
 "The size of some existing partitions may be reduced, keeping their data."
-msgstr "ზოგიერთი არსებული დანაყოფი, შეიძლება, დაპატარავდეს"
+msgstr ""
+"ზოგიერთი არსებული დანაყოფი შეიძლება, დაპატარავდეს, მაგრამ ზედ მონაცემები "
+"შენარჩუნდება."
 
 #. TRANSLATORS: description of "Do not modify logical volumes".
 #: src/components/storage/device-details/SpaceDecision.tsx:74
@@ -4680,165 +4690,165 @@ msgstr "ჯერ ლოგიკური ტომები დაგეგმ
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:90
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be kept."
 msgid_plural "[%1$d logical volumes]: all will be kept."
-msgstr[0] "არსებული ლოგიკური ტომები შენარჩუნდება"
-msgstr[1] "არსებული ლოგიკური ტომები შენარჩუნდება"
+msgstr[0] "[%1$d ლოგიკური ტომი]: ის შენარჩუნდება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: ყველა შენარჩუნდება."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be kept."
 msgid_plural "[%1$d partitions]: all will be kept."
-msgstr[0] "არსებული დანაყოფები შენარჩუნდება"
-msgstr[1] "არსებული დანაყოფები შენარჩუნდება"
+msgstr[0] "[%1$d დანაყოფი]: შენარჩუნდება."
+msgstr[1] "[%1$d დანაყოფი]: შენარჩუნდება."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:107
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be deleted."
 msgid_plural "[%1$d logical volumes]: all will be deleted."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: ის წაიშლება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: ისინი წაიშლება."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:113
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be deleted."
 msgid_plural "[%1$d partitions]: all will be deleted."
-msgstr[0] "დანაყოფი წაიშლება"
-msgstr[1] "დანაყოფი წაიშლება"
+msgstr[0] "[%1$d დანაყოფი]: ის წაიშლება"
+msgstr[1] "[%1$d დანაყოფი]: ისინი წაიშლება"
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:125
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted."
 msgid_plural "[%1$d logical volumes]: %2$d will be deleted."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d წაიშლება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d წაიშლება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:131
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be deleted."
 msgid_plural "[%1$d partitions]: %2$d will be deleted."
-msgstr[0] "დანაყოფი წაიშლება"
-msgstr[1] "დანაყოფი წაიშლება"
+msgstr[0] "[%1$d დანაყოფი]: %2$d წაიშლება."
+msgstr[1] "[%1$d დანაყოფი]: %2$d წაიშლება."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:145
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be formatted."
 msgid_plural "[%1$d logical volumes]: all will be formatted."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: ის დაფორმატდება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: ყველა დაფორმატდება."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:151
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be formatted."
 msgid_plural "[%1$d partitions]: all will be formatted."
-msgstr[0] "დანაყოფი წაიშლება"
-msgstr[1] "დანაყოფი წაიშლება"
+msgstr[0] "[%1$d დანაყოფი]: დაფორმატდება."
+msgstr[1] "[%1$d დანაყოფი]: დაფორმატდება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:164
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted."
 msgid_plural "[%1$d logical volumes]: %2$d will be formatted."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d დაფორმატდება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d დაფორმატდება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:171
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be formatted."
 msgid_plural "[%1$d partitions]: %2$d will be formatted."
-msgstr[0] "დანაყოფი წაიშლება"
-msgstr[1] "დანაყოფი წაიშლება"
+msgstr[0] "[%1$d დანაყოფი]: %2$d დაფორმატდება."
+msgstr[1] "[%1$d დანაყოფი]: %2$d დაფორმატდება."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:185
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it may be shrunk."
 msgid_plural "[%1$d logical volumes]: all may be shrunk."
-msgstr[0] "ლოგიკური ტომი, შეიძლება, დაპატარავდეს"
-msgstr[1] "ლოგიკური ტომი, შეიძლება, დაპატარავდეს"
+msgstr[0] "[%1$d ლოგიკური ტომი]: ის შეიძლება, დაპატარავდეს."
+msgstr[1] "[%1$d ლოგიკური ტომი]: ყველა შეიძლება, დაპატარავდეს."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it may be shrunk."
 msgid_plural "[%1$d partitions]: all may be shrunk."
-msgstr[0] "დანაყოფი შეიძლება შემცირდეს"
-msgstr[1] "დანაყოფი შეიძლება შემცირდეს"
+msgstr[0] "[%1$d დანაყოფი]: შეიძლება, დაპატარავდეს."
+msgstr[1] "[%1$d დანაყოფი]: შეიძლება, დაპატარავდეს."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:204
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d may be shrunk."
 msgid_plural "[%1$d logical volumes]: %2$d may be shrunk."
-msgstr[0] "ლოგიკური ტომი, შეიძლება, დაპატარავდეს"
-msgstr[1] "ლოგიკური ტომი, შეიძლება, დაპატარავდეს"
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d შეიძლება, დაპატარავდეს."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d შეიძლება, დაპატარავდეს."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:211
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d may be shrunk."
-msgstr[0] "დანაყოფი შეიძლება შემცირდეს"
-msgstr[1] "დანაყოფი შეიძლება შემცირდეს"
+msgstr[0] "[%1$d დანაყოფი]: %2$d შეიძლება, შემცირდეს."
+msgstr[1] "[%1$d დანაყოფი]: %2$d შეიძლება, შემცირდეს."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:226
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be mounted."
 msgid_plural "[%1$d logical volumes]: all will be mounted."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: ის მიმაგრებული იქნება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: ყველა მიმაგრებული იქნება."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:233
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be mounted."
 msgid_plural "[%1$d partitions]: all will be mounted."
-msgstr[0] "მიმაგრდება შემდეგი დანაყოფი."
-msgstr[1] "მიმაგრდება შემდეგი დანაყოფები."
+msgstr[0] "[%1$d დანაყოფი]: ის მიმაგრებული იქნება."
+msgstr[1] "[%1$d დანაყოფი]: ისინი მიმაგრებული იქნება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:246
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be mounted."
 msgid_plural "[%1$d logical volumes]: %2$d will be mounted."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d მიმაგრებული იქნება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d მიმაგრებული იქნება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:253
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be mounted."
 msgid_plural "[%1$d partitions]: %2$d will be mounted."
-msgstr[0] "მიმაგრდება შემდეგი დანაყოფი."
-msgstr[1] "მიმაგრდება შემდეგი დანაყოფები."
+msgstr[0] "[%1$d დანაყოფი]: %2$d მიმაგრებული იქნება."
+msgstr[1] "[%1$d დანაყოფი]: %2$d მიმაგრებული იქნება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:268
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be formatted."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d წაიშლება და %3$d დაფორმატდება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d წაიშლება და %3$d დაფორმატდება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
@@ -4853,12 +4863,12 @@ msgstr[1] ""
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:289
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d may be shrunk."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d წაიშლება და %3$d შეიძლება, შემცირდეს."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d წაიშლება და %3$d შეიძლება, შემცირდეს."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
@@ -4872,12 +4882,12 @@ msgstr[1] ""
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:310
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be mounted."
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d წაიშლება და %3$d მიმაგრებული იქნება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d წაიშლება და %3$d მიმაგრებული იქნება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -4892,12 +4902,12 @@ msgstr[1] ""
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
 #. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:331
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d may be shrunk."
-msgstr[0] "თავიდან გამოყენებული დანაყოფები არ დაპატარავდება"
-msgstr[1] "თავიდან გამოყენებული დანაყოფები არ დაპატარავდება"
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d დაფორმატდება და %3$d შეიძლება, დაპატარავდეს."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d დაფორმატდება და %3$d შეიძლება, დაპატარავდეს."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
 #. Keep the brackets (bold text).
@@ -4912,16 +4922,12 @@ msgstr[1] ""
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:352
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d will be mounted."
-msgstr[0] ""
-"ლოგიკური ტომები, რომლებიც არ გამოიყენება თავიდან, წაიშლება და ზედ არსებული "
-"მონაცემები დაიკარგება."
-msgstr[1] ""
-"ლოგიკური ტომები, რომლებიც არ გამოიყენება თავიდან, წაიშლება და ზედ არსებული "
-"მონაცემები დაიკარგება."
+msgstr[0] "[%1$d ლოგიკური ტომი]: %2$d დაფორმატდება და %3$d მიმაგრებული იქნება."
+msgstr[1] "[%1$d ლოგიკური ტომი]: %2$d დაფორმატდება და %3$d მიმაგრებული იქნება."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5095,21 +5101,20 @@ msgid "Do not modify"
 msgstr "არ შეცვალო"
 
 #: src/components/storage/device-details/partition-space.tsx:84
-#, fuzzy
 msgid "Data will be kept, not used by the new system."
-msgstr "მოწყობილობა გამოყენებული იქნება ახალი სისტემის მიერ."
+msgstr "მონაცემები შენარჩუნდება და არ იქნება გამოყენებული ახალი სისტემის მიერ."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data will be lost, %s will be freed for new logical volumes."
-msgstr "%s შეიქმნება ლოგიკური ტომის სახით"
+msgstr "მონაცემები დაიკარგება. %s გათავისუფლდება ახალი ლოგიკური ტომებისთვის."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data will be lost, %s will be freed for new partitions."
-msgstr "%s შეიქმნება, როგორც დანაყოფი"
+msgstr "მონაცემები დაიკარგება. ახალი დანაყოფისთვის გათავისუფლდება %s."
 
 #: src/components/storage/device-details/partition-space.tsx:137
 msgid "This logical volume cannot be made smaller."
@@ -5152,11 +5157,8 @@ msgstr ""
 
 #. TRANSLATORS: description for LUKS2 with TPM encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:58
-#, fuzzy
 msgid "Encrypt the information and use the TPM to decrypt automatically"
-msgstr ""
-"Trusted Platform Module-ის (TPM) გამოყენება ავტომატურად გაშიფვრისთვის "
-"თითოეული ჩატვირთვისას"
+msgstr "ინფორმაციის დაშიფვრა და TPM-ის გამოყენება ავტომატურად გასაშიფრად"
 
 #: src/components/storage/encryption-form/EncryptionFields.tsx:67
 msgid ""
@@ -5444,11 +5446,11 @@ msgstr[0] "ზედ განთავსებულია ტომები�
 msgstr[1] "ზედ განთავსებულია ტომების ჯგუფი %s"
 
 #: src/components/storage/entries-table/cells.tsx:103
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Hosting %d LVM volume group"
 msgid_plural "Hosting %d LVM volume groups"
-msgstr[0] "LVM ტომების ჯგუფის დამატება"
-msgstr[1] "LVM ტომების ჯგუფის დამატება"
+msgstr[0] "ზედ განთავსებულია %d LVM ტომების ჯგუფი"
+msgstr[1] "ზედ განთავსებულია %d LVM ტომების ჯგუფი"
 
 #: src/components/storage/entries-table/cells.tsx:116
 #, javascript-format
@@ -5497,11 +5499,11 @@ msgid "Nothing yet"
 msgstr "ჯერ არაფერია"
 
 #: src/components/storage/entries-table/cells.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s on an existing logical volume"
 msgid_plural "%s on existing logical volumes"
-msgstr[0] "გამოიყენება არსებული ლოგიკური ტომი"
-msgstr[1] "გამოიყენება არსებული ლოგიკური ტომი"
+msgstr[0] "%s არსებულ ლოგიკურ ტომზე"
+msgstr[1] "%s არსებულ ლოგიკურ ტომებზე"
 
 #: src/components/storage/entries-table/cells.tsx:204
 #, javascript-format
@@ -5511,11 +5513,11 @@ msgstr[0] "%d არსებული ლოგიკური ტომი"
 msgstr[1] "%d არსებული ლოგიკური ტომი"
 
 #: src/components/storage/entries-table/cells.tsx:216
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as a new logical volume"
 msgid_plural "%s as new logical volumes"
-msgstr[0] "როგორც ახალი ლოგიკური ტომი %s-ზე"
-msgstr[1] "როგორც ახალი ლოგიკური ტომი %s-ზე"
+msgstr[0] "%s როგორც ახალი ლოგიკური ტომი"
+msgstr[1] "%s როგორც ახალი ლოგიკური ტომები"
 
 #: src/components/storage/entries-table/cells.tsx:226
 #, javascript-format
@@ -5525,11 +5527,11 @@ msgstr[0] "%d ახალი ლოგიკური ტომი"
 msgstr[1] "%d ახალი ლოგიკური ტომი"
 
 #: src/components/storage/entries-table/cells.tsx:264
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing logical volume will be formatted"
 msgid_plural "%d existing logical volumes will be formatted"
-msgstr[0] "არსებული ლოგიკური ტომი იქნება გამოყენებული %s-სთვის"
-msgstr[1] "არსებული ლოგიკური ტომები იქნება გამოყენებული %s-სთვის"
+msgstr[0] "დაფორმატდება %d არსებული ლოგიკური ტომი"
+msgstr[1] "დაფორმატდება %d არსებული ლოგიკური ტომი"
 
 #: src/components/storage/entries-table/cells.tsx:272
 msgid "An existing logical volume may be shrunk"
@@ -5548,11 +5550,11 @@ msgid "The current data and logical volumes will be kept"
 msgstr "არსებული მონაცემები და ლოგიკური ტომები შენარჩუნდება"
 
 #: src/components/storage/entries-table/cells.tsx:290
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d logical volume will be deleted"
 msgid_plural "%d logical volumes will be deleted"
-msgstr[0] "წაიშლება ლოგიკური ტომი"
-msgstr[1] "წაიშლება ლოგიკური ტომი"
+msgstr[0] "წაიშლება %d ლოგიკური ტომი"
+msgstr[1] "წაიშლება %d ლოგიკური ტომი"
 
 #: src/components/storage/entries-table/cells.tsx:333
 #, javascript-format
@@ -5562,11 +5564,11 @@ msgstr[0] "დაფორმატდება %d დანაყოფი"
 msgstr[1] "დაფორმატდება %d დანაყოფი"
 
 #: src/components/storage/entries-table/cells.tsx:342
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition may be shrunk"
 msgid_plural "Up to %d partitions may be shrunk"
-msgstr[0] "დანაყოფი შეიძლება შემცირდეს"
-msgstr[1] "დანაყოფი შეიძლება შემცირდეს"
+msgstr[0] "%d დანაყოფი დაპატარავდება"
+msgstr[1] "დაპატარავდება %d-მდე დანაყოფი"
 
 #: src/components/storage/entries-table/cells.tsx:351
 msgid "All data will be deleted"
@@ -6408,9 +6410,8 @@ msgid "Encryption: [enabled]"
 msgstr "დაშიფვრა: [ჩართულია]"
 
 #: src/components/storage/storage-page/TopLine.tsx:139
-#, fuzzy
 msgid "Configure which storage devices will be used to install and how"
-msgstr "%s-სთვის გამოყენებული იქნება მთლიანი მოწყობილობა"
+msgstr "მოირგეთ, რომელი საცავის მოწყობილობები იქნება გამოყენებული და როგორ"
 
 #: src/components/storage/storage-page/TopLine.tsx:178
 #: src/components/storage/storage-page/TopLine.tsx:183
@@ -6449,13 +6450,12 @@ msgid "Preview result"
 msgstr ""
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:89
-#, fuzzy
 msgid ""
 "The storage configuration is correct and the installation can proceed, but "
 "it uses elements not supported by this interface."
 msgstr ""
-"საცავის კონფიგურაცია იყენებს ელემენტებს, რომლებიც მხარდაჭერილი არაა ამ "
-"ინტერფეისის მიერ."
+"საცავის კონფიგურაცია სწორია და დაყენება შეიძლება, დაიწყოს. მაგრამ ის იყენებს "
+"ელემენტებს, რომელიც ამ ინტერფეისის მიერ მხარდაჭერილი არაა."
 
 #: src/components/storage/utils.ts:276
 msgid "Bcachefs"
