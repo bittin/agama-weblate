@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-12 08:14+0000\n"
+"PO-Revision-Date: 2026-12-13 05:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -3941,105 +3941,102 @@ msgstr ""
 
 #: src/components/storage/ProposalFailedInfo.tsx:152
 msgid "Changing the way the partitions are distributed on the different disks."
-msgstr ""
+msgstr "複数のディスクにパーティションを分散する方式を変更しています。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:156
 msgid "Changing the partitions or adjusting its size limits."
-msgstr ""
+msgstr "パーティションもしくはそのサイズ制限を変更しています。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:161
 msgid "Consider adjusting one or several of the following aspects."
-msgstr ""
+msgstr "以下の要素のうち、 1 つもしくは複数に対して変更することをお考えください。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:172
 msgid "Change the partitions or adjust its size limits."
-msgstr ""
+msgstr "パーティションやそのサイズ制限を変更してください。"
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
-msgstr "起動パーティションと %s に対して領域を割り当てることができません。"
+msgstr "設定を適用すると、起動用パーティションと %s の割り当てを行うことになります。"
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Applying the configuration implies allocating %s."
-msgstr "設定は読み込み専用です。"
+msgstr "設定を適用すると、 %s の割り当てを行うことになります。"
 
 #. TRANSLATORS: shown when no storage layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:214
-#, fuzzy
 msgid "The configuration cannot be applied"
-msgstr "スナップショットの設定"
+msgstr "設定を適用できません"
 
 #. TRANSLATORS: opens a dialog explaining why no layout can be calculated. Keep the ellipsis:
 #. it signals a dialog.
 #: src/components/storage/ProposalFailedInfo.tsx:234
-#, fuzzy
 msgid "Show details…"
-msgstr "ボンディングの詳細"
+msgstr "詳細の表示…"
 
 #. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
 #: src/components/storage/ProposalFailedInfo.tsx:236
 msgid "Show details about the failed storage calculation."
-msgstr ""
+msgstr "ストレージの割り当て失敗に関する詳細を表示します。"
 
 #. TRANSLATORS: title of the dialog explaining why no layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:238
-#, fuzzy
 msgid "Failed to plan storage changes"
-msgstr "ストレージ配置の算出に失敗しました"
+msgstr "ストレージの変更計画の作成に失敗しました"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:38
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %d destructive action"
 msgid_plural "Includes %d destructive actions"
-msgstr[0] "%d 個の破壊的な処理が提案されています"
+msgstr[0] "%d 個の破壊的な処理が含まれます"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:45
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "%d 個の破壊的な処理 (%s に影響) が予定されています"
+msgstr[0] "少なくとも %2$s に影響する %1$d 個の破壊的な処理が予定されています。"
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "%d 個の破壊的な処理 (%s に影響) が予定されています"
+msgstr[0] "少なくとも %2$s に影響する %1$d 個の非破壊的な処理が予定されています。"
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d partition."
 msgid_plural "Includes a non-destructive reduction of %d partitions."
-msgstr[0] ""
+msgstr[0] "%d 個のパーティションに対する非破壊的な縮小が予定されています。"
 
 #. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
 #. the operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Includes a non-destructive reduction of %1$d logical volume affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "%d 個の破壊的な処理 (%s に影響) が予定されています"
+msgstr[0] "少なくとも %2$s に影響する %1$d 個の破壊的な処理が予定されています。"
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d logical volume."
 msgid_plural "Includes a non-destructive reduction of %d logical volumes."
-msgstr[0] ""
+msgstr[0] "%d 個の論理ボリュームに対する非破壊的な縮小が予定されています。"
 
 #. TRANSLATORS: %1$d is the number of partitions and logical volumes being made smaller,
 #. counted together, %2$s a list of the operating systems installed on them.
@@ -4052,6 +4049,8 @@ msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions and logical volumes "
 "affecting at least %2$s."
 msgstr[0] ""
+"%1$d 個のパーティションと、少なくとも %2$s の論理ボリュームに影響する非破壊的"
+"な縮小が予定されています。"
 
 #. TRANSLATORS: %d is the number of partitions and logical volumes being made smaller,
 #. counted together.
@@ -4062,24 +4061,24 @@ msgid ""
 msgid_plural ""
 "Includes a non-destructive reduction of %d partitions and logical volumes."
 msgstr[0] ""
+"%d 個のパーティションと論理ボリュームに対する非破壊的な縮小が予定されています"
+"。"
 
 #. TRANSLATORS: a device the installer creates
 #: src/components/storage/ProposalResultTable.tsx:73
-#, fuzzy
 msgid "Newly created"
-msgstr "ユーザ %s を作成します"
+msgstr "新規作成"
 
 #. TRANSLATORS: an existing device the installer formats, losing its data
 #: src/components/storage/ProposalResultTable.tsx:77
-#, fuzzy
 msgid "Reformatted"
-msgstr "フォーマット済み"
+msgstr "再フォーマット"
 
 #. TRANSLATORS: %s is the current size of a device, such as "3.00 GiB"
 #: src/components/storage/ProposalResultTable.tsx:118
 #, javascript-format
 msgid "Shrunk from %s"
-msgstr ""
+msgstr "%s から縮小"
 
 #: src/components/storage/ProposalResultTable.tsx:145
 #: src/components/storage/shared/form/MountPointField.tsx:98
@@ -4315,21 +4314,20 @@ msgid ""
 "To boot the system, some existing partition may be used if possible and "
 "additional new partitions may be created."
 msgstr ""
+"システムを起動するため、可能な範囲で既存のパーティションを使用するほか、新規"
+"のパーティションを作成します。"
 
 #: src/components/storage/device-details/BootStatement.tsx:52
-#, fuzzy
 msgid "Additional partitions to boot the system may be created if needed."
-msgstr ""
-"必要に応じて、 \"システム\" を保持するためのパーティションを作成します。"
+msgstr "必要に応じてシステムを起動するための追加パーティションを作成します。"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:161
-#, fuzzy
 msgid "Modify how the logical volume is used"
-msgstr "論理ボリュームの追加または使用"
+msgstr "論理ボリュームの使用方法を変更"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:162
 msgid "Modify how the partition is used"
-msgstr ""
+msgstr "パーティションの使用方法を変更"
 
 #. TRANSLATORS: verb
 #. TRANSLATORS: changes which disks a volume group is built on and
@@ -4343,47 +4341,45 @@ msgstr "編集"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:174
 msgid "Used by the new system, keeping or deleting data."
-msgstr ""
+msgstr "新規のシステムで使用し、データの保持や削除を行います。"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:176
-#, fuzzy
 msgid "Assign a mount point"
-msgstr "マウントポイントを待機しています"
+msgstr "マウントポイントの割り当て"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:234
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount at %s"
-msgstr "ディスク %s をマウントする"
+msgstr "%s にマウント"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:239
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format for %s"
-msgstr "ディスク %s をフォーマットする"
+msgstr "%s 向けにフォーマット"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:253
-#, fuzzy
 msgid "Cannot be shrunk"
-msgstr "デバイスは縮小できません:"
+msgstr "縮小できません"
 
 #. TRANSLATORS: action for an existing partition: make it smaller if room is needed, keeping
 #. its data
 #: src/components/storage/device-details/CurrentContentSection.tsx:260
 #: src/components/storage/device-details/partition-space.tsx:66
 msgid "Shrink if needed"
-msgstr ""
+msgstr "必要に応じて縮小"
 
 #. TRANSLATORS: %s is a size, like "17.50 GiB"
 #: src/components/storage/device-details/CurrentContentSection.tsx:264
 #, javascript-format
 msgid "Up to %s may be freed"
-msgstr ""
+msgstr "最大で %s まで解放"
 
 #. TRANSLATORS: said of a partition whose content is not recognized.
 #: src/components/storage/device-details/CurrentContentSection.tsx:323
 msgid "unrecognized"
-msgstr ""
+msgstr "認識不能"
 
 #. TRANSLATORS: marks a partition whose content is encrypted.
 #: src/components/storage/device-details/CurrentContentSection.tsx:334
@@ -4391,28 +4387,24 @@ msgid "encrypted"
 msgstr "暗号化"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:371
-#, fuzzy
 msgid "Hide details of existing logical volume"
 msgid_plural "Hide details of existing logical volumes"
-msgstr[0] "既存論理ボリュームの使用"
+msgstr[0] "既存の論理ボリュームに関する詳細を隠す"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:376
-#, fuzzy
 msgid "Show details of existing logical volume"
 msgid_plural "Show details of existing logical volumes"
-msgstr[0] "既存の論理ボリュームを縮小する"
+msgstr[0] "既存の論理ボリュームに関する詳細を表示する"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:383
-#, fuzzy
 msgid "Hide details of existing partition"
 msgid_plural "Hide details of existing partitions"
-msgstr[0] "既存パーティションの使用"
+msgstr[0] "既存のパーティションに関する詳細を隠す"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:384
-#, fuzzy
 msgid "Show details of existing partition"
 msgid_plural "Show details of existing partitions"
-msgstr[0] "既存のパーティションを縮小する"
+msgstr[0] "既存のパーティションに関する詳細を表示する"
 
 #. TRANSLATORS: column header
 #: src/components/storage/device-details/CurrentContentSection.tsx:542
@@ -4438,28 +4430,24 @@ msgstr "処理"
 #. TRANSLATORS: column header, read by screen readers only
 #: src/components/storage/device-details/CurrentContentSection.tsx:553
 #: src/components/storage/device-details/PlannedContentSection.tsx:189
-#, fuzzy
 msgid "Options"
-msgstr "処理"
+msgstr "オプション"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:564
-#, fuzzy
 msgid "Free space"
-msgstr "使用済み領域"
+msgstr "空き領域"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:570
-#, fuzzy
 msgid "All the content of the device will be deleted"
-msgstr "全ての内容を削除する"
+msgstr "デバイス内のすべてのデータが削除されます"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:572
 msgid "Use if needed"
-msgstr ""
+msgstr "必要に応じて使用"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:74
-#, fuzzy
 msgid "Logical volumes for the new system"
-msgstr "%s に対する論理ボリューム"
+msgstr "新規システム向けの論理ボリューム"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:84
 msgid ""
