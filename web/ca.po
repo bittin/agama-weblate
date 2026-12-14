@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-11 21:11+0000\n"
-"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
+"PO-Revision-Date: 2026-12-14 09:14+0000\n"
+"Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
 "Language: ca\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -3662,11 +3662,8 @@ msgstr ""
 "de volums d'LVM."
 
 #: src/components/storage/DeviceSelectorModal.tsx:435
-#, fuzzy
 msgid "Use the tabs to browse the available devices."
-msgstr ""
-"Useu les pestanyes per navegar pels discs, els dispositius RAID i els grups "
-"de volums d'LVM."
+msgstr "Useu les pestanyes per navegar pels dispositius disponibles."
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 #: src/components/storage/device-details/CurrentContentSection.tsx:546
@@ -3736,32 +3733,27 @@ msgid "Current content"
 msgstr "Contingut actual"
 
 #: src/components/storage/FixableConfigInfo.tsx:32
-#, fuzzy
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "La configuració s'ha d'adaptar per solucionar el problema següent:"
-msgstr[1] ""
-"La configuració s'ha d'adaptar per solucionar els problemes següents:"
+msgstr[1] "La configuració s'ha d'adaptar per solucionar els problemes següents:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
-#, fuzzy
 msgid "The configuration is not valid to install the system"
-msgstr "Canvieu el dispositiu per instal·lar-hi el sistema"
+msgstr "La configuració no és vàlida per instal·lar el sistema."
 
 #. TRANSLATORS: opens a dialog listing the problems of the storage
 #. settings. Keep the ellipsis: it says the button opens a dialog.
 #: src/components/storage/FixableConfigInfo.tsx:69
-#, fuzzy
 msgid "Show issues…"
-msgstr "Problemes de programari"
+msgstr "Mostra els problemes…"
 
 #. TRANSLATORS: title of the popup listing the problems of the storage
 #. settings.
 #: src/components/storage/FixableConfigInfo.tsx:72
-#, fuzzy
 msgid "Invalid storage configuration"
-msgstr "S'usa una configuració d'emmagatzematge avançada."
+msgstr "Configuració d'emmagatzematge no vàlida"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
