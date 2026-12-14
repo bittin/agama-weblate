@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-14 11:14+0000\n"
+"PO-Revision-Date: 2026-12-14 12:14+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
@@ -4513,31 +4513,32 @@ msgid "Current logical volumes"
 msgstr "Volums lògics actuals"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:97
-#, fuzzy
 msgid "Define logical volumes for the new system."
-msgstr "Encara no s'ha definit cap volum lògic"
+msgstr "Definiu els volums lògics per al sistema nou."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:100
-#, fuzzy
 msgid "No logical volumes detected."
-msgstr "Alguns volums lògics es poden suprimir"
+msgstr "No s'ha detectat cap volum lògic."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:109
-#, fuzzy
 msgid ""
 "Customize how the new volume group will be created and define its logical "
 "volumes."
-msgstr "Trieu un grup de volums per definir-ne els volums lògics"
+msgstr ""
+"Personalitzeu la manera com es crearà el grup de volums nou i definiu-ne els "
+"volums lògics."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
-msgstr ""
+msgstr "Propietats"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:124
 msgid ""
 "Customize how the system will use this disk, any current content may be "
 "affected."
 msgstr ""
+"Personalitzeu com el sistema usarà aquest disc. El contingut actual se'n "
+"podria veure afectat."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:132
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:142
@@ -4549,21 +4550,21 @@ msgstr "Sistema de fitxers"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:146
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:172
-#, fuzzy
 msgid "Current partitions"
-msgstr "Configura la partició"
+msgstr "Particions actuals"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:166
 msgid ""
 "Customize how this disk will be used, existing partitions can be deleted or "
 "reduced to make space for the new system or can be used by it."
 msgstr ""
+"Personalitzeu l'ús d'aquest disc. Les particions existents es poden suprimir "
+"o encongir per deixar espai per al sistema nou, o bé les pot usar."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:169
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:182
-#, fuzzy
 msgid "Partitions for the new system"
-msgstr "Particions i sistemes de fitxers"
+msgstr "Particions per al sistema nou"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:198
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:208
@@ -4575,30 +4576,30 @@ msgstr "Ús"
 #: src/components/storage/device-details/ExistingContent.tsx:61
 #, javascript-format
 msgid "%s file system: [it will be deleted and its data lost]."
-msgstr ""
+msgstr "Sistema de fitxers %s: [se suprimirà i se'n perdran les dades]."
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s file system."
-msgstr "Sistema de fitxers %s"
+msgstr "Sistema de fitxers %s."
 
 #. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
 #. the data loss.
 #: src/components/storage/device-details/ExistingContent.tsx:88
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "LVM physical volume: [the whole volume group %s will be deleted and its data "
 "lost]."
 msgstr ""
-"Els volums lògics que no es reutilitzin se suprimiran i se'n perdran les "
-"dades."
+"Volum físic d'LVM: [tot el grup de volums %s se suprimirà i se'n perdran les "
+"dades]."
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volume for the volume group %s."
-msgstr "Volum físic d'LVM %s"
+msgstr "Volum físic d'LVM per al grup de volums %s."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0". Keep the brackets: they mark the data
 #. loss.
@@ -4606,44 +4607,43 @@ msgstr "Volum físic d'LVM %s"
 #, javascript-format
 msgid "Part of a RAID: [the whole RAID %s will be deleted and its data lost]."
 msgstr ""
+"Part d'una RAID: [tota la RAID %s se suprimirà i se'n perdran les dades]."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0".
 #: src/components/storage/device-details/ExistingContent.tsx:126
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Part of the RAID %s."
-msgstr "Membre de la RAID %s"
+msgstr "Part de la RAID %s."
 
 #: src/components/storage/device-details/ExistingContent.tsx:133
-#, fuzzy
 msgid "No content detected."
-msgstr "No s'ha trobat el contingut."
+msgstr "No s'ha detectat cap contingut."
 
 #: src/components/storage/device-details/PartitionableContent.tsx:58
 msgid "Change boot options"
 msgstr "Canvia les opcions d'arrencada"
 
 #: src/components/storage/device-details/PartitionableContent.tsx:83
-#, fuzzy
 msgid "No new partitions planned yet."
-msgstr "No té compatibilitat prevista."
+msgstr "Encara no hi ha particions noves previstes."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing %1$s file system will be mounted at %2$s."
-msgstr "El sistema de fitxers actual es muntarà a %s"
+msgstr "El sistema de fitxers %1$s existent es muntarà a %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:52
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing file system will be mounted at %s."
-msgstr "El sistema de fitxers actual es muntarà a %s"
+msgstr "El sistema de fitxers existent es muntarà a %s."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:57
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted as %1$s and mounted at %2$s."
-msgstr "El dispositiu es formatarà com a %1$s i es muntarà a %2$s"
+msgstr "El dispositiu es formatarà com a %1$s i es muntarà a %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:62
