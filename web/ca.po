@@ -2785,6 +2785,7 @@ msgstr "Això podria ser degut a la connectivitat de la xarxa."
 
 #. TRANSLATORS: %s will be replaced by a product name. E.g., "openSUSE Tumbleweed"
 #: src/components/product/ProductLogo.tsx:66
+#: src/components/product/ProductLogo.tsx:49
 #, javascript-format
 msgid "%s logo"
 msgstr "Logotip per a %s"
@@ -4651,50 +4652,51 @@ msgstr "El dispositiu es formatarà com a %1$s i es muntarà a %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:62
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted and mounted at %s."
-msgstr "El dispositiu es formatarà com a %1$s i es muntarà a %2$s"
+msgstr "El dispositiu es formatarà i es muntarà a %s."
 
 #. TRANSLATORS: stops using the whole device for this file system
 #: src/components/storage/device-details/PartitionableMountContent.tsx:87
 #: src/components/storage/device-details/PlannedContentSection.tsx:242
 msgid "Stop using"
-msgstr ""
+msgstr "Deixa d'usar"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:41
 msgid ""
 "Define some partitions to be created, mounted or formatted during "
 "instalation, or set the device to be formatted with no partitions."
 msgstr ""
+"Definiu algunes particions per crear, muntar o formatar durant la "
+"instal·lació, o bé configureu el dispositiu perquè es formati sense "
+"particions."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:46
-#, fuzzy
 msgid "Define some partitions or format the whole device."
-msgstr "S'usarà un sistema de fitxers per al dispositiu sencer"
+msgstr "Definiu algunes particions o formateu tot el dispositiu."
 
 #. TRANSLATORS: %s is a filesystem type like "Ext4" or "Btrfs"
 #: src/components/storage/device-details/PartitionableNoContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Define some partitions, format the whole device or mount the existing %s "
 "file system."
-msgstr "Formateu tot el dispositiu o munteu un sistema de fitxers existent"
+msgstr ""
+"Definiu algunes particions, formateu tot el dispositiu o munteu el sistema "
+"de fitxers %s existent."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:69
 #: src/components/storage/device-details/PlannedActions.tsx:55
-#, fuzzy
 msgid "Add partition"
-msgstr "partició"
+msgstr "Afegeix-hi una partició"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format device"
-msgstr "Formata el dispositiu %s"
+msgstr "Formata el dispositiu"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format or mount"
-msgstr "Formata-ho ara"
+msgstr "Formata o munta"
 
 #: src/components/storage/device-details/PlannedActions.tsx:55
 msgid "Add logical volume"
@@ -4702,143 +4704,128 @@ msgstr "Afegeix un volum lògic"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:93
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount %s"
-msgstr "Munta el disc %s"
+msgstr "Munta %s"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format %s"
-msgstr "Formata"
+msgstr "Format %s"
 
 #. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
 #: src/components/storage/device-details/PlannedContentSection.tsx:101
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Create %s"
-msgstr "Crea un usuari"
+msgstr "Crea %s"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:104
-#, fuzzy
 msgid "Create"
-msgstr "Crea un usuari"
+msgstr "Crea"
 
 #. TRANSLATORS: name of a table of partitions or logical volumes for the new system
 #: src/components/storage/device-details/PlannedContentSection.tsx:170
-#, fuzzy
 msgid "Planned content"
-msgstr "Accions planificades"
+msgstr "Contingut planificat"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:176
 msgid "Path"
-msgstr ""
+msgstr "Camí"
 
 #. TRANSLATORS: %s is a list of disks, such as "vdb, vdc and vdd"
 #: src/components/storage/device-details/PropertiesSection.tsx:68
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volumes will be added as partitions on %s."
-msgstr "Els volums físics d'LVM s'afegiran com a particions als discs triats."
+msgstr "Els volums físics d'LVM s'afegiran com a particions a %s."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:73
-#, fuzzy
 msgid "No device chosen yet for its physical volumes."
-msgstr "Modifica la configuració i els volums físics"
+msgstr "Encara no s'ha triat cap dispositiu per als volums físics."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:83
-#, fuzzy
 msgid "Edit the volume group"
 msgstr "Edita el grup de volums"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:45
-#, fuzzy
 msgid "Delete all logical volumes with no mount point"
-msgstr "No s'encongiran els volums lògics reutilitzats"
+msgstr "Suprimeix tots els volums lògics sense punt de muntatge"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:46
-#, fuzzy
 msgid "Delete all partitions with no mount point"
-msgstr "Seleccioneu o introduïu un punt de muntatge"
+msgstr "Suprimeix totes les particions sense punt de muntatge"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all logical volumes"
-msgstr "Volum lògic nou"
+msgstr "Suprimeix tots els volums lògics"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all partitions"
-msgstr "Seleccioneu la partició d'arrencada"
+msgstr "Suprimeix totes les particions"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:51
-#, fuzzy
 msgid "Shrink logical volumes if needed and possible"
-msgstr "Se suprimiran diversos volums lògics"
+msgstr "Encongeix els volums lògics si cal i és possible"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:52
-#, fuzzy
 msgid "Shrink partitions if needed and possible"
-msgstr "No es permet encongir particions."
+msgstr "Encongeix les particions si cal i és possible"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify logical volumes"
-msgstr "Afegeix un volum lògic"
+msgstr "No modifiquis els volums lògics"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify partitions"
-msgstr "No la modifiquis"
+msgstr "No modifiquis les particions"
 
 #. TRANSLATORS: description of "Delete all partitions". "Their" means the partitions or
 #. logical volumes (must fit both nouns).
 #: src/components/storage/device-details/SpaceDecision.tsx:64
 msgid "Their data will be lost and their space will be freed."
-msgstr ""
+msgstr "Les dades es perdran i l'espai quedarà alliberat."
 
 #. TRANSLATORS: description of "Shrink volume groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:68
 msgid "The size of some existing volumes may be reduced, keeping their data."
 msgstr ""
+"La mida d'alguns volums existents es pot reduir i conservar-ne les dades."
 
 #. TRANSLATORS: description of "Shrink partitions groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:70
-#, fuzzy
 msgid ""
 "The size of some existing partitions may be reduced, keeping their data."
-msgstr "Algunes particions existents es poden encongir"
+msgstr ""
+"Es pot reduir la mida d'algunes particions existents i conservar-ne les "
+"dades."
 
 #. TRANSLATORS: description of "Do not modify logical volumes".
 #: src/components/storage/device-details/SpaceDecision.tsx:74
-#, fuzzy
 msgid "Only the currently available space will be used for new volumes."
-msgstr ""
-"Tot l'espai disponible als discs triats s'usarà per crear volums físics."
+msgstr "Per als volums nous, només s'usarà l'espai actualment disponible."
 
 #. TRANSLATORS: description of "Do not modify partitions".
 #: src/components/storage/device-details/SpaceDecision.tsx:76
 msgid "Only the currently available space will be used for new partitions."
-msgstr ""
+msgstr "Només s'usarà l'espai actualment disponible per a particions noves."
 
 #: src/components/storage/device-details/SpaceDecision.tsx:113
-#, fuzzy
 msgid "Actions for all logical volumes"
-msgstr "Afegeix o usa un volum lògic"
+msgstr "Accions per a tots els volums lògics"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:114
-#, fuzzy
 msgid "Actions for all partitions"
-msgstr "Opcions per a la partició %s"
+msgstr "Accions per a totes les particions"
 
 #. TRANSLATORS: %s is one or more LVM volume group names, like "system"
 #: src/components/storage/device-details/UsedByStatement.tsx:54
 #, javascript-format
 msgid "New partitions may be added as LVM physical volumes for %s."
-msgstr ""
+msgstr "Es poden afegir particions noves com a volums físics d'LVM per a %s."
 
 #: src/components/storage/device-details/VolumeGroupContent.tsx:44
-#, fuzzy
 msgid "No new logical volumes planned yet."
-msgstr "Encara no s'ha definit cap volum lògic"
+msgstr "Encara no hi ha volums lògics nous previstos."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:90
