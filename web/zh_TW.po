@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 17:50+0000\n"
+"POT-Creation-Date: 2026-12-14 14:57+0000\n"
 "PO-Revision-Date: 2026-12-11 21:12+0000\n"
 "Last-Translator: Grace Yu <grace.yu@excel-gits.com>\n"
 "Language-Team: Chinese (Taiwan) <https://l10n.opensuse.org/projects/agama/"
@@ -368,9 +368,9 @@ msgstr "產品的[語言和區域]設定可能會提供更多選項。"
 #: src/components/storage/dasd/FormatActionHandler.tsx:94
 #: src/components/storage/dasd/FormatActionHandler.tsx:119
 #: src/components/storage/encryption-form/Form.tsx:121
-#: src/components/storage/formattable-device-form/Form.tsx:179
-#: src/components/storage/logical-volume-form/Form.tsx:250
-#: src/components/storage/partition-form/Form.tsx:261
+#: src/components/storage/formattable-device-form/Form.tsx:227
+#: src/components/storage/logical-volume-form/Form.tsx:308
+#: src/components/storage/partition-form/Form.tsx:310
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:161
 #: src/components/system/system-form/Form.tsx:171
 #: src/components/users/authentication-form/Form.tsx:279
@@ -595,12 +595,12 @@ msgstr "軟體"
 #: src/components/storage/StoragePage.tsx:41
 #: src/components/storage/dasd/DASDPage.tsx:72
 #: src/components/storage/encryption-form/Form.tsx:145
-#: src/components/storage/formattable-device-form/Form.tsx:206
+#: src/components/storage/formattable-device-form/Form.tsx:254
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:269
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:58
 #: src/components/storage/iscsi/TargetLoginPage.tsx:302
-#: src/components/storage/logical-volume-form/Form.tsx:276
-#: src/components/storage/partition-form/Form.tsx:295
+#: src/components/storage/logical-volume-form/Form.tsx:334
+#: src/components/storage/partition-form/Form.tsx:344
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:190
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "Storage"
@@ -1204,8 +1204,8 @@ msgstr "沒有與過濾條件相符的時區。"
 
 #. TRANSLATORS: validation error shown when a required selection is missing
 #: src/components/l10n/l10n-form/validations.ts:33
-#: src/components/storage/logical-volume-form/validations.ts:92
-#: src/components/storage/partition-form/validations.ts:76
+#: src/components/storage/logical-volume-form/validations.ts:97
+#: src/components/storage/partition-form/validations.ts:81
 msgid "Value is required"
 msgstr "必須指定值"
 
@@ -5601,44 +5601,56 @@ msgstr ""
 msgid "Actions"
 msgstr "動作"
 
-#: src/components/storage/formattable-device-form/Form.tsx:115
+#. TRANSLATORS: %1$s is a mount point, %2$s a RAID device (e.g. "md0").
+#: src/components/storage/formattable-device-form/Form.tsx:64
+#, javascript-format
+msgid "Assign %1$s to the RAID %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sdb").
+#: src/components/storage/formattable-device-form/Form.tsx:70
+#, javascript-format
+msgid "Assign %1$s to the disk %2$s instead"
+msgstr ""
+
+#: src/components/storage/formattable-device-form/Form.tsx:141
 msgid "Invalid device location"
 msgstr "裝置位置無效"
 
-#: src/components/storage/formattable-device-form/Form.tsx:151
+#: src/components/storage/formattable-device-form/Form.tsx:177
 msgid "Device could not be configured"
 msgstr "無法設定裝置"
 
 #. TRANSLATORS: breadcrumb label for the device configuration form.
-#: src/components/storage/formattable-device-form/Form.tsx:213
-#: src/components/storage/formattable-device-form/Form.tsx:217
+#: src/components/storage/formattable-device-form/Form.tsx:261
+#: src/components/storage/formattable-device-form/Form.tsx:265
 msgid "Configure"
 msgstr "設定"
 
 #. TRANSLATORS: title of the page shown when the target device
 #. does not exist. Do not end with a period.
-#: src/components/storage/formattable-device-form/Form.tsx:227
-#: src/components/storage/partition-form/Form.tsx:315
+#: src/components/storage/formattable-device-form/Form.tsx:275
+#: src/components/storage/partition-form/Form.tsx:364
 msgid "Device not found"
 msgstr "未找到裝置"
 
 #. TRANSLATORS: body text on the device not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:229
-#: src/components/storage/partition-form/Form.tsx:317
+#: src/components/storage/formattable-device-form/Form.tsx:277
+#: src/components/storage/partition-form/Form.tsx:366
 msgid "The device does not exist or is no longer available."
 msgstr "該裝置不存在或不再可用。"
 
 #. TRANSLATORS: link text on the device not found page.
 #. TRANSLATORS: link text on the volume group not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:231
-#: src/components/storage/logical-volume-form/Form.tsx:297
-#: src/components/storage/partition-form/Form.tsx:319
+#: src/components/storage/formattable-device-form/Form.tsx:279
+#: src/components/storage/logical-volume-form/Form.tsx:355
+#: src/components/storage/partition-form/Form.tsx:368
 msgid "Go to storage page"
 msgstr "前往儲存頁面"
 
-#: src/components/storage/formattable-device-form/validations.ts:61
-#: src/components/storage/logical-volume-form/validations.ts:79
-#: src/components/storage/partition-form/validations.ts:63
+#: src/components/storage/formattable-device-form/validations.ts:66
+#: src/components/storage/logical-volume-form/validations.ts:84
+#: src/components/storage/partition-form/validations.ts:68
 msgid "Select a filesystem type"
 msgstr "選取檔案系統類型"
 
@@ -5837,13 +5849,26 @@ msgid ""
 "Locked targets cannot be managed from here and do not offer any actions."
 msgstr "無法在此處管理已鎖定的目標，因此沒有可執行的動作。"
 
-#: src/components/storage/logical-volume-form/Form.tsx:195
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
+#: src/components/storage/logical-volume-form/Form.tsx:82
+#, fuzzy, javascript-format
+msgid "Assign %1$s to the logical volume %2$s instead"
+msgstr "新增或使用邏輯磁碟區"
+
+#. TRANSLATORS: %s is a mount point. "this" tells the logical volume
+#. being configured apart from what the mount point is assigned to now.
+#: src/components/storage/logical-volume-form/Form.tsx:89
+#, fuzzy, javascript-format
+msgid "Assign %s to this new logical volume instead"
+msgstr "%s 的邏輯磁碟區"
+
+#: src/components/storage/logical-volume-form/Form.tsx:244
 msgid "Logical volume could not be configured"
 msgstr "無法設定邏輯磁碟區"
 
 #. TRANSLATORS: breadcrumb label for the logical volume create/edit form.
-#: src/components/storage/logical-volume-form/Form.tsx:283
-#: src/components/storage/logical-volume-form/Form.tsx:286
+#: src/components/storage/logical-volume-form/Form.tsx:341
+#: src/components/storage/logical-volume-form/Form.tsx:344
 msgid "Configure logical volume"
 msgstr "設定邏輯磁碟區"
 
@@ -5877,54 +5902,68 @@ msgstr "在 %s 上建立新邏輯磁碟區"
 msgid "Use current %s"
 msgstr "使用目前的 %s"
 
-#: src/components/storage/logical-volume-form/validations.ts:68
+#: src/components/storage/logical-volume-form/validations.ts:73
 msgid "Enter a name"
 msgstr "輸入名稱"
 
-#: src/components/storage/logical-volume-form/validations.ts:93
-#: src/components/storage/logical-volume-form/validations.ts:102
-#: src/components/storage/logical-volume-form/validations.ts:108
-#: src/components/storage/logical-volume-form/validations.ts:132
-#: src/components/storage/partition-form/validations.ts:77
-#: src/components/storage/partition-form/validations.ts:86
-#: src/components/storage/partition-form/validations.ts:92
-#: src/components/storage/partition-form/validations.ts:116
+#: src/components/storage/logical-volume-form/validations.ts:98
+#: src/components/storage/logical-volume-form/validations.ts:107
+#: src/components/storage/logical-volume-form/validations.ts:113
+#: src/components/storage/logical-volume-form/validations.ts:137
+#: src/components/storage/partition-form/validations.ts:82
+#: src/components/storage/partition-form/validations.ts:91
+#: src/components/storage/partition-form/validations.ts:97
+#: src/components/storage/partition-form/validations.ts:121
 msgid "Invalid format (e.g. 20 GiB)"
 msgstr "格式無效 (範例：20 GiB)"
 
-#: src/components/storage/logical-volume-form/validations.ts:101
-#: src/components/storage/logical-volume-form/validations.ts:131
-#: src/components/storage/partition-form/validations.ts:85
-#: src/components/storage/partition-form/validations.ts:115
+#: src/components/storage/logical-volume-form/validations.ts:106
+#: src/components/storage/logical-volume-form/validations.ts:136
+#: src/components/storage/partition-form/validations.ts:90
+#: src/components/storage/partition-form/validations.ts:120
 msgid "Minimum is required"
 msgstr "必須指定最小值"
 
-#: src/components/storage/logical-volume-form/validations.ts:107
-#: src/components/storage/partition-form/validations.ts:91
+#: src/components/storage/logical-volume-form/validations.ts:112
+#: src/components/storage/partition-form/validations.ts:96
 msgid "Maximum is required"
 msgstr "必須指定最大值"
 
-#: src/components/storage/logical-volume-form/validations.ts:119
-#: src/components/storage/partition-form/validations.ts:103
+#: src/components/storage/logical-volume-form/validations.ts:124
+#: src/components/storage/partition-form/validations.ts:108
 msgid "Must be smaller than maximum size"
 msgstr "必須小於最大大小"
 
-#: src/components/storage/logical-volume-form/validations.ts:120
-#: src/components/storage/partition-form/validations.ts:104
+#: src/components/storage/logical-volume-form/validations.ts:125
+#: src/components/storage/partition-form/validations.ts:109
 msgid "Must be larger than minimum size"
 msgstr "必須大於最小大小"
 
-#: src/components/storage/partition-form/Form.tsx:156
+#. TRANSLATORS: %1$s is a mount point, %2$s a partition (e.g. "sda3").
+#: src/components/storage/partition-form/Form.tsx:76
+#, javascript-format
+msgid "Assign %1$s to %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point. "this" tells the partition being
+#. configured apart from the one the mount point is assigned to now.
+#: src/components/storage/partition-form/Form.tsx:83
+#, fuzzy, javascript-format
+#| msgid "As a new partition on %s"
+msgid "Assign %s to this new partition instead"
+msgstr "做為 %s 上的新分割區"
+
+#: src/components/storage/partition-form/Form.tsx:182
 msgid "Invalid partition location"
 msgstr "分割區位置無效"
 
-#: src/components/storage/partition-form/Form.tsx:214
+#: src/components/storage/partition-form/Form.tsx:240
 msgid "Partition could not be configured"
 msgstr "無法設定分割區"
 
 #. TRANSLATORS: breadcrumb label for the partition create/edit form.
-#: src/components/storage/partition-form/Form.tsx:302
-#: src/components/storage/partition-form/Form.tsx:305
+#: src/components/storage/partition-form/Form.tsx:351
+#: src/components/storage/partition-form/Form.tsx:354
 msgid "Configure partition"
 msgstr "設定分割區"
 
@@ -5962,7 +6001,7 @@ msgid "This will be injected to the command to create the file system (%s)."
 msgstr "此值將做為參數新增至建立檔案系統的指令 (%s) 中。"
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
-#: src/components/storage/shared/form/FilesystemFields.tsx:151
+#: src/components/storage/shared/form/FilesystemFields.tsx:159
 msgid "Define more file system settings"
 msgstr "定義更多檔案系統設定"
 
@@ -6168,6 +6207,35 @@ msgstr "目前"
 msgid "Do not format %s and keep data"
 msgstr "不格式化 %s 並保留資料"
 
+#. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
+#: src/components/storage/shared/form/mount-point-holder.ts:71
+#, fuzzy, javascript-format
+#| msgid "%1$s will be created as a partition at %2$s"
+#| msgid_plural "%1$s will be created as partitions at %2$s"
+msgid "%1$s is already assigned to a new partition on %2$s"
+msgstr "%1$s 將建立為 %2$s 上的分割區"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
+#: src/components/storage/shared/form/mount-point-holder.ts:79
+#, fuzzy, javascript-format
+msgid "%1$s is already assigned to %2$s"
+msgstr "%s 已存在，已跳過。"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:86
+#, fuzzy, javascript-format
+#| msgid "Create a new logical volume on %s"
+msgid "%1$s is already assigned to a new logical volume in %2$s"
+msgstr "在 %s 上建立新邏輯磁碟區"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
+#. volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:94
+#, fuzzy, javascript-format
+#| msgid "As required by the logical volumes"
+msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+msgstr "依據邏輯磁碟區的要求"
+
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
 msgstr "必須指定掛接點"
@@ -6176,12 +6244,14 @@ msgstr "必須指定掛接點"
 msgid "Select or enter a valid mount point"
 msgstr "請選取或輸入有效的掛接點"
 
-#: src/components/storage/shared/form/validation-helpers.ts:77
-msgid ""
-"Select or enter a mount point that is not already assigned to another device"
-msgstr "請選取或輸入尚未指定給其他裝置的掛接點"
+#. TRANSLATORS: said of a mount point.
+#: src/components/storage/shared/form/validation-helpers.ts:78
+#, fuzzy
+#| msgid "Already using all available devices"
+msgid "Already assigned to another device"
+msgstr "已在使用所有可用裝置"
 
-#: src/components/storage/shared/form/validation-helpers.ts:95
+#: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
 msgstr "標籤格式無效"
 
@@ -7081,6 +7151,11 @@ msgstr "Wi-Fi"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "迴路"
+
+#~ msgid ""
+#~ "Select or enter a mount point that is not already assigned to another "
+#~ "device"
+#~ msgstr "請選取或輸入尚未指定給其他裝置的掛接點"
 
 #~ msgid "Changes successfully applied"
 #~ msgstr "已成功套用變更"
@@ -8993,11 +9068,3 @@ msgstr "迴路"
 
 #~ msgid "Installing the system, please wait..."
 #~ msgstr "正在安裝系統，請稍候..."
-
-#, fuzzy, javascript-format
-#~ msgid "As a new logical volume on %s"
-#~ msgstr "%s 的邏輯磁碟區"
-
-#, javascript-format
-#~ msgid "As a new partition on %s"
-#~ msgstr "做為 %s 上的新分割區"

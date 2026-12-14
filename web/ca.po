@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 17:50+0000\n"
+"POT-Creation-Date: 2026-12-14 14:57+0000\n"
 "PO-Revision-Date: 2026-12-14 12:14+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -387,9 +387,9 @@ msgstr ""
 #: src/components/storage/dasd/FormatActionHandler.tsx:94
 #: src/components/storage/dasd/FormatActionHandler.tsx:119
 #: src/components/storage/encryption-form/Form.tsx:121
-#: src/components/storage/formattable-device-form/Form.tsx:179
-#: src/components/storage/logical-volume-form/Form.tsx:250
-#: src/components/storage/partition-form/Form.tsx:261
+#: src/components/storage/formattable-device-form/Form.tsx:227
+#: src/components/storage/logical-volume-form/Form.tsx:308
+#: src/components/storage/partition-form/Form.tsx:310
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:161
 #: src/components/system/system-form/Form.tsx:171
 #: src/components/users/authentication-form/Form.tsx:279
@@ -614,12 +614,12 @@ msgstr "Programari"
 #: src/components/storage/StoragePage.tsx:41
 #: src/components/storage/dasd/DASDPage.tsx:72
 #: src/components/storage/encryption-form/Form.tsx:145
-#: src/components/storage/formattable-device-form/Form.tsx:206
+#: src/components/storage/formattable-device-form/Form.tsx:254
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:269
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:58
 #: src/components/storage/iscsi/TargetLoginPage.tsx:302
-#: src/components/storage/logical-volume-form/Form.tsx:276
-#: src/components/storage/partition-form/Form.tsx:295
+#: src/components/storage/logical-volume-form/Form.tsx:334
+#: src/components/storage/partition-form/Form.tsx:344
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:190
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "Storage"
@@ -1226,8 +1226,8 @@ msgstr "Cap de les zones horàries coincideix amb el filtre."
 
 #. TRANSLATORS: validation error shown when a required selection is missing
 #: src/components/l10n/l10n-form/validations.ts:33
-#: src/components/storage/logical-volume-form/validations.ts:92
-#: src/components/storage/partition-form/validations.ts:76
+#: src/components/storage/logical-volume-form/validations.ts:97
+#: src/components/storage/partition-form/validations.ts:81
 msgid "Value is required"
 msgstr "Cal el valor"
 
@@ -3737,7 +3737,8 @@ msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
 msgstr[0] "La configuració s'ha d'adaptar per solucionar el problema següent:"
-msgstr[1] "La configuració s'ha d'adaptar per solucionar els problemes següents:"
+msgstr[1] ""
+"La configuració s'ha d'adaptar per solucionar els problemes següents:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 msgid "The configuration is not valid to install the system"
@@ -4046,7 +4047,8 @@ msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "Inclou una reducció no destructiva de la partició %1$d que afecta %2$s."
+msgstr[0] ""
+"Inclou una reducció no destructiva de la partició %1$d que afecta %2$s."
 msgstr[1] ""
 "Inclou reduccions no destructives de %1$d particions que afecten com a mínim "
 "%2$s."
@@ -4107,8 +4109,10 @@ msgid ""
 "Includes a non-destructive reduction of %d partition and logical volume."
 msgid_plural ""
 "Includes a non-destructive reduction of %d partitions and logical volumes."
-msgstr[0] "Inclou una reducció no destructiva de la partició i el volum lògic %d."
-msgstr[1] "Inclou una reducció no destructiva de %d particions i volums lògics."
+msgstr[0] ""
+"Inclou una reducció no destructiva de la partició i el volum lògic %d."
+msgstr[1] ""
+"Inclou una reducció no destructiva de %d particions i volums lògics."
 
 #. TRANSLATORS: a device the installer creates
 #: src/components/storage/ProposalResultTable.tsx:73
@@ -5803,44 +5807,56 @@ msgstr "Usat per"
 msgid "Actions"
 msgstr "Accions"
 
-#: src/components/storage/formattable-device-form/Form.tsx:115
+#. TRANSLATORS: %1$s is a mount point, %2$s a RAID device (e.g. "md0").
+#: src/components/storage/formattable-device-form/Form.tsx:64
+#, javascript-format
+msgid "Assign %1$s to the RAID %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sdb").
+#: src/components/storage/formattable-device-form/Form.tsx:70
+#, javascript-format
+msgid "Assign %1$s to the disk %2$s instead"
+msgstr ""
+
+#: src/components/storage/formattable-device-form/Form.tsx:141
 msgid "Invalid device location"
 msgstr "La ubicació del dispositiu no és vàlida."
 
-#: src/components/storage/formattable-device-form/Form.tsx:151
+#: src/components/storage/formattable-device-form/Form.tsx:177
 msgid "Device could not be configured"
 msgstr "No s'ha pogut configurar el dispositiu."
 
 #. TRANSLATORS: breadcrumb label for the device configuration form.
-#: src/components/storage/formattable-device-form/Form.tsx:213
-#: src/components/storage/formattable-device-form/Form.tsx:217
+#: src/components/storage/formattable-device-form/Form.tsx:261
+#: src/components/storage/formattable-device-form/Form.tsx:265
 msgid "Configure"
 msgstr "Configura"
 
 #. TRANSLATORS: title of the page shown when the target device
 #. does not exist. Do not end with a period.
-#: src/components/storage/formattable-device-form/Form.tsx:227
-#: src/components/storage/partition-form/Form.tsx:315
+#: src/components/storage/formattable-device-form/Form.tsx:275
+#: src/components/storage/partition-form/Form.tsx:364
 msgid "Device not found"
 msgstr "No s'ha trobat el dispositiu."
 
 #. TRANSLATORS: body text on the device not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:229
-#: src/components/storage/partition-form/Form.tsx:317
+#: src/components/storage/formattable-device-form/Form.tsx:277
+#: src/components/storage/partition-form/Form.tsx:366
 msgid "The device does not exist or is no longer available."
 msgstr "El dispositiu no existeix o ja no està disponible."
 
 #. TRANSLATORS: link text on the device not found page.
 #. TRANSLATORS: link text on the volume group not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:231
-#: src/components/storage/logical-volume-form/Form.tsx:297
-#: src/components/storage/partition-form/Form.tsx:319
+#: src/components/storage/formattable-device-form/Form.tsx:279
+#: src/components/storage/logical-volume-form/Form.tsx:355
+#: src/components/storage/partition-form/Form.tsx:368
 msgid "Go to storage page"
 msgstr "Ves a la pàgina de l'emmagatzematge"
 
-#: src/components/storage/formattable-device-form/validations.ts:61
-#: src/components/storage/logical-volume-form/validations.ts:79
-#: src/components/storage/partition-form/validations.ts:63
+#: src/components/storage/formattable-device-form/validations.ts:66
+#: src/components/storage/logical-volume-form/validations.ts:84
+#: src/components/storage/partition-form/validations.ts:68
 msgid "Select a filesystem type"
 msgstr "Seleccioneu un tipus de sistema de fitxer"
 
@@ -6045,13 +6061,28 @@ msgstr ""
 "Les destinacions blocades no es poden gestionar des d'aquí i no ofereixen "
 "cap acció."
 
-#: src/components/storage/logical-volume-form/Form.tsx:195
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
+#: src/components/storage/logical-volume-form/Form.tsx:82
+#, fuzzy, javascript-format
+#| msgid "Modify how the logical volume is used"
+msgid "Assign %1$s to the logical volume %2$s instead"
+msgstr "Modifiqueu la manera com s'usa el volum lògic"
+
+#. TRANSLATORS: %s is a mount point. "this" tells the logical volume
+#. being configured apart from what the mount point is assigned to now.
+#: src/components/storage/logical-volume-form/Form.tsx:89
+#, fuzzy, javascript-format
+#| msgid "As a new logical volume on %s"
+msgid "Assign %s to this new logical volume instead"
+msgstr "Com a volum lògic nou a %s"
+
+#: src/components/storage/logical-volume-form/Form.tsx:244
 msgid "Logical volume could not be configured"
 msgstr "No s'ha pogut configurar el volum lògic."
 
 #. TRANSLATORS: breadcrumb label for the logical volume create/edit form.
-#: src/components/storage/logical-volume-form/Form.tsx:283
-#: src/components/storage/logical-volume-form/Form.tsx:286
+#: src/components/storage/logical-volume-form/Form.tsx:341
+#: src/components/storage/logical-volume-form/Form.tsx:344
 msgid "Configure logical volume"
 msgstr "Configura un volum lògic"
 
@@ -6085,54 +6116,68 @@ msgstr "Crea un volum lògic nou a %s"
 msgid "Use current %s"
 msgstr "Usa l'actual: %s"
 
-#: src/components/storage/logical-volume-form/validations.ts:68
+#: src/components/storage/logical-volume-form/validations.ts:73
 msgid "Enter a name"
 msgstr "Introduïu un nom"
 
-#: src/components/storage/logical-volume-form/validations.ts:93
-#: src/components/storage/logical-volume-form/validations.ts:102
-#: src/components/storage/logical-volume-form/validations.ts:108
-#: src/components/storage/logical-volume-form/validations.ts:132
-#: src/components/storage/partition-form/validations.ts:77
-#: src/components/storage/partition-form/validations.ts:86
-#: src/components/storage/partition-form/validations.ts:92
-#: src/components/storage/partition-form/validations.ts:116
+#: src/components/storage/logical-volume-form/validations.ts:98
+#: src/components/storage/logical-volume-form/validations.ts:107
+#: src/components/storage/logical-volume-form/validations.ts:113
+#: src/components/storage/logical-volume-form/validations.ts:137
+#: src/components/storage/partition-form/validations.ts:82
+#: src/components/storage/partition-form/validations.ts:91
+#: src/components/storage/partition-form/validations.ts:97
+#: src/components/storage/partition-form/validations.ts:121
 msgid "Invalid format (e.g. 20 GiB)"
 msgstr "Format no vàlid (p. ex., 20 GiB)"
 
-#: src/components/storage/logical-volume-form/validations.ts:101
-#: src/components/storage/logical-volume-form/validations.ts:131
-#: src/components/storage/partition-form/validations.ts:85
-#: src/components/storage/partition-form/validations.ts:115
+#: src/components/storage/logical-volume-form/validations.ts:106
+#: src/components/storage/logical-volume-form/validations.ts:136
+#: src/components/storage/partition-form/validations.ts:90
+#: src/components/storage/partition-form/validations.ts:120
 msgid "Minimum is required"
 msgstr "Cal el mínim"
 
-#: src/components/storage/logical-volume-form/validations.ts:107
-#: src/components/storage/partition-form/validations.ts:91
+#: src/components/storage/logical-volume-form/validations.ts:112
+#: src/components/storage/partition-form/validations.ts:96
 msgid "Maximum is required"
 msgstr "Cal el màxim"
 
-#: src/components/storage/logical-volume-form/validations.ts:119
-#: src/components/storage/partition-form/validations.ts:103
+#: src/components/storage/logical-volume-form/validations.ts:124
+#: src/components/storage/partition-form/validations.ts:108
 msgid "Must be smaller than maximum size"
 msgstr "Ha de ser inferior a la mida màxima."
 
-#: src/components/storage/logical-volume-form/validations.ts:120
-#: src/components/storage/partition-form/validations.ts:104
+#: src/components/storage/logical-volume-form/validations.ts:125
+#: src/components/storage/partition-form/validations.ts:109
 msgid "Must be larger than minimum size"
 msgstr "Ha de ser superior a la mida mínima."
 
-#: src/components/storage/partition-form/Form.tsx:156
+#. TRANSLATORS: %1$s is a mount point, %2$s a partition (e.g. "sda3").
+#: src/components/storage/partition-form/Form.tsx:76
+#, javascript-format
+msgid "Assign %1$s to %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point. "this" tells the partition being
+#. configured apart from the one the mount point is assigned to now.
+#: src/components/storage/partition-form/Form.tsx:83
+#, fuzzy, javascript-format
+#| msgid "As a new partition on %s"
+msgid "Assign %s to this new partition instead"
+msgstr "Com a partició nova a %s"
+
+#: src/components/storage/partition-form/Form.tsx:182
 msgid "Invalid partition location"
 msgstr "La ubicació de la partició no és vàlida."
 
-#: src/components/storage/partition-form/Form.tsx:214
+#: src/components/storage/partition-form/Form.tsx:240
 msgid "Partition could not be configured"
 msgstr "No s'ha pogut configurar la partició."
 
 #. TRANSLATORS: breadcrumb label for the partition create/edit form.
-#: src/components/storage/partition-form/Form.tsx:302
-#: src/components/storage/partition-form/Form.tsx:305
+#: src/components/storage/partition-form/Form.tsx:351
+#: src/components/storage/partition-form/Form.tsx:354
 msgid "Configure partition"
 msgstr "Configura la partició"
 
@@ -6170,7 +6215,7 @@ msgid "This will be injected to the command to create the file system (%s)."
 msgstr "Això s'injectarà a l'ordre per crear el sistema de fitxers (%s)."
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
-#: src/components/storage/shared/form/FilesystemFields.tsx:151
+#: src/components/storage/shared/form/FilesystemFields.tsx:159
 msgid "Define more file system settings"
 msgstr "Definiu més paràmetres del sistema de fitxers"
 
@@ -6389,6 +6434,36 @@ msgstr "Actual"
 msgid "Do not format %s and keep data"
 msgstr "No formatis %s i conserva'n les dades"
 
+#. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
+#: src/components/storage/shared/form/mount-point-holder.ts:71
+#, fuzzy, javascript-format
+#| msgid "%1$s will be created as a partition at %2$s"
+#| msgid_plural "%1$s will be created as partitions at %2$s"
+msgid "%1$s is already assigned to a new partition on %2$s"
+msgstr "%1$s es crearà com a partició a %2$s"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
+#: src/components/storage/shared/form/mount-point-holder.ts:79
+#, fuzzy, javascript-format
+#| msgid "%s is already selected."
+msgid "%1$s is already assigned to %2$s"
+msgstr "%s ja s'ha seleccionat."
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:86
+#, fuzzy, javascript-format
+#| msgid "Create a new logical volume on %s"
+msgid "%1$s is already assigned to a new logical volume in %2$s"
+msgstr "Crea un volum lògic nou a %s"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
+#. volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:94
+#, fuzzy, javascript-format
+#| msgid "As required by the logical volumes"
+msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+msgstr "Segons el que requereixen els volums lògics"
+
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
 msgstr "Cal un punt de muntatge."
@@ -6397,14 +6472,14 @@ msgstr "Cal un punt de muntatge."
 msgid "Select or enter a valid mount point"
 msgstr "Seleccioneu o introduïu un punt de muntatge vàlid"
 
-#: src/components/storage/shared/form/validation-helpers.ts:77
-msgid ""
-"Select or enter a mount point that is not already assigned to another device"
-msgstr ""
-"Seleccioneu o introduïu un punt de muntatge que no estigui assignat a un "
-"altre dispositiu"
+#. TRANSLATORS: said of a mount point.
+#: src/components/storage/shared/form/validation-helpers.ts:78
+#, fuzzy
+#| msgid "Already using all available devices"
+msgid "Already assigned to another device"
+msgstr "Ja s'usen tots els dispositius disponibles"
 
-#: src/components/storage/shared/form/validation-helpers.ts:95
+#: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
 msgstr "Format d'etiqueta no vàlid"
 
@@ -7341,6 +7416,13 @@ msgstr "Sense fil"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "Bucle"
+
+#~ msgid ""
+#~ "Select or enter a mount point that is not already assigned to another "
+#~ "device"
+#~ msgstr ""
+#~ "Seleccioneu o introduïu un punt de muntatge que no estigui assignat a un "
+#~ "altre dispositiu"
 
 #~ msgid "Changes successfully applied"
 #~ msgstr "Els canvis s'han aplicat correctament."
@@ -10571,14 +10653,6 @@ msgstr "Bucle"
 #, c-format
 #~ msgid "Member of RAID %s"
 #~ msgstr "Membre de la RAID %s"
-
-#, javascript-format
-#~ msgid "As a new logical volume on %s"
-#~ msgstr "Com a volum lògic nou a %s"
-
-#, javascript-format
-#~ msgid "As a new partition on %s"
-#~ msgstr "Com a partició nova a %s"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Seleccioneu la partició d'arrencada"

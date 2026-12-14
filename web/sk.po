@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 17:50+0000\n"
+"POT-Creation-Date: 2026-12-14 14:57+0000\n"
 "PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/sk/"
@@ -385,9 +385,9 @@ msgstr ""
 #: src/components/storage/dasd/FormatActionHandler.tsx:94
 #: src/components/storage/dasd/FormatActionHandler.tsx:119
 #: src/components/storage/encryption-form/Form.tsx:121
-#: src/components/storage/formattable-device-form/Form.tsx:179
-#: src/components/storage/logical-volume-form/Form.tsx:250
-#: src/components/storage/partition-form/Form.tsx:261
+#: src/components/storage/formattable-device-form/Form.tsx:227
+#: src/components/storage/logical-volume-form/Form.tsx:308
+#: src/components/storage/partition-form/Form.tsx:310
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:161
 #: src/components/system/system-form/Form.tsx:171
 #: src/components/users/authentication-form/Form.tsx:279
@@ -611,12 +611,12 @@ msgstr "Softvér"
 #: src/components/storage/StoragePage.tsx:41
 #: src/components/storage/dasd/DASDPage.tsx:72
 #: src/components/storage/encryption-form/Form.tsx:145
-#: src/components/storage/formattable-device-form/Form.tsx:206
+#: src/components/storage/formattable-device-form/Form.tsx:254
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:269
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:58
 #: src/components/storage/iscsi/TargetLoginPage.tsx:302
-#: src/components/storage/logical-volume-form/Form.tsx:276
-#: src/components/storage/partition-form/Form.tsx:295
+#: src/components/storage/logical-volume-form/Form.tsx:334
+#: src/components/storage/partition-form/Form.tsx:344
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:190
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "Storage"
@@ -1226,8 +1226,8 @@ msgstr "Žiadne časové pásmo nezodpovedá filtru."
 
 #. TRANSLATORS: validation error shown when a required selection is missing
 #: src/components/l10n/l10n-form/validations.ts:33
-#: src/components/storage/logical-volume-form/validations.ts:92
-#: src/components/storage/partition-form/validations.ts:76
+#: src/components/storage/logical-volume-form/validations.ts:97
+#: src/components/storage/partition-form/validations.ts:81
 msgid "Value is required"
 msgstr "Vyžaduje sa hodnota"
 
@@ -5733,44 +5733,56 @@ msgstr ""
 msgid "Actions"
 msgstr "Akcie"
 
-#: src/components/storage/formattable-device-form/Form.tsx:115
+#. TRANSLATORS: %1$s is a mount point, %2$s a RAID device (e.g. "md0").
+#: src/components/storage/formattable-device-form/Form.tsx:64
+#, javascript-format
+msgid "Assign %1$s to the RAID %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sdb").
+#: src/components/storage/formattable-device-form/Form.tsx:70
+#, javascript-format
+msgid "Assign %1$s to the disk %2$s instead"
+msgstr ""
+
+#: src/components/storage/formattable-device-form/Form.tsx:141
 msgid "Invalid device location"
 msgstr ""
 
-#: src/components/storage/formattable-device-form/Form.tsx:151
+#: src/components/storage/formattable-device-form/Form.tsx:177
 msgid "Device could not be configured"
 msgstr ""
 
 #. TRANSLATORS: breadcrumb label for the device configuration form.
-#: src/components/storage/formattable-device-form/Form.tsx:213
-#: src/components/storage/formattable-device-form/Form.tsx:217
+#: src/components/storage/formattable-device-form/Form.tsx:261
+#: src/components/storage/formattable-device-form/Form.tsx:265
 msgid "Configure"
 msgstr "Konfigurovať"
 
 #. TRANSLATORS: title of the page shown when the target device
 #. does not exist. Do not end with a period.
-#: src/components/storage/formattable-device-form/Form.tsx:227
-#: src/components/storage/partition-form/Form.tsx:315
+#: src/components/storage/formattable-device-form/Form.tsx:275
+#: src/components/storage/partition-form/Form.tsx:364
 msgid "Device not found"
 msgstr ""
 
 #. TRANSLATORS: body text on the device not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:229
-#: src/components/storage/partition-form/Form.tsx:317
+#: src/components/storage/formattable-device-form/Form.tsx:277
+#: src/components/storage/partition-form/Form.tsx:366
 msgid "The device does not exist or is no longer available."
 msgstr ""
 
 #. TRANSLATORS: link text on the device not found page.
 #. TRANSLATORS: link text on the volume group not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:231
-#: src/components/storage/logical-volume-form/Form.tsx:297
-#: src/components/storage/partition-form/Form.tsx:319
+#: src/components/storage/formattable-device-form/Form.tsx:279
+#: src/components/storage/logical-volume-form/Form.tsx:355
+#: src/components/storage/partition-form/Form.tsx:368
 msgid "Go to storage page"
 msgstr ""
 
-#: src/components/storage/formattable-device-form/validations.ts:61
-#: src/components/storage/logical-volume-form/validations.ts:79
-#: src/components/storage/partition-form/validations.ts:63
+#: src/components/storage/formattable-device-form/validations.ts:66
+#: src/components/storage/logical-volume-form/validations.ts:84
+#: src/components/storage/partition-form/validations.ts:68
 msgid "Select a filesystem type"
 msgstr ""
 
@@ -5969,13 +5981,26 @@ msgid ""
 "Locked targets cannot be managed from here and do not offer any actions."
 msgstr ""
 
-#: src/components/storage/logical-volume-form/Form.tsx:195
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
+#: src/components/storage/logical-volume-form/Form.tsx:82
+#, javascript-format
+msgid "Assign %1$s to the logical volume %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point. "this" tells the logical volume
+#. being configured apart from what the mount point is assigned to now.
+#: src/components/storage/logical-volume-form/Form.tsx:89
+#, javascript-format
+msgid "Assign %s to this new logical volume instead"
+msgstr ""
+
+#: src/components/storage/logical-volume-form/Form.tsx:244
 msgid "Logical volume could not be configured"
 msgstr ""
 
 #. TRANSLATORS: breadcrumb label for the logical volume create/edit form.
-#: src/components/storage/logical-volume-form/Form.tsx:283
-#: src/components/storage/logical-volume-form/Form.tsx:286
+#: src/components/storage/logical-volume-form/Form.tsx:341
+#: src/components/storage/logical-volume-form/Form.tsx:344
 msgid "Configure logical volume"
 msgstr ""
 
@@ -6009,54 +6034,69 @@ msgstr ""
 msgid "Use current %s"
 msgstr ""
 
-#: src/components/storage/logical-volume-form/validations.ts:68
+#: src/components/storage/logical-volume-form/validations.ts:73
 msgid "Enter a name"
 msgstr ""
 
-#: src/components/storage/logical-volume-form/validations.ts:93
-#: src/components/storage/logical-volume-form/validations.ts:102
-#: src/components/storage/logical-volume-form/validations.ts:108
-#: src/components/storage/logical-volume-form/validations.ts:132
-#: src/components/storage/partition-form/validations.ts:77
-#: src/components/storage/partition-form/validations.ts:86
-#: src/components/storage/partition-form/validations.ts:92
-#: src/components/storage/partition-form/validations.ts:116
+#: src/components/storage/logical-volume-form/validations.ts:98
+#: src/components/storage/logical-volume-form/validations.ts:107
+#: src/components/storage/logical-volume-form/validations.ts:113
+#: src/components/storage/logical-volume-form/validations.ts:137
+#: src/components/storage/partition-form/validations.ts:82
+#: src/components/storage/partition-form/validations.ts:91
+#: src/components/storage/partition-form/validations.ts:97
+#: src/components/storage/partition-form/validations.ts:121
 msgid "Invalid format (e.g. 20 GiB)"
 msgstr ""
 
-#: src/components/storage/logical-volume-form/validations.ts:101
-#: src/components/storage/logical-volume-form/validations.ts:131
-#: src/components/storage/partition-form/validations.ts:85
-#: src/components/storage/partition-form/validations.ts:115
+#: src/components/storage/logical-volume-form/validations.ts:106
+#: src/components/storage/logical-volume-form/validations.ts:136
+#: src/components/storage/partition-form/validations.ts:90
+#: src/components/storage/partition-form/validations.ts:120
 msgid "Minimum is required"
 msgstr ""
 
-#: src/components/storage/logical-volume-form/validations.ts:107
-#: src/components/storage/partition-form/validations.ts:91
+#: src/components/storage/logical-volume-form/validations.ts:112
+#: src/components/storage/partition-form/validations.ts:96
 msgid "Maximum is required"
 msgstr ""
 
-#: src/components/storage/logical-volume-form/validations.ts:119
-#: src/components/storage/partition-form/validations.ts:103
+#: src/components/storage/logical-volume-form/validations.ts:124
+#: src/components/storage/partition-form/validations.ts:108
 msgid "Must be smaller than maximum size"
 msgstr ""
 
-#: src/components/storage/logical-volume-form/validations.ts:120
-#: src/components/storage/partition-form/validations.ts:104
+#: src/components/storage/logical-volume-form/validations.ts:125
+#: src/components/storage/partition-form/validations.ts:109
 msgid "Must be larger than minimum size"
 msgstr ""
 
-#: src/components/storage/partition-form/Form.tsx:156
+#. TRANSLATORS: %1$s is a mount point, %2$s a partition (e.g. "sda3").
+#: src/components/storage/partition-form/Form.tsx:76
+#, javascript-format
+msgid "Assign %1$s to %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point. "this" tells the partition being
+#. configured apart from the one the mount point is assigned to now.
+#: src/components/storage/partition-form/Form.tsx:83
+#, fuzzy, javascript-format
+#| msgid "%s as a new partition"
+#| msgid_plural "%s as new partitions"
+msgid "Assign %s to this new partition instead"
+msgstr "%s ako nový oddiel"
+
+#: src/components/storage/partition-form/Form.tsx:182
 msgid "Invalid partition location"
 msgstr ""
 
-#: src/components/storage/partition-form/Form.tsx:214
+#: src/components/storage/partition-form/Form.tsx:240
 msgid "Partition could not be configured"
 msgstr ""
 
 #. TRANSLATORS: breadcrumb label for the partition create/edit form.
-#: src/components/storage/partition-form/Form.tsx:302
-#: src/components/storage/partition-form/Form.tsx:305
+#: src/components/storage/partition-form/Form.tsx:351
+#: src/components/storage/partition-form/Form.tsx:354
 msgid "Configure partition"
 msgstr ""
 
@@ -6094,7 +6134,7 @@ msgid "This will be injected to the command to create the file system (%s)."
 msgstr ""
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
-#: src/components/storage/shared/form/FilesystemFields.tsx:151
+#: src/components/storage/shared/form/FilesystemFields.tsx:159
 msgid "Define more file system settings"
 msgstr ""
 
@@ -6293,6 +6333,32 @@ msgstr ""
 msgid "Do not format %s and keep data"
 msgstr ""
 
+#. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
+#: src/components/storage/shared/form/mount-point-holder.ts:71
+#, javascript-format
+msgid "%1$s is already assigned to a new partition on %2$s"
+msgstr ""
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
+#: src/components/storage/shared/form/mount-point-holder.ts:79
+#, fuzzy, javascript-format
+#| msgid "%s is already selected."
+msgid "%1$s is already assigned to %2$s"
+msgstr "%s je už vybrané."
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:86
+#, javascript-format
+msgid "%1$s is already assigned to a new logical volume in %2$s"
+msgstr ""
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
+#. volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:94
+#, javascript-format
+msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+msgstr ""
+
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
 msgstr ""
@@ -6301,12 +6367,12 @@ msgstr ""
 msgid "Select or enter a valid mount point"
 msgstr ""
 
-#: src/components/storage/shared/form/validation-helpers.ts:77
-msgid ""
-"Select or enter a mount point that is not already assigned to another device"
+#. TRANSLATORS: said of a mount point.
+#: src/components/storage/shared/form/validation-helpers.ts:78
+msgid "Already assigned to another device"
 msgstr ""
 
-#: src/components/storage/shared/form/validation-helpers.ts:95
+#: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
 msgstr ""
 
