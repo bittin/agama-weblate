@@ -10647,3 +10647,11 @@ msgstr "Bucle"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Seleccioneu la partició d'arrencada"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Com a volum lògic nou a %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Com a partició nova a %s"

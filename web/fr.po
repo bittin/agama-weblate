@@ -10658,3 +10658,11 @@ msgstr "Boucle"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Sélectionner la partition d'amorçage"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "En tant que nouveau volume logique sur %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "En tant que nouvelle partition sur %s"

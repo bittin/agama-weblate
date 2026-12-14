@@ -10672,3 +10672,11 @@ msgstr "Loopback"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Välj uppstartspartition"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Som en ny logisk volym på %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Som en ny partition på %s"

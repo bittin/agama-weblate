@@ -9943,3 +9943,11 @@ msgstr "回环"
 
 #~ msgid "Select booting partition"
 #~ msgstr "选择启动分区"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "%s 的逻辑卷"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "作为 %s 上的新分区"

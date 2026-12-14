@@ -10523,3 +10523,11 @@ msgstr "Loopback"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Выберите загрузочный раздел"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Логические тома для %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Как новый раздел на %s"

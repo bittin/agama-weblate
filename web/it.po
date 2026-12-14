@@ -9714,3 +9714,11 @@ msgstr "Loopback"
 
 #~ msgid "An existing disk"
 #~ msgstr "Un disco esistente"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Volumi logici per %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Come una nuova partizione su %s"

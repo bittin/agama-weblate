@@ -9383,3 +9383,11 @@ msgstr "Loopback"
 
 #~ msgid "No logical volumes are defined yet"
 #~ msgstr "Δεν έχουν οριστεί ακόμη λογικοί τόμοι"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Λογικοί τόμοι για %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Ως νέα κατάτμηση στο %s"

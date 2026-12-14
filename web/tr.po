@@ -10294,3 +10294,11 @@ msgstr "Geri döngü"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Önyükleme bölümünü seçin"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "%s için mantıksal birimler"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "%s üzerinde yeni bir bölüm olarak"

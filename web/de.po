@@ -10658,3 +10658,11 @@ msgstr "Schleifenschaltung"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Boot-Partition auswählen"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Als neues logisches Volume auf %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Als eine neue Partition auf %s"

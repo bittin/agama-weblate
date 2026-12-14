@@ -10342,3 +10342,11 @@ msgstr "Loopback"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Výběr zaváděcího oddílu"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Logický svazek na systému LVM"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Jako nový oddíl na %s"

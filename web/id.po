@@ -10296,3 +10296,11 @@ msgstr "Loopback"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Pilih partisi booting"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Sebagai volume logis baru pada %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Sebagai partisi baru di %s"

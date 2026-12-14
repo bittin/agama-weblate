@@ -9280,3 +9280,11 @@ msgstr "მარყუჟი"
 
 #~ msgid "Select booting partition"
 #~ msgstr "აირჩიეთ ჩატვირთვადი დანაყოფი"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "როგორც ახალი ლოგიკური ტომი %s-ზე"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "როგორც ახალი დანაყოფი %s-ზე"

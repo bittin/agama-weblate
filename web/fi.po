@@ -9400,3 +9400,11 @@ msgstr "Silmukkalaite"
 
 #~ msgid "Installing the system, please wait..."
 #~ msgstr "Asennetaan järjestelmää, ole hyvä ja odota..."
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Loogiset taltiot kohteelle %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Uutena osiona kohteelle %s"

@@ -9062,3 +9062,11 @@ msgstr "迴路"
 
 #~ msgid "Installing the system, please wait..."
 #~ msgstr "正在安裝系統，請稍候..."
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "%s 的邏輯磁碟區"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "做為 %s 上的新分割區"

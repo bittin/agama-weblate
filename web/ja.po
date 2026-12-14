@@ -10474,3 +10474,11 @@ msgstr "ループバック"
 
 #~ msgid "Select booting partition"
 #~ msgstr "起動パーティションの選択"
+
+#, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "%s に新しい論理ボリュームとして"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "%s に新しいパーティションとして"

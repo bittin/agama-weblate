@@ -10431,3 +10431,11 @@ msgstr "Loopback"
 
 #~ msgid "Select booting partition"
 #~ msgstr "Selecione a partição de inicialização"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Volumes lógicos para %s"
+
+#, javascript-format
+#~ msgid "As a new partition on %s"
+#~ msgstr "Como nova partição em %s"

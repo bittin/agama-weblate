@@ -8868,3 +8868,7 @@ msgstr ""
 #, fuzzy
 #~ msgid "Default file system for generic logical volume"
 #~ msgstr "Anagraw n yifuyla amezwer i yiblaɣen imeẓẓulen s wudem imcettel"
+
+#, fuzzy, javascript-format
+#~ msgid "As a new logical volume on %s"
+#~ msgstr "Iblaɣen imeẓẓulen i %s"
