@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-13 08:14+0000\n"
+"PO-Revision-Date: 2026-12-14 08:04+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -4526,7 +4526,7 @@ msgstr "用途"
 #: src/components/storage/device-details/ExistingContent.tsx:61
 #, javascript-format
 msgid "%s file system: [it will be deleted and its data lost]."
-msgstr "%s ファシルシステム: [削除 (データ喪失) が予定されています] 。"
+msgstr "%s ファイルシステム: [削除 (データ喪失) が予定されています] 。"
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
@@ -5493,41 +5493,41 @@ msgstr "新規"
 #. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
 #: src/components/storage/entries-table/cells.tsx:69
 msgid "Nothing yet (skipped)"
-msgstr "何もありません"
+msgstr "何もする予定はありません"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:75
 #, javascript-format
 msgid "Mounting it at %s"
-msgstr "%s にマウントしています"
+msgstr "%s にマウントします"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:77
 #, javascript-format
 msgid "Formatting it for %s"
-msgstr "%s 向けにフォーマットしています"
+msgstr "%s 向けにフォーマットします"
 
 #: src/components/storage/entries-table/cells.tsx:86
 #: src/components/storage/entries-table/cells.tsx:185
 msgid "Installing the system"
-msgstr "システムをインストールしています"
+msgstr "システムをインストールします"
 
 #: src/components/storage/entries-table/cells.tsx:89
 msgid "Setting up the system boot"
-msgstr "システムの起動を設定しています"
+msgstr "システムの起動を設定します"
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
 #: src/components/storage/entries-table/cells.tsx:96
 #, javascript-format
 msgid "Hosting the volume group %s"
 msgid_plural "Hosting the volume groups %s"
-msgstr[0] "ボリュームグループ %s を提供しています"
+msgstr[0] "ボリュームグループ %s を提供します"
 
 #: src/components/storage/entries-table/cells.tsx:103
 #, javascript-format
 msgid "Hosting %d LVM volume group"
 msgid_plural "Hosting %d LVM volume groups"
-msgstr[0] "%d 個の LVM ボリュームグループを提供しています"
+msgstr[0] "%d 個の LVM ボリュームグループを提供します"
 
 #: src/components/storage/entries-table/cells.tsx:116
 #, javascript-format
@@ -5567,7 +5567,7 @@ msgstr[0] "%d 個の新しいパーティション"
 
 #: src/components/storage/entries-table/cells.tsx:177
 msgid "Nothing yet"
-msgstr "まだ何もありません"
+msgstr "何もする予定はありません"
 
 #: src/components/storage/entries-table/cells.tsx:194
 #, javascript-format
@@ -5660,7 +5660,7 @@ msgstr "既存のデータはありません"
 #. TRANSLATORS: column with what the new system uses each device for
 #: src/components/storage/entries-table/columns.ts:35
 msgid "Used for"
-msgstr "使用先"
+msgstr "用途"
 
 #: src/components/storage/entries-table/columns.ts:37
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:57
