@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-14 09:14+0000\n"
+"PO-Revision-Date: 2026-12-14 10:14+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
@@ -3904,26 +3904,27 @@ msgstr[1] "Mostra %d accions de subvolum"
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:73
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of the partition for %s is "
 "influenced by the usage of Btrfs snapshots and the amount of RAM in the "
 "system."
 msgstr ""
-"Es pot ajustar dinàmicament segons la quantitat de memòria RAM del sistema, "
-"l'ús de les instantànies de Btrfs i la presència de sistemes de fitxers "
-"separats per a %s."
+"Tingueu en compte que les mides de la partició per a %s, calculades "
+"automàticament, reben la influència de l'ús de les instantànies de Btrfs i "
+"de la quantitat de memòria RAM del sistema."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system and, in the case of %s, by the "
 "usage of Btrfs snapshots."
 msgstr ""
-"Es pot ajustar dinàmicament segons la quantitat de memòria RAM del sistema i "
-"de l'ús de les instantànies de Btrfs."
+"Tingueu en compte que les mides calculades automàticament d'algunes "
+"particions reben la influència de la quantitat de memòria RAM del sistema i, "
+"en el cas de %s, de l'ús de les instantànies de Btrfs."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:101
@@ -3932,6 +3933,8 @@ msgid ""
 "Bear in mind that using Btrfs snapshots results in a bigger auto-calculated "
 "size of the partition for %s."
 msgstr ""
+"Tingueu en compte que l'ús d'instantànies de Btrfs comporta una mida de "
+"partició més grossa calculada automàticament per a %s."
 
 #. TRANSLATORS: %s is a mount point like "/home"
 #: src/components/storage/ProposalFailedInfo.tsx:115
@@ -3940,133 +3943,144 @@ msgid ""
 "Bear in mind the automatically calculated sizes of the partition for '%s' is "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"Tingueu en compte que les mides de partició calculades automàticament per a "
+"%s tenen la influència de la quantitat de memòria RAM del sistema."
 
 #: src/components/storage/ProposalFailedInfo.tsx:120
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"Tingueu en compte que les mides calculades automàticament d'algunes "
+"particions tenen influència de la quantitat de memòria RAM del sistema."
 
 #: src/components/storage/ProposalFailedInfo.tsx:143
 msgid ""
 "Trying to find more space by configuring more partitions to be deleted or "
 "shrunk."
 msgstr ""
+"S'intenta aconseguir més espai configurant més particions per suprimir o "
+"encongir."
 
 #: src/components/storage/ProposalFailedInfo.tsx:148
 msgid ""
 "Installing into another disk or distributing the partitions over several "
 "disks."
 msgstr ""
+"Es fa la instal·lació en un altre disc o es distribueixen les particions "
+"entre diversos discs."
 
 #: src/components/storage/ProposalFailedInfo.tsx:152
 msgid "Changing the way the partitions are distributed on the different disks."
 msgstr ""
+"Es canvia la manera com es distribueixen les particions als diferents discs."
 
 #: src/components/storage/ProposalFailedInfo.tsx:156
 msgid "Changing the partitions or adjusting its size limits."
-msgstr ""
+msgstr "Es modifiquen les particions o se n'ajusten els límits de mida."
 
 #: src/components/storage/ProposalFailedInfo.tsx:161
 msgid "Consider adjusting one or several of the following aspects."
-msgstr ""
+msgstr "Considereu ajustar un o diversos dels aspectes següents:"
 
 #: src/components/storage/ProposalFailedInfo.tsx:172
 msgid "Change the partitions or adjust its size limits."
-msgstr ""
+msgstr "Canvieu les particions o ajusteu-ne els límits de mida."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
 msgstr ""
-"No és possible assignar espai per a la partició d'arrencada i per a %s."
+"Aplicar la configuració implica assignar la partició d'arrencada i també %s."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Applying the configuration implies allocating %s."
-msgstr "La configuració és de només lectura."
+msgstr "Aplicar la configuració implica assignar %s."
 
 #. TRANSLATORS: shown when no storage layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:214
-#, fuzzy
 msgid "The configuration cannot be applied"
-msgstr "La configuració de les instantànies"
+msgstr "No es pot aplicar la configuració."
 
 #. TRANSLATORS: opens a dialog explaining why no layout can be calculated. Keep the ellipsis:
 #. it signals a dialog.
 #: src/components/storage/ProposalFailedInfo.tsx:234
-#, fuzzy
 msgid "Show details…"
-msgstr "Detalls del vincle"
+msgstr "Mostra'n els detalls…"
 
 #. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
 #: src/components/storage/ProposalFailedInfo.tsx:236
 msgid "Show details about the failed storage calculation."
-msgstr ""
+msgstr "Mostra detalls sobre el càlcul d'emmagatzematge fallit."
 
 #. TRANSLATORS: title of the dialog explaining why no layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:238
-#, fuzzy
 msgid "Failed to plan storage changes"
-msgstr "No s'ha pogut calcular un disseny d'emmagatzematge"
+msgstr "Ha fallat planificar els canvis d'emmagatzematge."
 
 #: src/components/storage/ProposalHighlightedActions.tsx:38
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %d destructive action"
 msgid_plural "Includes %d destructive actions"
-msgstr[0] "Hi ha %d acció destructiva planificada."
-msgstr[1] "Hi ha %d accions destructives planificades."
+msgstr[0] "Inclou %d acció destructiva."
+msgstr[1] "Inclou %d accions destructives."
 
 #: src/components/storage/ProposalHighlightedActions.tsx:45
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "Hi ha %d acció destructiva planificada que afecta %s"
-msgstr[1] "Hi ha %d accions destructives planificades que afecten %s"
+msgstr[0] "Inclou %1$d acció destructiva que afecta %2$s."
+msgstr[1] "Inclou %1$d accions destructives que afecten com a mínim %2$s."
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "Hi ha %d acció destructiva planificada que afecta %s"
-msgstr[1] "Hi ha %d accions destructives planificades que afecten %s"
+msgstr[0] "Inclou una reducció no destructiva de la partició %1$d que afecta %2$s."
+msgstr[1] ""
+"Inclou reduccions no destructives de %1$d particions que afecten com a mínim "
+"%2$s."
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d partition."
 msgid_plural "Includes a non-destructive reduction of %d partitions."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Inclou una reducció no destructiva de la partició %d."
+msgstr[1] "Inclou una reducció no destructiva de %d particions."
 
 #. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
 #. the operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Includes a non-destructive reduction of %1$d logical volume affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "Hi ha %d acció destructiva planificada que afecta %s"
-msgstr[1] "Hi ha %d accions destructives planificades que afecten %s"
+msgstr[0] ""
+"Inclou una reducció no destructiva del volum lògic %1$d que afecta %2$s."
+msgstr[1] ""
+"Inclou reduccions no destructives de %1$d volums lògics que afecten com a "
+"mínim %2$s."
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d logical volume."
 msgid_plural "Includes a non-destructive reduction of %d logical volumes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Inclou una reducció no destructiva del volum lògic %d."
+msgstr[1] "Inclou una reducció no destructiva de %d volums lògics."
 
 #. TRANSLATORS: %1$d is the number of partitions and logical volumes being made smaller,
 #. counted together, %2$s a list of the operating systems installed on them.
@@ -4079,7 +4093,11 @@ msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions and logical volumes "
 "affecting at least %2$s."
 msgstr[0] ""
+"Inclou una reducció no destructiva de la partició %1$d i del volum lògic que "
+"afecta %2$s."
 msgstr[1] ""
+"Inclou reduccions no destructives de %1$d particions i volums lògics que "
+"afecten com a mínim %2$s."
 
 #. TRANSLATORS: %d is the number of partitions and logical volumes being made smaller,
 #. counted together.
@@ -4089,20 +4107,18 @@ msgid ""
 "Includes a non-destructive reduction of %d partition and logical volume."
 msgid_plural ""
 "Includes a non-destructive reduction of %d partitions and logical volumes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Inclou una reducció no destructiva de la partició i el volum lògic %d."
+msgstr[1] "Inclou una reducció no destructiva de %d particions i volums lògics."
 
 #. TRANSLATORS: a device the installer creates
 #: src/components/storage/ProposalResultTable.tsx:73
-#, fuzzy
 msgid "Newly created"
-msgstr "Es crearà l'usuari %s"
+msgstr "De creació nova"
 
 #. TRANSLATORS: an existing device the installer formats, losing its data
 #: src/components/storage/ProposalResultTable.tsx:77
-#, fuzzy
 msgid "Reformatted"
-msgstr "Formatat"
+msgstr "Reformatat"
 
 #. TRANSLATORS: %s is the current size of a device, such as "3.00 GiB"
 #: src/components/storage/ProposalResultTable.tsx:118
