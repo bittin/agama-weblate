@@ -2785,7 +2785,6 @@ msgstr "Això podria ser degut a la connectivitat de la xarxa."
 
 #. TRANSLATORS: %s will be replaced by a product name. E.g., "openSUSE Tumbleweed"
 #: src/components/product/ProductLogo.tsx:66
-#: src/components/product/ProductLogo.tsx:49
 #, javascript-format
 msgid "%s logo"
 msgstr "Logotip per a %s"
