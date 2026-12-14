@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-06-24 14:12+0000\n"
-"Last-Translator: Davide Aiello <davide.aiello@novilingulists.com>\n"
+"PO-Revision-Date: 2026-12-14 07:14+0000\n"
+"Last-Translator: Andrea Manzini <andrea.manzini@suse.com>\n"
 "Language-Team: Italian <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/it/>\n"
 "Language: it\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. Keep in sync with real Yast2::Popup
 #. at first construct agama question to display.
@@ -489,9 +489,8 @@ msgstr ""
 #.
 #. @return [String, nil] nil if there is a minimum size or there is any other reasons.
 #: service/lib/agama/storage/device_shrinking.rb:166
-#, fuzzy
 msgid "Shrinking is not supported by this device."
-msgstr "La riduzione non è supportata da questo dispositivo"
+msgstr "La riduzione non è supportata da questo dispositivo."
 
 #. Copy /etc/nvme/host* to keep NVMe working after installation, bsc#1238038
 #: service/lib/agama/storage/finisher.rb:130
@@ -513,9 +512,8 @@ msgstr "Installazione del bootloader"
 #.
 #. @raise [StandardError] if the installation fails and the user chooses to abort.
 #: service/lib/agama/storage/finisher.rb:186
-#, fuzzy
 msgid "Writing bootloader configuration failed."
-msgstr "Scrittura di sysconfig del boot loader"
+msgstr "Scrittura di sysconfig del boot loader."
 
 #. Asks the user whether to retry, skip, or abort the installation.
 #.
@@ -527,6 +525,9 @@ msgid ""
 "bootloader installation completely. If you skip the bootloader installation "
 "your system might not boot."
 msgstr ""
+"Non è stato possibile installare il bootloader. Puoi riprovare o saltare "
+"completamente l'installazione del bootloader. Se salti l'installazione del "
+"bootloader, il tuo sistema potrebbe non avviarsi."
 
 #. Step to finish the Y2Storage configuration
 #: service/lib/agama/storage/finisher.rb:245
