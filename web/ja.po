@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 17:50+0000\n"
+"POT-Creation-Date: 2026-12-14 14:57+0000\n"
 "PO-Revision-Date: 2026-12-14 08:22+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -385,9 +385,9 @@ msgstr "製品の選択後には、さらに多くの言語や地域を選択で
 #: src/components/storage/dasd/FormatActionHandler.tsx:94
 #: src/components/storage/dasd/FormatActionHandler.tsx:119
 #: src/components/storage/encryption-form/Form.tsx:121
-#: src/components/storage/formattable-device-form/Form.tsx:179
-#: src/components/storage/logical-volume-form/Form.tsx:250
-#: src/components/storage/partition-form/Form.tsx:261
+#: src/components/storage/formattable-device-form/Form.tsx:227
+#: src/components/storage/logical-volume-form/Form.tsx:308
+#: src/components/storage/partition-form/Form.tsx:310
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:161
 #: src/components/system/system-form/Form.tsx:171
 #: src/components/users/authentication-form/Form.tsx:279
@@ -611,12 +611,12 @@ msgstr "ソフトウエア"
 #: src/components/storage/StoragePage.tsx:41
 #: src/components/storage/dasd/DASDPage.tsx:72
 #: src/components/storage/encryption-form/Form.tsx:145
-#: src/components/storage/formattable-device-form/Form.tsx:206
+#: src/components/storage/formattable-device-form/Form.tsx:254
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:269
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:58
 #: src/components/storage/iscsi/TargetLoginPage.tsx:302
-#: src/components/storage/logical-volume-form/Form.tsx:276
-#: src/components/storage/partition-form/Form.tsx:295
+#: src/components/storage/logical-volume-form/Form.tsx:334
+#: src/components/storage/partition-form/Form.tsx:344
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:190
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "Storage"
@@ -1229,8 +1229,8 @@ msgstr "フィルタに該当するタイムゾーンがありません。"
 
 #. TRANSLATORS: validation error shown when a required selection is missing
 #: src/components/l10n/l10n-form/validations.ts:33
-#: src/components/storage/logical-volume-form/validations.ts:92
-#: src/components/storage/partition-form/validations.ts:76
+#: src/components/storage/logical-volume-form/validations.ts:97
+#: src/components/storage/partition-form/validations.ts:81
 msgid "Value is required"
 msgstr "値を指定する必要があります"
 
@@ -2753,7 +2753,8 @@ msgstr "公開鍵を設定済み"
 #. TRANSLATORS: warning when root account has no SSH public key configured
 #: src/components/overview/UsersSummary.tsx:140
 msgid "No public key provided, SSH login might be restricted"
-msgstr "公開鍵を設定していません。 SSH でのログインが制限されるものと思われます"
+msgstr ""
+"公開鍵を設定していません。 SSH でのログインが制限されるものと思われます"
 
 #. TRANSLATORS: section title for user authentication configuration
 #: src/components/overview/UsersSummary.tsx:157
@@ -3707,7 +3708,8 @@ msgstr "現在の内容"
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
-msgstr[0] "下記の問題に対応するため、何らかの設定調整を行わなければなりません。"
+msgstr[0] ""
+"下記の問題に対応するため、何らかの設定調整を行わなければなりません。"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 msgid "The configuration is not valid to install the system"
@@ -3912,8 +3914,8 @@ msgid ""
 "Bear in mind the automatically calculated sizes of the partition for '%s' is "
 "influenced by the amount of RAM in the system"
 msgstr ""
-"'%s' に対するパーティションサイズを自動計算する場合、システムに搭載された"
-"メモリ量が計算結果に影響することに注意してください"
+"'%s' に対するパーティションサイズを自動計算する場合、システムに搭載されたメモ"
+"リ量が計算結果に影響することに注意してください"
 
 #: src/components/storage/ProposalFailedInfo.tsx:120
 msgid ""
@@ -3936,8 +3938,8 @@ msgid ""
 "Installing into another disk or distributing the partitions over several "
 "disks."
 msgstr ""
-"別のディスクへのインストール、もしくは複数のディスクにまたがって"
-"パーティションを配置しようとしています。"
+"別のディスクへのインストール、もしくは複数のディスクにまたがってパーティショ"
+"ンを配置しようとしています。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:152
 msgid "Changing the way the partitions are distributed on the different disks."
@@ -3949,7 +3951,8 @@ msgstr "パーティションもしくはそのサイズ制限を変更してい
 
 #: src/components/storage/ProposalFailedInfo.tsx:161
 msgid "Consider adjusting one or several of the following aspects."
-msgstr "以下の要素のうち、 1 つもしくは複数に対して変更することをお考えください。"
+msgstr ""
+"以下の要素のうち、 1 つもしくは複数に対して変更することをお考えください。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:172
 msgid "Change the partitions or adjust its size limits."
@@ -3961,7 +3964,8 @@ msgstr "パーティションやそのサイズ制限を変更してください
 #, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
-msgstr "設定を適用すると、起動用パーティションと %s の割り当てを行うことになります。"
+msgstr ""
+"設定を適用すると、起動用パーティションと %s の割り当てを行うことになります。"
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
@@ -4001,7 +4005,8 @@ msgstr[0] "%d 個の破壊的な処理が含まれます"
 #, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "少なくとも %2$s に影響する %1$d 個の破壊的な処理が予定されています。"
+msgstr[0] ""
+"少なくとも %2$s に影響する %1$d 個の破壊的な処理が予定されています。"
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
@@ -4011,7 +4016,8 @@ msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "少なくとも %2$s に影響する %1$d 個の非破壊的な処理が予定されています。"
+msgstr[0] ""
+"少なくとも %2$s に影響する %1$d 個の非破壊的な処理が予定されています。"
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
@@ -4029,7 +4035,8 @@ msgid ""
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "少なくとも %2$s に影響する %1$d 個の破壊的な処理が予定されています。"
+msgstr[0] ""
+"少なくとも %2$s に影響する %1$d 個の破壊的な処理が予定されています。"
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
@@ -4061,8 +4068,8 @@ msgid ""
 msgid_plural ""
 "Includes a non-destructive reduction of %d partitions and logical volumes."
 msgstr[0] ""
-"%d 個のパーティションと論理ボリュームに対する非破壊的な縮小が予定されています"
-"。"
+"%d 個のパーティションと論理ボリュームに対する非破壊的な縮小が予定されていま"
+"す。"
 
 #. TRANSLATORS: a device the installer creates
 #: src/components/storage/ProposalResultTable.tsx:73
@@ -4454,8 +4461,8 @@ msgid ""
 "Define the logical volumes, existing volumes can be deleted or reduced to "
 "make space for the new system or can be used by it."
 msgstr ""
-"論理ボリュームを設定します。新しくシステムをインストールするため、既存の"
-"ボリュームを削除したり縮小したりできるほか、そのまま使用することもできます。"
+"論理ボリュームを設定します。新しくシステムをインストールするため、既存のボ"
+"リュームを削除したり縮小したりできるほか、そのまま使用することもできます。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:88
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:99
@@ -4475,8 +4482,8 @@ msgid ""
 "Customize how the new volume group will be created and define its logical "
 "volumes."
 msgstr ""
-"新しいボリュームグループの作成方法のほか、論理ボリュームの設定方法を"
-"カスタマイズします。"
+"新しいボリュームグループの作成方法のほか、論理ボリュームの設定方法をカスタマ"
+"イズします。"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
@@ -4611,9 +4618,9 @@ msgid ""
 "Define some partitions to be created, mounted or formatted during "
 "instalation, or set the device to be formatted with no partitions."
 msgstr ""
-"インストール時に作成やフォーマット、もしくはそのままマウントする"
-"パーティションを設定してください。なお、パーティション無しでフォーマットする"
-"こともできます。"
+"インストール時に作成やフォーマット、もしくはそのままマウントするパーティショ"
+"ンを設定してください。なお、パーティション無しでフォーマットすることもできま"
+"す。"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:46
 msgid "Define some partitions or format the whole device."
@@ -4748,7 +4755,8 @@ msgstr "新しいボリュームに対しては、現時点で利用可能な領
 #. TRANSLATORS: description of "Do not modify partitions".
 #: src/components/storage/device-details/SpaceDecision.tsx:76
 msgid "Only the currently available space will be used for new partitions."
-msgstr "新しいパーティションに対しては、現時点で利用可能な領域のみを使用します。"
+msgstr ""
+"新しいパーティションに対しては、現時点で利用可能な領域のみを使用します。"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:113
 msgid "Actions for all logical volumes"
@@ -4911,7 +4919,8 @@ msgstr[0] "[%1$d 個のパーティション]: %2$d 個をマウントします�
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be formatted."
-msgstr[0] "[%1$d 個の論理ボリューム]: %2$d 個を削除し、 %3$d 個をフォーマットします。"
+msgstr[0] ""
+"[%1$d 個の論理ボリューム]: %2$d 個を削除し、 %3$d 個をフォーマットします。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
@@ -4920,7 +4929,8 @@ msgstr[0] "[%1$d 個の論理ボリューム]: %2$d 個を削除し、 %3$d 個�
 msgid "[%1$d partition]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted and %3$d will be formatted."
-msgstr[0] "[%1$d 個のパーティション]: %2$d 個を削除し、 %3$d 個をフォーマットします。"
+msgstr[0] ""
+"[%1$d 個のパーティション]: %2$d 個を削除し、 %3$d 個をフォーマットします。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
@@ -4930,8 +4940,8 @@ msgid "[%1$d logical volume]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d may be shrunk."
 msgstr[0] ""
-"[%1$d 個の論理ボリューム]: %2$d 個を削除し、必要に応じて %3$d 個を縮小します"
-"。"
+"[%1$d 個の論理ボリューム]: %2$d 個を削除し、必要に応じて %3$d 個を縮小しま"
+"す。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
@@ -4940,8 +4950,8 @@ msgstr[0] ""
 msgid "[%1$d partition]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d will be deleted and %3$d may be shrunk."
 msgstr[0] ""
-"[%1$d 個のパーティション]: %2$d 個を削除し、必要に応じて %3$d 個を縮小します"
-"。"
+"[%1$d 個のパーティション]: %2$d 個を削除し、必要に応じて %3$d 個を縮小しま"
+"す。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -4950,7 +4960,8 @@ msgstr[0] ""
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be mounted."
-msgstr[0] "[%1$d 個の論理ボリューム]: %2$d 個を削除し、 %3$d 個をマウントします。"
+msgstr[0] ""
+"[%1$d 個の論理ボリューム]: %2$d 個を削除し、 %3$d 個をマウントします。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -4959,7 +4970,8 @@ msgstr[0] "[%1$d 個の論理ボリューム]: %2$d 個を削除し、 %3$d 個�
 msgid "[%1$d partition]: %2$d will be deleted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted and %3$d will be mounted."
-msgstr[0] "[%1$d 個のパーティション]: %2$d 個を削除し、 %3$d 個をマウントします。"
+msgstr[0] ""
+"[%1$d 個のパーティション]: %2$d 個を削除し、 %3$d 個をマウントします。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
 #. Keep the brackets (bold text).
@@ -4991,8 +5003,8 @@ msgid "[%1$d logical volume]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d will be mounted."
 msgstr[0] ""
-"[%1$d 個の論理ボリューム]: %2$d 個をフォーマットし、 %3$d 個をマウントします"
-"。"
+"[%1$d 個の論理ボリューム]: %2$d 個をフォーマットし、 %3$d 個をマウントしま"
+"す。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5002,8 +5014,8 @@ msgid "[%1$d partition]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be formatted and %3$d will be mounted."
 msgstr[0] ""
-"[%1$d 個のパーティション]: %2$d 個をフォーマットし、 %3$d 個をマウントします"
-"。"
+"[%1$d 個のパーティション]: %2$d 個をフォーマットし、 %3$d 個をマウントしま"
+"す。"
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5667,44 +5679,56 @@ msgstr "用途"
 msgid "Actions"
 msgstr "操作"
 
-#: src/components/storage/formattable-device-form/Form.tsx:115
+#. TRANSLATORS: %1$s is a mount point, %2$s a RAID device (e.g. "md0").
+#: src/components/storage/formattable-device-form/Form.tsx:64
+#, javascript-format
+msgid "Assign %1$s to the RAID %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sdb").
+#: src/components/storage/formattable-device-form/Form.tsx:70
+#, javascript-format
+msgid "Assign %1$s to the disk %2$s instead"
+msgstr ""
+
+#: src/components/storage/formattable-device-form/Form.tsx:141
 msgid "Invalid device location"
 msgstr "デバイスの場所が正しくありません"
 
-#: src/components/storage/formattable-device-form/Form.tsx:151
+#: src/components/storage/formattable-device-form/Form.tsx:177
 msgid "Device could not be configured"
 msgstr "デバイスを設定することができませんでした"
 
 #. TRANSLATORS: breadcrumb label for the device configuration form.
-#: src/components/storage/formattable-device-form/Form.tsx:213
-#: src/components/storage/formattable-device-form/Form.tsx:217
+#: src/components/storage/formattable-device-form/Form.tsx:261
+#: src/components/storage/formattable-device-form/Form.tsx:265
 msgid "Configure"
 msgstr "設定"
 
 #. TRANSLATORS: title of the page shown when the target device
 #. does not exist. Do not end with a period.
-#: src/components/storage/formattable-device-form/Form.tsx:227
-#: src/components/storage/partition-form/Form.tsx:315
+#: src/components/storage/formattable-device-form/Form.tsx:275
+#: src/components/storage/partition-form/Form.tsx:364
 msgid "Device not found"
 msgstr "デバイスが見つかりません"
 
 #. TRANSLATORS: body text on the device not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:229
-#: src/components/storage/partition-form/Form.tsx:317
+#: src/components/storage/formattable-device-form/Form.tsx:277
+#: src/components/storage/partition-form/Form.tsx:366
 msgid "The device does not exist or is no longer available."
 msgstr "デバイスが存在していないか、利用できなくなっています。"
 
 #. TRANSLATORS: link text on the device not found page.
 #. TRANSLATORS: link text on the volume group not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:231
-#: src/components/storage/logical-volume-form/Form.tsx:297
-#: src/components/storage/partition-form/Form.tsx:319
+#: src/components/storage/formattable-device-form/Form.tsx:279
+#: src/components/storage/logical-volume-form/Form.tsx:355
+#: src/components/storage/partition-form/Form.tsx:368
 msgid "Go to storage page"
 msgstr "ストレージページに移動"
 
-#: src/components/storage/formattable-device-form/validations.ts:61
-#: src/components/storage/logical-volume-form/validations.ts:79
-#: src/components/storage/partition-form/validations.ts:63
+#: src/components/storage/formattable-device-form/validations.ts:66
+#: src/components/storage/logical-volume-form/validations.ts:84
+#: src/components/storage/partition-form/validations.ts:68
 msgid "Select a filesystem type"
 msgstr "ファイルシステムの種類を選択"
 
@@ -5909,13 +5933,26 @@ msgstr ""
 "施錠 (ロック) されているターゲットはここでは管理できません。そのため、実行で"
 "きる処理もありません。"
 
-#: src/components/storage/logical-volume-form/Form.tsx:195
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
+#: src/components/storage/logical-volume-form/Form.tsx:82
+#, fuzzy, javascript-format
+msgid "Assign %1$s to the logical volume %2$s instead"
+msgstr "論理ボリュームの使用方法を変更"
+
+#. TRANSLATORS: %s is a mount point. "this" tells the logical volume
+#. being configured apart from what the mount point is assigned to now.
+#: src/components/storage/logical-volume-form/Form.tsx:89
+#, fuzzy, javascript-format
+msgid "Assign %s to this new logical volume instead"
+msgstr "%s に新しい論理ボリュームとして"
+
+#: src/components/storage/logical-volume-form/Form.tsx:244
 msgid "Logical volume could not be configured"
 msgstr "論理ボリュームを設定できませんでした"
 
 #. TRANSLATORS: breadcrumb label for the logical volume create/edit form.
-#: src/components/storage/logical-volume-form/Form.tsx:283
-#: src/components/storage/logical-volume-form/Form.tsx:286
+#: src/components/storage/logical-volume-form/Form.tsx:341
+#: src/components/storage/logical-volume-form/Form.tsx:344
 msgid "Configure logical volume"
 msgstr "論理ボリュームの設定"
 
@@ -5951,54 +5988,67 @@ msgstr "%s に新しい論理ボリュームを作成"
 msgid "Use current %s"
 msgstr "現在の %s を使用"
 
-#: src/components/storage/logical-volume-form/validations.ts:68
+#: src/components/storage/logical-volume-form/validations.ts:73
 msgid "Enter a name"
 msgstr "名前を入力してください"
 
-#: src/components/storage/logical-volume-form/validations.ts:93
-#: src/components/storage/logical-volume-form/validations.ts:102
-#: src/components/storage/logical-volume-form/validations.ts:108
-#: src/components/storage/logical-volume-form/validations.ts:132
-#: src/components/storage/partition-form/validations.ts:77
-#: src/components/storage/partition-form/validations.ts:86
-#: src/components/storage/partition-form/validations.ts:92
-#: src/components/storage/partition-form/validations.ts:116
+#: src/components/storage/logical-volume-form/validations.ts:98
+#: src/components/storage/logical-volume-form/validations.ts:107
+#: src/components/storage/logical-volume-form/validations.ts:113
+#: src/components/storage/logical-volume-form/validations.ts:137
+#: src/components/storage/partition-form/validations.ts:82
+#: src/components/storage/partition-form/validations.ts:91
+#: src/components/storage/partition-form/validations.ts:97
+#: src/components/storage/partition-form/validations.ts:121
 msgid "Invalid format (e.g. 20 GiB)"
 msgstr "書式が正しくありません (例: 20 GiB)"
 
-#: src/components/storage/logical-volume-form/validations.ts:101
-#: src/components/storage/logical-volume-form/validations.ts:131
-#: src/components/storage/partition-form/validations.ts:85
-#: src/components/storage/partition-form/validations.ts:115
+#: src/components/storage/logical-volume-form/validations.ts:106
+#: src/components/storage/logical-volume-form/validations.ts:136
+#: src/components/storage/partition-form/validations.ts:90
+#: src/components/storage/partition-form/validations.ts:120
 msgid "Minimum is required"
 msgstr "最小値を指定する必要があります"
 
-#: src/components/storage/logical-volume-form/validations.ts:107
-#: src/components/storage/partition-form/validations.ts:91
+#: src/components/storage/logical-volume-form/validations.ts:112
+#: src/components/storage/partition-form/validations.ts:96
 msgid "Maximum is required"
 msgstr "最大値を指定する必要があります"
 
-#: src/components/storage/logical-volume-form/validations.ts:119
-#: src/components/storage/partition-form/validations.ts:103
+#: src/components/storage/logical-volume-form/validations.ts:124
+#: src/components/storage/partition-form/validations.ts:108
 msgid "Must be smaller than maximum size"
 msgstr "最大値よりも小さくしなければなりません"
 
-#: src/components/storage/logical-volume-form/validations.ts:120
-#: src/components/storage/partition-form/validations.ts:104
+#: src/components/storage/logical-volume-form/validations.ts:125
+#: src/components/storage/partition-form/validations.ts:109
 msgid "Must be larger than minimum size"
 msgstr "最小値よりも大きくしなければなりません"
 
-#: src/components/storage/partition-form/Form.tsx:156
+#. TRANSLATORS: %1$s is a mount point, %2$s a partition (e.g. "sda3").
+#: src/components/storage/partition-form/Form.tsx:76
+#, javascript-format
+msgid "Assign %1$s to %2$s instead"
+msgstr ""
+
+#. TRANSLATORS: %s is a mount point. "this" tells the partition being
+#. configured apart from the one the mount point is assigned to now.
+#: src/components/storage/partition-form/Form.tsx:83
+#, fuzzy, javascript-format
+msgid "Assign %s to this new partition instead"
+msgstr "%s に新しいパーティションとして"
+
+#: src/components/storage/partition-form/Form.tsx:182
 msgid "Invalid partition location"
 msgstr "パーティションの場所が正しくありません"
 
-#: src/components/storage/partition-form/Form.tsx:214
+#: src/components/storage/partition-form/Form.tsx:240
 msgid "Partition could not be configured"
 msgstr "パーティションを設定できませんでした"
 
 #. TRANSLATORS: breadcrumb label for the partition create/edit form.
-#: src/components/storage/partition-form/Form.tsx:302
-#: src/components/storage/partition-form/Form.tsx:305
+#: src/components/storage/partition-form/Form.tsx:351
+#: src/components/storage/partition-form/Form.tsx:354
 msgid "Configure partition"
 msgstr "パーティションの設定"
 
@@ -6040,7 +6090,7 @@ msgstr ""
 "す。"
 
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
-#: src/components/storage/shared/form/FilesystemFields.tsx:151
+#: src/components/storage/shared/form/FilesystemFields.tsx:159
 msgid "Define more file system settings"
 msgstr "ファイルシステムを詳細に設定する"
 
@@ -6258,6 +6308,31 @@ msgstr "維持する"
 msgid "Do not format %s and keep data"
 msgstr "%s をフォーマットせず既存のデータを維持"
 
+#. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
+#: src/components/storage/shared/form/mount-point-holder.ts:71
+#, fuzzy, javascript-format
+msgid "%1$s is already assigned to a new partition on %2$s"
+msgstr "%1$s を %2$s 内のパーティションとして作成します"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
+#: src/components/storage/shared/form/mount-point-holder.ts:79
+#, fuzzy, javascript-format
+msgid "%1$s is already assigned to %2$s"
+msgstr "%s は既に選択済みです。"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:86
+#, fuzzy, javascript-format
+msgid "%1$s is already assigned to a new logical volume in %2$s"
+msgstr "%s に新しい論理ボリュームを作成"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
+#. volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:94
+#, fuzzy, javascript-format
+msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+msgstr "論理ボリュームで必要となる分だけ"
+
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
 msgstr "マウントポイントを指定する必要があります"
@@ -6266,14 +6341,13 @@ msgstr "マウントポイントを指定する必要があります"
 msgid "Select or enter a valid mount point"
 msgstr "正しいマウントポイントを選択または入力してください"
 
-#: src/components/storage/shared/form/validation-helpers.ts:77
-msgid ""
-"Select or enter a mount point that is not already assigned to another device"
-msgstr ""
-"他のデバイスには割り当てられていないマウントポイントを選択または入力してくだ"
-"さい"
+#. TRANSLATORS: said of a mount point.
+#: src/components/storage/shared/form/validation-helpers.ts:78
+#, fuzzy
+msgid "Already assigned to another device"
+msgstr "既に利用可能な全てのデバイスを使用しています"
 
-#: src/components/storage/shared/form/validation-helpers.ts:95
+#: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
 msgstr "ラベルの形式が正しくありません"
 
@@ -6455,8 +6529,8 @@ msgid_plural ""
 "Applying the configuration will take [%d actions] during final installation, "
 "with no expected data loss."
 msgstr[0] ""
-"[%d 個の処理] を含む設定 ([潜在的なデータ喪失を含まない]) は最終的な"
-"インストール時に適用されます。"
+"[%d 個の処理] を含む設定 ([潜在的なデータ喪失を含まない]) は最終的なインス"
+"トール時に適用されます。"
 
 #. TRANSLATORS: read by screen readers when the planned storage changes differ from the ones
 #. last reviewed
@@ -6542,8 +6616,8 @@ msgid ""
 "The storage configuration is correct and the installation can proceed, but "
 "it uses elements not supported by this interface."
 msgstr ""
-"ストレージ設定は正しく、インストールに進むことができますが、この"
-"インターフェイスではサポートしていない要素を使用しています。"
+"ストレージ設定は正しく、インストールに進むことができますが、このインターフェ"
+"イスではサポートしていない要素を使用しています。"
 
 #: src/components/storage/utils.ts:276
 msgid "Bcachefs"
@@ -7179,6 +7253,13 @@ msgstr "Wi-Fi"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "ループバック"
+
+#~ msgid ""
+#~ "Select or enter a mount point that is not already assigned to another "
+#~ "device"
+#~ msgstr ""
+#~ "他のデバイスには割り当てられていないマウントポイントを選択または入力してく"
+#~ "ださい"
 
 #~ msgid "Changes successfully applied"
 #~ msgstr "変更の適用に成功しました"
@@ -10390,14 +10471,6 @@ msgstr "ループバック"
 #, c-format
 #~ msgid "Member of RAID %s"
 #~ msgstr "RAID %s のメンバー"
-
-#, javascript-format
-#~ msgid "As a new logical volume on %s"
-#~ msgstr "%s に新しい論理ボリュームとして"
-
-#, javascript-format
-#~ msgid "As a new partition on %s"
-#~ msgstr "%s に新しいパーティションとして"
 
 #~ msgid "Select booting partition"
 #~ msgstr "起動パーティションの選択"
