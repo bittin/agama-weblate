@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 19:47+0000\n"
-"PO-Revision-Date: 2026-12-14 12:14+0000\n"
+"PO-Revision-Date: 2026-12-14 20:02+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
@@ -4828,27 +4828,27 @@ msgstr "Encara no hi ha volums lògics nous previstos."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:90
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be kept."
 msgid_plural "[%1$d logical volumes]: all will be kept."
-msgstr[0] "Es mantindran els volums lògics actuals"
-msgstr[1] "Es mantindran els volums lògics actuals"
+msgstr[0] "[%1$d volum lògic]: es conservarà."
+msgstr[1] "[%1$d volums lògics]: es conservaran tots."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be kept."
 msgid_plural "[%1$d partitions]: all will be kept."
-msgstr[0] "Es conservaran les particions actuals"
-msgstr[1] "Es conservaran les particions actuals"
+msgstr[0] "[%1$d partició]: es conservarà."
+msgstr[1] "[%1$d particions]: es conservaran totes."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:107
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be deleted."
 msgid_plural "[%1$d logical volumes]: all will be deleted."
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "[%1$d volum lògic]: se suprimirà."
+msgstr[1] "[%1$d volums lògics]: se suprimiran tots."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:113
