@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 19:47+0000\n"
+"POT-Creation-Date: 2026-12-14 20:01+0000\n"
 "PO-Revision-Date: 2026-10-20 11:59+0000\n"
 "Last-Translator: Feike Donia <feikedonia@proton.me>\n"
 "Language-Team: Dutch <https://l10n.opensuse.org/projects/agama/agama-web/nl/"
@@ -34,10 +34,10 @@ msgstr "Kleurenschema"
 msgid "Contrast"
 msgstr "Contrast"
 
-#. TRANSLATORS: size mode option
-#. TRANSLATORS: option label for automatic IP configuration.
 #. TRANSLATORS: short label for the option shown in the UI
 #. TRANSLATORS: the "Automatic" appearance option name
+#. TRANSLATORS: size mode option
+#. TRANSLATORS: option label for automatic IP configuration.
 #: src/components/core/AppearanceSettings.tsx:78
 #: src/components/core/AppearanceSettings.tsx:109
 #: src/components/core/AppearanceSettings.tsx:144
@@ -218,8 +218,8 @@ msgstr "Herstarten"
 msgid "Shut down"
 msgstr "Afsluiten"
 
-#. TRANSLATORS: action that closes the terminal, ending the session
 #. TRANSLATORS: menu entry that closes the terminal, closing the session
+#. TRANSLATORS: action that closes the terminal, ending the session
 #. TRANSLATORS: tooltip and accessible name for the button that ends the
 #. terminal session
 #: src/components/core/InstallationFailed.tsx:60
@@ -229,8 +229,8 @@ msgstr "Afsluiten"
 msgid "Close terminal"
 msgstr "Terminal sluiten"
 
-#. TRANSLATORS: action that opens a terminal to inspect the failed installation
 #. TRANSLATORS: menu entry that opens the terminal
+#. TRANSLATORS: action that opens a terminal to inspect the failed installation
 #: src/components/core/InstallationFailed.tsx:62
 #: src/components/core/InstallerOptionsMenu.tsx:158
 msgid "Open terminal"
@@ -250,8 +250,8 @@ msgstr ""
 msgid "Reboot to try again."
 msgstr "Herstarten om het opnieuw te proberen."
 
-#. TRANSLATORS: action to download the installer logs as an archive
 #. TRANSLATORS: menu entry to download the installer logs as an archive
+#. TRANSLATORS: action to download the installer logs as an archive
 #: src/components/core/InstallationFailed.tsx:88
 #: src/components/core/InstallerOptionsMenu.tsx:145
 msgid "Download logs"
@@ -293,9 +293,9 @@ msgstr "Installatie geslaagd"
 msgid "Installation in progress"
 msgstr "Installatie wordt uitgevoerd"
 
-#. TRANSLATORS: label for the system language selector
 #. TRANSLATORS: label for the installer interface language selector
 #. TRANSLATORS: label for the button that opens the display language settings
+#. TRANSLATORS: label for the system language selector
 #: src/components/core/InstallerL10nOptions.tsx:114
 #: src/components/core/InstallerL10nOptions.tsx:479
 #: src/components/l10n/l10n-form/LanguageField.tsx:60
@@ -359,10 +359,10 @@ msgid ""
 "options to choose from."
 msgstr ""
 
-#. TRANSLATORS: button to save the localization settings
-#. TRANSLATORS: button to save system settings changes
 #. TRANSLATORS: confirmation button of the network device dialog.
 #. TRANSLATORS: label for the form submit button.
+#. TRANSLATORS: button to save the localization settings
+#. TRANSLATORS: button to save system settings changes
 #: src/components/core/InstallerL10nOptions.tsx:360
 #: src/components/core/InstallerL10nOptions.tsx:432
 #: src/components/form/SubmitButton.tsx:54
@@ -403,8 +403,8 @@ msgstr "Ook voor het geselecteerde product gebruiken"
 msgid "Change keyboard"
 msgstr "Toetsenbord wijzigen"
 
-#. TRANSLATORS: label for the keyboard layout selector
 #. TRANSLATORS: label for the button that opens the keyboard layout settings
+#. TRANSLATORS: label for the keyboard layout selector
 #: src/components/core/InstallerL10nOptions.tsx:495
 #: src/components/l10n/l10n-form/KeyboardField.tsx:57
 msgid "Keyboard"
@@ -472,8 +472,8 @@ msgstr "Voer het wachtwoord in om in te loggen op het systeem."
 msgid "Login form"
 msgstr "Login formulier"
 
-#. TRANSLATORS: authentication mode option
 #. TRANSLATORS: field label
+#. TRANSLATORS: authentication mode option
 #: src/components/core/LoginPage.tsx:100
 #: src/components/core/PasswordAndConfirmationInput.tsx:96
 #: src/components/network/WifiConnectionForm.tsx:179
@@ -512,12 +512,12 @@ msgstr "De wachtwoorden komen niet overeen"
 msgid "Password confirmation"
 msgstr "Wachtwoord bevestigen"
 
+#. TRANSLATORS: Message to inform users which keyboard layout is active.
+#. %s will be replaced with the layout name (e.g., "de", "cn", "cz").
 #. TRANSLATORS: Message to inform users which keyboard layout is active
 #. %s will be replaced with the keyboard layout name (e.g., "US", "DE").
 #. Example: "Using us keyboard".
 #.
-#. TRANSLATORS: Message to inform users which keyboard layout is active.
-#. %s will be replaced with the layout name (e.g., "de", "cn", "cz").
 #: src/components/core/PasswordInput.tsx:70
 #: src/components/form/MaskedField.tsx:86
 #, javascript-format
@@ -525,11 +525,11 @@ msgid "Using %s keyboard layout"
 msgstr "Toetsenbordindeling ‘%s’ geselecteerd"
 
 #. TRANSLATORS: Warns users that CAPS LOCK is on.
+#. Keep square brackets to apply special formatting in the UI.
+#. TRANSLATORS: Warns users that CAPS LOCK is on.
 #. Text inside square brackets [] will be formatted in bold.
 #. Keep the brackets for proper formatting.
 #.
-#. TRANSLATORS: Warns users that CAPS LOCK is on.
-#. Keep square brackets to apply special formatting in the UI.
 #: src/components/core/PasswordInput.tsx:89
 #: src/components/form/MaskedField.tsx:116
 msgid "[CAPS LOCK] is on"
@@ -870,19 +870,19 @@ msgstr "%s bestaat al, dus overgeslagen."
 msgid "%s added but is invalid: %s. Select to edit."
 msgstr "%s toegevoegd, maar is ongeldig: %s. Selecteer om te bewerken."
 
-#. TRANSLATORS: screen reader announcement when an entry is added. %s
-#. is the entry value.
 #. TRANSLATORS: said after a value joins the ones the field holds. %s is the
 #. value.
+#. TRANSLATORS: screen reader announcement when an entry is added. %s
+#. is the entry value.
 #: src/components/form/ArrayField.tsx:377
 #: src/components/form/multi-select-field/messages.ts:61
 #, javascript-format
 msgid "%s added."
 msgstr "%s toegevoegd."
 
+#. TRANSLATORS: said after a value is taken out of the field. %s is the value.
 #. TRANSLATORS: screen reader announcement when an entry is removed. %s is
 #. the entry value.
-#. TRANSLATORS: said after a value is taken out of the field. %s is the value.
 #: src/components/form/ArrayField.tsx:387
 #: src/components/form/multi-select-field/messages.ts:81
 #, javascript-format
@@ -1195,6 +1195,12 @@ msgstr ""
 "installer kan worden gewijzigd via het [instellingen paneel] bereikbaar via "
 "de bovenste balk."
 
+#: src/components/l10n/L10nPage.tsx:78
+#: src/components/overview/L10nSummary.tsx:98
+#, fuzzy
+msgid "Language and region"
+msgstr "Taal en toetsenbord"
+
 #. TRANSLATORS: error message when the localization update request fails
 #: src/components/l10n/l10n-form/Form.tsx:97
 #: src/components/users/authentication-form/Form.tsx:265
@@ -1228,10 +1234,10 @@ msgstr "Geen van de tijdzones komt overeen met het filter."
 msgid "Value is required"
 msgstr "Een grootheids waarde is nodig"
 
-#. TRANSLATORS: First breadcrumb item, linking back to the main page
-#. where the whole installation can be reviewed.
 #. TRANSLATORS: Breadcrumb item for the main page, where the whole
 #. installation can be reviewed.
+#. TRANSLATORS: First breadcrumb item, linking back to the main page
+#. where the whole installation can be reviewed.
 #: src/components/layout/Header.tsx:121
 #: src/components/overview/OverviewPage.tsx:123
 msgid "Installation"
@@ -1290,9 +1296,9 @@ msgstr "SSID"
 msgid "Security"
 msgstr "Beveiliging"
 
-#. TRANSLATORS: table header for a zFCP devices table.
-#. TRANSLATORS: table header for an iSCSI targets table
 #. TRANSLATORS: table header for a DASD devices table
+#. TRANSLATORS: table header for an iSCSI targets table
+#. TRANSLATORS: table header for a zFCP devices table.
 #: src/components/network/ConnectionDetails.tsx:123
 #: src/components/network/ConnectionDetails.tsx:329
 #: src/components/storage/dasd/DASDTable.tsx:319
@@ -1350,8 +1356,8 @@ msgstr "Bridge-details"
 msgid "STP"
 msgstr "STP"
 
-#. TRANSLATORS: encryption mode option
 #. TRANSLATORS: authentication mode option
+#. TRANSLATORS: encryption mode option
 #. TRANSLATORS: option label for disabling the IP configuration.
 #. TRANSLATORS: option label for disabling bridge STP.
 #: src/components/network/ConnectionDetails.tsx:180
@@ -1499,10 +1505,10 @@ msgstr "In afwachting"
 msgid "Controller"
 msgstr "Controllers"
 
-#. TRANSLATORS: label for NTP mode selector
-#. TRANSLATORS: label for hostname mode selector
 #. TRANSLATORS: title of the block showing the mode selected
 #. for the current product (e.g., "Standard" or "Immutable")
+#. TRANSLATORS: label for NTP mode selector
+#. TRANSLATORS: label for hostname mode selector
 #: src/components/network/ConnectionDetails.tsx:436
 #: src/components/product/ProductSelectionPage.tsx:111
 #: src/components/system/system-form/HostnameFields.tsx:125
@@ -1551,11 +1557,11 @@ msgstr ""
 msgid "(port of %s)"
 msgstr "(stap %s van %s)"
 
-#. TRANSLATORS: table header for an iSCSI targets table
 #. TRANSLATORS: input field for the iSCSI initiator name
+#. TRANSLATORS: table header for an iSCSI targets table
+#. TRANSLATORS: label for the network connection profile name field.
 #. TRANSLATORS: label for hostname value display
 #. TRANSLATORS: label for hostname input
-#. TRANSLATORS: label for the network connection profile name field.
 #: src/components/network/ConnectionsTable.tsx:139
 #: src/components/network/ConnectionsTable.tsx:271
 #: src/components/network/connection-form/Form.tsx:209
@@ -1572,9 +1578,9 @@ msgid "Name"
 msgstr "Naam"
 
 #. TRANSLATORS: table header for a DASD devices table
-#. TRANSLATORS: label for the network connection type field.
 #. TRANSLATORS: table column with the type of a network device and, below
 #. it, the kernel driver it runs on.
+#. TRANSLATORS: label for the network connection type field.
 #: src/components/network/ConnectionsTable.tsx:154
 #: src/components/network/ConnectionsTable.tsx:279
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:149
@@ -1590,8 +1596,8 @@ msgstr "Type"
 msgid "State"
 msgstr "Status"
 
-#. TRANSLATORS: table header for a zFCP devices table.
 #. TRANSLATORS: table header for a DASD devices table
+#. TRANSLATORS: table header for a zFCP devices table.
 #. TRANSLATORS: table column with the name of a network device and, below
 #. it, the hardware identifier of its interface.
 #: src/components/network/ConnectionsTable.tsx:166
@@ -1641,7 +1647,6 @@ msgstr "Alle"
 msgid "Clear all filters"
 msgstr "Alle filters wissen"
 
-#. TRANSLATORS: opens the details panel of a volume group
 #. TRANSLATORS: opens the details panel of a device
 #. TRANSLATORS: opens the details panel of a volume group
 #: src/components/network/ConnectionsTable.tsx:344
@@ -1685,17 +1690,16 @@ msgstr "Verbinding verbreken"
 msgid "Delete"
 msgstr "Verwijderen"
 
-#. TRANSLATORS: accessible label for the connection actions toggle
-#. button. %s is replaced with the zFCP LUN, e.g. "Actions for
-#. 0x4010403200000000"
-#. TRANSLATORS: %s is the name of a partition or a logical volume, like "vda2" or "root"
-#. TRANSLATORS: %s is a mount point, like /home
-#. TRANSLATORS: %s is a volume group name, such as "system"
 #. TRANSLATORS: %s is a device name, such as "sda"
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #. TRANSLATORS: accessible label for the connection actions toggle
 #. button. %s is replaced by device channel identifier, e.g. "Actions
 #. for 0.0.0150"
+#. TRANSLATORS: accessible label for the connection actions toggle
+#. button. %s is replaced with the zFCP LUN, e.g. "Actions for
+#. 0x4010403200000000"
+#. TRANSLATORS: %s is the name of a partition or a logical volume, like "vda2" or "root"
+#. TRANSLATORS: %s is a mount point, like /home
 #. TRANSLATORS: accessible label for the connection actions toggle
 #. button. %s is replaced by connection id, e.g. "Actions for
 #. Ethernet 2"
@@ -1799,8 +1803,8 @@ msgstr ""
 "niet worden gekopieerd naar het geïnstalleerde systeem"
 
 #. TRANSLATORS: action to leave an existing partition untouched
-#. TRANSLATORS: option label meaning the connection has no specific device binding.
 #. TRANSLATORS: WiFi authentication mode
+#. TRANSLATORS: option label meaning the connection has no specific device binding.
 #: src/components/network/WifiConnectionForm.tsx:49
 #: src/components/network/connection-form/BindingModeSelector.tsx:32
 #: src/components/storage/device-details/CurrentContentSection.tsx:247
@@ -1878,7 +1882,6 @@ msgstr ""
 msgid "Device binding"
 msgstr "Weet ik niet"
 
-#. TRANSLATORS: label for the network interface name field.
 #. TRANSLATORS: accessible label for the device selector. MAC address refers
 #. to the hardware identifier of the network interface.
 #. TRANSLATORS: label for the network interface name field.
@@ -1909,9 +1912,9 @@ msgstr ""
 msgid "Select bond ports"
 msgstr "weet ik niet"
 
-#. TRANSLATORS: NTP mode option
 #. TRANSLATORS: option for the VLAN protocol selector when no specific protocol is chosen.
 #. TRANSLATORS: option label for the bridge STP configuration to use the system default.
+#. TRANSLATORS: NTP mode option
 #: src/components/network/connection-form/BridgeFields.tsx:39
 #: src/components/network/connection-form/VlanFields.tsx:38
 #: src/components/storage/shared/form/helpers.ts:60
@@ -1924,8 +1927,8 @@ msgstr "Standaard"
 msgid "Enabled with the system default settings"
 msgstr "Ingeschakeld met de standaardinstellingen van het systeem"
 
-#. TRANSLATORS: NTP mode option
 #. TRANSLATORS: option label for enabling bridge STP.
+#. TRANSLATORS: NTP mode option
 #: src/components/network/connection-form/BridgeFields.tsx:46
 #: src/components/product/registration-form/Form.tsx:160
 #: src/components/system/system-form/NtpFields.tsx:73
@@ -2127,8 +2130,8 @@ msgstr "Automatisch"
 msgid "Configuration from the network plus static addresses and gateway"
 msgstr ""
 
-#. TRANSLATORS: option label for manual IP configuration
 #. TRANSLATORS: Network summary title when using manual/static IP configuration
+#. TRANSLATORS: option label for manual IP configuration
 #: src/components/network/connection-form/IpFields.tsx:62
 #: src/components/overview/NetworkSummary.tsx:128
 #: src/components/storage/iscsi/TargetLoginPage.tsx:56
@@ -2448,10 +2451,10 @@ msgstr ""
 msgid "Installation settings"
 msgstr "Installatie apparaat"
 
-#. TRANSLATORS: %1$s is a description of the device (eg. "Encrypted XFS RAID") and %2$s is
-#. the RAID level (eg. "RAID0")
 #. TRANSLATORS: %1$s is an already formatted mount path (eg. "/"),
 #. %2$s is a size description (eg. at least 10 GiB)
+#. TRANSLATORS: %1$s is a description of the device (eg. "Encrypted XFS RAID") and %2$s is
+#. the RAID level (eg. "RAID0")
 #. TRANSLATORS: Summary of the selected language and territory.
 #. %1$s is the language name (e.g. "Spanish").
 #. %2$s is the territory/region name (e.g. "Spain").
@@ -2466,11 +2469,6 @@ msgstr "Partitie informatie"
 #, javascript-format
 msgid "%1$s keyboard - %2$s timezone"
 msgstr ""
-
-#: src/components/overview/L10nSummary.tsx:98
-#, fuzzy
-msgid "Language and region"
-msgstr "Taal en toetsenbord"
 
 #: src/components/overview/L10nSummary.tsx:101
 #: src/components/overview/StorageSummary.tsx:113
@@ -2617,8 +2615,8 @@ msgid_plural "Using %d additional patterns"
 msgstr[0] "%s met %d partities"
 msgstr[1] "%s met %d partities"
 
-#. TRANSLATORS: alert title shown in the install confirmation dialog when no desktop is selected.
 #. TRANSLATORS: shown in the software summary when no desktop is selected.
+#. TRANSLATORS: alert title shown in the install confirmation dialog when no desktop is selected.
 #: src/components/overview/SoftwareSummary.tsx:72
 #: src/components/software/NoDesktopAlert.tsx:51
 #, fuzzy
@@ -4368,8 +4366,8 @@ msgid ""
 "No devices selected. Select one or more devices to perform bulk actions."
 msgstr "taal"
 
-#. TRANSLATORS: table header for a zFCP devices table.
 #. TRANSLATORS: table header for a DASD devices table
+#. TRANSLATORS: table header for a zFCP devices table.
 #: src/components/storage/dasd/DASDTable.tsx:507
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:176
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:267
@@ -4471,9 +4469,9 @@ msgstr "logisch volume"
 msgid "Modify how the partition is used"
 msgstr ""
 
-#. TRANSLATORS: verb
 #. TRANSLATORS: changes which disks a volume group is built on and
 #. what it holds
+#. TRANSLATORS: verb
 #: src/components/storage/device-details/CurrentContentSection.tsx:165
 #: src/components/storage/device-details/PartitionableMountContent.tsx:75
 #: src/components/storage/device-details/PlannedContentSection.tsx:233
@@ -4566,8 +4564,8 @@ msgstr[1] "%s met %d partities"
 msgid "Logical volume"
 msgstr "logisch volume"
 
-#. TRANSLATORS: column header
 #. TRANSLATORS: a partition with an unknown purpose
+#. TRANSLATORS: column header
 #: src/components/storage/device-details/CurrentContentSection.tsx:544
 #: src/components/storage/partition-form/PartitionFields.tsx:69
 #: src/components/storage/partition-form/PartitionFields.tsx:130
@@ -6102,8 +6100,8 @@ msgstr "Doelen"
 msgid "Portal"
 msgstr "Portaal"
 
-#. TRANSLATORS: table header for an iSCSI targets table
 #. TRANSLATORS: iSCSI start up mode (on boot/manual/automatic)
+#. TRANSLATORS: table header for an iSCSI targets table
 #: src/components/storage/iscsi/TargetLoginPage.tsx:212
 #: src/components/storage/iscsi/TargetLoginPage.tsx:216
 #: src/components/storage/iscsi/TargetsTable.tsx:460
