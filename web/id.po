@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 14:57+0000\n"
+"POT-Creation-Date: 2026-12-14 19:47+0000\n"
 "PO-Revision-Date: 2026-12-12 10:14+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
@@ -2762,7 +2762,7 @@ msgid "This might be due to network connectivity."
 msgstr "Ini mungkin disebabkan oleh konektivitas jaringan."
 
 #. TRANSLATORS: %s will be replaced by a product name. E.g., "openSUSE Tumbleweed"
-#: src/components/product/ProductLogo.tsx:49
+#: src/components/product/ProductLogo.tsx:66
 #, javascript-format
 msgid "%s logo"
 msgstr "logo %s"

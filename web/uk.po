@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 14:57+0000\n"
+"POT-Creation-Date: 2026-12-14 19:47+0000\n"
 "PO-Revision-Date: 2026-12-11 21:09+0000\n"
 "Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -2788,7 +2788,7 @@ msgid "This might be due to network connectivity."
 msgstr "Це може бути пов’язано з проблемами підключення до мережі."
 
 #. TRANSLATORS: %s will be replaced by a product name. E.g., "openSUSE Tumbleweed"
-#: src/components/product/ProductLogo.tsx:49
+#: src/components/product/ProductLogo.tsx:66
 #, javascript-format
 msgid "%s logo"
 msgstr "Логотип %s"
