@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-14 10:14+0000\n"
+"PO-Revision-Date: 2026-12-14 11:14+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
@@ -4124,7 +4124,7 @@ msgstr "Reformatat"
 #: src/components/storage/ProposalResultTable.tsx:118
 #, javascript-format
 msgid "Shrunk from %s"
-msgstr ""
+msgstr "Encongit, mida actual: %s"
 
 #: src/components/storage/ProposalResultTable.tsx:145
 #: src/components/storage/shared/form/MountPointField.tsx:98
@@ -4360,20 +4360,20 @@ msgid ""
 "To boot the system, some existing partition may be used if possible and "
 "additional new partitions may be created."
 msgstr ""
+"Per arrencar el sistema, es pot usar alguna partició existent, si és "
+"possible, i es poden crear particions noves addicionals."
 
 #: src/components/storage/device-details/BootStatement.tsx:52
-#, fuzzy
 msgid "Additional partitions to boot the system may be created if needed."
-msgstr "Si cal, es crearan particions per allotjar-hi el sistema."
+msgstr "Es poden crear particions addicionals per arrencar el sistema, si cal."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:161
-#, fuzzy
 msgid "Modify how the logical volume is used"
-msgstr "Afegeix o usa un volum lògic"
+msgstr "Modifiqueu la manera com s'usa el volum lògic"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:162
 msgid "Modify how the partition is used"
-msgstr ""
+msgstr "Modifiqueu la manera com s'usa la partició"
 
 #. TRANSLATORS: verb
 #. TRANSLATORS: changes which disks a volume group is built on and
@@ -4387,47 +4387,45 @@ msgstr "Edita"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:174
 msgid "Used by the new system, keeping or deleting data."
-msgstr ""
+msgstr "Usat pel nou sistema, conservant o suprimint dades."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:176
-#, fuzzy
 msgid "Assign a mount point"
-msgstr "S'espera un punt de muntatge"
+msgstr "Assigna un punt de muntatge"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:234
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount at %s"
-msgstr "Munta el disc %s"
+msgstr "Munta a %s"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:239
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format for %s"
-msgstr "Formata el disc %s"
+msgstr "Formata per a %s"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:253
-#, fuzzy
 msgid "Cannot be shrunk"
-msgstr "El dispositiu no es pot encongir:"
+msgstr "No es pot encongir"
 
 #. TRANSLATORS: action for an existing partition: make it smaller if room is needed, keeping
 #. its data
 #: src/components/storage/device-details/CurrentContentSection.tsx:260
 #: src/components/storage/device-details/partition-space.tsx:66
 msgid "Shrink if needed"
-msgstr ""
+msgstr "Encongeix si cal"
 
 #. TRANSLATORS: %s is a size, like "17.50 GiB"
 #: src/components/storage/device-details/CurrentContentSection.tsx:264
 #, javascript-format
 msgid "Up to %s may be freed"
-msgstr ""
+msgstr "Es poden alliberar fins a %s"
 
 #. TRANSLATORS: said of a partition whose content is not recognized.
 #: src/components/storage/device-details/CurrentContentSection.tsx:323
 msgid "unrecognized"
-msgstr ""
+msgstr "no es reconeix"
 
 #. TRANSLATORS: marks a partition whose content is encrypted.
 #: src/components/storage/device-details/CurrentContentSection.tsx:334
@@ -4435,32 +4433,28 @@ msgid "encrypted"
 msgstr "encriptada"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:371
-#, fuzzy
 msgid "Hide details of existing logical volume"
 msgid_plural "Hide details of existing logical volumes"
-msgstr[0] "S'usa un volum lògic existent"
-msgstr[1] "S'usa un volum lògic existent"
+msgstr[0] "Amaga els detalls del volum lògic existent"
+msgstr[1] "Amaga els detalls dels volums lògics existents"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:376
-#, fuzzy
 msgid "Show details of existing logical volume"
 msgid_plural "Show details of existing logical volumes"
-msgstr[0] "Encongeix els volums lògics existents"
-msgstr[1] "Encongeix els volums lògics existents"
+msgstr[0] "Mostra els detalls del volum lògic existent"
+msgstr[1] "Mostra els detalls dels volums lògics existents"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:383
-#, fuzzy
 msgid "Hide details of existing partition"
 msgid_plural "Hide details of existing partitions"
-msgstr[0] "S'usa una partició existent"
-msgstr[1] "S'usa una partició existent"
+msgstr[0] "Amaga els detalls de la partició existent"
+msgstr[1] "Amaga els detalls de les particions existents"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:384
-#, fuzzy
 msgid "Show details of existing partition"
 msgid_plural "Show details of existing partitions"
-msgstr[0] "Encongeix les particions existents"
-msgstr[1] "Encongeix les particions existents"
+msgstr[0] "Mostra els detalls de la partició existent"
+msgstr[1] "Mostra els detalls de les particions existents"
 
 #. TRANSLATORS: column header
 #: src/components/storage/device-details/CurrentContentSection.tsx:542
@@ -4486,40 +4480,37 @@ msgstr "Acció"
 #. TRANSLATORS: column header, read by screen readers only
 #: src/components/storage/device-details/CurrentContentSection.tsx:553
 #: src/components/storage/device-details/PlannedContentSection.tsx:189
-#, fuzzy
 msgid "Options"
-msgstr "Accions"
+msgstr "Opcions"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:564
-#, fuzzy
 msgid "Free space"
-msgstr "Espai usat"
+msgstr "Espai lliure"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:570
-#, fuzzy
 msgid "All the content of the device will be deleted"
-msgstr "Se'n suprimirà tot el contingut"
+msgstr "S'esborrarà tot el contingut del dispositiu"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:572
 msgid "Use if needed"
-msgstr ""
+msgstr "Usa si cal"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:74
-#, fuzzy
 msgid "Logical volumes for the new system"
-msgstr "Volums lògics per a %s"
+msgstr "Volums lògics per al sistema nou"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:84
 msgid ""
 "Define the logical volumes, existing volumes can be deleted or reduced to "
 "make space for the new system or can be used by it."
 msgstr ""
+"Definiu els volums lògics; els volums existents es poden suprimir o reduir "
+"per deixar espai per al sistema nou, o bé els pot usar."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:88
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:99
-#, fuzzy
 msgid "Current logical volumes"
-msgstr "Configura un volum lògic"
+msgstr "Volums lògics actuals"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:97
 #, fuzzy
