@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 17:50+0000\n"
-"PO-Revision-Date: 2026-12-14 08:04+0000\n"
+"PO-Revision-Date: 2026-12-14 08:22+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -1817,7 +1817,7 @@ msgid ""
 "be secure."
 msgstr ""
 "暗号化されていない公衆ネットワークに接続しようとしています。通信の安全性が保"
-"てないかもしれません。"
+"てない可能性があります。"
 
 #: src/components/network/WifiConnectionForm.tsx:138
 msgid "No Wi-Fi networks were found"
@@ -2753,7 +2753,7 @@ msgstr "公開鍵を設定済み"
 #. TRANSLATORS: warning when root account has no SSH public key configured
 #: src/components/overview/UsersSummary.tsx:140
 msgid "No public key provided, SSH login might be restricted"
-msgstr "公開鍵を設定していません。 SSH でのログインが制限されるかもしれません"
+msgstr "公開鍵を設定していません。 SSH でのログインが制限されるものと思われます"
 
 #. TRANSLATORS: section title for user authentication configuration
 #: src/components/overview/UsersSummary.tsx:157
@@ -3415,8 +3415,8 @@ msgid ""
 "To ensure the new system is able to boot, the installer may need to create "
 "or configure some partitions in the appropriate disk."
 msgstr ""
-"新しいシステムを起動できるようにするため、インストーラは適切なディスク内にい"
-"くつかの追加パーティションを作成もしくは設定する必要があるかもしれません。"
+"新しいシステムを起動できるようにするため、インストーラは必要に応じて適切な"
+"ディスク内に追加パーティションを作成もしくは設定します。"
 
 #: src/components/storage/BootSelectionPage.tsx:156
 #, javascript-format
@@ -4763,8 +4763,8 @@ msgstr "すべてのパーティションに対する操作"
 #, javascript-format
 msgid "New partitions may be added as LVM physical volumes for %s."
 msgstr ""
-"新しいパーティションを %s 向けの LVM 物理ボリュームとして追加するかもしれませ"
-"ん。"
+"必要に応じて、新しいパーティションを %s 向けの LVM 物理ボリュームとして追加し"
+"ます。"
 
 #: src/components/storage/device-details/VolumeGroupContent.tsx:44
 msgid "No new logical volumes planned yet."
@@ -5205,7 +5205,7 @@ msgstr "このパーティションは小さくできません。"
 #. TRANSLATORS: explains keeping a partition the new system may need to boot
 #: src/components/storage/device-details/partition-space.tsx:162
 msgid "May be used to boot the new system."
-msgstr "デバイスは新しいシステムで使用されるかもしれません。"
+msgstr "デバイスは新しいシステムで使用される可能性があります。"
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:170
@@ -6407,7 +6407,7 @@ msgid ""
 "configure some device."
 msgstr ""
 "インストールに利用できるディスクがありません。デバイスの設定を行う必要がある"
-"かもしれません。"
+"と思われます。"
 
 #: src/components/storage/storage-page/NoDevicesMessage.tsx:55
 msgid "No devices found"
