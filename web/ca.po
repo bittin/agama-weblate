@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 12:57+0000\n"
-"PO-Revision-Date: 2026-12-15 16:14+0000\n"
+"PO-Revision-Date: 2026-12-15 17:15+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
@@ -5493,92 +5493,79 @@ msgstr "Suprimeix la configuració per a aquest grup de volums"
 
 #: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:89
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:105
-#, fuzzy
 msgid "Customize how the volume group will be used"
-msgstr "Crea un altre grup de volums d'LVM a %s"
+msgstr "Personalitzeu com s'usarà el grup de volums"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
-#, fuzzy
 msgid "Keep current data"
-msgstr "Usa l'actual: %s"
+msgstr "Conserva les dades actuals"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
 msgid "Remove all data"
-msgstr ""
+msgstr "Suprimeix totes les dades"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:43
-#, fuzzy
 msgid "The space will be available for the new system"
-msgstr "El sistema nou usarà el dispositiu."
+msgstr "L'espai estarà disponible per al sistema nou."
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:46
-#, fuzzy
 msgid "Some logical volumes may be reduced if needed"
-msgstr "Alguns volums lògics es poden suprimir"
+msgstr "Alguns volums lògics es poden encongir si cal."
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:47
-#, fuzzy
 msgid "Some partitions may be reduced if needed"
-msgstr "Algunes particions es poden suprimir"
+msgstr "Algunes particions es poden encongir si cal."
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:56
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:84
-#, fuzzy
 msgid "No content detected"
-msgstr "No se n'ha seleccionat cap."
+msgstr "No s'ha detectat cap contingut."
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:62
-#, fuzzy
 msgid "Already using existing logical volumes"
-msgstr "Encongeix els volums lògics existents"
+msgstr "Ja s'usen volums lògics existents"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:67
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:92
-#, fuzzy
 msgid "No usage defined yet"
-msgstr "Encara no s'ha definit cap usuari."
+msgstr "Encara no se n'ha definit cap ús"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:74
 #: src/components/storage/entries-table/cells.tsx:283
 #: src/components/storage/entries-table/cells.tsx:306
 #: src/components/storage/entries-table/cells.tsx:354
-#, fuzzy
 msgid "The current data will be kept"
-msgstr "Es conservaran les particions actuals"
+msgstr "Les dades actuals es conservaran."
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:97
 #: src/components/storage/entries-table/cells.tsx:315
 #: src/components/storage/entries-table/cells.tsx:349
-#, fuzzy
 msgid "All disk content will be deleted"
-msgstr "Se'n suprimirà tot el contingut"
+msgstr "Se suprimirà tot el contingut del disc"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:102
-#, fuzzy
 msgid "Already using existing partitions"
-msgstr "Encongeix les particions existents"
+msgstr "Ja s'usen particions existents"
 
 #. TRANSLATORS: column with what happens to the data on each device: kept, shrunk or deleted
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:135
 #: src/components/storage/entries-table/columns.ts:32
-#, fuzzy
 msgid "Actions on current content"
-msgstr "Suprimeix el contingut actual"
+msgstr "Accions sobre el contingut actual"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:138
-#, fuzzy
 msgid "Configure whether to delete or shrink logical volumes"
-msgstr "Configura un volum lògic"
+msgstr "Configureu si s'han de suprimir o encongir els volums lògics"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:139
 msgid "Configure whether to delete or shrink partitions"
-msgstr ""
+msgstr "Configureu si voleu suprimir o encongir particions"
 
 #. TRANSLATORS: %1$s is a list of formatted mount points like '"/", "/var" and "swap"' (or
 #. a single mount point in the singular case). %2$s is a disk name like sda.
@@ -5596,9 +5583,8 @@ msgstr[0] "El volum lògic també se suprimirà."
 msgstr[1] "Els volums lògics també se suprimiran."
 
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:118
-#, fuzzy
 msgid "Change how the volume group will be created"
-msgstr "Es crearà el volum lògic següent:"
+msgstr "Canvieu la manera com es crearà el grup de volums"
 
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:142
 msgid "Delete volume group"
