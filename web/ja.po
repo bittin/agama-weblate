@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 20:07+0000\n"
-"PO-Revision-Date: 2026-12-14 08:22+0000\n"
+"PO-Revision-Date: 2026-12-15 02:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -5684,13 +5684,13 @@ msgstr "操作"
 #: src/components/storage/formattable-device-form/Form.tsx:64
 #, javascript-format
 msgid "Assign %1$s to the RAID %2$s instead"
-msgstr ""
+msgstr "代わりに %1$s を RAID %2$s に割り当てます"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sdb").
 #: src/components/storage/formattable-device-form/Form.tsx:70
 #, javascript-format
 msgid "Assign %1$s to the disk %2$s instead"
-msgstr ""
+msgstr "代わりに %1$s をディスク %2$s に割り当てます"
 
 #: src/components/storage/formattable-device-form/Form.tsx:141
 msgid "Invalid device location"
@@ -5936,16 +5936,16 @@ msgstr ""
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
 #: src/components/storage/logical-volume-form/Form.tsx:82
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %1$s to the logical volume %2$s instead"
-msgstr "論理ボリュームの使用方法を変更"
+msgstr "代わりに %1$s を論理ボリューム %2$s に割り当てます"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the logical volume
 #. being configured apart from what the mount point is assigned to now.
 #: src/components/storage/logical-volume-form/Form.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new logical volume instead"
-msgstr "%s に新しい論理ボリュームとして"
+msgstr "代わりに %s をこの新しいボリュームに割り当てます"
 
 #: src/components/storage/logical-volume-form/Form.tsx:244
 msgid "Logical volume could not be configured"
@@ -6030,14 +6030,14 @@ msgstr "最小値よりも大きくしなければなりません"
 #: src/components/storage/partition-form/Form.tsx:76
 #, javascript-format
 msgid "Assign %1$s to %2$s instead"
-msgstr ""
+msgstr "代わりに %1$s を %2$s に割り当てます"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the partition being
 #. configured apart from the one the mount point is assigned to now.
 #: src/components/storage/partition-form/Form.tsx:83
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new partition instead"
-msgstr "%s に新しいパーティションとして"
+msgstr "代わりに %s をこの新しいパーティションに割り当てます"
 
 #: src/components/storage/partition-form/Form.tsx:182
 msgid "Invalid partition location"
@@ -6311,28 +6311,28 @@ msgstr "%s をフォーマットせず既存のデータを維持"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
 #: src/components/storage/shared/form/mount-point-holder.ts:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new partition on %2$s"
-msgstr "%1$s を %2$s 内のパーティションとして作成します"
+msgstr "%1$s は既に %2$s 内の新しいパーティションに割り当て済みです"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
 #: src/components/storage/shared/form/mount-point-holder.ts:79
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to %2$s"
-msgstr "%s は既に選択済みです。"
+msgstr "%1$s は既に %2$s に割り当て済みです"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new logical volume in %2$s"
-msgstr "%s に新しい論理ボリュームを作成"
+msgstr "%1$s は既に %2$s 内の新しい論理ボリュームに割り当て済みです"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:94
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
-msgstr "論理ボリュームで必要となる分だけ"
+msgstr "%1$s は既に %3$s 内の論理ボリューム %2$s に割り当て済みです"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -6344,9 +6344,8 @@ msgstr "正しいマウントポイントを選択または入力してくださ
 
 #. TRANSLATORS: said of a mount point.
 #: src/components/storage/shared/form/validation-helpers.ts:78
-#, fuzzy
 msgid "Already assigned to another device"
-msgstr "既に利用可能な全てのデバイスを使用しています"
+msgstr "他のデバイスに割り当て済み"
 
 #: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
