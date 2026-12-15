@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 14:57+0000\n"
+"POT-Creation-Date: 2026-12-15 16:49+0000\n"
 "PO-Revision-Date: 2026-10-15 14:16+0000\n"
 "Last-Translator: Andrei Stepanov <adem4ik@gmail.com>\n"
 "Language-Team: Russian <https://l10n.opensuse.org/projects/agama/agama-rust-"
@@ -61,6 +61,7 @@ msgstr ""
 
 #. TRANSLATORS: {0} is a URL
 #: agama-autoinstall/src/scripts.rs:136
+#, rust-format
 msgid ""
 "It was not possible to load the script from {0}. Do you want to try again?"
 msgstr "Не удалось загрузить скрипт из {0}. Хотите попробовать снова?"
@@ -139,6 +140,7 @@ msgstr "Пожалуйста, введите пароль root:"
 
 #. TRANSLATORS: {0} is a host name
 #: agama-cli/src/auth.rs:191
+#, rust-format
 msgid "Not authenticated in {0}"
 msgstr "Не аутентифицирован в {0}"
 
@@ -957,9 +959,10 @@ msgstr "Сохранение настроек загрузчика"
 msgid "Preparing the software proposal"
 msgstr "Подготовка предложения по программному обеспечению"
 
-#: agama-manager/src/actions.rs:769
-msgid "Configuring SELinux"
-msgstr "Настройка SELinux"
+#: agama-manager/src/actions.rs:777
+#, fuzzy
+msgid "Configuring the security module"
+msgstr "Настройка системы"
 
 #: agama-network/src/service.rs:163
 msgid "Writing network configuration"
@@ -1048,6 +1051,7 @@ msgstr ""
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
+#, rust-format
 msgid ""
 "The key {0} ({1}) with fingerprint {2} is unknown. Do you want to trust this "
 "key?"
@@ -1216,6 +1220,9 @@ msgstr "шаблон"
 #: agama-utils/src/resolvable.rs:67
 msgid "product"
 msgstr "продукт"
+
+#~ msgid "Configuring SELinux"
+#~ msgstr "Настройка SELinux"
 
 #~ msgid "Continue"
 #~ msgstr "Продолжить"
