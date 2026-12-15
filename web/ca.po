@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 20:07+0000\n"
-"PO-Revision-Date: 2026-12-15 10:14+0000\n"
+"PO-Revision-Date: 2026-12-15 11:14+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
@@ -4911,83 +4911,83 @@ msgstr[1] "[%1$d particions]: se'n formataran %2$d."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:185
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it may be shrunk."
 msgid_plural "[%1$d logical volumes]: all may be shrunk."
-msgstr[0] "Es pot encongir un volum lògic"
-msgstr[1] "Es pot encongir un volum lògic"
+msgstr[0] "[%1$d volum lògic]: es pot encongir."
+msgstr[1] "[%1$d volums lògics]: es poden encongir tots."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it may be shrunk."
 msgid_plural "[%1$d partitions]: all may be shrunk."
-msgstr[0] "Una partició es pot encongir"
-msgstr[1] "Una partició es pot encongir"
+msgstr[0] "[Partició %1$d]: es pot encongir."
+msgstr[1] "[%1$d particions]: es poden encongir totes."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:204
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d may be shrunk."
 msgid_plural "[%1$d logical volumes]: %2$d may be shrunk."
-msgstr[0] "Es pot encongir un volum lògic"
-msgstr[1] "Es pot encongir un volum lògic"
+msgstr[0] "[%1$d volum lògic]: es pot encongir el volum %2$d."
+msgstr[1] "[%1$d volums lògics]: se'n poden encongir %2$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:211
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d may be shrunk."
-msgstr[0] "Una partició es pot encongir"
-msgstr[1] "Una partició es pot encongir"
+msgstr[0] "[%1$d partició]: es pot encongir la %2$d."
+msgstr[1] "[%1$d particions]: se'n poden encongir %2$d."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:226
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be mounted."
 msgid_plural "[%1$d logical volumes]: all will be mounted."
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "[%1$d volum lògic]: es muntarà."
+msgstr[1] "[%1$d volums lògics]: es muntaran tots."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:233
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be mounted."
 msgid_plural "[%1$d partitions]: all will be mounted."
-msgstr[0] "Es muntarà la partició següent:"
-msgstr[1] "Es muntaran les particions següents:"
+msgstr[0] "[%1$d partició]: es muntarà."
+msgstr[1] "[%1$d particions]: es muntaran totes."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:246
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be mounted."
 msgid_plural "[%1$d logical volumes]: %2$d will be mounted."
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "[%1$d volum lògic]: es muntarà el %2$d."
+msgstr[1] "[%1$d volums lògics]: se'n muntaran %2$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:253
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be mounted."
 msgid_plural "[%1$d partitions]: %2$d will be mounted."
-msgstr[0] "Es muntarà la partició següent:"
-msgstr[1] "Es muntaran les particions següents:"
+msgstr[0] "[%1$d partició]: es muntarà %2$d."
+msgstr[1] "[%1$d particions]: se'n muntaran %2$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:268
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be formatted."
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "[%1$d volum lògic]: %2$d se suprimirà i %3$d es formatarà."
+msgstr[1] "[%1$d volums lògics]: se'n suprimiran %2$d i se'n formataran %3$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
@@ -4996,18 +4996,19 @@ msgstr[1] "Se suprimirà un volum lògic"
 msgid "[%1$d partition]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted and %3$d will be formatted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d partició]: se suprimirà %2$d i es formatarà %3$d."
+msgstr[1] "[%1$d particions]: se'n suprimiran %2$d i se'n formataran %3$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:289
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d may be shrunk."
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "[%1$d volum lògic]: se suprimirà %2$d i es podria encongir %3$d."
+msgstr[1] ""
+"[%1$d volums lògics]: se'n suprimiran %2$d i se'n podrien encongir %3$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
@@ -5015,8 +5016,8 @@ msgstr[1] "Se suprimirà un volum lògic"
 #, javascript-format
 msgid "[%1$d partition]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d will be deleted and %3$d may be shrunk."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d partició]: se suprimirà la %2$d i es pot engongir la %3$d."
+msgstr[1] "[%1$d particions]: se'n suprimiran %2$d i se'n poden encongir %3$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
