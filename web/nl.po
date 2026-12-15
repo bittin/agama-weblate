@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 20:07+0000\n"
+"POT-Creation-Date: 2026-12-15 12:57+0000\n"
 "PO-Revision-Date: 2026-10-20 11:59+0000\n"
 "Last-Translator: Feike Donia <feikedonia@proton.me>\n"
 "Language-Team: Dutch <https://l10n.opensuse.org/projects/agama/agama-web/nl/"
@@ -366,18 +366,18 @@ msgstr ""
 #: src/components/core/InstallerL10nOptions.tsx:360
 #: src/components/core/InstallerL10nOptions.tsx:432
 #: src/components/form/SubmitButton.tsx:54
-#: src/components/l10n/l10n-form/Form.tsx:114
+#: src/components/l10n/l10n-form/Form.tsx:112
 #: src/components/layout/Page.tsx:274
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:224
 #: src/components/storage/dasd/FormatActionHandler.tsx:94
 #: src/components/storage/dasd/FormatActionHandler.tsx:119
-#: src/components/storage/encryption-form/Form.tsx:121
-#: src/components/storage/formattable-device-form/Form.tsx:227
-#: src/components/storage/logical-volume-form/Form.tsx:308
-#: src/components/storage/partition-form/Form.tsx:310
+#: src/components/storage/encryption-form/Form.tsx:117
+#: src/components/storage/formattable-device-form/Form.tsx:224
+#: src/components/storage/logical-volume-form/Form.tsx:304
+#: src/components/storage/partition-form/Form.tsx:306
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:161
-#: src/components/system/system-form/Form.tsx:171
-#: src/components/users/authentication-form/Form.tsx:279
+#: src/components/system/system-form/Form.tsx:169
+#: src/components/users/authentication-form/Form.tsx:278
 msgid "Accept"
 msgstr "Accepteren"
 
@@ -599,13 +599,13 @@ msgstr "Software"
 #: src/components/storage/LvmPage.tsx:209
 #: src/components/storage/StoragePage.tsx:41
 #: src/components/storage/dasd/DASDPage.tsx:72
-#: src/components/storage/encryption-form/Form.tsx:145
-#: src/components/storage/formattable-device-form/Form.tsx:254
+#: src/components/storage/encryption-form/Form.tsx:141
+#: src/components/storage/formattable-device-form/Form.tsx:251
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:269
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:58
 #: src/components/storage/iscsi/TargetLoginPage.tsx:302
-#: src/components/storage/logical-volume-form/Form.tsx:334
-#: src/components/storage/partition-form/Form.tsx:344
+#: src/components/storage/logical-volume-form/Form.tsx:330
+#: src/components/storage/partition-form/Form.tsx:340
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:190
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "Storage"
@@ -618,7 +618,7 @@ msgstr "Opslag"
 #: src/components/network/NetworkPage.tsx:45
 #: src/components/network/WifiConnectionForm.tsx:145
 #: src/components/network/WifiConnectionForm.tsx:200
-#: src/components/network/connection-form/Form.tsx:418
+#: src/components/network/connection-form/Form.tsx:415
 #: src/components/overview/NetworkSummary.tsx:149
 msgid "Network"
 msgstr "Netwerk"
@@ -1202,8 +1202,8 @@ msgid "Language and region"
 msgstr "Taal en toetsenbord"
 
 #. TRANSLATORS: error message when the localization update request fails
-#: src/components/l10n/l10n-form/Form.tsx:97
-#: src/components/users/authentication-form/Form.tsx:265
+#: src/components/l10n/l10n-form/Form.tsx:95
+#: src/components/users/authentication-form/Form.tsx:264
 #, fuzzy
 msgid "Changes could not be applied"
 msgstr ""
@@ -1448,7 +1448,7 @@ msgstr "DNS"
 #. TRANSLATORS: label for the DNS search domains field.
 #: src/components/network/ConnectionDetails.tsx:283
 #: src/components/network/ConnectionDetails.tsx:485
-#: src/components/network/connection-form/Form.tsx:337
+#: src/components/network/connection-form/Form.tsx:334
 msgid "DNS search domains"
 msgstr ""
 
@@ -1536,7 +1536,7 @@ msgstr ""
 
 #. TRANSLATORS: link text on the connection not found page.
 #: src/components/network/ConnectionPage.tsx:57
-#: src/components/network/connection-form/Form.tsx:387
+#: src/components/network/connection-form/Form.tsx:384
 #, fuzzy
 msgid "Go to network page"
 msgstr "Naar de netwerkinstellingen gaan"
@@ -1564,7 +1564,7 @@ msgstr "(stap %s van %s)"
 #. TRANSLATORS: label for the network connection profile name field.
 #: src/components/network/ConnectionsTable.tsx:139
 #: src/components/network/ConnectionsTable.tsx:271
-#: src/components/network/connection-form/Form.tsx:209
+#: src/components/network/connection-form/Form.tsx:206
 #: src/components/storage/DeviceSelectorPage.tsx:56
 #: src/components/storage/LvmPage.tsx:223
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:66
@@ -1584,7 +1584,7 @@ msgstr "Naam"
 #: src/components/network/ConnectionsTable.tsx:154
 #: src/components/network/ConnectionsTable.tsx:279
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:149
-#: src/components/network/connection-form/Form.tsx:194
+#: src/components/network/connection-form/Form.tsx:191
 #: src/components/storage/DeviceSelectorPage.tsx:55
 #: src/components/storage/dasd/DASDTable.tsx:528
 msgid "Type"
@@ -1663,7 +1663,7 @@ msgstr "Details"
 #. bare "Edit" reads fine visually but leaves screen-reader users without
 #. the object being acted on when the crumb is announced on its own.
 #: src/components/network/ConnectionsTable.tsx:349
-#: src/components/network/connection-form/Form.tsx:428
+#: src/components/network/connection-form/Form.tsx:425
 #: src/components/storage/iscsi/TargetsTable.tsx:227
 #, fuzzy
 msgid "Edit connection"
@@ -1893,7 +1893,7 @@ msgstr "Weet ik niet"
 #: src/components/network/connection-form/BridgeFields.tsx:85
 #: src/components/network/connection-form/BridgeFields.tsx:90
 #: src/components/network/connection-form/DeviceSelector.tsx:121
-#: src/components/network/connection-form/Form.tsx:232
+#: src/components/network/connection-form/Form.tsx:229
 #: src/components/network/connection-form/VlanFields.tsx:134
 msgid "Device name"
 msgstr "Apparaatnaam"
@@ -2006,7 +2006,7 @@ msgid "Protocol message retention time (6-40 seconds)."
 msgstr ""
 
 #: src/components/network/connection-form/DeviceSelector.tsx:121
-#: src/components/network/connection-form/Form.tsx:241
+#: src/components/network/connection-form/Form.tsx:238
 msgid "Device MAC address"
 msgstr "MAC-adres van het apparaat"
 
@@ -2052,7 +2052,7 @@ msgstr "Apparaat selecteren"
 
 #. TRANSLATORS: title of an error for a failed network connection save.
 #. Do not end with a period.
-#: src/components/network/connection-form/Form.tsx:174
+#: src/components/network/connection-form/Form.tsx:171
 #, fuzzy
 msgid "The connection could not be saved"
 msgstr ""
@@ -2060,51 +2060,51 @@ msgstr ""
 "beschikbaar zijn voor het geinstalleerde systeem."
 
 #. TRANSLATORS: checkbox label for custom DNS server configuration.
-#: src/components/network/connection-form/Form.tsx:288
+#: src/components/network/connection-form/Form.tsx:285
 msgid "Use custom DNS servers"
 msgstr ""
 
 #. TRANSLATORS: label for the DNS servers field.
-#: src/components/network/connection-form/Form.tsx:301
+#: src/components/network/connection-form/Form.tsx:298
 #, fuzzy
 msgid "DNS servers"
 msgstr "Server IP"
 
 #. TRANSLATORS: helper text for DNS servers field explaining the format.
-#: src/components/network/connection-form/Form.tsx:305
+#: src/components/network/connection-form/Form.tsx:302
 msgid "E.g., 8.8.8.8 or 2001:4860:4860::8888"
 msgstr ""
 
 #. TRANSLATORS: validation error for an invalid DNS server address entry.
-#: src/components/network/connection-form/Form.tsx:309
+#: src/components/network/connection-form/Form.tsx:306
 #, fuzzy
 msgid "Invalid DNS server address"
 msgstr "Onjuist IP adres"
 
 #. TRANSLATORS: checkbox label for custom DNS search domain configuration.
-#: src/components/network/connection-form/Form.tsx:324
+#: src/components/network/connection-form/Form.tsx:321
 msgid "Use custom DNS search domains"
 msgstr ""
 
 #. TRANSLATORS: helper text for DNS search domains field explaining the format.
-#: src/components/network/connection-form/Form.tsx:341
+#: src/components/network/connection-form/Form.tsx:338
 msgid "E.g., example.com"
 msgstr ""
 
 #. TRANSLATORS: validation error for an invalid DNS search domain entry.
-#: src/components/network/connection-form/Form.tsx:345
+#: src/components/network/connection-form/Form.tsx:342
 #, fuzzy
 msgid "Invalid DNS search domain"
 msgstr "Een ander adres toevoegen"
 
 #. TRANSLATORS: title of the page shown when the requested connection
 #. profile does not exist. Do not end with a period.
-#: src/components/network/connection-form/Form.tsx:383
+#: src/components/network/connection-form/Form.tsx:380
 msgid "Connection not found"
 msgstr "Verbinding niet gevonden"
 
 #. TRANSLATORS: body text on the connection not found page.
-#: src/components/network/connection-form/Form.tsx:385
+#: src/components/network/connection-form/Form.tsx:382
 #, fuzzy
 msgid "The connection does not exist or is no longer available."
 msgstr ""
@@ -2112,7 +2112,7 @@ msgstr ""
 "scherm veilig sluiten."
 
 #. TRANSLATORS: breadcrumb label for the new-connection form.
-#: src/components/network/connection-form/Form.tsx:432
+#: src/components/network/connection-form/Form.tsx:429
 #, fuzzy
 msgid "New connection"
 msgstr "Wijzig verbinding %s"
@@ -5465,18 +5465,18 @@ msgid "The password will be requested only if TPM unlocking fails."
 msgstr ""
 
 #. TRANSLATORS: alert title when saving the encryption fails
-#: src/components/storage/encryption-form/Form.tsx:108
+#: src/components/storage/encryption-form/Form.tsx:104
 #, fuzzy
 msgid "Encryption could not be configured"
 msgstr "Partitie informatie"
 
 #. TRANSLATORS: breadcrumb label for the encryption settings form
-#: src/components/storage/encryption-form/Form.tsx:147
+#: src/components/storage/encryption-form/Form.tsx:143
 #, fuzzy
 msgid "Configure encryption"
 msgstr "Partitie informatie"
 
-#: src/components/storage/encryption-form/Form.tsx:156
+#: src/components/storage/encryption-form/Form.tsx:152
 #, fuzzy
 msgid ""
 "Protection for the information stored at the new file systems, including "
@@ -5938,33 +5938,33 @@ msgstr ""
 msgid "Assign %1$s to the disk %2$s instead"
 msgstr ""
 
-#: src/components/storage/formattable-device-form/Form.tsx:141
+#: src/components/storage/formattable-device-form/Form.tsx:140
 #, fuzzy
 msgid "Invalid device location"
 msgstr "Software %s"
 
-#: src/components/storage/formattable-device-form/Form.tsx:177
+#: src/components/storage/formattable-device-form/Form.tsx:174
 #, fuzzy
 msgid "Device could not be configured"
 msgstr "Niet configureren"
 
 #. TRANSLATORS: breadcrumb label for the device configuration form.
-#: src/components/storage/formattable-device-form/Form.tsx:261
-#: src/components/storage/formattable-device-form/Form.tsx:265
+#: src/components/storage/formattable-device-form/Form.tsx:258
+#: src/components/storage/formattable-device-form/Form.tsx:262
 msgid "Configure"
 msgstr "Configureren"
 
 #. TRANSLATORS: title of the page shown when the target device
 #. does not exist. Do not end with a period.
-#: src/components/storage/formattable-device-form/Form.tsx:275
-#: src/components/storage/partition-form/Form.tsx:364
+#: src/components/storage/formattable-device-form/Form.tsx:272
+#: src/components/storage/partition-form/Form.tsx:360
 #, fuzzy
 msgid "Device not found"
 msgstr "Geen apparaten gevonden"
 
 #. TRANSLATORS: body text on the device not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:277
-#: src/components/storage/partition-form/Form.tsx:366
+#: src/components/storage/formattable-device-form/Form.tsx:274
+#: src/components/storage/partition-form/Form.tsx:362
 #, fuzzy
 msgid "The device does not exist or is no longer available."
 msgstr ""
@@ -5973,9 +5973,9 @@ msgstr ""
 
 #. TRANSLATORS: link text on the device not found page.
 #. TRANSLATORS: link text on the volume group not found page.
-#: src/components/storage/formattable-device-form/Form.tsx:279
-#: src/components/storage/logical-volume-form/Form.tsx:355
-#: src/components/storage/partition-form/Form.tsx:368
+#: src/components/storage/formattable-device-form/Form.tsx:276
+#: src/components/storage/logical-volume-form/Form.tsx:351
+#: src/components/storage/partition-form/Form.tsx:364
 #, fuzzy
 msgid "Go to storage page"
 msgstr "Netwerk vergeten"
@@ -6214,14 +6214,14 @@ msgstr "logisch volume"
 msgid "Assign %s to this new logical volume instead"
 msgstr "logisch volume"
 
-#: src/components/storage/logical-volume-form/Form.tsx:244
+#: src/components/storage/logical-volume-form/Form.tsx:240
 #, fuzzy
 msgid "Logical volume could not be configured"
 msgstr "taal"
 
 #. TRANSLATORS: breadcrumb label for the logical volume create/edit form.
-#: src/components/storage/logical-volume-form/Form.tsx:341
-#: src/components/storage/logical-volume-form/Form.tsx:344
+#: src/components/storage/logical-volume-form/Form.tsx:337
+#: src/components/storage/logical-volume-form/Form.tsx:340
 #, fuzzy
 msgid "Configure logical volume"
 msgstr "logisch volume"
@@ -6314,19 +6314,19 @@ msgstr ""
 msgid "Assign %s to this new partition instead"
 msgstr "taal"
 
-#: src/components/storage/partition-form/Form.tsx:182
+#: src/components/storage/partition-form/Form.tsx:181
 #, fuzzy
 msgid "Invalid partition location"
 msgstr "Software %s"
 
-#: src/components/storage/partition-form/Form.tsx:240
+#: src/components/storage/partition-form/Form.tsx:236
 #, fuzzy
 msgid "Partition could not be configured"
 msgstr "Partitie informatie"
 
 #. TRANSLATORS: breadcrumb label for the partition create/edit form.
-#: src/components/storage/partition-form/Form.tsx:351
-#: src/components/storage/partition-form/Form.tsx:354
+#: src/components/storage/partition-form/Form.tsx:347
+#: src/components/storage/partition-form/Form.tsx:350
 #, fuzzy
 msgid "Configure partition"
 msgstr "Partitie informatie"
@@ -7219,7 +7219,7 @@ msgid "zFCP controllers"
 msgstr "Controllers"
 
 #. TRANSLATORS: error message when system settings update request fails
-#: src/components/system/system-form/Form.tsx:154
+#: src/components/system/system-form/Form.tsx:152
 #, fuzzy
 msgid "System settings could not be updated"
 msgstr ""
@@ -7478,24 +7478,24 @@ msgstr "Root publieke SSH sleutel"
 msgid "At least one SSH public key is required"
 msgstr "Een grootheids waarde is nodig"
 
-#: src/hooks/use-form-submit.tsx:30
+#: src/hooks/use-form-submit.tsx:31
 msgid "Unsaved changes"
 msgstr ""
 
-#: src/hooks/use-form-submit.tsx:31
+#: src/hooks/use-form-submit.tsx:32
 msgid "There are unsaved changes. If you leave now, your changes will be lost."
 msgstr ""
 
-#: src/hooks/use-form-submit.tsx:32
+#: src/hooks/use-form-submit.tsx:33
 msgid "Keep editing"
 msgstr ""
 
-#: src/hooks/use-form-submit.tsx:33
+#: src/hooks/use-form-submit.tsx:34
 #, fuzzy
 msgid "Discard changes"
 msgstr "Detecteer iSCSI doelen"
 
-#: src/hooks/use-form-submit.tsx:168
+#: src/hooks/use-form-submit.tsx:159
 msgid "Fix the errors below and try again"
 msgstr ""
 
