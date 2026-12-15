@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-15 18:14+0000\n"
+"PO-Revision-Date: 2026-12-15 19:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/uk/>\n"
@@ -489,9 +489,8 @@ msgstr "На пристрої не виявлено жодного вмісту.
 #.
 #. @return [String, nil] nil if there is a minimum size or there is any other reasons.
 #: service/lib/agama/storage/device_shrinking.rb:166
-#, fuzzy
 msgid "Shrinking is not supported by this device."
-msgstr "Цей пристрій не підтримує стискання"
+msgstr "Цей пристрій не підтримує стискання."
 
 #. Copy /etc/nvme/host* to keep NVMe working after installation, bsc#1238038
 #: service/lib/agama/storage/finisher.rb:130
