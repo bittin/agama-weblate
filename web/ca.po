@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 12:57+0000\n"
-"PO-Revision-Date: 2026-12-15 17:15+0000\n"
+"PO-Revision-Date: 2026-12-15 18:14+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
@@ -5598,199 +5598,189 @@ msgstr "Nova"
 #. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
 #: src/components/storage/entries-table/cells.tsx:69
 msgid "Nothing yet (skipped)"
-msgstr ""
+msgstr "Encara no s'hi fa res (s'omet)"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:75
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mounting it at %s"
-msgstr "Munta el disc %s"
+msgstr "Es munta a %s"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:77
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Formatting it for %s"
-msgstr "Formatatge de dispositius"
+msgstr "Es formata a %s"
 
 #: src/components/storage/entries-table/cells.tsx:86
 #: src/components/storage/entries-table/cells.tsx:185
-#, fuzzy
 msgid "Installing the system"
-msgstr "Instal·la el sistema nou"
+msgstr "S'instal·la el sistema"
 
 #: src/components/storage/entries-table/cells.tsx:89
 msgid "Setting up the system boot"
-msgstr ""
+msgstr "Es configura l'arrencada del sistema"
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
 #: src/components/storage/entries-table/cells.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Hosting the volume group %s"
 msgid_plural "Hosting the volume groups %s"
-msgstr[0] "Usa el grup de volums d'LVM %s"
-msgstr[1] "Usa el grup de volums d'LVM %s"
+msgstr[0] "S'allotja el grup de volums %s"
+msgstr[1] "S'allotgen els grups de volums %s"
 
 #: src/components/storage/entries-table/cells.tsx:103
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Hosting %d LVM volume group"
 msgid_plural "Hosting %d LVM volume groups"
-msgstr[0] "Afegeix un grup de volums d'LVM"
-msgstr[1] "Afegeix un grup de volums d'LVM"
+msgstr[0] "S'allotja %d grup de volums d'LVM"
+msgstr[1] "S'allotgen %d grups de volums d'LVM"
 
 #: src/components/storage/entries-table/cells.tsx:116
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s on an existing partition"
 msgid_plural "%s on existing partitions"
-msgstr[0] "S'usa una partició existent"
-msgstr[1] "S'usa una partició existent"
+msgstr[0] "%s en una partició existent"
+msgstr[1] "%s en particions existents"
 
 #: src/components/storage/entries-table/cells.tsx:123
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing partition"
 msgid_plural "%d existing partitions"
-msgstr[0] "Encongeix les particions existents"
-msgstr[1] "Encongeix les particions existents"
+msgstr[0] "%d partició existent"
+msgstr[1] "%d particions existents"
 
 #: src/components/storage/entries-table/cells.tsx:137
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as an additional partition"
 msgid_plural "%s as additional partitions"
-msgstr[0] "Usa el disc %s per a les particions addicionals"
-msgstr[1] "Usa el disc %s per a les particions addicionals"
+msgstr[0] "%s com a partició addicional"
+msgstr[1] "%s com a particions addicionals"
 
 #: src/components/storage/entries-table/cells.tsx:144
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d additional partition"
 msgid_plural "%d additional partitions"
-msgstr[0] "S'usa %d patró addicional"
-msgstr[1] "S'usen %d patrons addicionals"
+msgstr[0] "%d partició addicional"
+msgstr[1] "%d particions addicionals"
 
 #: src/components/storage/entries-table/cells.tsx:153
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as a new partition"
 msgid_plural "%s as new partitions"
-msgstr[0] "Com a partició nova a %s"
-msgstr[1] "Com a partició nova a %s"
+msgstr[0] "%s com a partició nova"
+msgstr[1] "%s com a particions noves"
 
 #: src/components/storage/entries-table/cells.tsx:160
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d new partition"
 msgid_plural "%d new partitions"
-msgstr[0] "Partició nova"
-msgstr[1] "Partició nova"
+msgstr[0] "%d partició nova"
+msgstr[1] "%d particions noves"
 
 #: src/components/storage/entries-table/cells.tsx:177
-#, fuzzy
 msgid "Nothing yet"
-msgstr "Encara no s'ha configurat"
+msgstr "Encara no s'hi fa res"
 
 #: src/components/storage/entries-table/cells.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s on an existing logical volume"
 msgid_plural "%s on existing logical volumes"
-msgstr[0] "S'usa un volum lògic existent"
-msgstr[1] "S'usa un volum lògic existent"
+msgstr[0] "%s en un volum lògic existent"
+msgstr[1] "%s en volums lògics existents"
 
 #: src/components/storage/entries-table/cells.tsx:204
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing logical volume"
 msgid_plural "%d existing logical volumes"
-msgstr[0] "Encongeix els volums lògics existents"
-msgstr[1] "Encongeix els volums lògics existents"
+msgstr[0] "%d volum lògic existent"
+msgstr[1] "%d volums lògics existents"
 
 #: src/components/storage/entries-table/cells.tsx:216
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as a new logical volume"
 msgid_plural "%s as new logical volumes"
-msgstr[0] "Com a volum lògic nou a %s"
-msgstr[1] "Com a volum lògic nou a %s"
+msgstr[0] "%s com a volum lògic nou"
+msgstr[1] "%s com a volums lògics nous"
 
 #: src/components/storage/entries-table/cells.tsx:226
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d new logical volume"
 msgid_plural "%d new logical volumes"
-msgstr[0] "Volum lògic nou"
-msgstr[1] "Volum lògic nou"
+msgstr[0] "%d volum lògic nou"
+msgstr[1] "%d volums lògics nous"
 
 #: src/components/storage/entries-table/cells.tsx:264
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing logical volume will be formatted"
 msgid_plural "%d existing logical volumes will be formatted"
-msgstr[0] "S'usarà un volum lògic existent per a %s"
-msgstr[1] "S'usaran els volums lògics existents per a %s"
+msgstr[0] "Es formatarà %d volum lògic existent"
+msgstr[1] "Es formataran %d volums lògics existents"
 
 #: src/components/storage/entries-table/cells.tsx:272
-#, fuzzy
 msgid "An existing logical volume may be shrunk"
-msgstr "Es poden encongir alguns volums lògics existents"
+msgstr "Es pot reduir un volum lògic existent"
 
 #: src/components/storage/entries-table/cells.tsx:276
 msgid "Some existing logical volumes may be shrunk"
 msgstr "Es poden encongir alguns volums lògics existents"
 
 #: src/components/storage/entries-table/cells.tsx:280
-#, fuzzy
 msgid "All volume group content will be deleted"
-msgstr "Se'n suprimirà tot el contingut"
+msgstr "Se suprimirà tot el contingut del grup de volums"
 
 #: src/components/storage/entries-table/cells.tsx:285
-#, fuzzy
 msgid "The current data and logical volumes will be kept"
-msgstr "Es mantindran els volums lògics actuals"
+msgstr "Es conservaran els volums lògics i les dades actuals"
 
 #: src/components/storage/entries-table/cells.tsx:290
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d logical volume will be deleted"
 msgid_plural "%d logical volumes will be deleted"
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "Se suprimirà %d volum lògic"
+msgstr[1] "Se suprimiran %d volums lògics"
 
 #: src/components/storage/entries-table/cells.tsx:333
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition will be formatted"
 msgid_plural "%d partitions will be formatted"
-msgstr[0] "Se suprimirà una partició"
-msgstr[1] "Se suprimirà una partició"
+msgstr[0] "Se suprimirà %d partició"
+msgstr[1] "Se suprimiran %d particions"
 
 #: src/components/storage/entries-table/cells.tsx:342
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition may be shrunk"
 msgid_plural "Up to %d partitions may be shrunk"
-msgstr[0] "Una partició es pot encongir"
-msgstr[1] "Una partició es pot encongir"
+msgstr[0] "%d partició es pot encongir"
+msgstr[1] "Es poden encongir fins a %d particions"
 
 #: src/components/storage/entries-table/cells.tsx:351
-#, fuzzy
 msgid "All data will be deleted"
-msgstr "Se'n suprimirà tot el contingut"
+msgstr "Se suprimiran totes les dades"
 
 #: src/components/storage/entries-table/cells.tsx:356
-#, fuzzy
 msgid "The current data and partitions will be kept"
-msgstr "Es conservaran les particions actuals"
+msgstr "Es conservaran les dades i particions actuals"
 
 #: src/components/storage/entries-table/cells.tsx:361
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition will be deleted"
 msgid_plural "%d partitions will be deleted"
-msgstr[0] "Se suprimirà una partició"
-msgstr[1] "Se suprimirà una partició"
+msgstr[0] "%d partició se suprimirà"
+msgstr[1] "Se suprimiran %d particions"
 
 #. TRANSLATORS: read by screen readers for a device with nothing planned yet
 #: src/components/storage/entries-table/cells.tsx:394
-#, fuzzy
 msgid "No actions planned yet."
-msgstr "No té compatibilitat prevista."
+msgstr "Encara no hi ha accions previstes."
 
 #. TRANSLATORS: read by screen readers for a device holding nothing yet
 #: src/components/storage/entries-table/cells.tsx:406
-#, fuzzy
 msgid "No existing data"
-msgstr "un disc existent"
+msgstr "No hi ha dades"
 
 #. TRANSLATORS: column with what the new system uses each device for
 #: src/components/storage/entries-table/columns.ts:35
-#, fuzzy
 msgid "Used for"
 msgstr "Usat per"
 
@@ -5803,13 +5793,13 @@ msgstr "Accions"
 #: src/components/storage/formattable-device-form/Form.tsx:64
 #, javascript-format
 msgid "Assign %1$s to the RAID %2$s instead"
-msgstr ""
+msgstr "Assigna %1$s a la RAID %2$s en lloc d'aquí"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sdb").
 #: src/components/storage/formattable-device-form/Form.tsx:70
 #, javascript-format
 msgid "Assign %1$s to the disk %2$s instead"
-msgstr ""
+msgstr "Assigna %1$s al disc %2$s en lloc d'aquí"
 
 #: src/components/storage/formattable-device-form/Form.tsx:140
 msgid "Invalid device location"
@@ -6055,16 +6045,16 @@ msgstr ""
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
 #: src/components/storage/logical-volume-form/Form.tsx:82
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %1$s to the logical volume %2$s instead"
-msgstr "Modifiqueu la manera com s'usa el volum lògic"
+msgstr "Assigna %1$s al volum lògic %2$s en lloc d'aquí"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the logical volume
 #. being configured apart from what the mount point is assigned to now.
 #: src/components/storage/logical-volume-form/Form.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new logical volume instead"
-msgstr "Com a volum lògic nou a %s"
+msgstr "Assigna %s a aquest volum lògic nou en lloc d'aquí"
 
 #: src/components/storage/logical-volume-form/Form.tsx:240
 msgid "Logical volume could not be configured"
@@ -6147,14 +6137,14 @@ msgstr "Ha de ser superior a la mida mínima."
 #: src/components/storage/partition-form/Form.tsx:76
 #, javascript-format
 msgid "Assign %1$s to %2$s instead"
-msgstr ""
+msgstr "Assigna %1$s a %2$s en lloc d'aquí"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the partition being
 #. configured apart from the one the mount point is assigned to now.
 #: src/components/storage/partition-form/Form.tsx:83
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new partition instead"
-msgstr "Com a partició nova a %s"
+msgstr "Assigna %s a aquesta partició nova en lloc d'aquí"
 
 #: src/components/storage/partition-form/Form.tsx:181
 msgid "Invalid partition location"
@@ -6425,28 +6415,28 @@ msgstr "No formatis %s i conserva'n les dades"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
 #: src/components/storage/shared/form/mount-point-holder.ts:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new partition on %2$s"
-msgstr "%1$s es crearà com a partició a %2$s"
+msgstr "%1$s ja s'assignat a una partició nova a %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
 #: src/components/storage/shared/form/mount-point-holder.ts:79
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to %2$s"
-msgstr "%s ja s'ha seleccionat."
+msgstr "%1$s ja s'ha assignat a %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new logical volume in %2$s"
-msgstr "Crea un volum lògic nou a %s"
+msgstr "%1$s ja s'ha assignat a un volum lògic nou a %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:94
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
-msgstr "Segons el que requereixen els volums lògics"
+msgstr "%1$s ja s'ha assignat al volum lògic %2$s a %3$s"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -6458,9 +6448,8 @@ msgstr "Seleccioneu o introduïu un punt de muntatge vàlid"
 
 #. TRANSLATORS: said of a mount point.
 #: src/components/storage/shared/form/validation-helpers.ts:78
-#, fuzzy
 msgid "Already assigned to another device"
-msgstr "Ja s'usen tots els dispositius disponibles"
+msgstr "Ja s'ha assignat a un altre dispositiu"
 
 #: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
@@ -6511,19 +6500,17 @@ msgstr "També s'adaptaran les particions necessàries per a l'arrencada"
 
 #. TRANSLATORS: %s is a formatted mount point like '"/home"'
 #: src/components/storage/shared/use-retarget.tsx:138
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose a different device to format as %s"
-msgstr "Canvieu el dispositiu per formatar com a %s"
+msgstr "Trieu un dispositiu diferent per formatar com a %s"
 
 #: src/components/storage/shared/use-retarget.tsx:147
-#, fuzzy
 msgid "Choose a different device to configure"
-msgstr "Canvieu el dispositiu per configurar"
+msgstr "Trieu un dispositiu diferent per configurar-lo"
 
 #: src/components/storage/shared/use-retarget.tsx:151
-#, fuzzy
 msgid "Choose a different device to install the system"
-msgstr "Canvieu el dispositiu per instal·lar-hi el sistema"
+msgstr "Trieu un dispositiu diferent per instal·lar-hi el sistema"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"'
 #: src/components/storage/shared/use-retarget.tsx:156
