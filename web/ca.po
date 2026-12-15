@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 20:07+0000\n"
-"PO-Revision-Date: 2026-12-14 12:14+0000\n"
+"PO-Revision-Date: 2026-12-15 10:14+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ca/>\n"
@@ -4853,61 +4853,61 @@ msgstr[1] "[%1$d volums lògics]: se suprimiran tots."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:113
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be deleted."
 msgid_plural "[%1$d partitions]: all will be deleted."
-msgstr[0] "Se suprimirà una partició"
-msgstr[1] "Se suprimirà una partició"
+msgstr[0] "[%1$d partició]: se suprimirà."
+msgstr[1] "[%1$d particions]: se suprimiran."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:125
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted."
 msgid_plural "[%1$d logical volumes]: %2$d will be deleted."
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "[%1$d volum lògic]: se suprimirà %2$d."
+msgstr[1] "[%1$d volums lògics]: se'n suprimiran %2$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:131
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be deleted."
 msgid_plural "[%1$d partitions]: %2$d will be deleted."
-msgstr[0] "Se suprimirà una partició"
-msgstr[1] "Se suprimirà una partició"
+msgstr[0] "[%1$d partició]: se'n suprimirà %2$d."
+msgstr[1] "[%1$d particions]: se'n suprimiran %2$d."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:145
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be formatted."
 msgid_plural "[%1$d logical volumes]: all will be formatted."
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "[%1$d volum lògic]: es formatarà."
+msgstr[1] "[%1$d volums lògics]: es formataran tots."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:151
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be formatted."
 msgid_plural "[%1$d partitions]: all will be formatted."
-msgstr[0] "Se suprimirà una partició"
-msgstr[1] "Se suprimirà una partició"
+msgstr[0] "[Partició %1$d]: es formatarà."
+msgstr[1] "[%1$d particions]: es formataran totes."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:164
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted."
 msgid_plural "[%1$d logical volumes]: %2$d will be formatted."
-msgstr[0] "Se suprimirà un volum lògic"
-msgstr[1] "Se suprimirà un volum lògic"
+msgstr[0] "[%1$d volum lògic]: se'n formatarà %2$d."
+msgstr[1] "[%1$d volums lògics]: se'n formataran %2$d."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:171
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be formatted."
 msgid_plural "[%1$d partitions]: %2$d will be formatted."
-msgstr[0] "Se suprimirà una partició"
-msgstr[1] "Se suprimirà una partició"
+msgstr[0] "[%1$d partició]: se'n formatarà %2$d."
+msgstr[1] "[%1$d particions]: se'n formataran %2$d."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:185
