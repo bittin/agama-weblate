@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 12:57+0000\n"
-"PO-Revision-Date: 2026-12-11 21:09+0000\n"
-"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
+"PO-Revision-Date: 2026-12-15 19:14+0000\n"
+"Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
 "Language: uk\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -3675,11 +3675,8 @@ msgstr ""
 "LVM."
 
 #: src/components/storage/DeviceSelectorModal.tsx:435
-#, fuzzy
 msgid "Use the tabs to browse the available devices."
-msgstr ""
-"Використовуйте вкладки для перегляду дисків, пристроїв RAID та груп томів "
-"LVM."
+msgstr "Скористайтеся вкладками, щоб переглянути доступні пристрої."
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 #: src/components/storage/device-details/CurrentContentSection.tsx:546
@@ -3749,34 +3746,28 @@ msgid "Current content"
 msgstr "Поточний вміст"
 
 #: src/components/storage/FixableConfigInfo.tsx:32
-#, fuzzy
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
-msgstr[0] "Конфігурація повинна бути адаптована для вирішення такої проблеми:"
-msgstr[1] ""
-"Конфігурація повинна бути адаптована для вирішення наступних проблем:"
-msgstr[2] ""
-"Конфігурація повинна бути адаптована для вирішення наступних проблем:"
+msgstr[0] "Конфігурація повинна бути адаптована для вирішення такої проблеми."
+msgstr[1] "Конфігурація повинна бути адаптована для вирішення наступних проблем."
+msgstr[2] "Конфігурація повинна бути адаптована для вирішення наступних проблем."
 
 #: src/components/storage/FixableConfigInfo.tsx:55
-#, fuzzy
 msgid "The configuration is not valid to install the system"
-msgstr "Змініть пристрій для встановлення системи"
+msgstr "Ця конфігурація не відповідає вимогам для встановлення системи"
 
 #. TRANSLATORS: opens a dialog listing the problems of the storage
 #. settings. Keep the ellipsis: it says the button opens a dialog.
 #: src/components/storage/FixableConfigInfo.tsx:69
-#, fuzzy
 msgid "Show issues…"
-msgstr "Показати менше"
+msgstr "Показати проблеми…"
 
 #. TRANSLATORS: title of the popup listing the problems of the storage
 #. settings.
 #: src/components/storage/FixableConfigInfo.tsx:72
-#, fuzzy
 msgid "Invalid storage configuration"
-msgstr "Використання розширеної конфігурації сховища"
+msgstr "Неправильна конфігурація сховища"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -3929,26 +3920,26 @@ msgstr[2] "Показати %d дій підтому"
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:73
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of the partition for %s is "
 "influenced by the usage of Btrfs snapshots and the amount of RAM in the "
 "system."
 msgstr ""
-"Може динамічно регулюватися з урахуванням обсягу оперативної пам’яті в "
-"системі, використання знімків Btrfs та наявності окремих файлових систем для "
-"%s."
+"Майте на увазі, що на автоматично розраховані розміри розділу для %s "
+"впливають використання знімків Btrfs та обсяг оперативної пам’яті в системі."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system and, in the case of %s, by the "
 "usage of Btrfs snapshots."
 msgstr ""
-"Може динамічно регулюватися залежно від обсягу оперативної пам’яті в системі "
-"та використання знімків Btrfs."
+"Майте на увазі, що на розміри деяких розділів, які розраховуються "
+"автоматично, впливає обсяг оперативної пам’яті в системі, а у випадку з %s — "
+"використання знімків Btrfs."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:101
@@ -3957,6 +3948,8 @@ msgid ""
 "Bear in mind that using Btrfs snapshots results in a bigger auto-calculated "
 "size of the partition for %s."
 msgstr ""
+"Майте на увазі, що використання знімків Btrfs призводить до збільшення "
+"автоматично розрахованого розміру розділу для %s."
 
 #. TRANSLATORS: %s is a mount point like "/home"
 #: src/components/storage/ProposalFailedInfo.tsx:115
@@ -3965,138 +3958,149 @@ msgid ""
 "Bear in mind the automatically calculated sizes of the partition for '%s' is "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"Майте на увазі, що на автоматично розраховані розміри розділу для «%s» "
+"впливає обсяг оперативної пам’яті в системі"
 
 #: src/components/storage/ProposalFailedInfo.tsx:120
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"Майте на увазі, що на розміри деяких розділів, які розраховуються "
+"автоматично, впливає обсяг оперативної пам’яті в системі"
 
 #: src/components/storage/ProposalFailedInfo.tsx:143
 msgid ""
 "Trying to find more space by configuring more partitions to be deleted or "
 "shrunk."
 msgstr ""
+"Намагаємося звільнити більше місця, налаштувавши видалення або зменшення "
+"розміру додаткових розділів."
 
 #: src/components/storage/ProposalFailedInfo.tsx:148
 msgid ""
 "Installing into another disk or distributing the partitions over several "
 "disks."
-msgstr ""
+msgstr "Встановлення на інший диск або розподіл розділів між кількома дисками."
 
 #: src/components/storage/ProposalFailedInfo.tsx:152
 msgid "Changing the way the partitions are distributed on the different disks."
-msgstr ""
+msgstr "Зміна способу розподілу розділів між різними дисками."
 
 #: src/components/storage/ProposalFailedInfo.tsx:156
 msgid "Changing the partitions or adjusting its size limits."
-msgstr ""
+msgstr "Зміна розділів або коригування їхніх розмірних обмежень."
 
 #: src/components/storage/ProposalFailedInfo.tsx:161
 msgid "Consider adjusting one or several of the following aspects."
-msgstr ""
+msgstr "Рекомендуємо скоригувати один або кілька з наведених нижче аспектів."
 
 #: src/components/storage/ProposalFailedInfo.tsx:172
 msgid "Change the partitions or adjust its size limits."
-msgstr ""
+msgstr "Змінити розділи або налаштувати їхні розміри."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
-msgstr "Неможливо виділити простір для завантажувального розділу і для %s."
+msgstr ""
+"Застосування конфігурації передбачає виділення розділу для завантаження, а "
+"також %s."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Applying the configuration implies allocating %s."
-msgstr "Ця конфігурація доступна лише для читання."
+msgstr "Застосування цієї конфігурації передбачає виділення %s."
 
 #. TRANSLATORS: shown when no storage layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:214
-#, fuzzy
 msgid "The configuration cannot be applied"
-msgstr "Конфігурація моментальних знімків"
+msgstr "Неможливо застосувати цю конфігурацію"
 
 #. TRANSLATORS: opens a dialog explaining why no layout can be calculated. Keep the ellipsis:
 #. it signals a dialog.
 #: src/components/storage/ProposalFailedInfo.tsx:234
-#, fuzzy
 msgid "Show details…"
-msgstr "Подробиці прив'язки"
+msgstr "Показати деталі…"
 
 #. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
 #: src/components/storage/ProposalFailedInfo.tsx:236
 msgid "Show details about the failed storage calculation."
 msgstr ""
+"Показати детальну інформацію про помилку під час розрахунку обсягу сховища."
 
 #. TRANSLATORS: title of the dialog explaining why no layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:238
-#, fuzzy
 msgid "Failed to plan storage changes"
-msgstr "Не вдалося розрахувати схему зберігання"
+msgstr "Не вдалося запланувати зміни у системі зберігання даних"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:38
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %d destructive action"
 msgid_plural "Includes %d destructive actions"
-msgstr[0] "Запланована %d руйнівна дія"
-msgstr[1] "Заплановано %d руйнівні дії"
-msgstr[2] "Заплановано %d руйнівних дій"
+msgstr[0] "Містить %d руйнівну дію"
+msgstr[1] "Містить %d руйнівні дії"
+msgstr[2] "Містить %d руйнівних дій"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:45
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "Планується %d руйнівна дія, що вплине на %s"
-msgstr[1] "Планується %d руйнівні дії, що вплине на %s"
-msgstr[2] "Планується %d руйнівних дій, що вплине на %s"
+msgstr[0] "Містить %1$d руйнівну дію, що вплине на %2$s."
+msgstr[1] "Містить %1$d руйнівні дії, що вплине принаймні на %2$s."
+msgstr[2] "Містить %1$d руйнівних дій, що вплине принаймні на %2$s."
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "Планується %d руйнівна дія, що вплине на %s"
-msgstr[1] "Планується %d руйнівні дії, що вплине на %s"
-msgstr[2] "Планується %d руйнівних дій, що вплине на %s"
+msgstr[0] "Включає неруйнівне зменшення %1$d розділу, що впливає на %2$s."
+msgstr[1] "Включає неруйнівне зменшення %1$d розділів, що впливають на %2$s."
+msgstr[2] "Включає неруйнівне зменшення %1$d розділів, що впливають на %2$s."
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d partition."
 msgid_plural "Includes a non-destructive reduction of %d partitions."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Включає неруйнівне зменшення розміру %d розділу."
+msgstr[1] "Включає неруйнівне зменшення розміру %d розділів."
+msgstr[2] "Включає неруйнівне зменшення розміру %d розділів."
 
 #. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
 #. the operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Includes a non-destructive reduction of %1$d logical volume affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "Планується %d руйнівна дія, що вплине на %s"
-msgstr[1] "Планується %d руйнівні дії, що вплине на %s"
-msgstr[2] "Планується %d руйнівних дій, що вплине на %s"
+msgstr[0] ""
+"Включає неруйнівне зменшення розміру %1$d логічного тому, що впливає на %2$s."
+msgstr[1] ""
+"Включає неруйнівне зменшення розмірів %1$d логічних томів, що впливають на "
+"%2$s."
+msgstr[2] ""
+"Включає неруйнівне зменшення розмірів %1$d логічних томів, що впливають на "
+"%2$s."
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d logical volume."
 msgid_plural "Includes a non-destructive reduction of %d logical volumes."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Включає неруйнівне зменшення розміру %d логічного тому."
+msgstr[1] "Включає неруйнівне зменшення розмірів %d логічних томів."
+msgstr[2] "Включає неруйнівне зменшення розмірів %d логічних томів."
 
 #. TRANSLATORS: %1$d is the number of partitions and logical volumes being made smaller,
 #. counted together, %2$s a list of the operating systems installed on them.
@@ -4109,8 +4113,14 @@ msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions and logical volumes "
 "affecting at least %2$s."
 msgstr[0] ""
+"Включає неруйнівне зменшення %1$d розділу та логічного тому, що впливає на "
+"%2$s."
 msgstr[1] ""
+"Включає неруйнівне зменшення %1$d розділів та логічних томів, що впливають "
+"на %2$s."
 msgstr[2] ""
+"Включає неруйнівне зменшення %1$d розділів та логічних томів, що впливають "
+"на %2$s."
 
 #. TRANSLATORS: %d is the number of partitions and logical volumes being made smaller,
 #. counted together.
@@ -4120,26 +4130,25 @@ msgid ""
 "Includes a non-destructive reduction of %d partition and logical volume."
 msgid_plural ""
 "Includes a non-destructive reduction of %d partitions and logical volumes."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Включає неруйнівне зменшення %d розділу та логічного тому."
+msgstr[1] "Включає неруйнівне зменшення %d розділів та логічних томів."
+msgstr[2] "Включає неруйнівне зменшення %d розділів та логічних томів."
 
 #. TRANSLATORS: a device the installer creates
 #: src/components/storage/ProposalResultTable.tsx:73
 msgid "Newly created"
-msgstr ""
+msgstr "Щойно створено"
 
 #. TRANSLATORS: an existing device the installer formats, losing its data
 #: src/components/storage/ProposalResultTable.tsx:77
-#, fuzzy
 msgid "Reformatted"
-msgstr "Відформатовано"
+msgstr "Переформатовано"
 
 #. TRANSLATORS: %s is the current size of a device, such as "3.00 GiB"
 #: src/components/storage/ProposalResultTable.tsx:118
 #, javascript-format
 msgid "Shrunk from %s"
-msgstr ""
+msgstr "Зменшено з %s"
 
 #: src/components/storage/ProposalResultTable.tsx:145
 #: src/components/storage/shared/form/MountPointField.tsx:98
@@ -4380,20 +4389,20 @@ msgid ""
 "To boot the system, some existing partition may be used if possible and "
 "additional new partitions may be created."
 msgstr ""
+"Для завантаження системи, якщо це можливо, можна використати один із наявних "
+"розділів, а також створити додаткові нові розділи."
 
 #: src/components/storage/device-details/BootStatement.tsx:52
-#, fuzzy
 msgid "Additional partitions to boot the system may be created if needed."
-msgstr "При необхідності будуть створені розділи для розміщення «system»."
+msgstr "За потреби можна створити додаткові розділи для завантаження системи."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:161
-#, fuzzy
 msgid "Modify how the logical volume is used"
-msgstr "Додати або скористатись логічним томом"
+msgstr "Змінити спосіб використання логічного тому"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:162
 msgid "Modify how the partition is used"
-msgstr ""
+msgstr "Змінити спосіб використання розділу"
 
 #. TRANSLATORS: verb
 #. TRANSLATORS: changes which disks a volume group is built on and
