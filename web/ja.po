@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 12:57+0000\n"
-"PO-Revision-Date: 2026-12-15 09:14+0000\n"
+"PO-Revision-Date: 2026-12-16 01:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -3931,20 +3931,20 @@ msgid ""
 "Trying to find more space by configuring more partitions to be deleted or "
 "shrunk."
 msgstr ""
-"より多くの領域を確保するため、さらにパーティションを削除もしくは縮小してくだ"
-"さい。"
+"より多くの領域を確保するため、さらに多くのパーティションを削除もしくは縮小し"
+"てください。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:148
 msgid ""
 "Installing into another disk or distributing the partitions over several "
 "disks."
 msgstr ""
-"別のディスクへのインストール、もしくは複数のディスクにまたがってパーティショ"
-"ンを配置するようにしてください。"
+"別のディスクを選択するか、もしくは複数のディスクにまたがってパーティションを"
+"配置してインストールしてください。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:152
 msgid "Changing the way the partitions are distributed on the different disks."
-msgstr "複数のディスクにパーティションを分散する方式を変更してください。"
+msgstr "複数のディスクにパーティションを分散する際、その方式を変更してください。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:156
 msgid "Changing the partitions or adjusting its size limits."
@@ -3952,8 +3952,7 @@ msgstr "パーティションもしくはそのサイズ制限を変更してく
 
 #: src/components/storage/ProposalFailedInfo.tsx:161
 msgid "Consider adjusting one or several of the following aspects."
-msgstr ""
-"以下の要素のうち、 1 つもしくは複数に対して変更することをお考えください。"
+msgstr "下記のいずれか (複数でもかまいません) を検討してください。"
 
 #: src/components/storage/ProposalFailedInfo.tsx:172
 msgid "Change the partitions or adjust its size limits."
