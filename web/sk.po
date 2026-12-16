@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 12:57+0000\n"
-"PO-Revision-Date: 2026-12-14 17:14+0000\n"
+"PO-Revision-Date: 2026-12-16 17:20+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
-"Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/sk/"
-">\n"
+"Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
+"sk/>\n"
 "Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1470,7 +1470,7 @@ msgstr "Rozhranie"
 
 #: src/components/network/ConnectionDetails.tsx:333
 msgid "MAC address"
-msgstr ""
+msgstr "MAC adresa"
 
 #: src/components/network/ConnectionDetails.tsx:371
 msgid "Connected device"
@@ -1502,7 +1502,7 @@ msgstr "Väzba"
 
 #: src/components/network/ConnectionDetails.tsx:427
 msgid "Controller"
-msgstr ""
+msgstr "Ovládač"
 
 #. TRANSLATORS: label for NTP mode selector
 #. TRANSLATORS: label for hostname mode selector
@@ -1541,7 +1541,7 @@ msgstr "Prejsť na stránku siete"
 
 #: src/components/network/ConnectionsTable.tsx:111
 msgid "(bound by name)"
-msgstr ""
+msgstr "(viazané podľa názvu)"
 
 #: src/components/network/ConnectionsTable.tsx:112
 msgid "(bound by MAC)"
@@ -3092,11 +3092,10 @@ msgstr ""
 #. TRANSLATORS: error message, user entered a wrong password
 #: src/components/questions/LuksActivationQuestion.tsx:39
 msgid "The encryption password did not work"
-msgstr ""
+msgstr "Šifrovacie heslo nefungovalo"
 
 #. TRANSLATORS: field label
 #: src/components/questions/LuksActivationQuestion.tsx:75
-#, fuzzy
 msgid "Encryption password"
 msgstr "Šifrovacie heslo"
 
@@ -3106,12 +3105,16 @@ msgid ""
 "Installing a broken package affects system stability and is a big security "
 "risk!"
 msgstr ""
+"Inštalácia poškodeného balíka ovplyvňuje stabilitu systému a je veľkým "
+"bezpečnostným rizikom!"
 
 #: src/components/questions/PackageErrorQuestion.tsx:49
 msgid ""
 "Continuing without installing the package can result in a broken system. In "
 "some cases the system might not even boot."
 msgstr ""
+"Pokračovanie bez inštalácie balíka môže viesť k poškodeniu systému. V "
+"niektorých prípadoch sa systém nemusí ani spustiť."
 
 #: src/components/questions/QuestionWithPassword.tsx:52
 #, fuzzy
@@ -3120,7 +3123,7 @@ msgstr "Heslo"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:77
 msgid "Issuer"
-msgstr ""
+msgstr "Vydavateľ"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:79
 #, fuzzy
@@ -6585,9 +6588,8 @@ msgstr ""
 
 #. TRANSLATORS: the installation is not encrypted. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:102
-#, fuzzy
 msgid "Encryption: [disabled]"
-msgstr "Šifrovacie heslo"
+msgstr "Šifrovanie: [zakázané]"
 
 #. TRANSLATORS: the installation is encrypted, however it is unlocked. Text in square brackets
 #. is shown in bold.
