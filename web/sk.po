@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 12:57+0000\n"
-"PO-Revision-Date: 2026-12-16 17:20+0000\n"
+"PO-Revision-Date: 2026-12-16 18:14+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sk/>\n"
@@ -6594,9 +6594,8 @@ msgstr "Šifrovanie: [zakázané]"
 #. TRANSLATORS: the installation is encrypted, however it is unlocked. Text in square brackets
 #. is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:108
-#, fuzzy
 msgid "Encryption: [enabled]"
-msgstr "Šifrovacie heslo"
+msgstr "Šifrovanie: [povolené]"
 
 #: src/components/storage/storage-page/TopLine.tsx:139
 msgid "Configure which storage devices will be used to install and how"
