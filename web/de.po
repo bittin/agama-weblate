@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 12:57+0000\n"
-"PO-Revision-Date: 2026-12-16 22:14+0000\n"
+"PO-Revision-Date: 2026-12-16 23:14+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-web/"
 "de/>\n"
@@ -4447,12 +4447,12 @@ msgstr ""
 #: src/components/storage/device-details/CurrentContentSection.tsx:264
 #, javascript-format
 msgid "Up to %s may be freed"
-msgstr ""
+msgstr "Bis zu %s können freigegeben werden"
 
 #. TRANSLATORS: said of a partition whose content is not recognized.
 #: src/components/storage/device-details/CurrentContentSection.tsx:323
 msgid "unrecognized"
-msgstr ""
+msgstr "nicht erkannt"
 
 #. TRANSLATORS: marks a partition whose content is encrypted.
 #: src/components/storage/device-details/CurrentContentSection.tsx:334
@@ -4527,7 +4527,7 @@ msgstr "Der gesamte Inhalt wird gelöscht"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:572
 msgid "Use if needed"
-msgstr ""
+msgstr "Bei Bedarf verwenden"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:74
 #, fuzzy
@@ -4565,7 +4565,7 @@ msgstr "Wählen Sie eine Volume-Gruppe aus, um logische Volumes zu definieren"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
-msgstr ""
+msgstr "Eigenschaften"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:124
 msgid ""
@@ -4611,6 +4611,8 @@ msgstr "Belegung"
 #, javascript-format
 msgid "%s file system: [it will be deleted and its data lost]."
 msgstr ""
+"%s-Dateisystem: [Es wird gelöscht und die darin enthaltenen Daten gehen "
+"verloren]."
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
@@ -4641,6 +4643,8 @@ msgstr "Name für die Volume-Gruppe eingeben."
 #, javascript-format
 msgid "Part of a RAID: [the whole RAID %s will be deleted and its data lost]."
 msgstr ""
+"Teil eines RAID: [Das gesamte RAID %s wird gelöscht und die darin "
+"enthaltenen Daten gehen verloren]."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0".
 #: src/components/storage/device-details/ExistingContent.tsx:126
@@ -4819,7 +4823,7 @@ msgstr "Partitionen nicht verändern"
 #. logical volumes (must fit both nouns).
 #: src/components/storage/device-details/SpaceDecision.tsx:64
 msgid "Their data will be lost and their space will be freed."
-msgstr ""
+msgstr "Deren Daten gehen verloren und der Speicherplatz wird freigegeben."
 
 #. TRANSLATORS: description of "Shrink volume groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:68
@@ -4845,6 +4849,7 @@ msgstr ""
 #: src/components/storage/device-details/SpaceDecision.tsx:76
 msgid "Only the currently available space will be used for new partitions."
 msgstr ""
+"Für neue Partitionen wird nur der derzeit verfügbare Speicherplatz verwendet."
 
 #: src/components/storage/device-details/SpaceDecision.tsx:113
 #, fuzzy
@@ -5405,7 +5410,7 @@ msgstr ""
 #. TRANSLATORS: error shown under the encryption password field
 #: src/components/storage/encryption-form/validations.ts:50
 msgid "Must not be empty."
-msgstr ""
+msgstr "Darf nicht leer sein."
 
 #. TRANSLATORS: error shown under the encryption password confirmation field
 #: src/components/storage/encryption-form/validations.ts:55
@@ -5524,7 +5529,7 @@ msgstr "\"%s\" (aktuell) verwenden"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
 msgid "Remove all data"
-msgstr ""
+msgstr "Alle Daten entfernen"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:43
 #, fuzzy
@@ -5632,7 +5637,7 @@ msgstr "Neu"
 #. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
 #: src/components/storage/entries-table/cells.tsx:69
 msgid "Nothing yet (skipped)"
-msgstr ""
+msgstr "Noch nichts (übersprungen)"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:75
@@ -6595,13 +6600,13 @@ msgstr ""
 #. the ellipsis: it says the button opens a dialog.
 #: src/components/storage/storage-page/Consequences.tsx:71
 msgid "Preview result…"
-msgstr ""
+msgstr "Vorschau des Ergebnisses…"
 
 #. TRANSLATORS: read by screen readers after "Preview result…" when the planned
 #. changes differ from the last reviewed ones
 #: src/components/storage/storage-page/Consequences.tsx:78
 msgid " (updated)"
-msgstr ""
+msgstr " (aktualisiert)"
 
 #. TRANSLATORS: "Planned" since nothing is applied until the installation starts
 #. TRANSLATORS: title of the popup with the layout the disks will have and the actions
@@ -6666,7 +6671,7 @@ msgstr "DASD-Geräte verwalten"
 #. TRANSLATORS: names the tabs with the planned actions and the final layout
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:52
 msgid "What will happen"
-msgstr ""
+msgstr "Was passieren wird"
 
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:64
 msgid "Final layout"
@@ -6783,7 +6788,7 @@ msgstr ""
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:49
 msgid "Preview result"
-msgstr ""
+msgstr "Vorschau des Ergebnisses"
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:89
 #, fuzzy
@@ -6893,7 +6898,7 @@ msgstr "Boot-Partition auswählen"
 
 #: src/components/storage/utils.ts:339
 msgid "RAID member"
-msgstr ""
+msgstr "RAID-Mitglied"
 
 #: src/components/storage/utils.ts:341
 #, fuzzy
