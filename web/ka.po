@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 12:57+0000\n"
-"PO-Revision-Date: 2026-12-13 04:14+0000\n"
+"PO-Revision-Date: 2026-12-17 05:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ka/>\n"
@@ -5865,16 +5865,16 @@ msgstr ""
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
 #: src/components/storage/logical-volume-form/Form.tsx:82
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %1$s to the logical volume %2$s instead"
-msgstr "შეცვლა, როგორ გამოიყენება ლოგიკური ტომი"
+msgstr "ამის მაგიერ მიანიჭეთ %1$s ლოგიკურ ტომს %2$s"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the logical volume
 #. being configured apart from what the mount point is assigned to now.
 #: src/components/storage/logical-volume-form/Form.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new logical volume instead"
-msgstr "როგორც ახალი ლოგიკური ტომი %s-ზე"
+msgstr "%s-ის მინიჭება ახალი ლოგიკური ტომისთვის ამის მაგიერ"
 
 #: src/components/storage/logical-volume-form/Form.tsx:240
 msgid "Logical volume could not be configured"
@@ -5963,9 +5963,9 @@ msgstr ""
 #. TRANSLATORS: %s is a mount point. "this" tells the partition being
 #. configured apart from the one the mount point is assigned to now.
 #: src/components/storage/partition-form/Form.tsx:83
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new partition instead"
-msgstr "როგორც ახალი დანაყოფი %s-ზე"
+msgstr "მიანიჭეთ %s ამ ახალ დანაყოფს იმის მაგიერ"
 
 #: src/components/storage/partition-form/Form.tsx:181
 msgid "Invalid partition location"
@@ -6215,28 +6215,28 @@ msgstr "%s-ის არდაფორმატებადა მონაც�
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
 #: src/components/storage/shared/form/mount-point-holder.ts:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new partition on %2$s"
-msgstr "%1$s შეიქმნება დანაყოფის სახით %2$s-ზე"
+msgstr "%1$s უკვე მინიჭებულია ახალ დანაყოფზე დისკზე %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
 #: src/components/storage/shared/form/mount-point-holder.ts:79
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to %2$s"
-msgstr "%s უკვე არჩეულია."
+msgstr "%1$s უკვე მინიჭებულია %2$s-ზე"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new logical volume in %2$s"
-msgstr "ახალი ლოგიკური ტომის შექმნა %s-ზე"
+msgstr "%1$s უკვე მინიჭებულია ახალ ლოგიკურ ტომზე ჯგუფიდან %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:94
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
-msgstr "მოთხოვნილია ლოგიკური ტომების მიერ"
+msgstr "%1$s უკვე მინიჭებულია ლოგიკურ ტომზე %2$s ჯგუფიდან %3$s"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -6248,9 +6248,8 @@ msgstr "აირჩიეთ, ან შეიყვანეთ სწორ�
 
 #. TRANSLATORS: said of a mount point.
 #: src/components/storage/shared/form/validation-helpers.ts:78
-#, fuzzy
 msgid "Already assigned to another device"
-msgstr "უკვე გამოიყენება ყველა ხელმისაწვდომი მოწყობილობა"
+msgstr "უკვე მინიჭებულია სხვა მოწყობილობაზე"
 
 #: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
