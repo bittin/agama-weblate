@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-16 18:14+0000\n"
+"PO-Revision-Date: 2026-12-17 16:14+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
-"Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/sk/"
-">\n"
+"Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
+"sk/>\n"
 "Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1545,7 +1545,7 @@ msgstr "(viazané podľa názvu)"
 
 #: src/components/network/ConnectionsTable.tsx:112
 msgid "(bound by MAC)"
-msgstr ""
+msgstr "(viazané podľa MAC)"
 
 #. TRANSLATORS: supplementary label in the "Name" column of the network
 #. connections table for a port of a bond or a bridge. %s is replaced by
@@ -1586,13 +1586,13 @@ msgstr "Meno"
 #: src/components/storage/DeviceSelectorPage.tsx:55
 #: src/components/storage/dasd/DASDTable.tsx:528
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 #: src/components/network/ConnectionsTable.tsx:160
 #: src/components/network/ConnectionsTable.tsx:294
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:168
 msgid "State"
-msgstr ""
+msgstr "Stav"
 
 #. TRANSLATORS: table header for a DASD devices table
 #. TRANSLATORS: table header for a zFCP devices table.
@@ -1615,14 +1615,14 @@ msgstr "Zariadenie"
 #: src/components/network/ConnectionsTable.tsx:252
 #, javascript-format
 msgid "%1$d of %2$d connections match filters"
-msgstr ""
+msgstr "%1$d z %2$d pripojení zodpovedá filtrom"
 
 #. TRANSLATORS: shown in the filter toolbar when no filters are active.
 #. %s is the total number of connections.
 #: src/components/network/ConnectionsTable.tsx:259
 #, javascript-format
 msgid "%d connections available"
-msgstr ""
+msgstr "%d dostupných pripojení"
 
 #: src/components/network/ConnectionsTable.tsx:282
 #: src/components/network/ConnectionsTable.tsx:297
@@ -1633,7 +1633,7 @@ msgstr ""
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:179
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:188
 msgid "All"
-msgstr ""
+msgstr "Všetky"
 
 #: src/components/network/ConnectionsTable.tsx:317
 #: src/components/network/ConnectionsTable.tsx:397
@@ -1643,7 +1643,7 @@ msgstr ""
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:202
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:383
 msgid "Clear all filters"
-msgstr ""
+msgstr "Vymazať všetky filtre"
 
 #. TRANSLATORS: opens the details panel of a device
 #. TRANSLATORS: opens the details panel of a volume group
@@ -1663,7 +1663,7 @@ msgstr "Podrobnosti"
 #: src/components/network/connection-form/Form.tsx:425
 #: src/components/storage/iscsi/TargetsTable.tsx:227
 msgid "Edit connection"
-msgstr ""
+msgstr "Upraviť pripojenie"
 
 #. TRANSLATORS: button label, connect to a Wi-Fi network
 #: src/components/network/ConnectionsTable.tsx:358
@@ -1685,7 +1685,7 @@ msgstr "Odpojiť"
 #: src/components/storage/device-details/partition-space.tsx:68
 #: src/components/storage/iscsi/TargetsTable.tsx:255
 msgid "Delete"
-msgstr ""
+msgstr "Vymazať"
 
 #. TRANSLATORS: %s is a device name, such as "sda"
 #. TRANSLATORS: %s is a volume group name, such as "system"
@@ -1711,18 +1711,18 @@ msgstr ""
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:370
 #, javascript-format
 msgid "Actions for %s"
-msgstr ""
+msgstr "Akcie pre %s"
 
 #: src/components/network/ConnectionsTable.tsx:389
 msgid "No connections match filters"
-msgstr ""
+msgstr "Žiadne pripojenia nezodpovedajú filtrom"
 
 #: src/components/network/ConnectionsTable.tsx:393
 #: src/components/storage/dasd/DASDTable.tsx:679
 #: src/components/storage/iscsi/TargetsTable.tsx:362
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:379
 msgid "Change filters and try again."
-msgstr ""
+msgstr "Zmeňte filtre a skúste to znova."
 
 #. TRANSLATORS: Displays both IPv4 and IPv6 addresses with count of
 #. additional IPs (e.g., "192.168.122.237, fe80::5054:ff:fe46:2af9 and 1
@@ -1734,9 +1734,9 @@ msgstr ""
 #, javascript-format
 msgid "%1$s, %2$s and [%3$d more]"
 msgid_plural "%1$s, %2$s and [%3$d more]"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1$s, %2$s a [%3$d ďalšie]"
+msgstr[1] "%1$s, %2$s a [%3$d ďalšie]"
+msgstr[2] "%1$s, %2$s a [%3$d ďalších]"
 
 #. TRANSLATORS: Displays a single IP address (either IPv4 or IPv6) with
 #. count of additional IPs (e.g., "192.168.122.237 and [2 more]"). %1$s is
