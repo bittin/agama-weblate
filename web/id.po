@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-12 10:14+0000\n"
+"PO-Revision-Date: 2026-12-18 14:14+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
 "web/id/>\n"
@@ -2922,7 +2922,7 @@ msgstr "Saya telah membaca dan menerima [lisensi] untuk %s"
 #: src/components/product/product-selection-form/EulaCheckbox.tsx:83
 #, javascript-format
 msgid "I have read and accept the %s"
-msgstr "Saya telah membaca dan menyetujui %s"
+msgstr "Saya telah membaca dan menerima %s"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:65
@@ -5643,13 +5643,13 @@ msgstr "Tindakan"
 #: src/components/storage/formattable-device-form/Form.tsx:64
 #, javascript-format
 msgid "Assign %1$s to the RAID %2$s instead"
-msgstr ""
+msgstr "Tetapkan %1$s ke RAID %2$s sebagai gantinya"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sdb").
 #: src/components/storage/formattable-device-form/Form.tsx:70
 #, javascript-format
 msgid "Assign %1$s to the disk %2$s instead"
-msgstr ""
+msgstr "Tetapkan %1$s ke disk %2$s sebagai gantinya"
 
 #: src/components/storage/formattable-device-form/Form.tsx:140
 msgid "Invalid device location"
@@ -5895,16 +5895,16 @@ msgstr ""
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
 #: src/components/storage/logical-volume-form/Form.tsx:82
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %1$s to the logical volume %2$s instead"
-msgstr "Ubah cara logical volume digunakan"
+msgstr "Tetapkan %1$s ke logical volume %2$s sebagai gantinya"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the logical volume
 #. being configured apart from what the mount point is assigned to now.
 #: src/components/storage/logical-volume-form/Form.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new logical volume instead"
-msgstr "Sebagai volume logis baru pada %s"
+msgstr "Tetapkan %s ke logical volume baru ini sebagai gantinya"
 
 #: src/components/storage/logical-volume-form/Form.tsx:240
 msgid "Logical volume could not be configured"
@@ -5989,14 +5989,14 @@ msgstr "Harus lebih besar dari ukuran minimum"
 #: src/components/storage/partition-form/Form.tsx:76
 #, javascript-format
 msgid "Assign %1$s to %2$s instead"
-msgstr ""
+msgstr "Tetapkan %1$s ke %2$s sebagai gantinya"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the partition being
 #. configured apart from the one the mount point is assigned to now.
 #: src/components/storage/partition-form/Form.tsx:83
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new partition instead"
-msgstr "Sebagai partisi baru di %s"
+msgstr "Tetapkan %s ke partisi baru ini sebagai gantinya"
 
 #: src/components/storage/partition-form/Form.tsx:181
 msgid "Invalid partition location"
@@ -6265,28 +6265,28 @@ msgstr "Jangan format %s dan pertahankan data"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
 #: src/components/storage/shared/form/mount-point-holder.ts:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new partition on %2$s"
-msgstr "%1$s akan dibuat sebagai partisi di %2$s"
+msgstr "%1$s sudah ditetapkan ke partisi baru di %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
 #: src/components/storage/shared/form/mount-point-holder.ts:79
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to %2$s"
-msgstr "%s sudah dipilih."
+msgstr "%1$s sudah ditetapkan ke %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new logical volume in %2$s"
-msgstr "Buat logical volume baru pada %s"
+msgstr "%1$s sudah ditetapkan ke logical volume baru di %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:94
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
-msgstr "Sesuai kebutuhan logical volume"
+msgstr "%1$s sudah ditetapkan ke logical volume %2$s di %3$s"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -6298,9 +6298,8 @@ msgstr "Pilih atau masukkan titik mount yang valid"
 
 #. TRANSLATORS: said of a mount point.
 #: src/components/storage/shared/form/validation-helpers.ts:78
-#, fuzzy
 msgid "Already assigned to another device"
-msgstr "Sudah menggunakan semua perangkat yang tersedia"
+msgstr "Sudah ditetapkan ke perangkat lain"
 
 #: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
