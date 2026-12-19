@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 20:14+0000\n"
+"PO-Revision-Date: 2026-12-19 21:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -285,10 +285,10 @@ msgid ""
 "of the new system. For that to work, the machine needs to boot directly to "
 "the new boot loader."
 msgstr ""
-"Viimeinen vaihe Trusted Platform Module (TPM) -moduulin määrittämisessä "
-"salattujen laitteiden automaattista avaamista varten tapahtuu uuden "
-"järjestelmän ensimmäisen käynnistyksen yhteydessä. Jotta tämä toimisi, "
-"laitteen on käynnistyttävä suoraan uuteen käynnistyslataajaan."
+"Viimeinen vaihe Trusted Platform Modulen (TPM) määrittämisessä salattujen "
+"laitteiden automaattista avaamista varten tapahtuu uuden järjestelmän "
+"ensimmäisen käynnistyksen yhteydessä. Jotta tämä toimisi, laitteen on "
+"käynnistyttävä suoraan uuteen käynnistyslataajaan."
 
 #: src/components/core/InstallationFinished.tsx:68
 msgid "You can reboot the machine to log in to the new system."
@@ -297,7 +297,7 @@ msgstr ""
 
 #: src/components/core/InstallationFinished.tsx:75
 msgid "Installation complete"
-msgstr "Asennus valmis"
+msgstr "Asennus on valmis"
 
 #: src/components/core/InstallationProgress.tsx:49
 msgid "Installation in progress"
@@ -345,7 +345,7 @@ msgstr "Suodata kuvauksen tai näppäinasettelukoodin perusteella"
 #: src/components/core/InstallerL10nOptions.tsx:172
 #: src/components/l10n/l10n-form/KeyboardField.tsx:61
 msgid "None of the keymaps match the filter."
-msgstr "Yksikään näppäinasettelu ei vastaa suodatinta."
+msgstr "Yksikään näppäimistöasettelu ei vastaa suodatinta."
 
 #. TRANSLATORS: Explains where users can find more language and keyboard
 #. options for the product to install. The text in square brackets [] is a
@@ -455,7 +455,7 @@ msgstr "Nämä ongelmat on korjattava"
 
 #: src/components/core/LoginPage.tsx:39
 msgid "Could not log in"
-msgstr "Ei voitu kirjautua sisään"
+msgstr "Ei voitu kirjautua"
 
 #: src/components/core/LoginPage.tsx:40
 msgid "Make sure that the passsword is correct and try again."
@@ -506,7 +506,7 @@ msgstr "Salasanan syöttö"
 
 #: src/components/core/LoginPage.tsx:122
 msgid "Log in"
-msgstr "Kirjaudu sisään"
+msgstr "Kirjaudu"
 
 #: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
 msgid "Back"
@@ -1044,7 +1044,7 @@ msgstr "Alas-nuolinäppäin avaa valintaluettelon."
 #. TRANSLATORS: read when a field taking several values gets focus, about
 #. reaching the values it already holds. %d is how many there are.
 #: src/components/form/multi-select-field/messages.ts:158
-#, javascript-format
+#, fuzzy, javascript-format
 msgid "Left arrow reaches the %d values already added."
 msgstr "Vasen-nuolinäppäin siirtyy jo lisättyihin arvoihin (%d)."
 
@@ -1054,8 +1054,8 @@ msgid ""
 "Down arrow for options, Enter to add, Delete to remove, arrow keys to "
 "navigate"
 msgstr ""
-"Alas-nuolinäppäin vaihtoehtojen valitsemiseksi, Enter-näppäin lisäämiseen, "
-"Delete-näppäin poistamiseen, nuolinäppäimet selaamiseen"
+"Alanuoli – vaihtoehdot; Enter – lisää; Delete – poista; nuolinäppäimet – "
+"liikkuminen"
 
 #. TRANSLATORS: keyboard hint shown under a field taking several values.
 #: src/components/form/multi-select-field/messages.ts:185
@@ -4503,9 +4503,8 @@ msgid "Define logical volumes for the new system."
 msgstr "Loogisia taltioita ei ole vielä määritetty"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:100
-#, fuzzy
 msgid "No logical volumes detected."
-msgstr "Joitain loogisia taltioita saatetaan poistaa"
+msgstr "Loogisia taltioita ei havaittu."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:109
 #, fuzzy
@@ -4785,10 +4784,11 @@ msgstr ""
 
 #. TRANSLATORS: description of "Shrink partitions groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:70
-#, fuzzy
 msgid ""
 "The size of some existing partitions may be reduced, keeping their data."
-msgstr "Joitain olemassa olevia osioita saatetaan pienentää"
+msgstr ""
+"Joidenkin olemassa olevien osioiden kokoa saatetaan pienentää siten, että "
+"niiden sisältämät tiedot säilyvät."
 
 #. TRANSLATORS: description of "Do not modify logical volumes".
 #: src/components/storage/device-details/SpaceDecision.tsx:74
