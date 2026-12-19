@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-15 19:14+0000\n"
+"PO-Revision-Date: 2026-12-19 18:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
@@ -4696,42 +4696,43 @@ msgstr "Пристрій буде відформатовано як %1$s та з
 #: src/components/storage/device-details/PartitionableMountContent.tsx:87
 #: src/components/storage/device-details/PlannedContentSection.tsx:242
 msgid "Stop using"
-msgstr ""
+msgstr "Припинити використання"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:41
 msgid ""
 "Define some partitions to be created, mounted or formatted during "
 "instalation, or set the device to be formatted with no partitions."
 msgstr ""
+"Вкажіть розділи, які потрібно створити, підключити або відформатувати під "
+"час інсталяції, або вкажіть, що пристрій слід відформатувати без створення "
+"розділів."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:46
-#, fuzzy
 msgid "Define some partitions or format the whole device."
-msgstr "Файлову систему буде використано для всього пристрою"
+msgstr "Створіть кілька розділів або відформатуйте весь носій."
 
 #. TRANSLATORS: %s is a filesystem type like "Ext4" or "Btrfs"
 #: src/components/storage/device-details/PartitionableNoContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Define some partitions, format the whole device or mount the existing %s "
 "file system."
-msgstr "Відформатувати весь пристрій або змонтувати наявну файлову систему"
+msgstr ""
+"Окресліть розділи, відформатуйте весь носій або підключіть існуючу файлову "
+"систему %s."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:69
 #: src/components/storage/device-details/PlannedActions.tsx:55
-#, fuzzy
 msgid "Add partition"
-msgstr "розділ"
+msgstr "Додати розділ"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format device"
-msgstr "Форматувати пристрій %s"
+msgstr "Форматувати пристрій"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format or mount"
-msgstr "Форматувати"
+msgstr "Форматувати або монтувати"
 
 #: src/components/storage/device-details/PlannedActions.tsx:55
 msgid "Add logical volume"
@@ -4739,162 +4740,149 @@ msgstr "Додати логічний том"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:93
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount %s"
-msgstr "Монтувати диск %s"
+msgstr "Змонтувати %s"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format %s"
-msgstr "Формат"
+msgstr "Форматувати %s"
 
 #. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
 #: src/components/storage/device-details/PlannedContentSection.tsx:101
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Create %s"
-msgstr "Створити користувача"
+msgstr "Створити %s"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:104
-#, fuzzy
 msgid "Create"
-msgstr "Створити користувача"
+msgstr "Створити"
 
 #. TRANSLATORS: name of a table of partitions or logical volumes for the new system
 #: src/components/storage/device-details/PlannedContentSection.tsx:170
-#, fuzzy
 msgid "Planned content"
-msgstr "Плановані дії"
+msgstr "Планований вміст"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:176
 msgid "Path"
-msgstr ""
+msgstr "Шлях"
 
 #. TRANSLATORS: %s is a list of disks, such as "vdb, vdc and vdd"
 #: src/components/storage/device-details/PropertiesSection.tsx:68
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volumes will be added as partitions on %s."
-msgstr "Фізичні томи LVM будуть додані як розділи на вибраних дисках."
+msgstr "Фізичні томи LVM будуть додані як розділи на %s."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:73
-#, fuzzy
 msgid "No device chosen yet for its physical volumes."
-msgstr "Зміна налаштувань та фізичних томів"
+msgstr "Ще не обрано жодного пристрою за його фізичними розмірами."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:83
-#, fuzzy
 msgid "Edit the volume group"
-msgstr "Змінити групу томів"
+msgstr "Змінити цю групу томів"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:45
-#, fuzzy
 msgid "Delete all logical volumes with no mount point"
-msgstr "Повторно використані томи не будуть зменшені"
+msgstr "Видалити всі логічні томи без точки монтування"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:46
-#, fuzzy
 msgid "Delete all partitions with no mount point"
-msgstr "Виберіть або введіть точку монтування"
+msgstr "Видалити всі розділи без точки монтування"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all logical volumes"
-msgstr "Новий логічний том"
+msgstr "Видалити всі логічні томи"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all partitions"
-msgstr "Оберіть завантажувальний розділ"
+msgstr "Видалити всі розділи"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:51
-#, fuzzy
 msgid "Shrink logical volumes if needed and possible"
-msgstr "Буде видалено кілька логічних томів"
+msgstr "У разі потреби та за можливості зменшіть розмір логічних томів"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:52
-#, fuzzy
 msgid "Shrink partitions if needed and possible"
-msgstr "Стискання розділів заборонено"
+msgstr "У разі потреби та за можливості зменшіть розділи"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify logical volumes"
-msgstr "Додати логічний том"
+msgstr "Не змінювати логічні томи"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify partitions"
-msgstr "Не змінювати"
+msgstr "Не змінювати розділи"
 
 #. TRANSLATORS: description of "Delete all partitions". "Their" means the partitions or
 #. logical volumes (must fit both nouns).
 #: src/components/storage/device-details/SpaceDecision.tsx:64
 msgid "Their data will be lost and their space will be freed."
-msgstr ""
+msgstr "Їхні дані будуть втрачені, а місце на диску — звільнено."
 
 #. TRANSLATORS: description of "Shrink volume groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:68
 msgid "The size of some existing volumes may be reduced, keeping their data."
 msgstr ""
+"Розмір деяких існуючих томів може бути зменшено із збереженням даних, що в "
+"них містяться."
 
 #. TRANSLATORS: description of "Shrink partitions groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:70
-#, fuzzy
 msgid ""
 "The size of some existing partitions may be reduced, keeping their data."
-msgstr "Деякі наявні розділи можуть бути зменшені"
+msgstr ""
+"Розмір деяких існуючих розділів можна зменшити, зберігши при цьому їхні дані."
 
 #. TRANSLATORS: description of "Do not modify logical volumes".
 #: src/components/storage/device-details/SpaceDecision.tsx:74
-#, fuzzy
 msgid "Only the currently available space will be used for new volumes."
 msgstr ""
-"Весь вільний простір на вибраних дисках буде використано для створення "
-"фізичних томів."
+"Для нових томів буде використано лише той простір, який наразі є вільним."
 
 #. TRANSLATORS: description of "Do not modify partitions".
 #: src/components/storage/device-details/SpaceDecision.tsx:76
 msgid "Only the currently available space will be used for new partitions."
 msgstr ""
+"Для створення нових розділів буде використано лише той простір, який наразі "
+"є вільним."
 
 #: src/components/storage/device-details/SpaceDecision.tsx:113
-#, fuzzy
 msgid "Actions for all logical volumes"
-msgstr "Додати або скористатись логічним томом"
+msgstr "Дії для всіх логічних томів"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:114
-#, fuzzy
 msgid "Actions for all partitions"
-msgstr "Параметри розділу %s"
+msgstr "Дії для всіх розділів"
 
 #. TRANSLATORS: %s is one or more LVM volume group names, like "system"
 #: src/components/storage/device-details/UsedByStatement.tsx:54
 #, javascript-format
 msgid "New partitions may be added as LVM physical volumes for %s."
-msgstr ""
+msgstr "Нові розділи можна додати як фізичні томи LVM для %s."
 
 #: src/components/storage/device-details/VolumeGroupContent.tsx:44
-#, fuzzy
 msgid "No new logical volumes planned yet."
-msgstr "Логічні томи ще не задано"
+msgstr "Нових логічних томів поки не заплановано."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:90
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be kept."
 msgid_plural "[%1$d logical volumes]: all will be kept."
-msgstr[0] "Поточні логічні томи будуть збережені"
-msgstr[1] "Поточні логічні томи будуть збережені"
-msgstr[2] "Поточні логічні томи будуть збережені"
+msgstr[0] "[%1$d логічний том]: його буде збережено."
+msgstr[1] "[%1$d логічні томи]: їх буде збережено."
+msgstr[2] "[%1$d логічних томів]: усі будуть збережені."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be kept."
 msgid_plural "[%1$d partitions]: all will be kept."
-msgstr[0] "Поточні розділи буде збережено"
-msgstr[1] "Поточні розділи буде збережено"
-msgstr[2] "Поточні розділи буде збережено"
+msgstr[0] "[%1$d розділ]: його буде збережено."
+msgstr[1] "[%1$d розділи]: їх буде збережено."
+msgstr[2] "[%1$d розділів]: усі будуть збережені."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:107
