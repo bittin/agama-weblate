@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 18:14+0000\n"
+"PO-Revision-Date: 2026-12-19 19:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
@@ -4886,48 +4886,48 @@ msgstr[2] "[%1$d розділів]: усі будуть збережені."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:107
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be deleted."
 msgid_plural "[%1$d logical volumes]: all will be deleted."
-msgstr[0] "Логічний том буде видалений"
-msgstr[1] "Логічний том буде видалений"
-msgstr[2] "Логічний том буде видалений"
+msgstr[0] "[%1$d логічний том]: його буде видалено."
+msgstr[1] "[%1$d логічних томи]: їх буде видалено."
+msgstr[2] "[%1$d логічних томів]: усі будуть видалені."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:113
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be deleted."
 msgid_plural "[%1$d partitions]: all will be deleted."
-msgstr[0] "Розділ буде видалений"
-msgstr[1] "Розділ буде видалений"
-msgstr[2] "Розділ буде видалений"
+msgstr[0] "[%1$d розділ]: його буде видалено."
+msgstr[1] "[%1$d розділи]: їх буде видалено."
+msgstr[2] "[%1$d розділів]: усі будуть видалені."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:125
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted."
 msgid_plural "[%1$d logical volumes]: %2$d will be deleted."
-msgstr[0] "Логічний том буде видалений"
-msgstr[1] "Логічний том буде видалений"
-msgstr[2] "Логічний том буде видалений"
+msgstr[0] "[%1$d логічний том]: %2$d буде видалено."
+msgstr[1] "[%1$d логічних томи]: %2$d буде видалено."
+msgstr[2] "[%1$d логічних томів]: %2$d буде видалено."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:131
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be deleted."
 msgid_plural "[%1$d partitions]: %2$d will be deleted."
-msgstr[0] "Розділ буде видалений"
-msgstr[1] "Розділ буде видалений"
-msgstr[2] "Розділ буде видалений"
+msgstr[0] "[%1$d розділ]: %2$d буде видалено."
+msgstr[1] "[%1$d розділи]: %2$d буде видалено."
+msgstr[2] "[%1$d розділів]: %2$d буде видалено."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:145
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be formatted."
 msgid_plural "[%1$d logical volumes]: all will be formatted."
-msgstr[0] "Логічний том буде видалений"
-msgstr[1] "Логічний том буде видалений"
-msgstr[2] "Логічний том буде видалений"
+msgstr[0] "[%1$d логічний том]: його буде відформатовано."
+msgstr[1] "[%1$d логічних томи]: вони будуть відформатовані."
+msgstr[2] "[%1$d логічних томів]: усі будуть відформатовані."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:151
