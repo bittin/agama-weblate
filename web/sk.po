@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-17 16:14+0000\n"
+"PO-Revision-Date: 2026-12-19 14:14+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sk/>\n"
@@ -1747,16 +1747,16 @@ msgstr[2] "%1$s, %2$s a [%3$d ďalších]"
 #, javascript-format
 msgid "%1$s and [%2$d more]"
 msgid_plural "%1$s and [%2$d more]"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1$s a [%2$d ďalšie]"
+msgstr[1] "%1$s a [%2$d ďalšie]"
+msgstr[2] "%1$s a [%2$d ďalších]"
 
 #. TRANSLATORS: Displays first IPv4 and IPv6 when both are present.
 #. %1$s is the first IPv4 and %2$s is the first IPv6.
 #: src/components/network/FormattedIpsList.tsx:102
 #, javascript-format
 msgid "%1$s and %2$s"
-msgstr ""
+msgstr "%1$s a %2$s"
 
 #: src/components/network/InstallationOnlySwitch.tsx:53
 msgid "Use for installation only"
@@ -1774,14 +1774,16 @@ msgstr ""
 msgid ""
 "Manage available connections, connect to Wi-Fi, or add a new connection."
 msgstr ""
+"Správa dostupných pripojení, pripojenie k Wi-Fi alebo pridanie nového "
+"pripojenia."
 
 #: src/components/network/NetworkPage.tsx:59
 msgid "Add connection"
-msgstr ""
+msgstr "Pridať pripojenie"
 
 #: src/components/network/NetworkPage.tsx:65
 msgid "Connect to Wi-Fi network"
-msgstr ""
+msgstr "Pripojiť sa k Wi-Fi sieti"
 
 #: src/components/network/NoPersistentConnectionsAlert.tsx:40
 msgid "Installed system may not have network connections"
@@ -1839,24 +1841,24 @@ msgstr "Heslo WPA"
 
 #: src/components/network/WifiConnectionForm.tsx:201
 msgid "New Wi-Fi connection"
-msgstr ""
+msgstr "Nové Wi-Fi pripojenie"
 
 #. TRANSLATORS: description for the "None" binding mode. The connection is
 #. not limited to a specific device.
 #: src/components/network/connection-form/BindingModeSelector.tsx:35
 msgid "The connection is available for all devices"
-msgstr ""
+msgstr "Toto pripojenie je dostupné pre všetky zariadenia"
 
 #. TRANSLATORS: option label for binding by device interface name (e.g. eth0).
 #: src/components/network/connection-form/BindingModeSelector.tsx:40
 msgid "Chosen by name"
-msgstr ""
+msgstr "Vybrané podľa názvu"
 
 #. TRANSLATORS: description for the "Chosen by name" binding mode. The
 #. "device name" refers to the interface name (e.g. eth0).
 #: src/components/network/connection-form/BindingModeSelector.tsx:43
 msgid "Identify the connection device by its name in the system"
-msgstr ""
+msgstr "Identifikácia zariadenia pripojenia podľa jeho názvu v systéme"
 
 #. TRANSLATORS: option label for binding by MAC address
 #: src/components/network/connection-form/BindingModeSelector.tsx:48
@@ -1885,7 +1887,7 @@ msgstr ""
 #: src/components/network/connection-form/Form.tsx:229
 #: src/components/network/connection-form/VlanFields.tsx:134
 msgid "Device name"
-msgstr ""
+msgstr "Názov zariadenia"
 
 #. TRANSLATORS: helper text for the bond device name field.
 #: src/components/network/connection-form/BondFields.tsx:74
