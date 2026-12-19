@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-19 16:14+0000\n"
+"PO-Revision-Date: 2026-12-19 18:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
@@ -531,7 +531,7 @@ msgstr ""
 #. Step to finish the Y2Storage configuration
 #: service/lib/agama/storage/finisher.rb:245
 msgid "Adjusting storage configuration"
-msgstr "Säädetään tallennustilan asetuksia"
+msgstr "Tallennustilamääritysten säätäminen"
 
 #. Step to finish the iSCSI configuration
 #: service/lib/agama/storage/finisher.rb:259
