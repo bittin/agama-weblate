@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 18:14+0000\n"
+"PO-Revision-Date: 2026-12-19 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4223,8 +4223,8 @@ msgstr "Maksimikanava"
 #, javascript-format
 msgid "Actions for the selected device:"
 msgid_plural "Actions for %s selected devices:"
-msgstr[0] "Toimenpiteet valitulle laitteelle:"
-msgstr[1] "Toimenpiteet valituille %s laitteille:"
+msgstr[0] "Toiminnot valitulle laitteelle:"
+msgstr[1] "Toiminnot %s valitulle laitteelle:"
 
 #. TRANSLATORS: hint shown in the bulk actions toolbar when no devices are selected.
 #: src/components/storage/dasd/DASDTable.tsx:398
@@ -4257,7 +4257,7 @@ msgstr ""
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:176
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:267
 msgid "Channel"
-msgstr "Kanava"
+msgstr "Laitekanava"
 
 #. TRANSLATORS: table header for `DIAG access mode` on DASD devices table.
 #. It refers to an special disk access mode on IBM mainframes. Keep
@@ -4279,7 +4279,7 @@ msgstr "Mikään laite ei vastaa suodattimia"
 #: src/components/storage/dasd/FormatActionHandler.tsx:92
 #, javascript-format
 msgid "Cannot format %s"
-msgstr "%s ei voida alustaa"
+msgstr "Kohdetta %s ei voi alustaa"
 
 #: src/components/storage/dasd/FormatActionHandler.tsx:97
 msgid "It is offline and must be activated before formatting it."
@@ -5866,9 +5866,8 @@ msgstr "Portti"
 
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:195
 #: src/components/storage/iscsi/TargetLoginPage.tsx:225
-#, fuzzy
 msgid "Provide authentication"
-msgstr "Tunnistaudu"
+msgstr "Anna tunnistautumistiedot"
 
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:196
 #: src/components/storage/iscsi/TargetLoginPage.tsx:226
@@ -5932,7 +5931,7 @@ msgid ""
 "No iSCSI Boot Firmware Table (iBFT) found. The initiator can be [configured "
 "manually.]"
 msgstr ""
-"iSCSI Boot Firmware Table (iBFT) ei löytynyt. Alullepanija voidaan "
+"iSCSI Boot Firmware Tablea (iBFT) ei löytynyt. Alullepanija voidaan "
 "[määrittää manuaalisesti.]"
 
 #: src/components/storage/iscsi/StatusFilter.tsx:67
@@ -5976,9 +5975,8 @@ msgid "%s at portal %s does not exist or cannot be reached."
 msgstr "%s portaalissa %s ei ole olemassa tai sitä ei voi tavoittaa."
 
 #: src/components/storage/iscsi/TargetLoginPage.tsx:316
-#, fuzzy
 msgid "Go to iSCSI"
-msgstr "Siirry iSCSI-kohtaan"
+msgstr "Siirry kohtaan iSCSI"
 
 #. TRANSLATORS: state of a network device that is up and running
 #: src/components/storage/iscsi/TargetsTable.tsx:161 src/utils/network.ts:90
@@ -6024,7 +6022,7 @@ msgstr "Kohteita ei ole löydetty eikä määritetty."
 
 #: src/components/storage/iscsi/TargetsTable.tsx:349
 msgid "Perform a discovery to find available iSCSI targets."
-msgstr "Suorita haku löytääksesi käytettävissä olevat iSCSI-kohteet."
+msgstr "Suorita iSCSI-etsintä löytääksesi käytettävissä olevat iSCSI-kohteet."
 
 #: src/components/storage/iscsi/TargetsTable.tsx:358
 msgid "No targets matches filters"
@@ -6072,7 +6070,7 @@ msgstr "Määritä looginen taltio"
 #. TRANSLATORS: hint below the name input, with example logical volume names
 #: src/components/storage/logical-volume-form/LogicalVolumeNameField.tsx:47
 msgid "Name for the logical volume. E.g., root, home, lv0"
-msgstr "Loogisen taltion nimi. Esim. root, home, lv0"
+msgstr "Nimi loogiselle taltiolle. Esim. root, home, lv0"
 
 #. TRANSLATORS: %s is a volume group name with its size (eg. "system (30 GiB)")
 #: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:88
@@ -6080,8 +6078,8 @@ msgstr "Loogisen taltion nimi. Esim. root, home, lv0"
 msgid ""
 "New logical volume. There are no available existing logical volumes on %s."
 msgstr ""
-"Uusi looginen taltio. Taltioryhmässä %s ei ole käytettävissä olevia loogisia "
-"taltioita."
+"Uusi looginen taltio. Taltioryhmässä %s ei ole käytettävissä olevia olemassa "
+"olevia loogisia taltioita."
 
 #: src/components/storage/logical-volume-form/LogicalVolumeSourceFields.tsx:100
 msgid "New logical volume"
@@ -6099,7 +6097,7 @@ msgstr "Luo uusi looginen taltio taltioryhmään %s"
 #: src/components/storage/partition-form/PartitionFields.tsx:97
 #, javascript-format
 msgid "Use current %s"
-msgstr "Käytä tämänhetkistä %s"
+msgstr "Käytä nykyistä %s"
 
 #: src/components/storage/logical-volume-form/validations.ts:73
 msgid "Enter a name"
@@ -6202,7 +6200,7 @@ msgstr "Tämä lisätään tiedostojärjestelmän luomiskomentoon (%s)."
 #. TRANSLATORS: checkbox label for additional filesystem configuration options
 #: src/components/storage/shared/form/FilesystemFields.tsx:159
 msgid "Define more file system settings"
-msgstr "Määritä lisää tiedostojärjestelmän asetuksia"
+msgstr "Määritä lisää tiedostojärjestelmäasetuksia"
 
 #: src/components/storage/shared/form/FilesystemLabelField.tsx:51
 msgid "Label"
@@ -6218,19 +6216,19 @@ msgstr "%s (säilytä tiedot)"
 #: src/components/storage/shared/form/FilesystemSelector.tsx:67
 #, javascript-format
 msgid "Any existing data on %s will be destroyed when installation begins."
-msgstr "Kaikki tiedot laitteelta %s tullaan poistamaan, kun asennus alkaa."
+msgstr "Kaikki tiedot laitteelta %s poistetaan, kun asennus alkaa."
 
 #. TRANSLATORS: %s is a filesystem type (eg. XFS)
 #: src/components/storage/shared/form/FilesystemSelector.tsx:79
 #, javascript-format
 msgid "%s (default file system for generic mount points)"
-msgstr "%s (yleisten liitospisteiden oletustiedostojärjestelmä)"
+msgstr "%s (oletustiedostojärjestelmä yleisille liitospisteille)"
 
 #. TRANSLATORS: %1$s is a filesystem (eg. XFS), %2$s is a mount point (eg. "/home")
 #: src/components/storage/shared/form/FilesystemSelector.tsx:86
 #, javascript-format
 msgid "%1$s (default file system for %2$s)"
-msgstr "%1$s (liitospisteen %2$s oletustiedostojärjestelmä)"
+msgstr "%1$s (oletustiedostojärjestelmä liitospisteelle %2$s)"
 
 #. TRANSLATORS: each %s is replaced by a mount point (e.g., "/home").
 #: src/components/storage/shared/form/MountPointField.tsx:33
