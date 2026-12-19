@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 19:14+0000\n"
+"PO-Revision-Date: 2026-12-19 20:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -6254,7 +6254,7 @@ msgstr "Aseta tietty koko"
 #. TRANSLATORS: size mode option
 #: src/components/storage/shared/form/SizeFields.tsx:81
 msgid "Range"
-msgstr "Alue"
+msgstr "Kokoalue"
 
 #. TRANSLATORS: description for range size mode
 #: src/components/storage/shared/form/SizeFields.tsx:83
@@ -6275,13 +6275,13 @@ msgstr "Aseta vähimmäismäärä; käytä enemmän tilaa, jos sitä on käytett
 #: src/components/storage/shared/form/SizeFields.tsx:109
 #, javascript-format
 msgid "size for %s with the current settings"
-msgstr "%s:n koko tämänhetkisillä asetuksilla"
+msgstr "koko kohteelle %s nykyisillä asetuksilla"
 
 #. TRANSLATORS: %s is an already escaped path like "/home"
 #: src/components/storage/shared/form/SizeFields.tsx:113
 #, javascript-format
 msgid "default size for %s"
-msgstr "%s:n oletuskoko"
+msgstr "oletuskoko kohteelle %s"
 
 #. TRANSLATORS: %1$s is a size, %2$s is a sentence explaining why that minimum is used
 #: src/components/storage/shared/form/SizeFields.tsx:121
@@ -6308,7 +6308,7 @@ msgid ""
 "usage of Btrfs snapshots and the presence of a separate file system for %s."
 msgstr ""
 "Voidaan säätää dynaamisesti järjestelmän RAM-muistin määrän, Btrfs-"
-"tilannekuvien käytön ja %s:lle varatun erillisen tiedostojärjestelmän "
+"tilannekuvien käytön ja %s:lle tarkoitetun erillisen tiedostojärjestelmän "
 "olemassaolon perusteella."
 
 #: src/components/storage/shared/form/SizeFields.tsx:157
@@ -6408,7 +6408,7 @@ msgstr "Maksimi"
 
 #: src/components/storage/shared/form/helpers.ts:70
 msgid "Current"
-msgstr "Tämänhetkinen"
+msgstr "Nykyinen"
 
 #. TRANSLATORS: %s is a device name like "/dev/vdd2"
 #: src/components/storage/shared/form/helpers.ts:73
@@ -6418,28 +6418,28 @@ msgstr "Älä alusta laitetta %s ja säilytä tiedot"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sda").
 #: src/components/storage/shared/form/mount-point-holder.ts:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new partition on %2$s"
-msgstr "%1$s luodaan osiona levylle %2$s"
+msgstr "%1$s on jo määritetty uudelle osiolle levyllä %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
 #: src/components/storage/shared/form/mount-point-holder.ts:79
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to %2$s"
-msgstr "%s on jo valittu."
+msgstr "%1$s on jo määritetty kohteelle %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to a new logical volume in %2$s"
-msgstr "Luo uusi looginen taltio taltioryhmään %s"
+msgstr "%1$s on jo määritetty uudelle loogiselle taltiolle taltioryhmässä %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:94
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
-msgstr "Loogisten taltioiden vaatimusten mukaisesti"
+msgstr "%1$s on jo määritetty loogiselle taltiolle %2$s taltioryhmässä %3$s"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -6451,9 +6451,8 @@ msgstr "Valitse tai syötä kelvollinen liitospiste"
 
 #. TRANSLATORS: said of a mount point.
 #: src/components/storage/shared/form/validation-helpers.ts:78
-#, fuzzy
 msgid "Already assigned to another device"
-msgstr "Kaikki saatavilla olevat laitteet ovat jo käytössä"
+msgstr "Määritetty jo toiselle laitteelle"
 
 #: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
@@ -7245,7 +7244,7 @@ msgstr "SSH-julkinen avain"
 #. TRANSLATORS: description for SSH public key authentication mode
 #: src/components/users/authentication-form/RootAuthFields.tsx:92
 msgid "Log in using a trusted SSH public key"
-msgstr "Kirjaudu sisään luotettavalla SSH-julkisella avaimella"
+msgstr "Kirjaudu luotettavalla SSH-julkisella avaimella"
 
 #. TRANSLATORS: authentication mode option
 #: src/components/users/authentication-form/RootAuthFields.tsx:97
