@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 16:14+0000\n"
+"PO-Revision-Date: 2026-12-19 17:22+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3447,8 +3447,8 @@ msgid ""
 "Partitions to boot will be set up if needed at the installation disk. "
 "Currently %1$s, based on the location of the %2$s file system."
 msgstr ""
-"Käynnistykseen tarvittavat osiot määritetään tarvittaessa asennuslevylle. "
-"Tällä hetkellä %1$s, perustuen %2$s-tiedostojärjestelmän sijaintiin."
+"Asennuslevylle luodaan tarvittaessa käynnistysosiot. Tällä hetkellä %1$s, "
+"tiedostojärjestelmän %2$s sijainnin perusteella."
 
 #: src/components/storage/BootSelectionPage.tsx:184
 msgid "Boot options"
@@ -5359,8 +5359,8 @@ msgid ""
 "Protection for the information stored at the new file systems, including "
 "data, programs, and system files."
 msgstr ""
-"Uusien tiedostojärjestelmien tietojen turvaaminen, mukaanlukien data, "
-"ohjelmistot ja järjestelmätiedostot."
+"Uusiin tiedostojärjestelmiin tallennettujen tietojen suojaaminen, mukaan "
+"lukien data, ohjelmistot ja järjestelmätiedostot."
 
 #. TRANSLATORS: error shown under the encryption password field
 #: src/components/storage/encryption-form/validations.ts:50
@@ -6584,8 +6584,8 @@ msgstr "Virheelliset tallennustilan asetukset"
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:62
 msgid "The current storage configuration has the following issue:"
 msgid_plural "The current storage configuration has the following issues:"
-msgstr[0] "Nykyisissä tallennustilan asetuksissa on seuraava ongelma:"
-msgstr[1] "Nykyisissä tallennustilan asetuksissa on seuraavat ongelmat:"
+msgstr[0] "Nykyisissä tallennustilamäärityksissä on seuraava ongelma:"
+msgstr[1] "Nykyisissä tallennustilamäärityksissä on seuraavat ongelmat:"
 
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:76
 msgid ""
@@ -6599,7 +6599,7 @@ msgstr ""
 #: src/components/storage/storage-page/UnknownConfigMessage.tsx:61
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:105
 msgid "Reset to the default configuration"
-msgstr "Palauta oletusasetukset"
+msgstr "Palauta oletusasetuksiin"
 
 #: src/components/storage/storage-page/NoDevicesMessage.tsx:49
 msgid ""
@@ -6721,7 +6721,7 @@ msgstr "Palauta oletuksiin"
 #: src/components/storage/storage-page/UnknownConfigMessage.tsx:45
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:82
 msgid "Unable to modify the settings"
-msgstr "Asetusten muuttaminen ei onnistu"
+msgstr "Asetuksia ei voi muokata"
 
 #: src/components/storage/storage-page/UnknownConfigMessage.tsx:51
 msgid ""
