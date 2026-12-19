@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-11 21:12+0000\n"
+"PO-Revision-Date: 2026-12-19 16:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -3532,7 +3532,7 @@ msgstr "Määritä uusi LVM yhdelle tai usemmalle levylle"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:195
 msgid "Define a new LVM on the disk"
-msgstr "Määritä uusi LVM levylle"
+msgstr "Määritä levylle uusi LVM"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:201
 msgid "Configure device menu"
@@ -3653,10 +3653,8 @@ msgstr ""
 "Käytä välilehtiä selataksesi levyjä, RAID-laitteita ja LVM-taltioryhmiä."
 
 #: src/components/storage/DeviceSelectorModal.tsx:435
-#, fuzzy
 msgid "Use the tabs to browse the available devices."
-msgstr ""
-"Käytä välilehtiä selataksesi levyjä, RAID-laitteita ja LVM-taltioryhmiä."
+msgstr "Käytä välilehtiä selataksesi käytettävissä olevia laitteita."
 
 #: src/components/storage/DeviceSelectorPage.tsx:57
 #: src/components/storage/device-details/CurrentContentSection.tsx:546
@@ -4573,19 +4571,19 @@ msgstr "Tiedostojärjestelmä"
 #. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
 #. the data loss.
 #: src/components/storage/device-details/ExistingContent.tsx:88
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "LVM physical volume: [the whole volume group %s will be deleted and its data "
 "lost]."
 msgstr ""
-"Loogiset taltiot, joita ei uudelleenkäytetä, poistetaan ja niiden tiedot "
-"menetetään."
+"LVM-fyysinen taltio: [koko taltioryhmä %s poistetaan ja sen tiedot "
+"menetetään]."
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volume for the volume group %s."
-msgstr "Anna taltioryhmälle nimi."
+msgstr "LVM-fyysinen taltio taltioryhmälle %s."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0". Keep the brackets: they mark the data
 #. loss.
@@ -4722,9 +4720,9 @@ msgstr ""
 
 #. TRANSLATORS: %s is a list of disks, such as "vdb, vdc and vdd"
 #: src/components/storage/device-details/PropertiesSection.tsx:68
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volumes will be added as partitions on %s."
-msgstr "LVM-fyysiset taltiot lisätään osioina valituille levyille."
+msgstr "LVM-fyysiset taltiot lisätään osioina levyille %s."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:73
 #, fuzzy
@@ -4821,6 +4819,7 @@ msgstr "Osion %s valinnat"
 #, javascript-format
 msgid "New partitions may be added as LVM physical volumes for %s."
 msgstr ""
+"Uusia osioita voidaan lisätä LVM-fyysisinä taltioina LVM-taltioryhmille %s."
 
 #: src/components/storage/device-details/VolumeGroupContent.tsx:44
 #, fuzzy
@@ -5441,11 +5440,10 @@ msgid "Customize how the disk will be used"
 msgstr ""
 
 #: src/components/storage/entries-table/EntriesTable.tsx:70
-#, fuzzy
 msgid "LVM volume group"
 msgid_plural "LVM volume groups"
-msgstr[0] "Lisää LVM-taltioryhmä"
-msgstr[1] "Lisää LVM-taltioryhmä"
+msgstr[0] "LVM-taltioryhmä"
+msgstr[1] "LVM-taltioryhmää"
 
 #: src/components/storage/entries-table/EntriesTable.tsx:72
 #, fuzzy
@@ -5474,9 +5472,8 @@ msgstr "Poista tämän taltioryhmän määritykset"
 
 #: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:89
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:105
-#, fuzzy
 msgid "Customize how the volume group will be used"
-msgstr "Luo toinen LVM-taltioryhmä levylle %s"
+msgstr "Määritä, miten taltioryhmää käytetään"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
 #, fuzzy
@@ -5619,18 +5616,18 @@ msgstr ""
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
 #: src/components/storage/entries-table/cells.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Hosting the volume group %s"
 msgid_plural "Hosting the volume groups %s"
-msgstr[0] "Käytä LVM-taltioryhmää %s"
-msgstr[1] "Käytä LVM-taltioryhmää %s"
+msgstr[0] "Isännöi taltioryhmää %s"
+msgstr[1] "Isännöi taltioryhmiä %s"
 
 #: src/components/storage/entries-table/cells.tsx:103
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Hosting %d LVM volume group"
 msgid_plural "Hosting %d LVM volume groups"
-msgstr[0] "Lisää LVM-taltioryhmä"
-msgstr[1] "Lisää LVM-taltioryhmä"
+msgstr[0] "Isännöi %d LVM-taltioryhmää"
+msgstr[1] "Isännöi %d LVM-taltioryhmää"
 
 #: src/components/storage/entries-table/cells.tsx:116
 #, fuzzy, javascript-format
@@ -6841,9 +6838,8 @@ msgid "Linux partition"
 msgstr "osio"
 
 #: src/components/storage/utils.ts:335
-#, fuzzy
 msgid "LVM physical volume"
-msgstr "Fyysiset taltiot"
+msgstr "LVM-fyysinen taltio"
 
 #: src/components/storage/utils.ts:337
 #, fuzzy
