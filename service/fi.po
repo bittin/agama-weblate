@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-19 15:14+0000\n"
+"PO-Revision-Date: 2026-12-19 16:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
@@ -450,7 +450,7 @@ msgstr "Järjestelmässä on nimetön taltioryhmä"
 #: service/lib/agama/storage/config_checkers/volume_group.rb:117
 #, c-format
 msgid "There is no LVM physical volume with alias '%s'"
-msgstr "Fyysistä LVM-taltiota aliaksella ”%s” ei ole"
+msgstr "LVM fyysistä-taltiota aliaksella ”%s” ei ole"
 
 #. TRANSLATORS: %s is the replaced by a device alias (e.g., "pv1").
 #: service/lib/agama/storage/config_checkers/volume_group.rb:144
@@ -466,7 +466,7 @@ msgstr ""
 #: service/lib/agama/storage/config_checkers/volume_group.rb:164
 #, c-format
 msgid "There is no target device for LVM physical volumes with alias '%s'"
-msgstr "Fyysisille LVM-taltioillle aliaksella ”%s” ei ole kohdelaitetta"
+msgstr "LVM-fyysisille taltioillle aliaksella ”%s” ei ole kohdelaitetta"
 
 #. TRANSLATORS: %s is the replaced by a device alias (e.g., "disk1").
 #: service/lib/agama/storage/config_checkers/volume_groups.rb:66
