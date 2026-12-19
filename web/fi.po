@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 17:22+0000\n"
+"PO-Revision-Date: 2026-12-19 18:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2638,7 +2638,7 @@ msgstr "Käytetään edistynyttä tallennustilan määritystä"
 
 #: src/components/overview/StorageSummary.tsx:132
 msgid "Failed to calculate a storage layout"
-msgstr "Tallennustila-asetelman laskeminen epäonnistui"
+msgstr "Tallennustila-asettelun laskeminen epäonnistui"
 
 #: src/components/overview/StorageSummary.tsx:135
 msgid "No data loss is expected"
@@ -3166,7 +3166,7 @@ msgstr "Kopioitu"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:80
 msgid "Some of the elements in your AutoYaST profile are not supported."
-msgstr "Jotkin AutoYaST-profiilisi osat eivät ole tuettuja."
+msgstr "Joitain AutoYaST-profiilisi elementtejä ei tueta."
 
 #. TRANSLATORS: %s is replaced by the quantity of not implemented elements
 #: src/components/questions/UnsupportedAutoYaST.tsx:86
@@ -3748,9 +3748,8 @@ msgstr "Näytä vähemmän"
 #. TRANSLATORS: title of the popup listing the problems of the storage
 #. settings.
 #: src/components/storage/FixableConfigInfo.tsx:72
-#, fuzzy
 msgid "Invalid storage configuration"
-msgstr "Käytetään edistynyttä tallennustilan määritystä"
+msgstr "Virheelliset tallennustilamääritykset"
 
 #: src/components/storage/ISCSIPage.tsx:40
 #: src/components/storage/iscsi/DiscoverFormPage.tsx:270
@@ -5416,15 +5415,15 @@ msgstr "Valittua levyä ei voi muuttaa"
 
 #: src/components/storage/entries-table/DriveMenu.tsx:61
 msgid "The disk is used for LVM and boot"
-msgstr "Tätä levyä käytetään LVM:ään ja käynnistykseen"
+msgstr "Levyä käytetään LVM:ään ja käynnistykseen"
 
 #: src/components/storage/entries-table/DriveMenu.tsx:63
 msgid "The disk is used for booting"
-msgstr "Tätä levyä käytetään käynnistykseen"
+msgstr "Levyä käytetään käynnistykseen"
 
 #: src/components/storage/entries-table/DriveMenu.tsx:67
 msgid "The disk is used for LVM"
-msgstr "Tätä levyä käytetään LVM:ään"
+msgstr "Levyä käytetään LVM:ään"
 
 #: src/components/storage/entries-table/DriveMenu.tsx:69
 msgid "Remove the configuration for this disk"
@@ -5437,7 +5436,7 @@ msgstr "Älä käytä"
 
 #: src/components/storage/entries-table/DriveMenu.tsx:118
 msgid "Customize how the disk will be used"
-msgstr ""
+msgstr "Määritä levyn käyttötapa"
 
 #: src/components/storage/entries-table/EntriesTable.tsx:70
 msgid "LVM volume group"
@@ -5801,7 +5800,7 @@ msgstr ""
 #: src/components/storage/formattable-device-form/Form.tsx:70
 #, javascript-format
 msgid "Assign %1$s to the disk %2$s instead"
-msgstr ""
+msgstr "Aseta %1$s levylle %2$s sen sijaan"
 
 #: src/components/storage/formattable-device-form/Form.tsx:140
 msgid "Invalid device location"
@@ -6726,7 +6725,9 @@ msgstr "Asetuksia ei voi muokata"
 #: src/components/storage/storage-page/UnknownConfigMessage.tsx:51
 msgid ""
 "The storage configuration uses elements not supported by this interface."
-msgstr "Tämä liitäntä ei tue tallennustilan käyttämiä elementtejä."
+msgstr ""
+"Tallennustilamäärityksissä käytetään elementtejä, joita tämä käyttöliittymä "
+"ei tue."
 
 #: src/components/storage/storage-page/UnknownConfigMessage.tsx:57
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:96
@@ -6742,12 +6743,11 @@ msgid "Preview result"
 msgstr ""
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:89
-#, fuzzy
 msgid ""
 "The storage configuration is correct and the installation can proceed, but "
 "it uses elements not supported by this interface."
 msgstr ""
-"Tallennustilan määritys on kelvollinen (katso tulos alta), mutta se käyttää "
+"Tallennustilamääritys on kelvollinen (katso tulos alta), mutta se käyttää "
 "elementtejä, joita tämä liitäntä ei tue."
 
 #: src/components/storage/utils.ts:276
