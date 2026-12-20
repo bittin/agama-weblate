@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 19:14+0000\n"
+"PO-Revision-Date: 2026-12-20 11:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
@@ -4415,85 +4415,78 @@ msgstr "Редагувати"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:174
 msgid "Used by the new system, keeping or deleting data."
-msgstr ""
+msgstr "Використовується новою системою для збереження або видалення даних."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:176
-#, fuzzy
 msgid "Assign a mount point"
-msgstr "Очікуємо на точку монтування"
+msgstr "Задайте точку монтування"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:234
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount at %s"
-msgstr "Монтувати диск %s"
+msgstr "Монтувати на %s"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:239
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format for %s"
-msgstr "Форматувати диск %s"
+msgstr "Формат для %s"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:253
-#, fuzzy
 msgid "Cannot be shrunk"
-msgstr "Пристрій не може бути зменшений:"
+msgstr "Не може бути зменшений"
 
 #. TRANSLATORS: action for an existing partition: make it smaller if room is needed, keeping
 #. its data
 #: src/components/storage/device-details/CurrentContentSection.tsx:260
 #: src/components/storage/device-details/partition-space.tsx:66
 msgid "Shrink if needed"
-msgstr ""
+msgstr "Зменшіть, якщо потрібно"
 
 #. TRANSLATORS: %s is a size, like "17.50 GiB"
 #: src/components/storage/device-details/CurrentContentSection.tsx:264
 #, javascript-format
 msgid "Up to %s may be freed"
-msgstr ""
+msgstr "Можна звільнити до %s"
 
 #. TRANSLATORS: said of a partition whose content is not recognized.
 #: src/components/storage/device-details/CurrentContentSection.tsx:323
 msgid "unrecognized"
-msgstr ""
+msgstr "не визначено"
 
 #. TRANSLATORS: marks a partition whose content is encrypted.
 #: src/components/storage/device-details/CurrentContentSection.tsx:334
-#, fuzzy
 msgid "encrypted"
-msgstr "Зашифрований пристрій"
+msgstr "зашифровано"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:371
-#, fuzzy
 msgid "Hide details of existing logical volume"
 msgid_plural "Hide details of existing logical volumes"
-msgstr[0] "Використання існуючого логічного тому"
-msgstr[1] "Використання існуючого логічного тому"
-msgstr[2] "Використання існуючого логічного тому"
+msgstr[0] "Приховати відомості про існуючий логічний том"
+msgstr[1] "Приховати відомості про наявні логічні томи"
+msgstr[2] "Приховати відомості про наявні логічні томи"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:376
-#, fuzzy
 msgid "Show details of existing logical volume"
 msgid_plural "Show details of existing logical volumes"
-msgstr[0] "Зменшення наявних логічних томів"
-msgstr[1] "Зменшення наявних логічних томів"
-msgstr[2] "Зменшення наявних логічних томів"
+msgstr[0] "Показати відомості про існуючий логічний том"
+msgstr[1] "Показати відомості про наявні логічні томи"
+msgstr[2] "Показати відомості про наявні логічні томи"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:383
-#, fuzzy
 msgid "Hide details of existing partition"
 msgid_plural "Hide details of existing partitions"
-msgstr[0] "Використовуючи наявний розділ"
-msgstr[1] "Використовуючи наявний розділ"
-msgstr[2] "Використовуючи наявний розділ"
+msgstr[0] "Приховати відомості про існуючий розділ"
+msgstr[1] "Приховати відомості про наявні розділи"
+msgstr[2] "Приховати відомості про наявні розділи"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:384
-#, fuzzy
 msgid "Show details of existing partition"
 msgid_plural "Show details of existing partitions"
-msgstr[0] "Зменшення наявних розділів"
-msgstr[1] "Зменшення наявних розділів"
-msgstr[2] "Зменшення наявних розділів"
+msgstr[0] "Показати відомості про існуючий розділ"
+msgstr[1] "Показати відомості про наявні розділи"
+msgstr[2] "Показати відомості про наявні розділи"
 
 #. TRANSLATORS: column header
 #: src/components/storage/device-details/CurrentContentSection.tsx:542
@@ -4519,14 +4512,12 @@ msgstr "Дія"
 #. TRANSLATORS: column header, read by screen readers only
 #: src/components/storage/device-details/CurrentContentSection.tsx:553
 #: src/components/storage/device-details/PlannedContentSection.tsx:189
-#, fuzzy
 msgid "Options"
-msgstr "Дії"
+msgstr "Параметри"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:564
-#, fuzzy
 msgid "Free space"
-msgstr "Використаний простір"
+msgstr "Вільне місце"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:570
 #, fuzzy
