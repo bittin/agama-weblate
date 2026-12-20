@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-20 19:14+0000\n"
+"PO-Revision-Date: 2026-12-20 20:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
@@ -4629,9 +4629,9 @@ msgstr ""
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "LVM physical volume for the volume group %s."
-msgstr "Введіть назву групи томів."
+msgstr "Фізичний том LVM для групи томів %s."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0". Keep the brackets: they mark the data
 #. loss.
@@ -4639,50 +4639,50 @@ msgstr "Введіть назву групи томів."
 #, javascript-format
 msgid "Part of a RAID: [the whole RAID %s will be deleted and its data lost]."
 msgstr ""
+"Частина масиву RAID: [весь масив RAID %s буде видалено, а його дані — "
+"втрачено]."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0".
 #: src/components/storage/device-details/ExistingContent.tsx:126
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Part of the RAID %s."
-msgstr "Монтувати RAID-масив %s"
+msgstr "Частина масиву RAID %s."
 
 #: src/components/storage/device-details/ExistingContent.tsx:133
-#, fuzzy
 msgid "No content detected."
-msgstr "Вміст не знайдено"
+msgstr "Вміст не виявлено."
 
 #: src/components/storage/device-details/PartitionableContent.tsx:58
 msgid "Change boot options"
 msgstr "Змінити параметри завантаження"
 
 #: src/components/storage/device-details/PartitionableContent.tsx:83
-#, fuzzy
 msgid "No new partitions planned yet."
-msgstr "Підтримки немає у планах."
+msgstr "Поки що не заплановано нових розділів."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing %1$s file system will be mounted at %2$s."
-msgstr "Поточна файлова система буде змонтована за шляхом %s"
+msgstr "Існуюча файлова система %1$s буде змонтована за шляхом %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:52
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing file system will be mounted at %s."
-msgstr "Поточна файлова система буде змонтована за шляхом %s"
+msgstr "Існуюча файлова система буде змонтована за шляхом %s."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:57
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted as %1$s and mounted at %2$s."
-msgstr "Пристрій буде відформатовано як %1$s та змонтовано за шляхом %2$s"
+msgstr "Пристрій буде відформатовано як %1$s та змонтовано за шляхом %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:62
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted and mounted at %s."
-msgstr "Пристрій буде відформатовано як %1$s та змонтовано за шляхом %2$s"
+msgstr "Пристрій буде відформатовано та змонтовано за шляхом %s."
 
 #. TRANSLATORS: stops using the whole device for this file system
 #: src/components/storage/device-details/PartitionableMountContent.tsx:87
@@ -4923,80 +4923,80 @@ msgstr[2] "[%1$d логічних томів]: усі будуть відфор�
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:151
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be formatted."
 msgid_plural "[%1$d partitions]: all will be formatted."
-msgstr[0] "Розділ буде видалений"
-msgstr[1] "Розділ буде видалений"
-msgstr[2] "Розділ буде видалений"
+msgstr[0] "[%1$d розділ]: його буде відформатовано."
+msgstr[1] "[%1$d розділи]: їх буде відформатовано."
+msgstr[2] "[%1$d розділів]: усі будуть відформатовані."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:164
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted."
 msgid_plural "[%1$d logical volumes]: %2$d will be formatted."
-msgstr[0] "Логічний том буде видалений"
-msgstr[1] "Логічний том буде видалений"
-msgstr[2] "Логічний том буде видалений"
+msgstr[0] "[%1$d логічний том]: %2$d буде відформатовано."
+msgstr[1] "[%1$d логічних томи]: %2$d буде відформатовано."
+msgstr[2] "[%1$d логічних томів]: %2$d буде відформатовано."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:171
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be formatted."
 msgid_plural "[%1$d partitions]: %2$d will be formatted."
-msgstr[0] "Розділ буде видалений"
-msgstr[1] "Розділ буде видалений"
-msgstr[2] "Розділ буде видалений"
+msgstr[0] "[%1$d розділ]: %2$d буде відформатовано."
+msgstr[1] "[%1$d розділи]: %2$d буде відформатовано."
+msgstr[2] "[%1$d розділів]: %2$d буде відформатовано."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:185
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it may be shrunk."
 msgid_plural "[%1$d logical volumes]: all may be shrunk."
-msgstr[0] "Логічний том можна зменшити"
-msgstr[1] "Логічний том можна зменшити"
-msgstr[2] "Логічний том можна зменшити"
+msgstr[0] "[%1$d логічний том]: його можна зменшити."
+msgstr[1] "[%1$d логічних томи]: їх можна зменшити."
+msgstr[2] "[%1$d логічних томів]: усі можна зменшити."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it may be shrunk."
 msgid_plural "[%1$d partitions]: all may be shrunk."
-msgstr[0] "Розділ може бути зменшений"
-msgstr[1] "Розділ може бути зменшений"
-msgstr[2] "Розділ може бути зменшений"
+msgstr[0] "[%1$d розділ]: його можна зменшити."
+msgstr[1] "[%1$d розділи]: їх можна зменшити."
+msgstr[2] "[%1$d розділів]: усі можна зменшити."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:204
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d may be shrunk."
 msgid_plural "[%1$d logical volumes]: %2$d may be shrunk."
-msgstr[0] "Логічний том можна зменшити"
-msgstr[1] "Логічний том можна зменшити"
-msgstr[2] "Логічний том можна зменшити"
+msgstr[0] "[%1$d логічний том]: %2$d можна зменшити."
+msgstr[1] "[%1$d логічних томи]: %2$d можна зменшити."
+msgstr[2] "[%1$d логічниих томів]: %2$d можна зменшити."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:211
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d may be shrunk."
-msgstr[0] "Розділ може бути зменшений"
-msgstr[1] "Розділ може бути зменшений"
-msgstr[2] "Розділ може бути зменшений"
+msgstr[0] "[%1$d розділ]: %2$d можна зменшити."
+msgstr[1] "[%1$d розділи]: %2$d можна зменшити."
+msgstr[2] "[%1$d розділів]: %2$d можна зменшити."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:226
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be mounted."
 msgid_plural "[%1$d logical volumes]: all will be mounted."
-msgstr[0] "Логічний том буде видалений"
-msgstr[1] "Логічний том буде видалений"
-msgstr[2] "Логічний том буде видалений"
+msgstr[0] "[%1$d логічний том]: він буде змонтований."
+msgstr[1] "[%1$d логічних томи]: їх буде змонтовано."
+msgstr[2] "[%1$d логічних томів]: усі будуть змонтовані."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
