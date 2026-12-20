@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-20 11:14+0000\n"
+"PO-Revision-Date: 2026-12-20 19:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
@@ -4612,19 +4612,20 @@ msgstr ""
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s file system."
-msgstr "Додати файлову систему %s"
+msgstr "Файлова система %s."
 
 #. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
 #. the data loss.
 #: src/components/storage/device-details/ExistingContent.tsx:88
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "LVM physical volume: [the whole volume group %s will be deleted and its data "
 "lost]."
 msgstr ""
-"Логічні томи, не використані повторно, будуть видалені, а дані — втрачені."
+"Фізичний том LVM: [буде видалено всю групу томів %s, а її дані будуть "
+"втрачені]."
 
 #. TRANSLATORS: %s is a volume group name, like "system"
 #: src/components/storage/device-details/ExistingContent.tsx:100
