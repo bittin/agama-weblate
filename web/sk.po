@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 14:14+0000\n"
+"PO-Revision-Date: 2026-12-20 20:14+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sk/>\n"
@@ -1863,18 +1863,18 @@ msgstr "Identifikácia zariadenia pripojenia podľa jeho názvu v systéme"
 #. TRANSLATORS: option label for binding by MAC address
 #: src/components/network/connection-form/BindingModeSelector.tsx:48
 msgid "Chosen by MAC address"
-msgstr ""
+msgstr "Vybrané podľa MAC adresy"
 
 #. TRANSLATORS: description for the "Chosen by MAC address" binding mode. MAC address is the
 #. hardware address, persisting across interface renames.
 #: src/components/network/connection-form/BindingModeSelector.tsx:51
 msgid "Identify the connection device by its physical address"
-msgstr ""
+msgstr "Identifikácia zariadenia pripojenia podľa jeho fyzickej adresy"
 
 #. TRANSLATORS: label for the device binding dropdown.
 #: src/components/network/connection-form/BindingModeSelector.tsx:68
 msgid "Device binding"
-msgstr ""
+msgstr "Väzba zariadenia"
 
 #. TRANSLATORS: accessible label for the device selector. MAC address refers
 #. to the hardware identifier of the network interface.
@@ -1892,18 +1892,18 @@ msgstr "Názov zariadenia"
 #. TRANSLATORS: helper text for the bond device name field.
 #: src/components/network/connection-form/BondFields.tsx:74
 msgid "E.g., bond0"
-msgstr ""
+msgstr "Napr. bond0"
 
 #. TRANSLATORS: helper text for the bond options field.
 #: src/components/network/connection-form/BondFields.tsx:100
 msgid "E.g., downdelay=0, primary=eth1, miimon=100, lacp_rate=fast"
-msgstr ""
+msgstr "Napr. downdelay=0, primary=eth1, miimon=100, lacp_rate=fast"
 
 #. TRANSLATORS: title of the dialog for picking the ports of a bond
 #. among the devices found in the system.
 #: src/components/network/connection-form/BondFields.tsx:117
 msgid "Select bond ports"
-msgstr ""
+msgstr "Vybrať porty prepojenia"
 
 #. TRANSLATORS: option for the VLAN protocol selector when no specific protocol is chosen.
 #. TRANSLATORS: option label for the bridge STP configuration to use the system default.
@@ -1918,7 +1918,7 @@ msgstr "Predvolené"
 #. TRANSLATORS: description for the default bridge STP configuration.
 #: src/components/network/connection-form/BridgeFields.tsx:41
 msgid "Enabled with the system default settings"
-msgstr ""
+msgstr "Povolené s predvolenými systémovými nastaveniami"
 
 #. TRANSLATORS: option label for enabling bridge STP.
 #. TRANSLATORS: NTP mode option
@@ -1931,17 +1931,17 @@ msgstr "Vlastné"
 #. TRANSLATORS: description for enabling bridge STP with manual settings.
 #: src/components/network/connection-form/BridgeFields.tsx:48
 msgid "Explicitly enabled with manual settings"
-msgstr ""
+msgstr "Explicitne povolené s ručným nastavením"
 
 #. TRANSLATORS: description for disabling bridge STP.
 #: src/components/network/connection-form/BridgeFields.tsx:55
 msgid "Not used by this bridge"
-msgstr ""
+msgstr "Nepoužité týmto mostom"
 
 #. TRANSLATORS: helper text for the bond device name field.
 #: src/components/network/connection-form/BridgeFields.tsx:94
 msgid "E.g., br0"
-msgstr ""
+msgstr "Napr. br0"
 
 #. TRANSLATORS: title of the dialog for picking the ports of a
 #. bridge among the devices found in the system.
