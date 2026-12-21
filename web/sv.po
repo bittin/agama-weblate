@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 14:42+0000\n"
+"POT-Creation-Date: 2026-12-21 15:16+0000\n"
 "PO-Revision-Date: 2026-12-14 23:14+0000\n"
 "Last-Translator: Luna  Jernberg <bittin@opensuse.org>\n"
 "Language-Team: Swedish <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -34,9 +34,9 @@ msgstr "Färgschema"
 msgid "Contrast"
 msgstr "Kontrast"
 
+#. TRANSLATORS: size mode option
 #. TRANSLATORS: short label for the option shown in the UI
 #. TRANSLATORS: the "Automatic" appearance option name
-#. TRANSLATORS: size mode option
 #. TRANSLATORS: option label for automatic IP configuration.
 #: src/components/core/AppearanceSettings.tsx:78
 #: src/components/core/AppearanceSettings.tsx:109
@@ -230,10 +230,10 @@ msgstr "Starta om"
 msgid "Shut down"
 msgstr "Stäng av"
 
-#. TRANSLATORS: menu entry that closes the terminal, closing the session
-#. TRANSLATORS: action that closes the terminal, ending the session
 #. TRANSLATORS: tooltip and accessible name for the button that ends the
 #. terminal session
+#. TRANSLATORS: action that closes the terminal, ending the session
+#. TRANSLATORS: menu entry that closes the terminal, closing the session
 #: src/components/core/InstallationFailed.tsx:60
 #: src/components/core/InstallerOptionsMenu.tsx:156
 #: src/components/core/TerminalShell.tsx:38
@@ -241,8 +241,8 @@ msgstr "Stäng av"
 msgid "Close terminal"
 msgstr "Stäng terminal"
 
-#. TRANSLATORS: menu entry that opens the terminal
 #. TRANSLATORS: action that opens a terminal to inspect the failed installation
+#. TRANSLATORS: menu entry that opens the terminal
 #: src/components/core/InstallationFailed.tsx:62
 #: src/components/core/InstallerOptionsMenu.tsx:158
 msgid "Open terminal"
@@ -260,8 +260,8 @@ msgstr "Ladda ner loggar för att felsöka eller dela med support."
 msgid "Reboot to try again."
 msgstr "Starta om för att försöka igen."
 
-#. TRANSLATORS: menu entry to download the installer logs as an archive
 #. TRANSLATORS: action to download the installer logs as an archive
+#. TRANSLATORS: menu entry to download the installer logs as an archive
 #: src/components/core/InstallationFailed.tsx:88
 #: src/components/core/InstallerOptionsMenu.tsx:145
 msgid "Download logs"
@@ -303,9 +303,9 @@ msgstr "Installationen slutfördes"
 msgid "Installation in progress"
 msgstr "Installation pågår"
 
+#. TRANSLATORS: label for the system language selector
 #. TRANSLATORS: label for the installer interface language selector
 #. TRANSLATORS: label for the button that opens the display language settings
-#. TRANSLATORS: label for the system language selector
 #: src/components/core/InstallerL10nOptions.tsx:114
 #: src/components/core/InstallerL10nOptions.tsx:479
 #: src/components/l10n/l10n-form/LanguageField.tsx:60
@@ -373,9 +373,9 @@ msgstr ""
 "När en produkt har valts kan dess språk och regioninställningar erbjuda fler "
 "alternativ att välja mellan."
 
-#. TRANSLATORS: confirmation button of the network device dialog.
-#. TRANSLATORS: label for the form submit button.
 #. TRANSLATORS: button to save the localization settings
+#. TRANSLATORS: label for the form submit button.
+#. TRANSLATORS: confirmation button of the network device dialog.
 #. TRANSLATORS: button to save system settings changes
 #: src/components/core/InstallerL10nOptions.tsx:360
 #: src/components/core/InstallerL10nOptions.tsx:432
@@ -417,8 +417,8 @@ msgstr "Använd även för den valda produkten"
 msgid "Change keyboard"
 msgstr "Ändra tangentbordslayout"
 
-#. TRANSLATORS: label for the button that opens the keyboard layout settings
 #. TRANSLATORS: label for the keyboard layout selector
+#. TRANSLATORS: label for the button that opens the keyboard layout settings
 #: src/components/core/InstallerL10nOptions.tsx:495
 #: src/components/l10n/l10n-form/KeyboardField.tsx:57
 msgid "Keyboard"
@@ -524,12 +524,12 @@ msgstr "Lösenorden matchar inte"
 msgid "Password confirmation"
 msgstr "Lösenordsbekräftelse"
 
-#. TRANSLATORS: Message to inform users which keyboard layout is active.
-#. %s will be replaced with the layout name (e.g., "de", "cn", "cz").
 #. TRANSLATORS: Message to inform users which keyboard layout is active
 #. %s will be replaced with the keyboard layout name (e.g., "US", "DE").
 #. Example: "Using us keyboard".
 #.
+#. TRANSLATORS: Message to inform users which keyboard layout is active.
+#. %s will be replaced with the layout name (e.g., "de", "cn", "cz").
 #: src/components/core/PasswordInput.tsx:70
 #: src/components/form/MaskedField.tsx:86
 #, javascript-format
@@ -537,11 +537,11 @@ msgid "Using %s keyboard layout"
 msgstr "Använder %s tangentbordslayout"
 
 #. TRANSLATORS: Warns users that CAPS LOCK is on.
-#. Keep square brackets to apply special formatting in the UI.
-#. TRANSLATORS: Warns users that CAPS LOCK is on.
 #. Text inside square brackets [] will be formatted in bold.
 #. Keep the brackets for proper formatting.
 #.
+#. TRANSLATORS: Warns users that CAPS LOCK is on.
+#. Keep square brackets to apply special formatting in the UI.
 #: src/components/core/PasswordInput.tsx:89
 #: src/components/form/MaskedField.tsx:116
 msgid "[CAPS LOCK] is on"
@@ -601,8 +601,8 @@ msgstr "Steg %1$d av %2$d"
 msgid "Software"
 msgstr "Programvara"
 
-#. TRANSLATORS: breadcrumb label for the storage configuration section.
 #. TRANSLATORS: breadcrumb label for the storage configuration section
+#. TRANSLATORS: breadcrumb label for the storage configuration section.
 #: src/components/core/ProgressStatusMonitor.tsx:42
 #: src/components/overview/StorageSummary.tsx:191
 #: src/components/storage/BootSelectionPage.tsx:184
@@ -806,9 +806,9 @@ msgstr ""
 msgid "Then %1$s+%2$s+%3$s to move out."
 msgstr "Sedan %1$s+%2$s+%3$s för att flytta ut."
 
+#. TRANSLATORS: accessible name of the terminal panel region
 #. TRANSLATORS: accessible name of the terminal surface, where the shell
 #. output is shown and typed into
-#. TRANSLATORS: accessible name of the terminal panel region
 #: src/components/core/TerminalPane.tsx:208
 #: src/components/core/TerminalShell.tsx:80
 msgid "Terminal"
@@ -910,7 +910,7 @@ msgstr ""
 "poster.]"
 
 #: src/components/form/PreservedValueField.tsx:64
-#: src/components/product/product-selection-form/Form.tsx:66
+#: src/components/product/product-selection-form/Form.tsx:67
 #: src/components/storage/DeviceSelectorModal.tsx:320
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:80
 msgid "Change"
@@ -1294,8 +1294,8 @@ msgid "Security"
 msgstr "Säkerhet"
 
 #. TRANSLATORS: table header for a DASD devices table
-#. TRANSLATORS: table header for an iSCSI targets table
 #. TRANSLATORS: table header for a zFCP devices table.
+#. TRANSLATORS: table header for an iSCSI targets table
 #: src/components/network/ConnectionDetails.tsx:123
 #: src/components/network/ConnectionDetails.tsx:329
 #: src/components/storage/dasd/DASDTable.tsx:319
@@ -1550,8 +1550,8 @@ msgstr "(bunden vid MAC)"
 msgid "(port of %s)"
 msgstr "(port av %s)"
 
-#. TRANSLATORS: input field for the iSCSI initiator name
 #. TRANSLATORS: table header for an iSCSI targets table
+#. TRANSLATORS: input field for the iSCSI initiator name
 #. TRANSLATORS: label for the network connection profile name field.
 #. TRANSLATORS: label for hostname value display
 #. TRANSLATORS: label for hostname input
@@ -1640,8 +1640,8 @@ msgstr "Alla"
 msgid "Clear all filters"
 msgstr "Rensa alla filter"
 
-#. TRANSLATORS: opens the details panel of a device
 #. TRANSLATORS: opens the details panel of a volume group
+#. TRANSLATORS: opens the details panel of a device
 #: src/components/network/ConnectionsTable.tsx:344
 #: src/components/storage/ProposalResultTable.tsx:146
 #: src/components/storage/entries-table/DriveMenu.tsx:122
@@ -1682,16 +1682,16 @@ msgstr "Koppla ifrån"
 msgid "Delete"
 msgstr "Ta bort"
 
-#. TRANSLATORS: %s is a device name, such as "sda"
-#. TRANSLATORS: %s is a volume group name, such as "system"
 #. TRANSLATORS: accessible label for the connection actions toggle
 #. button. %s is replaced by device channel identifier, e.g. "Actions
 #. for 0.0.0150"
 #. TRANSLATORS: accessible label for the connection actions toggle
 #. button. %s is replaced with the zFCP LUN, e.g. "Actions for
 #. 0x4010403200000000"
-#. TRANSLATORS: %s is the name of a partition or a logical volume, like "vda2" or "root"
+#. TRANSLATORS: %s is a volume group name, such as "system"
+#. TRANSLATORS: %s is a device name, such as "sda"
 #. TRANSLATORS: %s is a mount point, like /home
+#. TRANSLATORS: %s is the name of a partition or a logical volume, like "vda2" or "root"
 #. TRANSLATORS: accessible label for the connection actions toggle
 #. button. %s is replaced by connection id, e.g. "Actions for
 #. Ethernet 2"
@@ -1793,8 +1793,8 @@ msgstr ""
 "inte att kopieras till det installerade systemet"
 
 #. TRANSLATORS: action to leave an existing partition untouched
-#. TRANSLATORS: WiFi authentication mode
 #. TRANSLATORS: option label meaning the connection has no specific device binding.
+#. TRANSLATORS: WiFi authentication mode
 #: src/components/network/WifiConnectionForm.tsx:49
 #: src/components/network/connection-form/BindingModeSelector.tsx:32
 #: src/components/storage/device-details/CurrentContentSection.tsx:247
@@ -1869,6 +1869,7 @@ msgstr "Identifiera anslutningsenhet med hjälp av dess fysiska adress"
 msgid "Device binding"
 msgstr "Enhetsbindning"
 
+#. TRANSLATORS: label for the network interface name field.
 #. TRANSLATORS: accessible label for the device selector. MAC address refers
 #. to the hardware identifier of the network interface.
 #. TRANSLATORS: label for the network interface name field.
@@ -1898,8 +1899,8 @@ msgstr "T.ex. downdelay=0, primary=eth1, miimon=100, lacp_rate=fast"
 msgid "Select bond ports"
 msgstr "Välj bond portar"
 
-#. TRANSLATORS: option for the VLAN protocol selector when no specific protocol is chosen.
 #. TRANSLATORS: option label for the bridge STP configuration to use the system default.
+#. TRANSLATORS: option for the VLAN protocol selector when no specific protocol is chosen.
 #. TRANSLATORS: NTP mode option
 #: src/components/network/connection-form/BridgeFields.tsx:39
 #: src/components/network/connection-form/VlanFields.tsx:38
@@ -1996,15 +1997,15 @@ msgstr "Enhetens MAC-adress"
 msgid "Select a network device"
 msgstr "Välj en nätverksenhet"
 
-#. TRANSLATORS: entry at the end of the device dropdown, leading
-#. to a dialog listing the same devices with more information
-#. about each of them. The trailing ellipsis hints that more
-#. follows instead of a device being picked right away.
 #. TRANSLATORS: entry at the end of the device list,
 #. leading to a dialog listing the same devices with
 #. more information about each of them. The trailing
 #. ellipsis hints that more follows instead of a
 #. device being picked right away.
+#. TRANSLATORS: entry at the end of the device dropdown, leading
+#. to a dialog listing the same devices with more information
+#. about each of them. The trailing ellipsis hints that more
+#. follows instead of a device being picked right away.
 #: src/components/network/connection-form/DeviceSelector.tsx:180
 #: src/components/network/connection-form/PortsField.tsx:184
 msgid "Browse with details..."
@@ -2376,23 +2377,23 @@ msgstr ""
 "Att bekräfta startar installationen omedelbart med de angivna "
 "inställningarna."
 
-#: src/components/overview/InstallButton.tsx:125
+#: src/components/overview/InstallButton.tsx:129
 msgid "Install"
 msgstr "Installera"
 
-#: src/components/overview/InstallButton.tsx:126
+#: src/components/overview/InstallButton.tsx:130
 msgid "Install now with potential data loss"
 msgstr "Installera nu med potentiell dataförlust"
 
-#: src/components/overview/InstallButton.tsx:127
+#: src/components/overview/InstallButton.tsx:131
 msgid "Install now"
 msgstr "Installera nu"
 
-#: src/components/overview/InstallButton.tsx:148
+#: src/components/overview/InstallButton.tsx:153
 msgid "Wait until current operations are completed."
 msgstr "Vänta tills de aktuella operationerna är slutförda."
 
-#: src/components/overview/InstallButton.tsx:158
+#: src/components/overview/InstallButton.tsx:163
 msgid "Fix invalid settings before starting the installation."
 msgstr "Åtgärda ogiltiga inställningar innan installationen påbörjas."
 
@@ -2400,13 +2401,13 @@ msgstr "Åtgärda ogiltiga inställningar innan installationen påbörjas."
 msgid "Installation settings"
 msgstr "Installationsinställningar"
 
+#. TRANSLATORS: Summary of the selected language and territory.
+#. %1$s is the language name (e.g. "Spanish").
+#. %2$s is the territory/region name (e.g. "Spain").
 #. TRANSLATORS: %1$s is an already formatted mount path (eg. "/"),
 #. %2$s is a size description (eg. at least 10 GiB)
 #. TRANSLATORS: %1$s is a description of the device (eg. "Encrypted XFS RAID") and %2$s is
 #. the RAID level (eg. "RAID0")
-#. TRANSLATORS: Summary of the selected language and territory.
-#. %1$s is the language name (e.g. "Spanish").
-#. %2$s is the territory/region name (e.g. "Spain").
 #: src/components/overview/L10nSummary.tsx:50
 #: src/components/storage/device-utils.tsx:94
 #: src/components/storage/utils/partition.tsx:41
@@ -2561,8 +2562,8 @@ msgid_plural "Using %d additional patterns"
 msgstr[0] "Använd %d ytterligt mönster"
 msgstr[1] "Använd %d ytterligare mönster"
 
-#. TRANSLATORS: shown in the software summary when no desktop is selected.
 #. TRANSLATORS: alert title shown in the install confirmation dialog when no desktop is selected.
+#. TRANSLATORS: shown in the software summary when no desktop is selected.
 #: src/components/overview/SoftwareSummary.tsx:72
 #: src/components/software/NoDesktopAlert.tsx:51
 msgid "No desktop selected"
@@ -2937,62 +2938,62 @@ msgid "I have read and accept the %s"
 msgstr "Jag har läst och accepterar %s"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
-#: src/components/product/product-selection-form/Form.tsx:65
+#: src/components/product/product-selection-form/Form.tsx:66
 #: src/components/storage/DeviceSelectorModal.tsx:326
 #, javascript-format
 msgid "Change to %s"
 msgstr "Ändra till %s"
 
-#: src/components/product/product-selection-form/Form.tsx:65
+#: src/components/product/product-selection-form/Form.tsx:66
 #, javascript-format
 msgid "Select %s"
 msgstr "Välj %s"
 
-#: src/components/product/product-selection-form/Form.tsx:66
+#: src/components/product/product-selection-form/Form.tsx:67
 msgid "Select"
 msgstr "Välj"
 
-#: src/components/product/product-selection-form/Form.tsx:111
+#: src/components/product/product-selection-form/Form.tsx:130
 msgid "Select a product to continue."
 msgstr "Välj en produkt för att fortsätta."
 
-#: src/components/product/product-selection-form/Form.tsx:113
+#: src/components/product/product-selection-form/Form.tsx:132
 msgid "Select a product mode to continue."
 msgstr "Välj ett produktläge för att fortsätta."
 
-#: src/components/product/product-selection-form/Form.tsx:115
+#: src/components/product/product-selection-form/Form.tsx:134
 msgid "License acceptance is required to continue."
 msgstr "Godkännande av licensvillkor krävs för att fortsätta."
 
-#: src/components/product/product-selection-form/Form.tsx:120
+#: src/components/product/product-selection-form/Form.tsx:139
 msgid "Changing the product will reset your current settings."
 msgstr "Om du ändrar produkten återställs dina nuvarande inställningar."
 
-#: src/components/product/product-selection-form/Form.tsx:158
+#: src/components/product/product-selection-form/Form.tsx:177
 msgid "Switch to a different mode"
 msgstr "Växla till ett annat läge"
 
-#: src/components/product/product-selection-form/Form.tsx:162
+#: src/components/product/product-selection-form/Form.tsx:181
 msgid "Choose a mode"
 msgstr "Välj ett läge"
 
-#: src/components/product/product-selection-form/Form.tsx:165
+#: src/components/product/product-selection-form/Form.tsx:184
 msgid "Choose a product"
 msgstr "Välj en produkt"
 
-#: src/components/product/product-selection-form/Form.tsx:169
+#: src/components/product/product-selection-form/Form.tsx:188
 #, javascript-format
 msgid "Choose from %d available products"
 msgstr "Välj från %d tillgängliga produkter"
 
-#: src/components/product/product-selection-form/Form.tsx:175
+#: src/components/product/product-selection-form/Form.tsx:194
 #, javascript-format
 msgid "Switch to another product"
 msgid_plural "Switch to one of %d available products"
 msgstr[0] "Ändra till en annan produkt"
 msgstr[1] "Ändra till en av %d andra tillgängliga produkter"
 
-#: src/components/product/product-selection-form/Form.tsx:185
+#: src/components/product/product-selection-form/Form.tsx:204
 #, javascript-format
 msgid "Switch to a different mode or another product"
 msgid_plural "Switch to a different mode or to one of %d available products"
@@ -5972,8 +5973,8 @@ msgstr "Mål"
 msgid "Portal"
 msgstr "Portal"
 
-#. TRANSLATORS: iSCSI start up mode (on boot/manual/automatic)
 #. TRANSLATORS: table header for an iSCSI targets table
+#. TRANSLATORS: iSCSI start up mode (on boot/manual/automatic)
 #: src/components/storage/iscsi/TargetLoginPage.tsx:212
 #: src/components/storage/iscsi/TargetLoginPage.tsx:216
 #: src/components/storage/iscsi/TargetsTable.tsx:460
