@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-19 21:14+0000\n"
+"PO-Revision-Date: 2026-12-21 13:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4723,64 +4723,57 @@ msgid "LVM physical volumes will be added as partitions on %s."
 msgstr "LVM-fyysiset taltiot lisätään osioina levyille %s."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:73
-#, fuzzy
 msgid "No device chosen yet for its physical volumes."
-msgstr "Muuta asetuksia ja fyysisiä taltioita"
+msgstr "Laitetta ei ole vielä valittu sen fyysisille taltioille."
 
 #: src/components/storage/device-details/PropertiesSection.tsx:83
-#, fuzzy
 msgid "Edit the volume group"
-msgstr "Muokkaa taltioryhmiä"
+msgstr "Muokkaa taltioryhmää"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:45
-#, fuzzy
 msgid "Delete all logical volumes with no mount point"
-msgstr "Uudelleenkäytettyjä loogisia taltioita ei pienennetä"
+msgstr "Poista kaikki loogiset taltiot, joilla ei ole liitospistettä"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:46
-#, fuzzy
 msgid "Delete all partitions with no mount point"
-msgstr "Valitse tai syötä liitoskohta"
+msgstr "Poista kaikki osiot, joilla ei ole liitospistettä"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all logical volumes"
-msgstr "Uusi looginen taltio"
+msgstr "Poista kaikki loogiset taltiot"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:48
-#, fuzzy
 msgid "Delete all partitions"
-msgstr "Käytettävissä olevia osioita ei ole"
+msgstr "Poista kaikki osiot"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:51
-#, fuzzy
 msgid "Shrink logical volumes if needed and possible"
-msgstr "Useita loogisia taltioita poistetaan"
+msgstr "Pienennä loogisia taltioita, jos se on tarpeen ja mahdollista"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:52
 msgid "Shrink partitions if needed and possible"
-msgstr ""
+msgstr "Pienennä osioita, jos se on tarpeen ja mahdollista"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify logical volumes"
-msgstr "Lisää looginen taltio"
+msgstr "Älä muokkaa loogisia taltioita"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:54
-#, fuzzy
 msgid "Do not modify partitions"
-msgstr "Älä muokkaa"
+msgstr "Älä muokkaa osioita"
 
 #. TRANSLATORS: description of "Delete all partitions". "Their" means the partitions or
 #. logical volumes (must fit both nouns).
 #: src/components/storage/device-details/SpaceDecision.tsx:64
 msgid "Their data will be lost and their space will be freed."
-msgstr ""
+msgstr "Niiden tiedot menetetään ja tallennustila vapautuu."
 
 #. TRANSLATORS: description of "Shrink volume groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:68
 msgid "The size of some existing volumes may be reduced, keeping their data."
 msgstr ""
+"Joidenkin olemassa olevien taltioiden kokoa voidaan pienentää siten, että "
+"niiden tiedot säilyvät."
 
 #. TRANSLATORS: description of "Shrink partitions groups if needed and possible".
 #: src/components/storage/device-details/SpaceDecision.tsx:70
@@ -4792,26 +4785,21 @@ msgstr ""
 
 #. TRANSLATORS: description of "Do not modify logical volumes".
 #: src/components/storage/device-details/SpaceDecision.tsx:74
-#, fuzzy
 msgid "Only the currently available space will be used for new volumes."
-msgstr ""
-"Valittujen levyjen koko käytettävissä oleva tila käytetään fyysisten "
-"taltioiden luomiseen."
+msgstr "Uusiin taltioihin käytetään vain tällä hetkellä vapaana olevaa tilaa."
 
 #. TRANSLATORS: description of "Do not modify partitions".
 #: src/components/storage/device-details/SpaceDecision.tsx:76
 msgid "Only the currently available space will be used for new partitions."
-msgstr ""
+msgstr "Uusiin osioihin käytetään vain tällä hetkellä vapaana olevaa tilaa."
 
 #: src/components/storage/device-details/SpaceDecision.tsx:113
-#, fuzzy
 msgid "Actions for all logical volumes"
-msgstr "Lisää tai käytä loogista taltiota"
+msgstr "Toiminnot kaikille loogisille taltioille"
 
 #: src/components/storage/device-details/SpaceDecision.tsx:114
-#, fuzzy
 msgid "Actions for all partitions"
-msgstr "Osion %s valinnat"
+msgstr "Toiminnot kaikille osioille"
 
 #. TRANSLATORS: %s is one or more LVM volume group names, like "system"
 #: src/components/storage/device-details/UsedByStatement.tsx:54
@@ -4821,143 +4809,142 @@ msgstr ""
 "Uusia osioita voidaan lisätä LVM-fyysisinä taltioina LVM-taltioryhmille %s."
 
 #: src/components/storage/device-details/VolumeGroupContent.tsx:44
-#, fuzzy
 msgid "No new logical volumes planned yet."
-msgstr "Loogisia taltioita ei ole vielä määritetty"
+msgstr "Uusia loogisia taltioita ei ole vielä suunniteltu."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:90
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be kept."
 msgid_plural "[%1$d logical volumes]: all will be kept."
-msgstr[0] "Nykyiset loogiset taltiot säilytetään"
-msgstr[1] "Nykyiset loogiset taltiot säilytetään"
+msgstr[0] "[%1$d looginen taltio]: se säilytetään."
+msgstr[1] "[%1$d loogista taltiota]: kaikki säilytetään."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be kept."
 msgid_plural "[%1$d partitions]: all will be kept."
-msgstr[0] "Nykyiset osiot säilytetään"
-msgstr[1] "Nykyiset osiot säilytetään"
+msgstr[0] "[%1$d osio]: se säilytetään."
+msgstr[1] "[%1$d osiota]: kaikki säilytetään."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:107
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be deleted."
 msgid_plural "[%1$d logical volumes]: all will be deleted."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: se poistetaan."
+msgstr[1] "[%1$d loogista taltiota]: kaikki poistetaan."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:113
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be deleted."
 msgid_plural "[%1$d partitions]: all will be deleted."
-msgstr[0] "Osio poistetaan"
-msgstr[1] "Osio poistetaan"
+msgstr[0] "[%1$d osio]: se poistetaan."
+msgstr[1] "[%1$d osiota]: kaikki poistetaan."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:125
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted."
 msgid_plural "[%1$d logical volumes]: %2$d will be deleted."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: %2$d poistetaan."
+msgstr[1] "[%1$d loogista taltiota]: %2$d poistetaan."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:131
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be deleted."
 msgid_plural "[%1$d partitions]: %2$d will be deleted."
-msgstr[0] "Osio poistetaan"
-msgstr[1] "Osio poistetaan"
+msgstr[0] "[%1$d osio]: %2$d poistetaan."
+msgstr[1] "[%1$d osiota]: %2$d poistetaan."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:145
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be formatted."
 msgid_plural "[%1$d logical volumes]: all will be formatted."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: se alustetaan."
+msgstr[1] "[%1$d loogista taltiota]: kaikki alustetaan."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:151
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be formatted."
 msgid_plural "[%1$d partitions]: all will be formatted."
-msgstr[0] "Osio poistetaan"
-msgstr[1] "Osio poistetaan"
+msgstr[0] "[%1$d osio]: se alustetaan."
+msgstr[1] "[%1$d osiota]: kaikki alustetaan."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:164
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted."
 msgid_plural "[%1$d logical volumes]: %2$d will be formatted."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: %2$d alustetaan."
+msgstr[1] "[%1$d loogista taltiota]: %2$d alustetaan."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:171
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be formatted."
 msgid_plural "[%1$d partitions]: %2$d will be formatted."
-msgstr[0] "Osio poistetaan"
-msgstr[1] "Osio poistetaan"
+msgstr[0] "[%1$d osio]: %2$d alustetaan."
+msgstr[1] "[%1$d osiota]: %2$d alustetaan."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:185
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it may be shrunk."
 msgid_plural "[%1$d logical volumes]: all may be shrunk."
-msgstr[0] "Looginen taltio saatetaan pienentää"
-msgstr[1] "Looginen taltio saatetaan pienentää"
+msgstr[0] "[%1$d looginen taltio]: sitä saatetaan pienentää."
+msgstr[1] "[%1$d loogista taltiota]: kaikkia saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it may be shrunk."
 msgid_plural "[%1$d partitions]: all may be shrunk."
-msgstr[0] "Osiota saatetaan pienentää"
-msgstr[1] "Osiota saatetaan pienentää"
+msgstr[0] "[%1$d osio]: sitä saatetaan pienentää."
+msgstr[1] "[%1$d osiota]: kaikkia saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:204
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d may be shrunk."
 msgid_plural "[%1$d logical volumes]: %2$d may be shrunk."
-msgstr[0] "Looginen taltio saatetaan pienentää"
-msgstr[1] "Looginen taltio saatetaan pienentää"
+msgstr[0] "[%1$d looginen taltio]: %2$d saatetaan pienentää."
+msgstr[1] "[%1$d loogista taltiota]: %2$d saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones. Keep the brackets (bold
 #. text).
 #: src/components/storage/device-details/current-content-summary.ts:211
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d may be shrunk."
-msgstr[0] "Osiota saatetaan pienentää"
-msgstr[1] "Osiota saatetaan pienentää"
+msgstr[0] "[%1$d osio]: %2$d saatetaan pienentää."
+msgstr[1] "[%1$d osiota]: %2$d saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:226
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: it will be mounted."
 msgid_plural "[%1$d logical volumes]: all will be mounted."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: se liitetään."
+msgstr[1] "[%1$d loogista taltiota]: kaikki liitetään."
 
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:233
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be mounted."
 msgid_plural "[%1$d partitions]: all will be mounted."
-msgstr[0] "Seuraava osio liitetään."
-msgstr[1] "Seuraavat osiot liitetään."
+msgstr[0] "[%1$d osio]: se liitetään."
+msgstr[1] "[%1$d osiota]: kaikki liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
@@ -5264,9 +5251,8 @@ msgid "This logical volume cannot be made smaller."
 msgstr "Myös looginen taltio poistetaan"
 
 #: src/components/storage/device-details/partition-space.tsx:140
-#, fuzzy
 msgid "This partition cannot be made smaller."
-msgstr "Osio saatetaan poistaa"
+msgstr "Tätä osiota ei voi pienentää."
 
 #. TRANSLATORS: explains keeping a partition the new system may need to boot
 #: src/components/storage/device-details/partition-space.tsx:162
@@ -5489,14 +5475,12 @@ msgid "The space will be available for the new system"
 msgstr "Uusi järjestelmä käyttää tätä laitetta."
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:46
-#, fuzzy
 msgid "Some logical volumes may be reduced if needed"
-msgstr "Joitain loogisia taltioita saatetaan poistaa"
+msgstr "Joitain loogisia taltioita saatetaan tarvittaessa pienentää"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:47
-#, fuzzy
 msgid "Some partitions may be reduced if needed"
-msgstr "Joitain osioita saatetaan poistaa"
+msgstr "Joitain osioita saatetaan tarvittaessa pienentää"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:56
@@ -5711,9 +5695,8 @@ msgstr[0] "Käytetään olemassa olevaa loogista taltiota kohteelle %s"
 msgstr[1] "Käytetään oemassa olevia loogisia taltioita kohteelle %s"
 
 #: src/components/storage/entries-table/cells.tsx:272
-#, fuzzy
 msgid "An existing logical volume may be shrunk"
-msgstr "Joitain olemassa olevia loogisia taltioita saatetaan pienentää"
+msgstr "Olemassa olevaa loogista taltiota saatetaan pienentää"
 
 #: src/components/storage/entries-table/cells.tsx:276
 msgid "Some existing logical volumes may be shrunk"
@@ -5744,11 +5727,11 @@ msgstr[0] "Osio poistetaan"
 msgstr[1] "Osio poistetaan"
 
 #: src/components/storage/entries-table/cells.tsx:342
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition may be shrunk"
 msgid_plural "Up to %d partitions may be shrunk"
-msgstr[0] "Osiota saatetaan pienentää"
-msgstr[1] "Osiota saatetaan pienentää"
+msgstr[0] "%d osiota saatetaan pienentää"
+msgstr[1] "%d osiota saatetaan pienentää"
 
 #: src/components/storage/entries-table/cells.tsx:351
 #, fuzzy
