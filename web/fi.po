@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 14:42+0000\n"
-"PO-Revision-Date: 2026-12-21 13:14+0000\n"
+"PO-Revision-Date: 2026-12-21 14:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4949,30 +4949,30 @@ msgstr[1] "[%1$d osiota]: kaikki liitetään."
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:246
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be mounted."
 msgid_plural "[%1$d logical volumes]: %2$d will be mounted."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: %2$d liitetään."
+msgstr[1] "[%1$d loogista taltiota]: %2$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:253
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: %2$d will be mounted."
 msgid_plural "[%1$d partitions]: %2$d will be mounted."
-msgstr[0] "Seuraava osio liitetään."
-msgstr[1] "Seuraavat osiot liitetään."
+msgstr[0] "[%1$d osio]: %2$d liitetään."
+msgstr[1] "[%1$d osiota]: %2$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:268
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be formatted."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: %2$d poistetaan ja %3$d alustetaan."
+msgstr[1] "[%1$d loogista taltiota]: %2$d poistetaan ja %3$d alustetaan."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones. Keep
 #. the brackets (bold text).
@@ -4981,18 +4981,18 @@ msgstr[1] "Looginen taltio poistetaan"
 msgid "[%1$d partition]: %2$d will be deleted and %3$d will be formatted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted and %3$d will be formatted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d osio]: %2$d poistetaan ja %3$d alustetaan."
+msgstr[1] "[%1$d osiota]: %2$d poistetaan ja %3$d alustetaan."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:289
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d may be shrunk."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: %2$d poistetaan ja %3$d saatetaan pienentää."
+msgstr[1] "[%1$d loogista taltiota]: %2$d poistetaan ja %3$d saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones. Keep
 #. the brackets (bold text).
@@ -5000,18 +5000,18 @@ msgstr[1] "Looginen taltio poistetaan"
 #, javascript-format
 msgid "[%1$d partition]: %2$d will be deleted and %3$d may be shrunk."
 msgid_plural "[%1$d partitions]: %2$d will be deleted and %3$d may be shrunk."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d osio]: %2$d poistetaan ja %3$d saatetaan pienentää."
+msgstr[1] "[%1$d osiota]: %2$d poistetaan ja %3$d saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:310
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be deleted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted and %3$d will be mounted."
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "[%1$d looginen taltio]: %2$d poistetaan ja %3$d liitetään."
+msgstr[1] "[%1$d loogista taltiota]: %2$d poistetaan ja %3$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5020,18 +5020,18 @@ msgstr[1] "Looginen taltio poistetaan"
 msgid "[%1$d partition]: %2$d will be deleted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted and %3$d will be mounted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d osio]: %2$d poistetaan ja %3$d liitetään."
+msgstr[1] "[%1$d osiota]: %2$d poistetaan ja %3$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
 #. Keep the brackets (bold text).
 #: src/components/storage/device-details/current-content-summary.ts:331
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d may be shrunk."
-msgstr[0] "Uudelleenkäytettyjä loogisia taltioita ei pienennetä"
-msgstr[1] "Uudelleenkäytettyjä loogisia taltioita ei pienennetä"
+msgstr[0] "[%1$d looginen taltio]: %2$d alustetaan ja %3$d saatetaan pienentää."
+msgstr[1] "[%1$d loogista taltiota]: %2$d alustetaan ja %3$d saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones.
 #. Keep the brackets (bold text).
@@ -5040,22 +5040,18 @@ msgstr[1] "Uudelleenkäytettyjä loogisia taltioita ei pienennetä"
 msgid "[%1$d partition]: %2$d will be formatted and %3$d may be shrunk."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be formatted and %3$d may be shrunk."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d osio]: %2$d alustetaan ja %3$d saatetaan pienentää."
+msgstr[1] "[%1$d osiota]: %2$d alustetaan ja %3$d saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:352
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted and %3$d will be mounted."
-msgstr[0] ""
-"Loogiset taltiot, joita ei uudelleenkäytetä, poistetaan ja niiden tiedot "
-"menetetään."
-msgstr[1] ""
-"Loogiset taltiot, joita ei uudelleenkäytetä, poistetaan ja niiden tiedot "
-"menetetään."
+msgstr[0] "[%1$d looginen taltio]: %2$d alustetaan ja %3$d liitetään."
+msgstr[1] "[%1$d loogista taltiota]: %2$d alustetaan ja %3$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5064,8 +5060,8 @@ msgstr[1] ""
 msgid "[%1$d partition]: %2$d will be formatted and %3$d will be mounted."
 msgid_plural ""
 "[%1$d partitions]: %2$d will be formatted and %3$d will be mounted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d osio]: %2$d alustetaan ja %3$d liitetään."
+msgstr[1] "[%1$d osiota]: %2$d alustetaan ja %3$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5074,8 +5070,8 @@ msgstr[1] ""
 msgid "[%1$d logical volume]: %2$d may be shrunk and %3$d will be mounted."
 msgid_plural ""
 "[%1$d logical volumes]: %2$d may be shrunk and %3$d will be mounted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d looginen taltio]: %2$d saatetaan pienentää ja %3$d liitetään."
+msgstr[1] "[%1$d loogista taltiota]: %2$d saatetaan pienentää ja %3$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the shrinkable ones, %3$d the mounted ones. Keep
 #. the brackets (bold text). "Mounted" means used as is, keeping its data.
@@ -5083,8 +5079,8 @@ msgstr[1] ""
 #, javascript-format
 msgid "[%1$d partition]: %2$d may be shrunk and %3$d will be mounted."
 msgid_plural "[%1$d partitions]: %2$d may be shrunk and %3$d will be mounted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d osio]: %2$d saatetaan pienentää ja %3$d liitetään."
+msgstr[1] "[%1$d osiota]: %2$d saatetaan pienentää ja %3$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the shrinkable ones. Keep the brackets (bold text).
@@ -5097,7 +5093,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted and "
 "%4$d may be shrunk."
 msgstr[0] ""
+"[%1$d looginen taltio]: %2$d poistetaan, %3$d alustetaan ja %4$d saatetaan "
+"pienentää."
 msgstr[1] ""
+"[%1$d loogista taltiota]: %2$d poistetaan, %3$d alustetaan ja %4$d saatetaan "
+"pienentää."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the shrinkable ones. Keep the brackets (bold text).
@@ -5110,7 +5110,9 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted, %3$d will be formatted and %4$d may "
 "be shrunk."
 msgstr[0] ""
+"[%1$d osio]: %2$d poistetaan, %3$d alustetaan ja %4$d saatetaan pienentää."
 msgstr[1] ""
+"[%1$d osiota]: %2$d poistetaan, %3$d alustetaan ja %4$d saatetaan pienentää."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
@@ -5124,7 +5126,9 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted and "
 "%4$d will be mounted."
 msgstr[0] ""
+"[%1$d looginen taltio]: %2$d poistetaan, %3$d alustetaan ja %4$d liitetään."
 msgstr[1] ""
+"[%1$d loogista taltiota]: %2$d poistetaan, %3$d alustetaan ja %4$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
@@ -5137,8 +5141,8 @@ msgid ""
 msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted, %3$d will be formatted and %4$d "
 "will be mounted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "[%1$d osio]: %2$d poistetaan, %3$d alustetaan ja %4$d liitetään."
+msgstr[1] "[%1$d osiota]: %2$d poistetaan, %3$d alustetaan ja %4$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones, %4$d
 #. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
@@ -5152,7 +5156,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted, %3$d may be shrunk and %4$d "
 "will be mounted."
 msgstr[0] ""
+"[%1$d looginen taltio]: %2$d poistetaan, %3$d saatetaan pienentää ja %4$d "
+"liitetään."
 msgstr[1] ""
+"[%1$d loogista taltiota]: %2$d poistetaan, %3$d saatetaan pienentää ja %4$d "
+"liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the shrinkable ones, %4$d
 #. the mounted ones. Keep the brackets (bold text). "Mounted" means used as is, keeping
@@ -5166,7 +5174,9 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted, %3$d may be shrunk and %4$d will be "
 "mounted."
 msgstr[0] ""
+"[%1$d osio]: %2$d poistetaan, %3$d saatetaan pienentää ja %4$d liitetään."
 msgstr[1] ""
+"[%1$d osiota]: %2$d poistetaan, %3$d saatetaan pienentää ja %4$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones,
 #. %4$d the mounted ones. Keep the brackets (bold text). "Mounted" means used as is,
@@ -5180,7 +5190,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be formatted, %3$d may be shrunk and %4$d "
 "will be mounted."
 msgstr[0] ""
+"[%1$d looginen taltio]: %2$d alustetaan, %3$d saatetaan pienentää ja %4$d "
+"liitetään."
 msgstr[1] ""
+"[%1$d loogista taltiota]: %2$d alustetaan, %3$d saatetaan pienentää ja %4$d "
+"liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the formatted ones, %3$d the shrinkable ones,
 #. %4$d the mounted ones. Keep the brackets (bold text). "Mounted" means used as is,
@@ -5194,7 +5208,9 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be formatted, %3$d may be shrunk and %4$d will "
 "be mounted."
 msgstr[0] ""
+"[%1$d osio]: %2$d alustetaan, %3$d saatetaan pienentää ja %4$d liitetään."
 msgstr[1] ""
+"[%1$d osiota]: %2$d alustetaan, %3$d saatetaan pienentää ja %4$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the shrinkable ones, %5$d the mounted ones. Keep the brackets (bold text). "Mounted"
@@ -5208,7 +5224,11 @@ msgid_plural ""
 "[%1$d logical volumes]: %2$d will be deleted, %3$d will be formatted, %4$d "
 "may be shrunk and %5$d will be mounted."
 msgstr[0] ""
+"[%1$d looginen taltio]: %2$d poistetaan, %3$d alustetaan %4$d saatetaan "
+"pienentää ja %5$d liitetään."
 msgstr[1] ""
+"[%1$d loogista taltiota]: %2$d poistetaan, %3$d alustetaan %4$d saatetaan "
+"pienentää ja %5$d liitetään."
 
 #. TRANSLATORS: %1$d is the total, %2$d the deleted ones, %3$d the formatted ones, %4$d
 #. the shrinkable ones, %5$d the mounted ones. Keep the brackets (bold text). "Mounted"
@@ -5222,33 +5242,35 @@ msgid_plural ""
 "[%1$d partitions]: %2$d will be deleted, %3$d will be formatted, %4$d may be "
 "shrunk and %5$d will be mounted."
 msgstr[0] ""
+"[%1$d osio]: %2$d poistetaan, %3$d alustetaan %4$d saatetaan pienentää ja "
+"%5$d liitetään."
 msgstr[1] ""
+"[%1$d osiota]: %2$d poistetaan, %3$d alustetaan %4$d saatetaan pienentää ja "
+"%5$d liitetään."
 
 #: src/components/storage/device-details/partition-space.tsx:64
 msgid "Do not modify"
 msgstr "Älä muokkaa"
 
 #: src/components/storage/device-details/partition-space.tsx:84
-#, fuzzy
 msgid "Data will be kept, not used by the new system."
-msgstr "Uusi järjestelmä käyttää tätä laitetta."
+msgstr "Tiedot säilytetään, uusi järjestelmä ei käytä niitä."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data will be lost, %s will be freed for new logical volumes."
-msgstr "%s luodaan loogisena taltiona"
+msgstr "Tiedot menetetään, %s vapautetaan uusille loogisille taltioille."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data will be lost, %s will be freed for new partitions."
-msgstr "%s luodaan osiona"
+msgstr "Tiedot menetetään, %s vapautetaan uusille osioille."
 
 #: src/components/storage/device-details/partition-space.tsx:137
-#, fuzzy
 msgid "This logical volume cannot be made smaller."
-msgstr "Myös looginen taltio poistetaan"
+msgstr "Tätä loogista taltiota ei voi pienentää."
 
 #: src/components/storage/device-details/partition-space.tsx:140
 msgid "This partition cannot be made smaller."
@@ -5256,21 +5278,22 @@ msgstr "Tätä osiota ei voi pienentää."
 
 #. TRANSLATORS: explains keeping a partition the new system may need to boot
 #: src/components/storage/device-details/partition-space.tsx:162
-#, fuzzy
 msgid "May be used to boot the new system."
-msgstr "Uusi järjestelmä käyttää tätä laitetta."
+msgstr "Saatetaan käyttää uuden järjestelmän käynnistykseen."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:170
 #, javascript-format
 msgid "Data will be kept, up to %s may be freed for new logical volumes."
 msgstr ""
+"Tiedot säilytetään; enintään %s voidaan vapauttaa uusille loogisille "
+"taltioille."
 
 #. TRANSLATORS: %s is a size, such as "45 GiB".
 #: src/components/storage/device-details/partition-space.tsx:177
 #, javascript-format
 msgid "Data will be kept, up to %s may be freed for new partitions."
-msgstr ""
+msgstr "Tiedot säilytetään; enintään %s voidaan vapauttaa uusille osioille."
 
 #: src/components/storage/device-utils.tsx:85
 msgid "Unused space"
@@ -5278,43 +5301,39 @@ msgstr "Käyttämätöntä tilaa"
 
 #. TRANSLATORS: description for disabled encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:52
-#, fuzzy
 msgid "Keep the new file systems unencrypted"
-msgstr "Valitse tiedostojärjestelmän tyyppi"
+msgstr "Pidä uudet tiedostojärjestelmät salaamattomina"
 
 #. TRANSLATORS: description for LUKS2 encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:55
 msgid "Encrypt the information, the password will be requested on each boot"
-msgstr ""
+msgstr "Salaa tiedot; salasanaa kysytään jokaisen käynnistyksen yhteydessä"
 
 #. TRANSLATORS: description for LUKS2 with TPM encryption mode
 #: src/components/storage/encryption-form/EncryptionFields.tsx:58
-#, fuzzy
 msgid "Encrypt the information and use the TPM to decrypt automatically"
-msgstr ""
-"Käytä Trusted Platform Module (TPM) -moduulia salauksen purkamiseen "
-"automaattisesti jokaisen käynnistyksen yhteydessä"
+msgstr "Salaa tiedot ja käytä TPM-moduulia automaattiseen purkamiseen"
 
 #: src/components/storage/encryption-form/EncryptionFields.tsx:67
 msgid ""
 "The Trusted Platform Module (TPM) will verify the integrity of the system on "
 "each boot and will then decrypt the information."
 msgstr ""
+"Trusted Platform Module (TPM) tarkistaa järjestelmän eheyden jokaisen "
+"käynnistyksen yhteydessä ja purkaa sen jälkeen tiedot."
 
 #. TRANSLATORS: shown when the settings used the TPM to unlock the encryption, but this system
 #. has no TPM that can do it
 #: src/components/storage/encryption-form/EncryptionFields.tsx:84
-#, fuzzy
 msgid "The settings used the TPM, which is not available on this system."
 msgstr ""
-"Yhteyttä käytetään vain asennuksen aikana, eikä se ole saatavilla "
-"asennetussa järjestelmässä."
+"Asetuksissa käytettiin TPM:ää, jota ei ole käytettävissä tässä "
+"järjestelmässä."
 
 #. TRANSLATORS: encryption mode option, TPM is a security chip (Trusted Platform Module)
 #: src/components/storage/encryption-form/EncryptionFields.tsx:133
-#, fuzzy
 msgid "Enabled with TPM unlocking"
-msgstr "Salaus on käytössä käyttäen TPM-avausta"
+msgstr "Käytössä TPM-avaamisella"
 
 #. TRANSLATORS: label for the encryption mode selector
 #: src/components/storage/encryption-form/EncryptionFields.tsx:156
@@ -5325,19 +5344,17 @@ msgstr "Salaus"
 #. encryption
 #: src/components/storage/encryption-form/EncryptionFields.tsx:197
 msgid "The password will be requested only if TPM unlocking fails."
-msgstr ""
+msgstr "Salasanaa kysytään vain, jos TPM-avaaminen epäonnistuu."
 
 #. TRANSLATORS: alert title when saving the encryption fails
 #: src/components/storage/encryption-form/Form.tsx:104
-#, fuzzy
 msgid "Encryption could not be configured"
-msgstr "Osiota ei voitu määrittää"
+msgstr "Salausta ei voitu määrittää"
 
 #. TRANSLATORS: breadcrumb label for the encryption settings form
 #: src/components/storage/encryption-form/Form.tsx:143
-#, fuzzy
 msgid "Configure encryption"
-msgstr "Määritä osio"
+msgstr "Salauksen määritys"
 
 #: src/components/storage/encryption-form/Form.tsx:152
 msgid ""
@@ -5350,13 +5367,12 @@ msgstr ""
 #. TRANSLATORS: error shown under the encryption password field
 #: src/components/storage/encryption-form/validations.ts:50
 msgid "Must not be empty."
-msgstr ""
+msgstr "Ei saa olla tyhjä."
 
 #. TRANSLATORS: error shown under the encryption password confirmation field
 #: src/components/storage/encryption-form/validations.ts:55
-#, fuzzy
 msgid "Must match the password."
-msgstr "Käytetään tiivisteellistä salasanaa."
+msgstr "Täytyy vastata salasanaa."
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:68
 msgid "This uses the existing file system at the disk"
@@ -5431,25 +5447,22 @@ msgstr[0] "LVM-taltioryhmä"
 msgstr[1] "LVM-taltioryhmää"
 
 #: src/components/storage/entries-table/EntriesTable.tsx:72
-#, fuzzy
 msgid "RAID device"
 msgid_plural "RAID devices"
-msgstr[0] "Laite"
-msgstr[1] "Laite"
+msgstr[0] "RAID-laite"
+msgstr[1] "RAID-laitteet"
 
 #. TRANSLATORS: heads the disks the installation uses
 #: src/components/storage/entries-table/EntriesTable.tsx:75
-#, fuzzy
 msgid "Used disk"
 msgid_plural "Used disks"
-msgstr[0] "Käytä levyä %s"
-msgstr[1] "Käytä levyä %s"
+msgstr[0] "Käytti levyä"
+msgstr[1] "Käytti levyjä"
 
 #. TRANSLATORS: names the table of disks, RAID devices and volume groups the installation uses
 #: src/components/storage/entries-table/EntriesTable.tsx:137
-#, fuzzy
 msgid "Devices of the installation"
-msgstr "Poistu asennuksesta"
+msgstr "Asennuksen laitteet"
 
 #: src/components/storage/entries-table/SearchedVolumeGroupMenu.tsx:48
 msgid "Remove the configuration for this volume group"
@@ -5461,26 +5474,24 @@ msgid "Customize how the volume group will be used"
 msgstr "Määritä, miten taltioryhmää käytetään"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
-#, fuzzy
 msgid "Keep current data"
-msgstr "Käytä tämänhetkistä %s"
+msgstr "Säilytä nykyiset tiedot"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:39
 msgid "Remove all data"
-msgstr ""
+msgstr "Poista kaikki tiedot"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:43
-#, fuzzy
 msgid "The space will be available for the new system"
-msgstr "Uusi järjestelmä käyttää tätä laitetta."
+msgstr "Tila on käytettävissä uudelle järjestelmälle"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:46
 msgid "Some logical volumes may be reduced if needed"
-msgstr "Joitain loogisia taltioita saatetaan tarvittaessa pienentää"
+msgstr "Joitain loogisia taltioita voidaan tarvittaessa pienentää"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:47
 msgid "Some partitions may be reduced if needed"
-msgstr "Joitain osioita saatetaan tarvittaessa pienentää"
+msgstr "Joitain osioita voidaan tarvittaessa pienentää"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:56
