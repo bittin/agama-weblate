@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: 2026-12-22 16:14+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/"
 "sk/>\n"
@@ -2022,56 +2022,56 @@ msgstr "Prezerať s podrobnosťami..."
 #. plugged in and, when it does, how fast the link is.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:163
 msgid "Link"
-msgstr ""
+msgstr "Odkaz"
 
 #. TRANSLATORS: table column telling which bond or bridge already
 #. uses a network device as one of its ports.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:177
 msgid "Used by"
-msgstr ""
+msgstr "Použité"
 
 #. TRANSLATORS: shown next to the disabled confirmation button
 #. of the network device dialog, when no device is picked.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:211
 #: src/components/storage/DeviceSelectorModal.tsx:333
 msgid "Select a device"
-msgstr ""
+msgstr "Vybrať zariadenie"
 
 #. TRANSLATORS: title of an error for a failed network connection save.
 #. Do not end with a period.
 #: src/components/network/connection-form/Form.tsx:171
 msgid "The connection could not be saved"
-msgstr ""
+msgstr "Pripojenie sa nepodarilo uložiť"
 
 #. TRANSLATORS: checkbox label for custom DNS server configuration.
 #: src/components/network/connection-form/Form.tsx:285
 msgid "Use custom DNS servers"
-msgstr ""
+msgstr "Použiť vlastné DNS servery"
 
 #. TRANSLATORS: label for the DNS servers field.
 #: src/components/network/connection-form/Form.tsx:298
 msgid "DNS servers"
-msgstr ""
+msgstr "DNS servery"
 
 #. TRANSLATORS: helper text for DNS servers field explaining the format.
 #: src/components/network/connection-form/Form.tsx:302
 msgid "E.g., 8.8.8.8 or 2001:4860:4860::8888"
-msgstr ""
+msgstr "Napr. 8.8.8.8 alebo 2001:4860:4860::8888"
 
 #. TRANSLATORS: validation error for an invalid DNS server address entry.
 #: src/components/network/connection-form/Form.tsx:306
 msgid "Invalid DNS server address"
-msgstr ""
+msgstr "Neplatná adresa DNS servera"
 
 #. TRANSLATORS: checkbox label for custom DNS search domain configuration.
 #: src/components/network/connection-form/Form.tsx:321
 msgid "Use custom DNS search domains"
-msgstr ""
+msgstr "Použiť vlastné domény vyhľadávania DNS"
 
 #. TRANSLATORS: helper text for DNS search domains field explaining the format.
 #: src/components/network/connection-form/Form.tsx:338
 msgid "E.g., example.com"
-msgstr ""
+msgstr "Napr. example.com"
 
 #. TRANSLATORS: validation error for an invalid DNS search domain entry.
 #: src/components/network/connection-form/Form.tsx:342
