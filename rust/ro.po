@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:49+0000\n"
+"POT-Creation-Date: 2026-12-22 18:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Romanian <https://l10n.opensuse.org/projects/agama/agama-rust-"
@@ -56,6 +56,7 @@ msgstr ""
 
 #. TRANSLATORS: {0} is a URL
 #: agama-autoinstall/src/scripts.rs:136
+#, rust-format
 msgid ""
 "It was not possible to load the script from {0}. Do you want to try again?"
 msgstr ""
@@ -116,6 +117,7 @@ msgstr ""
 
 #. TRANSLATORS: {0} is a host name
 #: agama-cli/src/auth.rs:191
+#, rust-format
 msgid "Not authenticated in {0}"
 msgstr ""
 
@@ -838,11 +840,104 @@ msgstr ""
 msgid "Configuring the security module"
 msgstr ""
 
-#: agama-network/src/service.rs:163
+#. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
+#: agama-network/src/issues.rs:144
+#, rust-format
+msgid ""
+"The network configuration was not applied: the connection {0} is not valid"
+msgstr ""
+
+#: agama-network/src/issues.rs:151
+msgid "The network configuration was not applied, as it is not valid"
+msgstr ""
+
+#: agama-network/src/issues.rs:161
+msgid "The network configuration could not be applied"
+msgstr ""
+
+#. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
+#: agama-network/src/issues.rs:172
+#, rust-format
+msgid "The connection {0} could not be removed"
+msgstr ""
+
+#. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
+#: agama-network/src/issues.rs:186
+#, rust-format
+msgid "The connection {0} could not be activated"
+msgstr ""
+
+#. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0", and {1} by
+#. the reason, e.g. "the cable is unplugged".
+#: agama-network/src/issues.rs:206
+#, rust-format
+msgid "The connection {0} could not be activated: {1}"
+msgstr ""
+
+#. TRANSLATORS: reason why a network connection could not be activated; {0} is replaced
+#. by a network device name, e.g. "eth1".
+#: agama-network/src/issues.rs:225
+#, rust-format
+msgid "the device {0} was not found"
+msgstr ""
+
+#: agama-network/src/issues.rs:258
+msgid "the device could not be configured"
+msgstr ""
+
+#: agama-network/src/issues.rs:259
+msgid "no IP configuration could be obtained"
+msgstr ""
+
+#: agama-network/src/issues.rs:260
+msgid "the password or other secrets are missing or wrong"
+msgstr ""
+
+#: agama-network/src/issues.rs:261
+msgid "the authentication failed"
+msgstr ""
+
+#: agama-network/src/issues.rs:262
+msgid "the authentication settings are not valid"
+msgstr ""
+
+#: agama-network/src/issues.rs:263
+msgid "the authentication service failed"
+msgstr ""
+
+#: agama-network/src/issues.rs:264
+msgid "the authentication timed out"
+msgstr ""
+
+#: agama-network/src/issues.rs:266
+msgid "no address could be obtained via DHCP"
+msgstr ""
+
+#: agama-network/src/issues.rs:268
+msgid "the cable is unplugged"
+msgstr ""
+
+#: agama-network/src/issues.rs:269
+msgid "the wireless network was not found"
+msgstr ""
+
+#. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
+#: agama-network/src/issues.rs:280
+#, rust-format
+msgid "The connection {0} did not come up in time"
+msgstr ""
+
+#. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
+#: agama-network/src/issues.rs:293
+#, rust-format
+msgid "The connection {0} could not be deactivated"
+msgstr ""
+
+#: agama-network/src/service.rs:169
 msgid "Writing network configuration"
 msgstr ""
 
-#: agama-network/src/service.rs:164
+#: agama-network/src/service.rs:170
 msgid "Syncing the network service state"
 msgstr ""
 
@@ -921,6 +1016,7 @@ msgstr ""
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
+#, rust-format
 msgid ""
 "The key {0} ({1}) with fingerprint {2} is unknown. Do you want to trust this "
 "key?"
