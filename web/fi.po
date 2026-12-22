@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-22 18:14+0000\n"
+"PO-Revision-Date: 2026-12-22 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4083,7 +4083,11 @@ msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions and logical volumes "
 "affecting at least %2$s."
 msgstr[0] ""
+"Sisältää %1$d osion ja loogisen taltion tuhoamattoman pienentämisen, mikä "
+"vaikuttaa käyttöjärjestelmiin %2$s."
 msgstr[1] ""
+"Sisältää %1$d osion ja loogisen taltion tuhoamattoman pienentämisen, mikä "
+"vaikuttaa ainakin käyttöjärjestelmiin %2$s."
 
 #. TRANSLATORS: %d is the number of partitions and logical volumes being made smaller,
 #. counted together.
@@ -4093,13 +4097,13 @@ msgid ""
 "Includes a non-destructive reduction of %d partition and logical volume."
 msgid_plural ""
 "Includes a non-destructive reduction of %d partitions and logical volumes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sisältää %d osion ja loogisen taltion tuhoamattoman pienentämisen."
+msgstr[1] "Sisältää %d osion ja loogisen taltion tuhoamattoman pienentämisen."
 
 #. TRANSLATORS: a device the installer creates
 #: src/components/storage/ProposalResultTable.tsx:73
 msgid "Newly created"
-msgstr ""
+msgstr "Vasta luotu"
 
 #. TRANSLATORS: an existing device the installer formats, losing its data
 #: src/components/storage/ProposalResultTable.tsx:77
@@ -4111,7 +4115,7 @@ msgstr "Alustettu"
 #: src/components/storage/ProposalResultTable.tsx:118
 #, javascript-format
 msgid "Shrunk from %s"
-msgstr ""
+msgstr "Pienennetty koosta %s"
 
 #: src/components/storage/ProposalResultTable.tsx:145
 #: src/components/storage/shared/form/MountPointField.tsx:98
@@ -4344,20 +4348,21 @@ msgid ""
 "To boot the system, some existing partition may be used if possible and "
 "additional new partitions may be created."
 msgstr ""
+"Järjestelmän käynnistykseen voidaan hyödyntää joitain olemassa olevia "
+"osioita, jos mahdollista. Lisäksi voidaan luoda uusia osioita."
 
 #: src/components/storage/device-details/BootStatement.tsx:52
-#, fuzzy
 msgid "Additional partitions to boot the system may be created if needed."
-msgstr "Tarvittaessa luodaan ”järjestelmän” isännöintiin tarvittavat osiot."
+msgstr ""
+"Tarvittaessa voidaan luoda lisää osioita järjestelmän käynnistystä varten."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:161
-#, fuzzy
 msgid "Modify how the logical volume is used"
-msgstr "Lisää tai käytä loogista taltiota"
+msgstr "Muokkaa loogisen taltion käyttötapaa"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:162
 msgid "Modify how the partition is used"
-msgstr ""
+msgstr "Muokkaa osion käyttötapaa"
 
 #. TRANSLATORS: changes which disks a volume group is built on and
 #. what it holds
@@ -4371,7 +4376,7 @@ msgstr "Muokkaa"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:174
 msgid "Used by the new system, keeping or deleting data."
-msgstr ""
+msgstr "Uuden järjestelmän käytössä, tietojen säilytys tai poisto."
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:176
 msgid "Assign a mount point"
@@ -4379,72 +4384,66 @@ msgstr "Määritä liitospiste"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:234
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount at %s"
-msgstr "Liitä levy %s"
+msgstr "Liitä liitospisteeseen %s"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:239
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format for %s"
-msgstr "Alusta levy %s"
+msgstr "Alusta liitospisteelle %s"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:253
-#, fuzzy
 msgid "Cannot be shrunk"
-msgstr "Laitetta ei voi pienentää:"
+msgstr "Ei voi pienentää"
 
 #. TRANSLATORS: action for an existing partition: make it smaller if room is needed, keeping
 #. its data
 #: src/components/storage/device-details/CurrentContentSection.tsx:260
 #: src/components/storage/device-details/partition-space.tsx:66
 msgid "Shrink if needed"
-msgstr ""
+msgstr "Pienennä tarvittaessa"
 
 #. TRANSLATORS: %s is a size, like "17.50 GiB"
 #: src/components/storage/device-details/CurrentContentSection.tsx:264
 #, javascript-format
 msgid "Up to %s may be freed"
-msgstr ""
+msgstr "Enintään %s voidaan vapauttaa"
 
 #. TRANSLATORS: said of a partition whose content is not recognized.
 #: src/components/storage/device-details/CurrentContentSection.tsx:323
 msgid "unrecognized"
-msgstr ""
+msgstr "tunnistamaton"
 
 #. TRANSLATORS: marks a partition whose content is encrypted.
 #: src/components/storage/device-details/CurrentContentSection.tsx:334
-#, fuzzy
 msgid "encrypted"
-msgstr "Salattu laite"
+msgstr "salattu"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:371
-#, fuzzy
 msgid "Hide details of existing logical volume"
 msgid_plural "Hide details of existing logical volumes"
-msgstr[0] "Käytä olemassa olevaa osioita"
-msgstr[1] "Käytä olemassa olevaa osioita"
+msgstr[0] "Piilota olemassa olevan loogisen taltion tiedot"
+msgstr[1] "Piilota olemassa olevien loogisten taltioiden tiedot"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:376
-#, fuzzy
 msgid "Show details of existing logical volume"
 msgid_plural "Show details of existing logical volumes"
-msgstr[0] "Pienennä olemassa olevia loogisia taltioita"
-msgstr[1] "Pienennä olemassa olevia loogisia taltioita"
+msgstr[0] "Näytä olemassa olevan loogisen taltion tiedot"
+msgstr[1] "Näytä olemassa olevien loogisten taltioiden tiedot"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:383
-#, fuzzy
 msgid "Hide details of existing partition"
 msgid_plural "Hide details of existing partitions"
-msgstr[0] "Käytä olemassa olevaa osioita"
-msgstr[1] "Käytä olemassa olevaa osioita"
+msgstr[0] "Piilota olemassa olevan osion tiedot"
+msgstr[1] "Piilota olemassa olevien osioiden tiedot"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:384
-#, fuzzy
 msgid "Show details of existing partition"
 msgid_plural "Show details of existing partitions"
-msgstr[0] "Pienennä olemassa olevia osioita"
-msgstr[1] "Pienennä olemassa olevia osioita"
+msgstr[0] "Näytä olemassa olevan osion tiedot"
+msgstr[1] "Näytä olemassa olevien osioiden tiedot"
 
 #. TRANSLATORS: column header
 #: src/components/storage/device-details/CurrentContentSection.tsx:542
@@ -4470,28 +4469,24 @@ msgstr "Toiminto"
 #. TRANSLATORS: column header, read by screen readers only
 #: src/components/storage/device-details/CurrentContentSection.tsx:553
 #: src/components/storage/device-details/PlannedContentSection.tsx:189
-#, fuzzy
 msgid "Options"
-msgstr "Toiminnot"
+msgstr "Vaihtoehdot"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:564
-#, fuzzy
 msgid "Free space"
-msgstr "Käytetty tila"
+msgstr "Vapaa tila"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:570
-#, fuzzy
 msgid "All the content of the device will be deleted"
-msgstr "Kaikki sisältö poistetaan"
+msgstr "Kaikki laitteen sisältö poistetaan"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:572
 msgid "Use if needed"
-msgstr ""
+msgstr "Käytä tarvittaessa"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:74
-#, fuzzy
 msgid "Logical volumes for the new system"
-msgstr "Loogiset taltiot kohteelle %s"
+msgstr "Loogiset taltiot uudelle järjestelmälle"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:84
 msgid ""
@@ -4501,14 +4496,12 @@ msgstr ""
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:88
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:99
-#, fuzzy
 msgid "Current logical volumes"
-msgstr "Määritä looginen taltio"
+msgstr "Nykyiset loogiset taltiot"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:97
-#, fuzzy
 msgid "Define logical volumes for the new system."
-msgstr "Loogisia taltioita ei ole vielä määritetty"
+msgstr "Määritä loogiset taltiot uutta järjestelmää varten."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:100
 msgid "No logical volumes detected."
@@ -4523,7 +4516,7 @@ msgstr "Valitse taltioryhmä loogisten taltioiden määrittämiseksi"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
-msgstr ""
+msgstr "Ominaisuudet"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:124
 msgid ""
@@ -4541,9 +4534,8 @@ msgstr "Tiedostojärjestelmä"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:146
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:172
-#, fuzzy
 msgid "Current partitions"
-msgstr "Määritä osio"
+msgstr "Nykyiset osiot"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:166
 msgid ""
@@ -4620,37 +4612,36 @@ msgstr "Tukea ei ole suunniteltu."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing %1$s file system will be mounted at %2$s."
-msgstr "Nykyinen tiedostojärjestelmä liitetään liitospisteeseen %s"
+msgstr ""
+"Olemassa oleva %1$s-tiedostojärjestelmä liitetään liitospisteeseen %2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:52
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The existing file system will be mounted at %s."
-msgstr "Nykyinen tiedostojärjestelmä liitetään liitospisteeseen %s"
+msgstr "Olemassa oleva tiedostojärjestelmä liitetään liitospisteeseen %s."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:57
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted as %1$s and mounted at %2$s."
 msgstr ""
-"Laite alustetaan %1$s-tiedostojärjestelmällä ja liitetään liitospisteeseen "
-"%2$s"
+"Laite alustetaan %1$s-tiedostojärjestelmäksi ja liitetään liitospisteeseen "
+"%2$s."
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:62
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The device will be formatted and mounted at %s."
-msgstr ""
-"Laite alustetaan %1$s-tiedostojärjestelmällä ja liitetään liitospisteeseen "
-"%2$s"
+msgstr "Laite alustetaan ja liitetään liitospisteeseen %s."
 
 #. TRANSLATORS: stops using the whole device for this file system
 #: src/components/storage/device-details/PartitionableMountContent.tsx:87
 #: src/components/storage/device-details/PlannedContentSection.tsx:242
 msgid "Stop using"
-msgstr ""
+msgstr "Lopeta käyttö"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:41
 msgid ""
@@ -4673,19 +4664,16 @@ msgstr "Alusta koko laite tai liitä olemassa oleva tiedostojärjestelmä"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:69
 #: src/components/storage/device-details/PlannedActions.tsx:55
-#, fuzzy
 msgid "Add partition"
-msgstr "osio"
+msgstr "Lisää osio"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format device"
-msgstr "Alusta laite %s"
+msgstr "Alusta laite"
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:72
-#, fuzzy
 msgid "Format or mount"
-msgstr "Alusta nyt"
+msgstr "Alusta tai liitä"
 
 #: src/components/storage/device-details/PlannedActions.tsx:55
 msgid "Add logical volume"
@@ -4693,36 +4681,34 @@ msgstr "Lisää looginen taltio"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:93
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mount %s"
-msgstr "Liitä levy %s"
+msgstr "Liitä %s"
 
 #. TRANSLATORS: %s is the short-name of a partition, like sda3
 #: src/components/storage/device-details/PlannedContentSection.tsx:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Format %s"
-msgstr "Alusta"
+msgstr "Alusta %s"
 
 #. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
 #: src/components/storage/device-details/PlannedContentSection.tsx:101
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Create %s"
-msgstr "Luo käyttäjä"
+msgstr "Luo %s"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:104
-#, fuzzy
 msgid "Create"
-msgstr "Luo käyttäjä"
+msgstr "Luo"
 
 #. TRANSLATORS: name of a table of partitions or logical volumes for the new system
 #: src/components/storage/device-details/PlannedContentSection.tsx:170
-#, fuzzy
 msgid "Planned content"
-msgstr "Ei voi yhdistää"
+msgstr "Suunniteltu sisältö"
 
 #: src/components/storage/device-details/PlannedContentSection.tsx:176
 msgid "Path"
-msgstr ""
+msgstr "Polku"
 
 #. TRANSLATORS: %s is a list of disks, such as "vdb, vdc and vdd"
 #: src/components/storage/device-details/PropertiesSection.tsx:68
