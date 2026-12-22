@@ -58,7 +58,7 @@ msgstr ""
 
 #. TRANSLATORS: {0} is a URL
 #: agama-autoinstall/src/scripts.rs:136
-#, fuzzy, rust-format
+#, fuzzy
 msgid ""
 "It was not possible to load the script from {0}. Do you want to try again?"
 msgstr ""
@@ -121,7 +121,6 @@ msgstr "Lütfen kök şifresini giriniz:"
 
 #. TRANSLATORS: {0} is a host name
 #: agama-cli/src/auth.rs:191
-#, rust-format
 msgid "Not authenticated in {0}"
 msgstr ""
 
@@ -858,7 +857,6 @@ msgstr "Sistem yapılandırılıyor"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:144
-#, rust-format
 msgid ""
 "The network configuration was not applied: the connection {0} is not valid"
 msgstr ""
@@ -873,27 +871,23 @@ msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:172
-#, rust-format
 msgid "The connection {0} could not be removed"
 msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:186
-#, rust-format
 msgid "The connection {0} could not be activated"
 msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0", and {1} by
 #. the reason, e.g. "the cable is unplugged".
 #: agama-network/src/issues.rs:206
-#, rust-format
 msgid "The connection {0} could not be activated: {1}"
 msgstr ""
 
 #. TRANSLATORS: reason why a network connection could not be activated; {0} is replaced
 #. by a network device name, e.g. "eth1".
 #: agama-network/src/issues.rs:225
-#, rust-format
 msgid "the device {0} was not found"
 msgstr ""
 
@@ -941,13 +935,11 @@ msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:280
-#, rust-format
 msgid "The connection {0} did not come up in time"
 msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:293
-#, rust-format
 msgid "The connection {0} could not be deactivated"
 msgstr ""
 
@@ -1039,7 +1031,6 @@ msgstr ""
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
-#, rust-format
 msgid ""
 "The key {0} ({1}) with fingerprint {2} is unknown. Do you want to trust this "
 "key?"
