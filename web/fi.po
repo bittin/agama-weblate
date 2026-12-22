@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-22 18:06+0000\n"
+"PO-Revision-Date: 2026-12-22 18:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4050,7 +4050,7 @@ msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu kohteeseen %s"
 msgid "Includes a non-destructive reduction of %d partition."
 msgid_plural "Includes a non-destructive reduction of %d partitions."
 msgstr[0] "Sisältää %d osion tuhoamattoman pienentämisen."
-msgstr[1] "Sisältää %d osion tuhoamattomat pienentämiset."
+msgstr[1] "Sisältää %d osion tuhoamattoman pienentämisen."
 
 #. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
 #. the operating systems installed on them.
@@ -4070,7 +4070,7 @@ msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu kohteeseen %s"
 msgid "Includes a non-destructive reduction of %d logical volume."
 msgid_plural "Includes a non-destructive reduction of %d logical volumes."
 msgstr[0] "Sisältää %d loogisen taltion tuhoamattoman pienentämisen."
-msgstr[1] "Sisältää %d loogisen taltion tuhoamattomat pienentämiset."
+msgstr[1] "Sisältää %d loogisen taltion tuhoamattoman pienentämisen."
 
 #. TRANSLATORS: %1$d is the number of partitions and logical volumes being made smaller,
 #. counted together, %2$s a list of the operating systems installed on them.
