@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-22 17:16+0000\n"
+"PO-Revision-Date: 2026-12-22 18:06+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3938,40 +3938,46 @@ msgid ""
 "Bear in mind the automatically calculated sizes of the partition for '%s' is "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"Ota huomioon, että järjestelmän RAM-muistin määrä vaikuttaa automaattisesti "
+"laskettuun %s-liitospisteen osion kokoon"
 
 #: src/components/storage/ProposalFailedInfo.tsx:120
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system"
 msgstr ""
+"Ota huomioon, että järjestelmän RAM-muistin määrä vaikuttaa joidenkin "
+"osioiden automaattisesti laskettuihin kokoihin"
 
 #: src/components/storage/ProposalFailedInfo.tsx:143
 msgid ""
 "Trying to find more space by configuring more partitions to be deleted or "
 "shrunk."
 msgstr ""
+"Yritetään saada lisää tilaa määrittämällä lisää osioita poistettavaksi tai "
+"pienennettäväksi."
 
 #: src/components/storage/ProposalFailedInfo.tsx:148
 msgid ""
 "Installing into another disk or distributing the partitions over several "
 "disks."
-msgstr ""
+msgstr "Asennetaan toiselle levylle tai jaetaan osiot usealle levylle."
 
 #: src/components/storage/ProposalFailedInfo.tsx:152
 msgid "Changing the way the partitions are distributed on the different disks."
-msgstr ""
+msgstr "Muutetaan kuinka osiot jaetaan eri levyille."
 
 #: src/components/storage/ProposalFailedInfo.tsx:156
 msgid "Changing the partitions or adjusting its size limits."
-msgstr ""
+msgstr "Muutetaan osioita tai säädetään niiden kokorajoituksia."
 
 #: src/components/storage/ProposalFailedInfo.tsx:161
 msgid "Consider adjusting one or several of the following aspects."
-msgstr ""
+msgstr "Harkitse yhden tai useamman seuraavan asian säätämistä."
 
 #: src/components/storage/ProposalFailedInfo.tsx:172
 msgid "Change the partitions or adjust its size limits."
-msgstr ""
+msgstr "Muuta osioita tai säädä niiden kokorajoituksia."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
@@ -4005,7 +4011,7 @@ msgstr "Sidoksen tiedot"
 #. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
 #: src/components/storage/ProposalFailedInfo.tsx:236
 msgid "Show details about the failed storage calculation."
-msgstr ""
+msgstr "Näytä tiedot epäonnistuneesta tallennustilan laskemisesta."
 
 #. TRANSLATORS: title of the dialog explaining why no layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:238
@@ -4043,8 +4049,8 @@ msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu kohteeseen %s"
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d partition."
 msgid_plural "Includes a non-destructive reduction of %d partitions."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sisältää %d osion tuhoamattoman pienentämisen."
+msgstr[1] "Sisältää %d osion tuhoamattomat pienentämiset."
 
 #. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
 #. the operating systems installed on them.
@@ -4063,8 +4069,8 @@ msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu kohteeseen %s"
 #, javascript-format
 msgid "Includes a non-destructive reduction of %d logical volume."
 msgid_plural "Includes a non-destructive reduction of %d logical volumes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sisältää %d loogisen taltion tuhoamattoman pienentämisen."
+msgstr[1] "Sisältää %d loogisen taltion tuhoamattomat pienentämiset."
 
 #. TRANSLATORS: %1$d is the number of partitions and logical volumes being made smaller,
 #. counted together, %2$s a list of the operating systems installed on them.
