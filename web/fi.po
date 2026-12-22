@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-22 20:14+0000\n"
+"PO-Revision-Date: 2026-12-22 21:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -462,9 +462,8 @@ msgid "Make sure that the passsword is correct and try again."
 msgstr "Varmista, että salasana on oikein, ja yritä uudelleen."
 
 #: src/components/core/LoginPage.tsx:44
-#, fuzzy
 msgid "Could not authenticate against the server"
-msgstr "Palvelimelle ei voitu tunnistautua, ole hyvä ja tarkista."
+msgstr "Palvelimelle ei voitu tunnistautua"
 
 #. TRANSLATORS: Title for a form to provide the password for the root user. %s
 #. will be replaced by "root"
@@ -3727,24 +3726,21 @@ msgid "Current content"
 msgstr "Nykyinen sisältö"
 
 #: src/components/storage/FixableConfigInfo.tsx:32
-#, fuzzy
 msgid "The configuration must be adapted to address the following issue."
 msgid_plural ""
 "The configuration must be adapted to address the following issues."
-msgstr[0] "Määritystä on mukautettava seuraavan ongelman ratkaisemiseksi:"
-msgstr[1] "Määritystä on mukautettava seuraavien ongelmien ratkaisemiseksi:"
+msgstr[0] "Määritystä on mukautettava seuraavan ongelman ratkaisemiseksi."
+msgstr[1] "Määritystä on mukautettava seuraavien ongelmien ratkaisemiseksi."
 
 #: src/components/storage/FixableConfigInfo.tsx:55
-#, fuzzy
 msgid "The configuration is not valid to install the system"
-msgstr "Vaihda laite, johon järjestelmä asennetaan"
+msgstr "Määritys ei kelpaa järjestelmän asentamiseen."
 
 #. TRANSLATORS: opens a dialog listing the problems of the storage
 #. settings. Keep the ellipsis: it says the button opens a dialog.
 #: src/components/storage/FixableConfigInfo.tsx:69
-#, fuzzy
 msgid "Show issues…"
-msgstr "Näytä vähemmän"
+msgstr "Näytä ongelmat…"
 
 #. TRANSLATORS: title of the popup listing the problems of the storage
 #. settings.
@@ -3900,26 +3896,26 @@ msgstr[1] "Näytä %d alitaltion toimintoa"
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:73
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of the partition for %s is "
 "influenced by the usage of Btrfs snapshots and the amount of RAM in the "
 "system."
 msgstr ""
-"Voidaan säätää dynaamisesti järjestelmän RAM-muistin määrän, Btrfs-"
-"tilannekuvien käytön ja %s:lle tarkoitettujen erillisten "
-"tiedostojärjestelmien olemassaolon perusteella."
+"Ota huomioon, että Btrfs-tilannekuvien käyttö ja järjestelmän RAM-muistin "
+"määrä vaikuttavat automaattisesti laskettuun %s-liitospisteen osion kokoon."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Bear in mind the automatically calculated sizes of some partitions are "
 "influenced by the amount of RAM in the system and, in the case of %s, by the "
 "usage of Btrfs snapshots."
 msgstr ""
-"Voidaan säätää dynaamisesti järjestelmän RAM-muistin määrän ja Btrfs-"
-"tilannekuvien käytön perusteella."
+"Ota huomioon, että järjestelmän RAM-muistin määrä vaikuttaa joidenkin "
+"osioiden automaattisesti laskettuihin kokoihin; %s:n tapauksessa kokoon "
+"vaikuttaa myös Btrfs-tilannekuvien käyttö."
 
 #. TRANSLATORS: %s is the root mount point, '"/"'
 #: src/components/storage/ProposalFailedInfo.tsx:101
@@ -3982,31 +3978,30 @@ msgstr "Muuta osioita tai säädä niiden kokorajoituksia."
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:191
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Applying the configuration implies allocating the boot partition and also %s."
 msgstr ""
-"Käynnistysosiolle ja liitospisteelle %s ei ole mahdollista varata tilaa."
+"Määrityksen käyttöönotto tarkoittaa käynnistysosion ja myös liitospisteiden "
+"%s varaamista."
 
 #. TRANSLATORS: %s is a list of mount points and sizes, like '"/" (at least 10 GiB) and
 #. "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Applying the configuration implies allocating %s."
-msgstr "Määritys on vain luku -tilassa."
+msgstr "Määrityksen käyttöönotto tarkoittaa liitospisteiden %s varaamista."
 
 #. TRANSLATORS: shown when no storage layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:214
-#, fuzzy
 msgid "The configuration cannot be applied"
-msgstr "Yhteyttä ei voitu tallentaa"
+msgstr "Määritystä ei voida ottaa käyttöön"
 
 #. TRANSLATORS: opens a dialog explaining why no layout can be calculated. Keep the ellipsis:
 #. it signals a dialog.
 #: src/components/storage/ProposalFailedInfo.tsx:234
-#, fuzzy
 msgid "Show details…"
-msgstr "Sidoksen tiedot"
+msgstr "Näytä tiedot…"
 
 #. TRANSLATORS: screen reader name of "Show details…". It must start with the same words.
 #: src/components/storage/ProposalFailedInfo.tsx:236
@@ -4015,23 +4010,25 @@ msgstr "Näytä tiedot epäonnistuneesta tallennustilan laskemisesta."
 
 #. TRANSLATORS: title of the dialog explaining why no layout can be calculated
 #: src/components/storage/ProposalFailedInfo.tsx:238
-#, fuzzy
 msgid "Failed to plan storage changes"
-msgstr "Tallennustila-asetelman laskeminen epäonnistui"
+msgstr "Tallennustilan muutosten suunnittelu epäonnistui"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:38
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %d destructive action"
 msgid_plural "Includes %d destructive actions"
-msgstr[0] "%d tietoja tuhoava toimenpide suunniteltu"
-msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu"
+msgstr[0] "Sisältää %d tietoja tuhoavan toiminnon"
+msgstr[1] "Sisältää %d tietoja tuhoavaa toimintoa"
 
 #: src/components/storage/ProposalHighlightedActions.tsx:45
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes %1$d destructive action affecting %2$s."
 msgid_plural "Includes %1$d destructive actions affecting at least %2$s."
-msgstr[0] "%d tietoja tuhoava toimenpide suunniteltu kohteeseen %s"
-msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu kohteeseen %s"
+msgstr[0] ""
+"Sisältää %1$d tietoja tuhoavan toiminnon, joka vaikuttaa kohteeseen %2$s."
+msgstr[1] ""
+"Sisältää %1$d tietoja tuhoavaa toimintoa, jotka vaikuttavat ainakin "
+"kohteisiin %2$s."
 
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
@@ -6827,7 +6824,7 @@ msgstr "Uusi osio"
 
 #: src/components/storage/utils.ts:339
 msgid "RAID member"
-msgstr ""
+msgstr "RAID-jäsen"
 
 #: src/components/storage/utils.ts:341
 #, fuzzy
