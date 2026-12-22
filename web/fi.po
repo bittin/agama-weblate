@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-22 19:14+0000\n"
+"PO-Revision-Date: 2026-12-22 20:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4493,6 +4493,9 @@ msgid ""
 "Define the logical volumes, existing volumes can be deleted or reduced to "
 "make space for the new system or can be used by it."
 msgstr ""
+"Määritä loogiset taltiot; olemassa olevia taltioita voidaan poistaa tai "
+"pienentää, jotta uudelle järjestelmälle saadaan tilaa, tai ne voidaan ottaa "
+"sen käyttöön."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:88
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:99
@@ -4523,6 +4526,8 @@ msgid ""
 "Customize how the system will use this disk, any current content may be "
 "affected."
 msgstr ""
+"Määritä, miten järjestelmä käyttää tätä levyä. Tämä voi vaikuttaa levyn "
+"nykyiseen sisältöön."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:132
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:142
@@ -4542,23 +4547,26 @@ msgid ""
 "Customize how this disk will be used, existing partitions can be deleted or "
 "reduced to make space for the new system or can be used by it."
 msgstr ""
+"Määritä, miten tätä levyä käytetään; olemassa olevia osioita voidaan poistaa "
+"tai pienentää, jotta uudelle järjestelmälle saadaan tilaa, tai ne voidaan "
+"ottaa sen käyttöön."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:169
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:182
 msgid "Partitions for the new system"
-msgstr ""
+msgstr "Osiot uudelle järjestelmälle"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:198
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:208
 msgid "Usage"
-msgstr ""
+msgstr "Käyttö"
 
 #. TRANSLATORS: %s is a file system type, like "Ext4". Keep the brackets: they mark the
 #. data loss.
 #: src/components/storage/device-details/ExistingContent.tsx:61
 #, javascript-format
 msgid "%s file system: [it will be deleted and its data lost]."
-msgstr ""
+msgstr "%s-tiedostojärjestelmä: [se poistetaan ja sen tiedot menetetään]."
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
@@ -4588,7 +4596,7 @@ msgstr "LVM-fyysinen taltio taltioryhmälle %s."
 #: src/components/storage/device-details/ExistingContent.tsx:115
 #, javascript-format
 msgid "Part of a RAID: [the whole RAID %s will be deleted and its data lost]."
-msgstr ""
+msgstr "Osa RAIDia: [koko RAID %s poistetaan ja sen tiedot menetetään]."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0".
 #: src/components/storage/device-details/ExistingContent.tsx:126
@@ -4648,6 +4656,8 @@ msgid ""
 "Define some partitions to be created, mounted or formatted during "
 "instalation, or set the device to be formatted with no partitions."
 msgstr ""
+"Määritä osioita, jotka luodaan, liitetään tai alustetaan asennuksen aikana, "
+"tai aseta laite alustettavaksi ilman osioita."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:46
 #, fuzzy
@@ -6478,59 +6488,55 @@ msgstr "Myös käynnistykseen tarvittavia osioita mukautetaan"
 
 #. TRANSLATORS: %s is a formatted mount point like '"/home"'
 #: src/components/storage/shared/use-retarget.tsx:138
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose a different device to format as %s"
-msgstr "Vaihda laite, joka alustetaan liitospisteeksi ”%s”"
+msgstr "Valitse eri laite, joka alustetaan liitospisteeksi ”%s”"
 
 #: src/components/storage/shared/use-retarget.tsx:147
-#, fuzzy
 msgid "Choose a different device to configure"
-msgstr "Vaihda määritettävä laite"
+msgstr "Valitse eri määritettävä laite"
 
 #: src/components/storage/shared/use-retarget.tsx:151
-#, fuzzy
 msgid "Choose a different device to install the system"
-msgstr "Vaihda laite, johon järjestelmä asennetaan"
+msgstr "Valitse eri laite järjestelmän asentamista varten"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"'
 #: src/components/storage/shared/use-retarget.tsx:156
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose a different device to create %s"
-msgstr "Vaihda laite, jolle luodaan %s"
+msgstr "Valitse eri laite liitospisteiden %s luomista varten"
 
 #: src/components/storage/shared/use-retarget.tsx:202
 msgid "Volume groups cannot be formatted"
 msgstr "Taltioryhmiä ei voi alustaa"
 
 #: src/components/storage/storage-page/Consequences.tsx:45
-#, fuzzy
 msgid ""
 "The configuration will be applied during installation with potential data "
 "loss"
 msgstr ""
-"Yhteyttä käytetään vain asennuksen aikana, eikä se ole saatavilla "
-"asennetussa järjestelmässä."
+"Määritykset otetaan käyttöön asennuksen yhteydessä, mikä voi johtaa tietojen "
+"menetykseen"
 
 #: src/components/storage/storage-page/Consequences.tsx:46
-#, fuzzy
 msgid ""
 "The configuration will be applied during installation with no expected data "
 "loss"
 msgstr ""
-"Yhteyttä käytetään vain asennuksen aikana, eikä se ole saatavilla "
-"asennetussa järjestelmässä."
+"Määritykset otetaan käyttöön asennuksen yhteydessä, eikä tietojen menetystä "
+"ole odotettavissa"
 
 #. TRANSLATORS: opens the planned storage changes in a dialog. Keep
 #. the ellipsis: it says the button opens a dialog.
 #: src/components/storage/storage-page/Consequences.tsx:71
 msgid "Preview result…"
-msgstr ""
+msgstr "Esikatsele tulosta…"
 
 #. TRANSLATORS: read by screen readers after "Preview result…" when the planned
 #. changes differ from the last reviewed ones
 #: src/components/storage/storage-page/Consequences.tsx:78
 msgid " (updated)"
-msgstr ""
+msgstr " (päivitetty)"
 
 #. TRANSLATORS: "Planned" since nothing is applied until the installation starts
 #. TRANSLATORS: title of the popup with the layout the disks will have and the actions
@@ -6538,13 +6544,11 @@ msgstr ""
 #. starts.
 #: src/components/storage/storage-page/Consequences.tsx:89
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:57
-#, fuzzy
 msgid "Planned storage changes"
-msgstr "Tallentamattomia muutoksia"
+msgstr "Suunnitellut tallennustilamuutokset"
 
 #. TRANSLATORS: adds more disks to the installation
 #: src/components/storage/storage-page/GlobalActions.tsx:37
-#, fuzzy
 msgid "Add more devices"
 msgstr "Lisää laitteita"
 
@@ -6595,7 +6599,7 @@ msgstr "Hallitse DASD-laitteita"
 #. TRANSLATORS: names the tabs with the planned actions and the final layout
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:52
 msgid "What will happen"
-msgstr ""
+msgstr "Mitä tulee tapahtumaan"
 
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:64
 msgid "Final layout"
@@ -6612,7 +6616,11 @@ msgid_plural ""
 "Applying the configuration will take [%d actions] during final installation, "
 "[with potential data loss]."
 msgstr[0] ""
+"Määrityksen käyttöönotto vaatii [%d toiminnon] lopullisen asennuksen aikana. "
+"[Tietoja saatetaan menettää]."
 msgstr[1] ""
+"Määrityksen käyttöönotto vaatii [%d toimintoa] lopullisen asennuksen aikana. "
+"[Tietoja saatetaan menettää]."
 
 #. TRANSLATORS: %d is the number of actions. Keep the square brackets: their text is shown
 #. in bold.
@@ -6625,61 +6633,60 @@ msgid_plural ""
 "Applying the configuration will take [%d actions] during final installation, "
 "with no expected data loss."
 msgstr[0] ""
+"Määrityksen käyttöönotto vaatii [%d toiminnon] lopullisen asennuksen aikana. "
+"Tietojen menetystä ei ole odotettavissa."
 msgstr[1] ""
+"Määrityksen käyttöönotto vaatii [%d toimintoa] lopullisen asennuksen aikana. "
+"Tietojen menetystä ei ole odotettavissa."
 
 #. TRANSLATORS: read by screen readers when the planned storage changes differ from the ones
 #. last reviewed
 #: src/components/storage/storage-page/Summary.tsx:82
 msgid "The planned changes are different since you last reviewed them."
 msgstr ""
+"Suunnitellut muutokset ovat muuttuneet siitä, kun tarkastelit niitä viimeksi."
 
 #. TRANSLATORS: no disk is set up to boot the system. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:56
-#, fuzzy
 msgid "Boot disk: [not configured]"
-msgstr "Älä määritä"
+msgstr "Käynnistyslevy: [ei määritetty]"
 
 #. TRANSLATORS: the installer picks the boot disk. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:61
 msgid "Boot disk: [auto]"
-msgstr ""
+msgstr "Käynnistyslevy: [automaattinen]"
 
 #. TRANSLATORS: %s is the name of the boot disk, such as "sda"
 #: src/components/storage/storage-page/TopLine.tsx:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Boot disk: %s"
-msgstr "Liitä levy %s"
+msgstr "Käynnistyslevy: %s"
 
 #. TRANSLATORS: a boot disk is required but not chosen yet. Text in square brackets is shown
 #. in bold.
 #: src/components/storage/storage-page/TopLine.tsx:83
-#, fuzzy
 msgid "Boot disk: [not selected]"
-msgstr "Työpöytää ei ole valittu"
+msgstr "Käynnistyslevy: [ei valittu]"
 
 #. TRANSLATORS: the installation is not encrypted. Text in square brackets is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:102
-#, fuzzy
 msgid "Encryption: [disabled]"
-msgstr "Salaus on pois päältä"
+msgstr "Salaus: [ei käytössä]"
 
 #. TRANSLATORS: the installation is encrypted, however it is unlocked. Text in square brackets
 #. is shown in bold.
 #: src/components/storage/storage-page/TopLine.tsx:108
-#, fuzzy
 msgid "Encryption: [enabled]"
-msgstr "Salaus on käytössä"
+msgstr "Salaus: [käytössä]"
 
 #: src/components/storage/storage-page/TopLine.tsx:139
-#, fuzzy
 msgid "Configure which storage devices will be used to install and how"
-msgstr "Koko laitetta käytetään kohteelle %s"
+msgstr "Määritä, mitä tallennuslaitteita asennukseen käytetään ja miten"
 
 #: src/components/storage/storage-page/TopLine.tsx:178
 #: src/components/storage/storage-page/TopLine.tsx:183
-#, fuzzy
 msgid "Actions for this configuration"
-msgstr "Lataa määritys"
+msgstr "Toiminnot tälle määritykselle"
 
 #: src/components/storage/storage-page/TopLine.tsx:189
 msgid "Start from scratch with the default configuration"
@@ -6712,7 +6719,7 @@ msgstr ""
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:49
 msgid "Preview result"
-msgstr ""
+msgstr "Esikatsele tulosta"
 
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:89
 msgid ""
