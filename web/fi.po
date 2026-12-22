@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-22 16:14+0000\n"
+"PO-Revision-Date: 2026-12-22 17:16+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3928,6 +3928,8 @@ msgid ""
 "Bear in mind that using Btrfs snapshots results in a bigger auto-calculated "
 "size of the partition for %s."
 msgstr ""
+"Ota huomioon, että Btrfs-tilannekuvien käyttö johtaa suurempaan "
+"automaattisesti laskettuun %s-liitospisteen osioon."
 
 #. TRANSLATORS: %s is a mount point like "/home"
 #: src/components/storage/ProposalFailedInfo.tsx:115
@@ -4366,9 +4368,8 @@ msgid "Used by the new system, keeping or deleting data."
 msgstr ""
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:176
-#, fuzzy
 msgid "Assign a mount point"
-msgstr "Odotetaan liitoskohtaa"
+msgstr "Määritä liitospiste"
 
 #. TRANSLATORS: %s is a mount point, like "/home"
 #: src/components/storage/device-details/CurrentContentSection.tsx:234
@@ -5602,7 +5603,7 @@ msgstr "Asennetaan järjestelmää"
 
 #: src/components/storage/entries-table/cells.tsx:89
 msgid "Setting up the system boot"
-msgstr ""
+msgstr "Määritetään järjestelmän käynnistystä"
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
 #: src/components/storage/entries-table/cells.tsx:96
@@ -5620,86 +5621,85 @@ msgstr[0] "Isännöi %d LVM-taltioryhmää"
 msgstr[1] "Isännöi %d LVM-taltioryhmää"
 
 #: src/components/storage/entries-table/cells.tsx:116
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s on an existing partition"
 msgid_plural "%s on existing partitions"
-msgstr[0] "Käytä olemassa olevaa osioita"
-msgstr[1] "Käytä olemassa olevaa osioita"
+msgstr[0] "%s olemassa olevalla osiolla"
+msgstr[1] "%s olemassa olevilla osioilla"
 
 #: src/components/storage/entries-table/cells.tsx:123
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing partition"
 msgid_plural "%d existing partitions"
-msgstr[0] "Pienennä olemassa olevia osioita"
-msgstr[1] "Pienennä olemassa olevia osioita"
+msgstr[0] "%d olemassa oleva osio"
+msgstr[1] "%d olemassa olevaa osiota"
 
 #: src/components/storage/entries-table/cells.tsx:137
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as an additional partition"
 msgid_plural "%s as additional partitions"
-msgstr[0] "Käytä levyä %s llisäosioihin"
-msgstr[1] "Käytä levyä %s llisäosioihin"
+msgstr[0] "%s lisäosiona"
+msgstr[1] "%s lisäosioina"
 
 #: src/components/storage/entries-table/cells.tsx:144
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d additional partition"
 msgid_plural "%d additional partitions"
-msgstr[0] "Käytetään %d lisäohjelmistoryhmää"
-msgstr[1] "Käytetään %d lisäohjelmistoryhmää"
+msgstr[0] "%d lisäosio"
+msgstr[1] "%d lisäosiota"
 
 #: src/components/storage/entries-table/cells.tsx:153
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as a new partition"
 msgid_plural "%s as new partitions"
-msgstr[0] "Uutena osiona kohteelle %s"
-msgstr[1] "Uutena osiona kohteelle %s"
+msgstr[0] "%s uutena osiona"
+msgstr[1] "%s uusina osioina"
 
 #: src/components/storage/entries-table/cells.tsx:160
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d new partition"
 msgid_plural "%d new partitions"
-msgstr[0] "Uusi osio"
-msgstr[1] "Uusi osio"
+msgstr[0] "%d uusi osio"
+msgstr[1] "%d uutta osiota"
 
 #: src/components/storage/entries-table/cells.tsx:177
-#, fuzzy
 msgid "Nothing yet"
-msgstr "Ei vielä määritetty"
+msgstr "Ei vielä mitään"
 
 #: src/components/storage/entries-table/cells.tsx:194
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s on an existing logical volume"
 msgid_plural "%s on existing logical volumes"
-msgstr[0] "Käytä olemassa olevaa osioita"
-msgstr[1] "Käytä olemassa olevaa osioita"
+msgstr[0] "%s olemassa olevalla loogisella taltiolla"
+msgstr[1] "%s olemassa olevilla loogisilla taltioilla"
 
 #: src/components/storage/entries-table/cells.tsx:204
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing logical volume"
 msgid_plural "%d existing logical volumes"
-msgstr[0] "Pienennä olemassa olevia loogisia taltioita"
-msgstr[1] "Pienennä olemassa olevia loogisia taltioita"
+msgstr[0] "%d olemassa oleva looginen taltio"
+msgstr[1] "%d olemassa olevaa loogista taltiota"
 
 #: src/components/storage/entries-table/cells.tsx:216
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s as a new logical volume"
 msgid_plural "%s as new logical volumes"
-msgstr[0] "Loogiset taltiot kohteelle %s"
-msgstr[1] "Loogiset taltiot kohteelle %s"
+msgstr[0] "%s uutena loogisena taltiona"
+msgstr[1] "%s uusina loogisina taltioina"
 
 #: src/components/storage/entries-table/cells.tsx:226
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d new logical volume"
 msgid_plural "%d new logical volumes"
-msgstr[0] "Uusi looginen taltio"
-msgstr[1] "Uusi looginen taltio"
+msgstr[0] "%d uusi looginen taltio"
+msgstr[1] "%d uutta loogista taltiota"
 
 #: src/components/storage/entries-table/cells.tsx:264
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d existing logical volume will be formatted"
 msgid_plural "%d existing logical volumes will be formatted"
-msgstr[0] "Käytetään olemassa olevaa loogista taltiota kohteelle %s"
-msgstr[1] "Käytetään oemassa olevia loogisia taltioita kohteelle %s"
+msgstr[0] "%d olemassa oleva looginen taltio alustetaan"
+msgstr[1] "%d olemassa olevaa loogista taltiota alustetaan"
 
 #: src/components/storage/entries-table/cells.tsx:272
 msgid "An existing logical volume may be shrunk"
@@ -5710,28 +5710,26 @@ msgid "Some existing logical volumes may be shrunk"
 msgstr "Joitain olemassa olevia loogisia taltioita saatetaan pienentää"
 
 #: src/components/storage/entries-table/cells.tsx:280
-#, fuzzy
 msgid "All volume group content will be deleted"
-msgstr "Kaikki sisältö poistetaan"
+msgstr "Kaikki taltioryhmän sisältö poistetaan"
 
 #: src/components/storage/entries-table/cells.tsx:285
-#, fuzzy
 msgid "The current data and logical volumes will be kept"
-msgstr "Nykyiset loogiset taltiot säilytetään"
+msgstr "Nykyiset tiedot ja loogiset taltiot säilytetään"
 
 #: src/components/storage/entries-table/cells.tsx:290
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d logical volume will be deleted"
 msgid_plural "%d logical volumes will be deleted"
-msgstr[0] "Looginen taltio poistetaan"
-msgstr[1] "Looginen taltio poistetaan"
+msgstr[0] "%d looginen taltio poistetaan"
+msgstr[1] "%d loogista taltiota poistetaan"
 
 #: src/components/storage/entries-table/cells.tsx:333
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition will be formatted"
 msgid_plural "%d partitions will be formatted"
-msgstr[0] "Osio poistetaan"
-msgstr[1] "Osio poistetaan"
+msgstr[0] "%d osio alustetaan"
+msgstr[1] "%d osiota alustetaan"
 
 #: src/components/storage/entries-table/cells.tsx:342
 #, javascript-format
@@ -5741,39 +5739,34 @@ msgstr[0] "%d osiota saatetaan pienentää"
 msgstr[1] "%d osiota saatetaan pienentää"
 
 #: src/components/storage/entries-table/cells.tsx:351
-#, fuzzy
 msgid "All data will be deleted"
-msgstr "Kaikki sisältö poistetaan"
+msgstr "Kaikki tiedot poistetaan"
 
 #: src/components/storage/entries-table/cells.tsx:356
-#, fuzzy
 msgid "The current data and partitions will be kept"
-msgstr "Nykyiset osiot säilytetään"
+msgstr "Nykyiset tiedot ja osiot säilytetään"
 
 #: src/components/storage/entries-table/cells.tsx:361
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%d partition will be deleted"
 msgid_plural "%d partitions will be deleted"
-msgstr[0] "Osio poistetaan"
-msgstr[1] "Osio poistetaan"
+msgstr[0] "%d osio poistetaan"
+msgstr[1] "%d osiota poistetaan"
 
 #. TRANSLATORS: read by screen readers for a device with nothing planned yet
 #: src/components/storage/entries-table/cells.tsx:394
-#, fuzzy
 msgid "No actions planned yet."
-msgstr "Tukea ei ole suunniteltu."
+msgstr "Toimenpiteitä ei ole vielä suunniteltu."
 
 #. TRANSLATORS: read by screen readers for a device holding nothing yet
 #: src/components/storage/entries-table/cells.tsx:406
-#, fuzzy
 msgid "No existing data"
-msgstr "Ei odottavia tehtäviä"
+msgstr "Ei olemassa olevia tietoja"
 
 #. TRANSLATORS: column with what the new system uses each device for
 #: src/components/storage/entries-table/columns.ts:35
-#, fuzzy
 msgid "Used for"
-msgstr "Käyttää"
+msgstr "Käytetään"
 
 #: src/components/storage/entries-table/columns.ts:37
 #: src/components/storage/storage-page/PlannedChangesPopup.tsx:57
@@ -5784,13 +5777,13 @@ msgstr "Toiminnot"
 #: src/components/storage/formattable-device-form/Form.tsx:64
 #, javascript-format
 msgid "Assign %1$s to the RAID %2$s instead"
-msgstr ""
+msgstr "Määritä %1$s sen sijaan RAID-laitteelle %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a disk (e.g. "sdb").
 #: src/components/storage/formattable-device-form/Form.tsx:70
 #, javascript-format
 msgid "Assign %1$s to the disk %2$s instead"
-msgstr "Aseta %1$s levylle %2$s sen sijaan"
+msgstr "Määritä %1$s sen sijaan levylle %2$s"
 
 #: src/components/storage/formattable-device-form/Form.tsx:140
 msgid "Invalid device location"
@@ -5804,7 +5797,7 @@ msgstr "Laitetta ei voitu määrittää"
 #: src/components/storage/formattable-device-form/Form.tsx:258
 #: src/components/storage/formattable-device-form/Form.tsx:262
 msgid "Configure"
-msgstr "Määritä"
+msgstr "Määritys"
 
 #. TRANSLATORS: title of the page shown when the target device
 #. does not exist. Do not end with a period.
@@ -6036,16 +6029,16 @@ msgstr ""
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "data").
 #: src/components/storage/logical-volume-form/Form.tsx:82
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %1$s to the logical volume %2$s instead"
-msgstr "Lisää tai käytä loogista taltiota"
+msgstr "Määritä %1$s sen sijaan loogiselle taltiolle %2$s"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the logical volume
 #. being configured apart from what the mount point is assigned to now.
 #: src/components/storage/logical-volume-form/Form.tsx:89
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new logical volume instead"
-msgstr "Loogiset taltiot kohteelle %s"
+msgstr "Määritä %s sen sijaan tälle uudelle loogiselle taltiolle"
 
 #: src/components/storage/logical-volume-form/Form.tsx:240
 msgid "Logical volume could not be configured"
@@ -6130,14 +6123,14 @@ msgstr "On oltava suurempi kuin vähimmäiskoko"
 #: src/components/storage/partition-form/Form.tsx:76
 #, javascript-format
 msgid "Assign %1$s to %2$s instead"
-msgstr ""
+msgstr "Määritä %1$s sen sijaan osiolle %2$s"
 
 #. TRANSLATORS: %s is a mount point. "this" tells the partition being
 #. configured apart from the one the mount point is assigned to now.
 #: src/components/storage/partition-form/Form.tsx:83
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Assign %s to this new partition instead"
-msgstr "Uutena osiona kohteelle %s"
+msgstr "Määritä %s sen sijaan tälle uudelle osiolle"
 
 #: src/components/storage/partition-form/Form.tsx:181
 msgid "Invalid partition location"
