@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-21 14:14+0000\n"
+"PO-Revision-Date: 2026-12-22 16:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -5502,61 +5502,53 @@ msgstr "Joitain osioita voidaan tarvittaessa pienentää"
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:56
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:84
-#, fuzzy
 msgid "No content detected"
-msgstr "Ei valittuja"
+msgstr "Sisältöä ei havaittu"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:62
-#, fuzzy
 msgid "Already using existing logical volumes"
-msgstr "Pienennä olemassa olevia loogisia taltioita"
+msgstr "Olemassa olevia loogisia taltioita käytetään jo"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:67
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:92
-#, fuzzy
 msgid "No usage defined yet"
-msgstr "Käyttäjää ei ole vielä määritetty."
+msgstr "Käyttötapaa ei ole vielä määritelty"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:74
 #: src/components/storage/entries-table/cells.tsx:283
 #: src/components/storage/entries-table/cells.tsx:306
 #: src/components/storage/entries-table/cells.tsx:354
-#, fuzzy
 msgid "The current data will be kept"
-msgstr "Nykyiset osiot säilytetään"
+msgstr "Nykyiset tiedot säilytetään"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:97
 #: src/components/storage/entries-table/cells.tsx:315
 #: src/components/storage/entries-table/cells.tsx:349
-#, fuzzy
 msgid "All disk content will be deleted"
-msgstr "Kaikki sisältö poistetaan"
+msgstr "Kaikki levyn sisältö poistetaan"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:102
-#, fuzzy
 msgid "Already using existing partitions"
-msgstr "Pienennä olemassa olevia osioita"
+msgstr "Olemassa olevia osioita käytetään jo"
 
 #. TRANSLATORS: column with what happens to the data on each device: kept, shrunk or deleted
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:135
 #: src/components/storage/entries-table/columns.ts:32
-#, fuzzy
 msgid "Actions on current content"
-msgstr "Poista nykyinen sisältö"
+msgstr "Toiminnot nykyiselle sisällölle"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:138
-#, fuzzy
 msgid "Configure whether to delete or shrink logical volumes"
-msgstr "Määritä looginen taltio"
+msgstr "Määritä, poistetaanko loogiset taltiot vai pienennetäänkö niitä"
 
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:139
 msgid "Configure whether to delete or shrink partitions"
-msgstr ""
+msgstr "Määritä, poistetaanko osiot vai pienennetäänkö niitä"
 
 #. TRANSLATORS: %1$s is a list of formatted mount points like '"/", "/var" and "swap"' (or
 #. a single mount point in the singular case). %2$s is a disk name like sda.
@@ -5574,9 +5566,8 @@ msgstr[0] "Myös looginen taltio poistetaan"
 msgstr[1] "Myös loogiset taltiot poistetaan"
 
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:118
-#, fuzzy
 msgid "Change how the volume group will be created"
-msgstr "Seuraava looginen taltio luodaan"
+msgstr "Muuta kuinka looginen taltio luodaan"
 
 #: src/components/storage/entries-table/VolumeGroupMenu.tsx:142
 msgid "Delete volume group"
@@ -5590,25 +5581,24 @@ msgstr "Uusi"
 #. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
 #: src/components/storage/entries-table/cells.tsx:69
 msgid "Nothing yet (skipped)"
-msgstr ""
+msgstr "Ei vielä mitään (ohitettu)"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:75
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Mounting it at %s"
-msgstr "Liitä levy %s"
+msgstr "Sitä liitetään liitospisteeseen %s"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
 #: src/components/storage/entries-table/cells.tsx:77
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Formatting it for %s"
-msgstr "Alustetaan laitteita"
+msgstr "Sitä alustetaan liitospistettä %s varten"
 
 #: src/components/storage/entries-table/cells.tsx:86
 #: src/components/storage/entries-table/cells.tsx:185
-#, fuzzy
 msgid "Installing the system"
-msgstr "Asennetaan järjestelmää, ole hyvä ja odota..."
+msgstr "Asennetaan järjestelmää"
 
 #: src/components/storage/entries-table/cells.tsx:89
 msgid "Setting up the system boot"
