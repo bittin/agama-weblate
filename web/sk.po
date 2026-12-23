@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:21+0000\n"
+"POT-Creation-Date: 2026-12-23 16:41+0000\n"
 "PO-Revision-Date: 2026-12-22 16:14+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <https://l10n.opensuse.org/projects/agama/agama-web/sk/"
@@ -506,7 +506,7 @@ msgstr "Zadanie hesla"
 msgid "Log in"
 msgstr "Prihlásiť sa"
 
-#: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "Späť"
 
@@ -3502,39 +3502,35 @@ msgstr[2] ""
 msgid "Start configuring a basic installation"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:111
-msgid "Add device menu"
-msgstr ""
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:139
+#: src/components/storage/ConfigureDeviceMenu.tsx:138
 msgid "More devices"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:194
+#: src/components/storage/ConfigureDeviceMenu.tsx:193
 msgid "Define a new LVM on top of one or several disks"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:195
+#: src/components/storage/ConfigureDeviceMenu.tsx:194
 msgid "Define a new LVM on the disk"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:201
+#: src/components/storage/ConfigureDeviceMenu.tsx:200
 msgid "Configure device menu"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:221
+#: src/components/storage/ConfigureDeviceMenu.tsx:220
 msgid "Add LVM volume group"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:243
+#: src/components/storage/ConfigureDeviceMenu.tsx:242
 msgid "Choose a disk to define partitions or to mount"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:244
+#: src/components/storage/ConfigureDeviceMenu.tsx:243
 msgid "Choose a RAID device to define partitions or to mount"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:245
+#: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a volume group to define logical volumes"
 msgstr ""
 

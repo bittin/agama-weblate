@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:21+0000\n"
+"POT-Creation-Date: 2026-12-23 16:41+0000\n"
 "PO-Revision-Date: 2026-10-20 11:59+0000\n"
 "Last-Translator: Feike Donia <feikedonia@proton.me>\n"
 "Language-Team: Dutch <https://l10n.opensuse.org/projects/agama/agama-web/nl/"
@@ -495,7 +495,7 @@ msgstr "Wachtwoord invoer"
 msgid "Log in"
 msgstr "Inloggen"
 
-#: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "Terug"
 
@@ -3623,45 +3623,40 @@ msgstr[1] ""
 msgid "Start configuring a basic installation"
 msgstr "Installatie apparaat"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:111
-#, fuzzy
-msgid "Add device menu"
-msgstr "Lees zFCP apparaten"
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:139
+#: src/components/storage/ConfigureDeviceMenu.tsx:138
 #, fuzzy
 msgid "More devices"
 msgstr "Installatie apparaat"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:194
+#: src/components/storage/ConfigureDeviceMenu.tsx:193
 msgid "Define a new LVM on top of one or several disks"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:195
+#: src/components/storage/ConfigureDeviceMenu.tsx:194
 msgid "Define a new LVM on the disk"
 msgstr ""
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:201
+#: src/components/storage/ConfigureDeviceMenu.tsx:200
 #, fuzzy
 msgid "Configure device menu"
 msgstr "iSCSI opslag"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:221
+#: src/components/storage/ConfigureDeviceMenu.tsx:220
 #, fuzzy
 msgid "Add LVM volume group"
 msgstr "Een nieuwe LVM Volume Group"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:243
+#: src/components/storage/ConfigureDeviceMenu.tsx:242
 #, fuzzy
 msgid "Choose a disk to define partitions or to mount"
 msgstr "taal"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:244
+#: src/components/storage/ConfigureDeviceMenu.tsx:243
 #, fuzzy
 msgid "Choose a RAID device to define partitions or to mount"
 msgstr "taal"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:245
+#: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a volume group to define logical volumes"
 msgstr ""
 
@@ -7582,6 +7577,10 @@ msgstr "WiFi"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "Loopback"
+
+#, fuzzy
+#~ msgid "Add device menu"
+#~ msgstr "Lees zFCP apparaten"
 
 #, fuzzy
 #~ msgid "Go to [installation] summary."
