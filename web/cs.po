@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:21+0000\n"
+"POT-Creation-Date: 2026-12-23 16:41+0000\n"
 "PO-Revision-Date: 2026-07-23 13:12+0000\n"
 "Last-Translator: Ladislav Slezák <lslezak@suse.com>\n"
 "Language-Team: Czech <https://l10n.opensuse.org/projects/agama/agama-web/cs/"
@@ -506,7 +506,7 @@ msgstr "Zadejte heslo"
 msgid "Log in"
 msgstr "Přihlásit se"
 
-#: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "Zpět"
 
@@ -3613,41 +3613,37 @@ msgstr[2] "Rozšířit instalaci nad rámec aktuálních %d disků"
 msgid "Start configuring a basic installation"
 msgstr "Začít nastavovat základní instalaci"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:111
-msgid "Add device menu"
-msgstr "Nabídka přidat zařízení"
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:139
+#: src/components/storage/ConfigureDeviceMenu.tsx:138
 msgid "More devices"
 msgstr "Další zařízení"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:194
+#: src/components/storage/ConfigureDeviceMenu.tsx:193
 msgid "Define a new LVM on top of one or several disks"
 msgstr "Definovat nové LVM nad jedním nebo více disky"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:195
+#: src/components/storage/ConfigureDeviceMenu.tsx:194
 msgid "Define a new LVM on the disk"
 msgstr "Definovat nové LVM na disku"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:201
+#: src/components/storage/ConfigureDeviceMenu.tsx:200
 msgid "Configure device menu"
 msgstr "Konfigurovat nabídku zařízení"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:221
+#: src/components/storage/ConfigureDeviceMenu.tsx:220
 msgid "Add LVM volume group"
 msgstr "Přidat novou skupinu LVM svazků"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:243
+#: src/components/storage/ConfigureDeviceMenu.tsx:242
 #, fuzzy
 msgid "Choose a disk to define partitions or to mount"
 msgstr "Vyberte disk pro definování oddílů nebo pro připojení"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:244
+#: src/components/storage/ConfigureDeviceMenu.tsx:243
 #, fuzzy
 msgid "Choose a RAID device to define partitions or to mount"
 msgstr "Vyberte zařízení pro definování oddílů nebo pro připojení"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:245
+#: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a volume group to define logical volumes"
 msgstr ""
 
@@ -7689,6 +7685,9 @@ msgstr "Wi-Fi"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "Loopback"
+
+#~ msgid "Add device menu"
+#~ msgstr "Nabídka přidat zařízení"
 
 #~ msgid ""
 #~ "Select or enter a mount point that is not already assigned to another "

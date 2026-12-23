@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:21+0000\n"
+"POT-Creation-Date: 2026-12-23 16:41+0000\n"
 "PO-Revision-Date: 2026-12-16 01:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -506,7 +506,7 @@ msgstr "パスワード入力"
 msgid "Log in"
 msgstr "ログイン"
 
-#: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "戻る"
 
@@ -3498,40 +3498,36 @@ msgstr[0] "現在選択されている %d 個のディスクからさらにイ�
 msgid "Start configuring a basic installation"
 msgstr "基本的なインストールの設定を開始する"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:111
-msgid "Add device menu"
-msgstr "デバイスメニューの追加"
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:139
+#: src/components/storage/ConfigureDeviceMenu.tsx:138
 msgid "More devices"
 msgstr "その他のデバイス"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:194
+#: src/components/storage/ConfigureDeviceMenu.tsx:193
 msgid "Define a new LVM on top of one or several disks"
 msgstr "1 つもしくは複数のディスクに対して新しい LVM を設定する"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:195
+#: src/components/storage/ConfigureDeviceMenu.tsx:194
 msgid "Define a new LVM on the disk"
 msgstr "ディスクに対して新しい LVM を設定する"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:201
+#: src/components/storage/ConfigureDeviceMenu.tsx:200
 msgid "Configure device menu"
 msgstr "デバイスメニューの設定"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:221
+#: src/components/storage/ConfigureDeviceMenu.tsx:220
 msgid "Add LVM volume group"
 msgstr "新規 LVM ボリュームグループの追加"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:243
+#: src/components/storage/ConfigureDeviceMenu.tsx:242
 msgid "Choose a disk to define partitions or to mount"
 msgstr "パーティションの設定またはマウントを行うディスクを選択してください"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:244
+#: src/components/storage/ConfigureDeviceMenu.tsx:243
 msgid "Choose a RAID device to define partitions or to mount"
 msgstr ""
 "パーティションの設定またはマウントを行う RAID デバイスを選択してください"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:245
+#: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a volume group to define logical volumes"
 msgstr "論理ボリュームを設定するボリュームグループを選択してください"
 
@@ -7266,6 +7262,9 @@ msgstr "Wi-Fi"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "ループバック"
+
+#~ msgid "Add device menu"
+#~ msgstr "デバイスメニューの追加"
 
 #~ msgid ""
 #~ "Select or enter a mount point that is not already assigned to another "

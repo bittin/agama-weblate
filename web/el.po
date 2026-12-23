@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:21+0000\n"
+"POT-Creation-Date: 2026-12-23 16:41+0000\n"
 "PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: Background update <noreply-weblate-update@weblate.org>\n"
 "Language-Team: Greek <https://l10n.opensuse.org/projects/agama/agama-web/el/"
@@ -508,7 +508,7 @@ msgstr "Εισαγωγή συνθηματικού"
 msgid "Log in"
 msgstr "Σύνδεση"
 
-#: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "Πίσω"
 
@@ -3610,41 +3610,37 @@ msgstr[1] "Επέκταση της εγκατάστασης πέρα από το
 msgid "Start configuring a basic installation"
 msgstr "Έναρξη διαμόρφωσης μιας βασικής εγκατάστασης"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:111
-msgid "Add device menu"
-msgstr "Μενού προσθήκης συσκευής"
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:139
+#: src/components/storage/ConfigureDeviceMenu.tsx:138
 msgid "More devices"
 msgstr "Περισσότερες συσκευές"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:194
+#: src/components/storage/ConfigureDeviceMenu.tsx:193
 msgid "Define a new LVM on top of one or several disks"
 msgstr "Ορισμός ενός νέου LVM πάνω από έναν ή περισσότερους δίσκους"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:195
+#: src/components/storage/ConfigureDeviceMenu.tsx:194
 msgid "Define a new LVM on the disk"
 msgstr "Ορισμός ενός νέου LVM στον δίσκο"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:201
+#: src/components/storage/ConfigureDeviceMenu.tsx:200
 msgid "Configure device menu"
 msgstr "Μενού ρύθμισης συσκευής"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:221
+#: src/components/storage/ConfigureDeviceMenu.tsx:220
 msgid "Add LVM volume group"
 msgstr "Προσθήκη ομάδας τόμων (volume group) LVM"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:243
+#: src/components/storage/ConfigureDeviceMenu.tsx:242
 #, fuzzy
 msgid "Choose a disk to define partitions or to mount"
 msgstr "Επιλέξτε έναν δίσκο για ορισμό κατατμήσεων ή για προσάρτηση"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:244
+#: src/components/storage/ConfigureDeviceMenu.tsx:243
 #, fuzzy
 msgid "Choose a RAID device to define partitions or to mount"
 msgstr "Επιλέξτε μια συσκευή για ορισμό κατατμήσεων ή για προσάρτηση"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:245
+#: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a volume group to define logical volumes"
 msgstr ""
 
@@ -7576,6 +7572,9 @@ msgstr "Wi-Fi"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "Loopback"
+
+#~ msgid "Add device menu"
+#~ msgstr "Μενού προσθήκης συσκευής"
 
 #~ msgid ""
 #~ "Select or enter a mount point that is not already assigned to another "

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:21+0000\n"
+"POT-Creation-Date: 2026-12-23 16:41+0000\n"
 "PO-Revision-Date: 2026-12-11 21:11+0000\n"
 "Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Turkish <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -499,7 +499,7 @@ msgstr "Şifre girişi"
 msgid "Log in"
 msgstr "Giriş Yap"
 
-#: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "Geri"
 
@@ -3583,41 +3583,37 @@ msgstr[1] "Kurulumu şu anda seçili olan %d disklerin ötesine geçirin"
 msgid "Start configuring a basic installation"
 msgstr "Bir temel bir kurulumu yapılandırmaya başlayın"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:111
-msgid "Add device menu"
-msgstr "Cihaz menüsü ekle"
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:139
+#: src/components/storage/ConfigureDeviceMenu.tsx:138
 msgid "More devices"
 msgstr "Daha çok aygıt"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:194
+#: src/components/storage/ConfigureDeviceMenu.tsx:193
 msgid "Define a new LVM on top of one or several disks"
 msgstr "Bir veya birkaç diskin üzerine yeni bir LVM tanımlayın"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:195
+#: src/components/storage/ConfigureDeviceMenu.tsx:194
 msgid "Define a new LVM on the disk"
 msgstr "Diskte yeni bir LVM tanımlayın"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:201
+#: src/components/storage/ConfigureDeviceMenu.tsx:200
 msgid "Configure device menu"
 msgstr "Cihaz yapılandırma menüsü"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:221
+#: src/components/storage/ConfigureDeviceMenu.tsx:220
 msgid "Add LVM volume group"
 msgstr "LVM disk grubu ekle"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:243
+#: src/components/storage/ConfigureDeviceMenu.tsx:242
 #, fuzzy
 msgid "Choose a disk to define partitions or to mount"
 msgstr "Bölümleri tanımlamak veya bağlamak için disk seç"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:244
+#: src/components/storage/ConfigureDeviceMenu.tsx:243
 #, fuzzy
 msgid "Choose a RAID device to define partitions or to mount"
 msgstr "Bölümleri tanımlamak veya bağlamak için bir aygıt seçin"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:245
+#: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a volume group to define logical volumes"
 msgstr ""
 
@@ -7520,6 +7516,9 @@ msgstr "Wi-Fi"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "Geri döngü"
+
+#~ msgid "Add device menu"
+#~ msgstr "Cihaz menüsü ekle"
 
 #~ msgid ""
 #~ "Select or enter a mount point that is not already assigned to another "

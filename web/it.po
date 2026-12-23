@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:21+0000\n"
+"POT-Creation-Date: 2026-12-23 16:41+0000\n"
 "PO-Revision-Date: 2026-12-11 21:12+0000\n"
 "Last-Translator: Davide Aiello <davide.aiello@novilingulists.com>\n"
 "Language-Team: Italian <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -509,7 +509,7 @@ msgstr "Inserimento password"
 msgid "Log in"
 msgstr "Accesso"
 
-#: src/components/core/MenuButton.tsx:201 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "Indietro"
 
@@ -3547,41 +3547,37 @@ msgstr[1] "Estendi l'installazione oltre i %d dischi correnti"
 msgid "Start configuring a basic installation"
 msgstr "Avvia la configurazione per un'installazione di base"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:111
-msgid "Add device menu"
-msgstr "Aggiungi menu del dispositivo"
-
-#: src/components/storage/ConfigureDeviceMenu.tsx:139
+#: src/components/storage/ConfigureDeviceMenu.tsx:138
 msgid "More devices"
 msgstr "Altri dispositivi"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:194
+#: src/components/storage/ConfigureDeviceMenu.tsx:193
 msgid "Define a new LVM on top of one or several disks"
 msgstr "Definisci un nuovo LVM su uno o più dischi"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:195
+#: src/components/storage/ConfigureDeviceMenu.tsx:194
 msgid "Define a new LVM on the disk"
 msgstr "Definisci un nuovo LVM sul disco"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:201
+#: src/components/storage/ConfigureDeviceMenu.tsx:200
 msgid "Configure device menu"
 msgstr "Configura menu del dispositivo"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:221
+#: src/components/storage/ConfigureDeviceMenu.tsx:220
 msgid "Add LVM volume group"
 msgstr "Aggiungi gruppo di volumi LVM"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:243
+#: src/components/storage/ConfigureDeviceMenu.tsx:242
 msgid "Choose a disk to define partitions or to mount"
 msgstr "Scegliere un disco per definire le partizioni o per eseguire il mount"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:244
+#: src/components/storage/ConfigureDeviceMenu.tsx:243
 msgid "Choose a RAID device to define partitions or to mount"
 msgstr ""
 "Scegliere un dispositivo RAID per definire le partizioni o per eseguire il "
 "mount"
 
-#: src/components/storage/ConfigureDeviceMenu.tsx:245
+#: src/components/storage/ConfigureDeviceMenu.tsx:244
 msgid "Choose a volume group to define logical volumes"
 msgstr "Scegliere un gruppo di volumi per definire i volumi logici"
 
@@ -7440,6 +7436,9 @@ msgstr "WiFi"
 #: src/utils/network.ts:199
 msgid "Loopback"
 msgstr "Loopback"
+
+#~ msgid "Add device menu"
+#~ msgstr "Aggiungi menu del dispositivo"
 
 #~ msgid ""
 #~ "Select or enter a mount point that is not already assigned to another "
