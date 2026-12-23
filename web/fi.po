@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-23 15:14+0000\n"
+"PO-Revision-Date: 2026-12-23 16:22+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -7363,9 +7363,8 @@ msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
 #: src/utils/network.ts:199
-#, fuzzy
 msgid "Loopback"
-msgstr "Silmukkalaite"
+msgstr "Takaisinkytkentä"
 
 #~ msgid ""
 #~ "Select or enter a mount point that is not already assigned to another "
