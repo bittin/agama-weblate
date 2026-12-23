@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-23 16:44+0000\n"
+"PO-Revision-Date: 2026-12-23 17:22+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -999,7 +999,7 @@ msgstr "Määritetään tietoturvamoduulia"
 #: agama-network/src/issues.rs:144
 msgid ""
 "The network configuration was not applied: the connection {0} is not valid"
-msgstr "Verkkomääritystä ei otettu käyttöön: yhteys {0} ei ole kelvollinen"
+msgstr "Verkon määrityksiä ei otettu käyttöön: yhteys {0} ei ole kelvollinen"
 
 #: agama-network/src/issues.rs:151
 msgid "The network configuration was not applied, as it is not valid"
@@ -1007,82 +1007,79 @@ msgstr "Verkon määrityksiä ei otettu käyttöön, koska ne eivät ole kelvoll
 
 #: agama-network/src/issues.rs:161
 msgid "The network configuration could not be applied"
-msgstr ""
+msgstr "Verkon määrityksiä ei voitu ottaa käyttöön"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:172
 msgid "The connection {0} could not be removed"
-msgstr ""
+msgstr "Yhteyttä {0} ei voitu poistaa"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:186
 msgid "The connection {0} could not be activated"
-msgstr ""
+msgstr "Yhteyttä {0} ei voitu aktivoida"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0", and {1} by
 #. the reason, e.g. "the cable is unplugged".
 #: agama-network/src/issues.rs:206
 msgid "The connection {0} could not be activated: {1}"
-msgstr ""
+msgstr "Yhteyttä {0} ei voitu aktivoida: {1}"
 
 #. TRANSLATORS: reason why a network connection could not be activated; {0} is replaced
 #. by a network device name, e.g. "eth1".
 #: agama-network/src/issues.rs:225
 msgid "the device {0} was not found"
-msgstr ""
+msgstr "laitetta {0} ei löytynyt"
 
 #: agama-network/src/issues.rs:258
 msgid "the device could not be configured"
-msgstr ""
+msgstr "laitetta ei voitu määrittää"
 
 #: agama-network/src/issues.rs:259
 msgid "no IP configuration could be obtained"
-msgstr ""
+msgstr "IP-määrityksiä ei voitu hakea"
 
 #: agama-network/src/issues.rs:260
 msgid "the password or other secrets are missing or wrong"
-msgstr ""
+msgstr "salasana tai muut salaisuudet puuttuvat tai ovat virheellisiä"
 
 #: agama-network/src/issues.rs:261
-#, fuzzy
 msgid "the authentication failed"
-msgstr "Skeeman validointi epäonnistui"
+msgstr "todennus epäonnistui"
 
 #: agama-network/src/issues.rs:262
 msgid "the authentication settings are not valid"
-msgstr ""
+msgstr "todennusasetukset eivät kelpaa"
 
 #: agama-network/src/issues.rs:263
-#, fuzzy
 msgid "the authentication service failed"
-msgstr "Määrityskomentosarja epäonnistui"
+msgstr "todennuspalvelu epäonnistui"
 
 #: agama-network/src/issues.rs:264
-#, fuzzy
 msgid "the authentication timed out"
-msgstr "Ei todennettu {0}:ssa"
+msgstr "todennuksen aikakatkaisu"
 
 #: agama-network/src/issues.rs:266
 msgid "no address could be obtained via DHCP"
-msgstr ""
+msgstr "osoitetta ei saatu DHCP:n kautta"
 
 #: agama-network/src/issues.rs:268
 msgid "the cable is unplugged"
-msgstr ""
+msgstr "kaapelia ei ole kytketty"
 
 #: agama-network/src/issues.rs:269
 msgid "the wireless network was not found"
-msgstr ""
+msgstr "langatonta verkkoa ei löytynyt"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:280
 msgid "The connection {0} did not come up in time"
-msgstr ""
+msgstr "Yhteys {0} ei muodostunut ajoissa"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:293
 msgid "The connection {0} could not be deactivated"
-msgstr ""
+msgstr "Yhteyttä {0} ei voitu deaktivoida"
 
 #: agama-network/src/service.rs:169
 msgid "Writing network configuration"
