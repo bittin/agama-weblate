@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 18:01+0000\n"
+"POT-Creation-Date: 2026-12-23 13:31+0000\n"
 "PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish <https://l10n.opensuse.org/projects/agama/agama-rust-"
@@ -40,7 +40,7 @@ msgstr "Recargar la configuración"
 msgid "Skip and configure manually"
 msgstr "Saltar y configurar manualmente"
 
-#: agama-autoinstall/src/questions.rs:79 agama-cli/src/config.rs:372
+#: agama-autoinstall/src/questions.rs:79 agama-cli/src/config.rs:411
 msgid "Found unsupported elements in the AutoYaST profile:"
 msgstr "Elementos no admitidos encontrados en el perfil de AutoYaST:"
 
@@ -60,6 +60,7 @@ msgstr ""
 
 #. TRANSLATORS: {0} is a URL
 #: agama-autoinstall/src/scripts.rs:136
+#, rust-format
 msgid ""
 "It was not possible to load the script from {0}. Do you want to try again?"
 msgstr ""
@@ -139,6 +140,7 @@ msgstr "Por favor, introduce la contraseña del usuario root:"
 
 #. TRANSLATORS: {0} is a host name
 #: agama-cli/src/auth.rs:191
+#, rust-format
 msgid "Not authenticated in {0}"
 msgstr "No autenticado en {0}"
 
@@ -277,12 +279,12 @@ msgid "Display the events in a more human-readable way"
 msgstr "Mostrar los eventos de una forma más legible para las personas"
 
 #. TRANSLATORS: CLI help for: agama config
-#: agama-cli/src/config.rs:46
+#: agama-cli/src/config.rs:53
 msgid "Inspect or change the installation settings"
 msgstr "Inspecciona o cambia la configuración de instalación"
 
 #. TRANSLATORS: CLI help for: agama config (details)
-#: agama-cli/src/config.rs:48
+#: agama-cli/src/config.rs:55
 msgid ""
 "You can inspect and change installation settings from the command-line. The "
 "\"show\" subcommand generates a \"profile\" which is a JSON document "
@@ -299,23 +301,23 @@ msgstr ""
 "(completo o parcial) usando el subcomando \"load\"."
 
 #. TRANSLATORS: CLI help for: agama config load
-#: agama-cli/src/config.rs:64
+#: agama-cli/src/config.rs:71
 msgid "Read and load a profile"
 msgstr "Leer y cargar un perfil"
 
 #. TRANSLATORS: CLI help for: agama config load <URL_OR_PATH>
 #. TRANSLATORS: CLI help for: agama config generate <URL_OR_PATH>
-#: agama-cli/src/config.rs:70 agama-cli/src/config.rs:166
+#: agama-cli/src/config.rs:77 agama-cli/src/config.rs:173
 msgid "JSON file: URL or path or `-` for standard input"
 msgstr "Archivo JSON: URL o ruta o '-' para entrada estándar"
 
 #. TRANSLATORS: CLI help for: agama config show
-#: agama-cli/src/config.rs:80
+#: agama-cli/src/config.rs:87
 msgid "Generate an installation profile with the current settings"
 msgstr "Genera un perfil de instalación con los ajustes actuales"
 
 #. TRANSLATORS: CLI help for: agama config show (details)
-#: agama-cli/src/config.rs:85
+#: agama-cli/src/config.rs:92
 msgid ""
 "It is possible that many configuration settings do not have a value. Those "
 "settings are not included in the output.\n"
@@ -328,17 +330,17 @@ msgstr ""
 "La salida del comando puede usarse como entrada para \"agama config load\"."
 
 #. TRANSLATORS: CLI help for: agama config show --output <FILE_PATH>
-#: agama-cli/src/config.rs:103
+#: agama-cli/src/config.rs:110
 msgid "Save the output here (goes to stdout if not given)"
 msgstr "Guarda la salida aquí (va a stdout si no se proporciona)"
 
 #. TRANSLATORS: CLI help for: agama config validate
-#: agama-cli/src/config.rs:110
+#: agama-cli/src/config.rs:117
 msgid "Validate a profile using JSON Schema"
 msgstr "Validar un perfil usando el esquema JSON"
 
 #. TRANSLATORS: CLI help for: agama config validate (details)
-#: agama-cli/src/config.rs:115
+#: agama-cli/src/config.rs:122
 #, fuzzy
 msgid ""
 "Schema is available at /usr/share/agama/openapi/nightly/schemas/"
@@ -350,12 +352,12 @@ msgstr ""
 "comandos \"agama config\"."
 
 #. TRANSLATORS: CLI help for: agama config validate <URL_OR_PATH>
-#: agama-cli/src/config.rs:129
+#: agama-cli/src/config.rs:136
 msgid "JSON file, URL or path or `-` for standard input"
 msgstr "Archivo JSON, URL o ruta o '-' para entrada estándar"
 
 #. TRANSLATORS: CLI help for: agama config validate --local
-#: agama-cli/src/config.rs:137
+#: agama-cli/src/config.rs:144
 msgid ""
 "Run subcommands (if possible) in local mode - without trying to connect to "
 "remote agama server"
@@ -364,7 +366,7 @@ msgstr ""
 "a un servidor agama remoto"
 
 #. TRANSLATORS: CLI help for: agama config generate
-#: agama-cli/src/config.rs:144
+#: agama-cli/src/config.rs:151
 msgid ""
 "Generate and print a native Agama JSON configuration from any kind and "
 "location"
@@ -373,7 +375,7 @@ msgstr ""
 "tipo y lugar"
 
 #. TRANSLATORS: CLI help for: agama config generate (details)
-#: agama-cli/src/config.rs:146
+#: agama-cli/src/config.rs:153
 msgid ""
 "Kinds:\n"
 "- JSON\n"
@@ -402,36 +404,70 @@ msgstr ""
 "profile.jsonnet"
 
 #. TRANSLATORS: CLI help for: agama config edit
-#: agama-cli/src/config.rs:172
+#: agama-cli/src/config.rs:179
 msgid "Edit and update installation option using an external editor"
 msgstr ""
 "Opción de edición y actualización de instalación usando un editor externo"
 
 #. TRANSLATORS: CLI help for: agama config edit (details)
-#: agama-cli/src/config.rs:177
+#: agama-cli/src/config.rs:184
 msgid ""
 "The changes are not applied if the editor exits with an error code.\n"
+"\n"
+"If the edited content is not valid or the configuration cannot be applied, "
+"the error is displayed and you can choose to open the editor again with your "
+"changes. If you decide to quit, the content is saved to a temporary file "
+"(readable only by you) and its path is displayed. You can resume editing it "
+"later with the --resume option.\n"
 "\n"
 "If an editor is not specified, it honors the EDITOR environment variable. It "
 "falls back to `/usr/bin/vi` as a last resort."
 msgstr ""
-"Los cambios no se aplican si el editor se cierra con un código de error.\n"
-"\n"
-"Si no se especifica un editor, respeta la variable de entorno EDITOR. Vuelve "
-"a '/usr/bin/vi' como último recurso."
 
 #. TRANSLATORS: CLI help for: agama config edit --editor <EDITOR>
-#: agama-cli/src/config.rs:194
+#: agama-cli/src/config.rs:206
 msgid "Editor command (including additional arguments if needed)"
 msgstr "Comando editor (incluyendo argumentos adicionales si es necesario)"
 
-#: agama-cli/src/config.rs:217
+#. TRANSLATORS: CLI help for: agama config edit --resume <PATH>
+#: agama-cli/src/config.rs:216
+msgid ""
+"Start editing from a file saved by a previous run instead of the current "
+"configuration"
+msgstr ""
+
+#: agama-cli/src/config.rs:240
 msgid "It is not a valid JSON file"
 msgstr "No es un archivo JSON válido"
 
-#: agama-cli/src/config.rs:435
-msgid "Ignoring the changes because the editor was closed with an error code."
-msgstr "Ignorar los cambios porque el editor se cerró con un código de error."
+#. TRANSLATORS: {0} is a file path
+#: agama-cli/src/config.rs:271
+#, fuzzy, rust-format
+msgid "Could not read {0}"
+msgstr "No se han podido leer los repositorios"
+
+#. TRANSLATORS: {0} is a file path
+#: agama-cli/src/config.rs:529
+#, rust-format
+msgid ""
+"The configuration was not applied. Your changes were saved to {0}. Use "
+"\"agama config edit --resume {0}\" to continue editing them and remove the "
+"file when you do not need it anymore"
+msgstr ""
+
+#: agama-cli/src/config.rs:539
+#, fuzzy
+msgid "The content is not valid JSON"
+msgstr "No es un archivo JSON válido"
+
+#: agama-cli/src/config.rs:591
+#, fuzzy
+msgid "Error"
+msgstr "Error:"
+
+#: agama-cli/src/config.rs:593
+msgid "Do you want to edit the content again?"
+msgstr ""
 
 #. TRANSLATORS: CLI help for: agama
 #: agama-cli/src/lib.rs:92
@@ -967,6 +1003,7 @@ msgstr "Configurando el sistema"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:144
+#, rust-format
 msgid ""
 "The network configuration was not applied: the connection {0} is not valid"
 msgstr ""
@@ -981,23 +1018,27 @@ msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:172
+#, rust-format
 msgid "The connection {0} could not be removed"
 msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:186
+#, rust-format
 msgid "The connection {0} could not be activated"
 msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0", and {1} by
 #. the reason, e.g. "the cable is unplugged".
 #: agama-network/src/issues.rs:206
+#, rust-format
 msgid "The connection {0} could not be activated: {1}"
 msgstr ""
 
 #. TRANSLATORS: reason why a network connection could not be activated; {0} is replaced
 #. by a network device name, e.g. "eth1".
 #: agama-network/src/issues.rs:225
+#, rust-format
 msgid "the device {0} was not found"
 msgstr ""
 
@@ -1046,11 +1087,13 @@ msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:280
+#, rust-format
 msgid "The connection {0} did not come up in time"
 msgstr ""
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:293
+#, rust-format
 msgid "The connection {0} could not be deactivated"
 msgstr ""
 
@@ -1141,6 +1184,7 @@ msgstr ""
 
 #. TRANSLATORS: substituting: key ID, (key name), fingerprint
 #: agama-software/src/callbacks/security.rs:113
+#, rust-format
 msgid ""
 "The key {0} ({1}) with fingerprint {2} is unknown. Do you want to trust this "
 "key?"
@@ -1311,6 +1355,22 @@ msgstr "patrón"
 #: agama-utils/src/resolvable.rs:67
 msgid "product"
 msgstr "producto"
+
+#~ msgid ""
+#~ "The changes are not applied if the editor exits with an error code.\n"
+#~ "\n"
+#~ "If an editor is not specified, it honors the EDITOR environment variable. "
+#~ "It falls back to `/usr/bin/vi` as a last resort."
+#~ msgstr ""
+#~ "Los cambios no se aplican si el editor se cierra con un código de error.\n"
+#~ "\n"
+#~ "Si no se especifica un editor, respeta la variable de entorno EDITOR. "
+#~ "Vuelve a '/usr/bin/vi' como último recurso."
+
+#~ msgid ""
+#~ "Ignoring the changes because the editor was closed with an error code."
+#~ msgstr ""
+#~ "Ignorar los cambios porque el editor se cerró con un código de error."
 
 #~ msgid "Configuring SELinux"
 #~ msgstr "Configurando SELinux"
