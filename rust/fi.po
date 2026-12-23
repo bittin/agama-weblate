@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-23 16:42+0000\n"
+"PO-Revision-Date: 2026-12-23 16:44+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -999,11 +999,11 @@ msgstr "Määritetään tietoturvamoduulia"
 #: agama-network/src/issues.rs:144
 msgid ""
 "The network configuration was not applied: the connection {0} is not valid"
-msgstr ""
+msgstr "Verkkomääritystä ei otettu käyttöön: yhteys {0} ei ole kelvollinen"
 
 #: agama-network/src/issues.rs:151
 msgid "The network configuration was not applied, as it is not valid"
-msgstr ""
+msgstr "Verkon määrityksiä ei otettu käyttöön, koska ne eivät ole kelvollisia"
 
 #: agama-network/src/issues.rs:161
 msgid "The network configuration could not be applied"
