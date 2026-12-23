@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 16:41+0000\n"
-"PO-Revision-Date: 2026-12-23 18:14+0000\n"
+"PO-Revision-Date: 2026-12-23 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3461,7 +3461,7 @@ msgstr ""
 
 #: src/components/storage/BootSelectionPage.tsx:228
 msgid "Choose a disk for placing the boot loader"
-msgstr "Valitse levy, jolle käynnistyslataaja asennetaan"
+msgstr "Valitse levy käynnistyslataajan sijoittamista varten"
 
 #: src/components/storage/BootSelectionPage.tsx:251
 msgid "Do not configure"
@@ -6406,7 +6406,7 @@ msgstr "%1$s on jo määritetty kohteelle %2$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to a new logical volume in the volume group %2$s"
 msgstr "%1$s on jo määritetty uudelle loogiselle taltiolle taltioryhmässä %2$s"
@@ -6414,16 +6414,17 @@ msgstr "%1$s on jo määritetty uudelle loogiselle taltiolle taltioryhmässä %2
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "root"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to the new logical volume %2$s in the volume group "
 "%3$s"
-msgstr "%1$s on jo määritetty loogiselle taltiolle %2$s taltioryhmässä %3$s"
+msgstr ""
+"%1$s on jo määritetty uudelle loogiselle taltiolle %2$s taltioryhmässä %3$s"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:105
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to the logical volume %2$s in the volume group %3$s"
 msgstr "%1$s on jo määritetty loogiselle taltiolle %2$s taltioryhmässä %3$s"
@@ -6464,19 +6465,18 @@ msgstr "Määritetyt LVM-ryhmät säilyvät levyllä %s"
 #. TRANSLATORS: %1$s is the name of the disk, such as "sda" and %2$s the name of the volume
 #. group
 #: src/components/storage/shared/use-retarget.tsx:105
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s will still contain the LVM group %2$s and any partition needed to boot"
 msgstr ""
-"%1$s sisältää edelleen LVM-ryhmän \"%2$s\" sekä käynnistykseen tarvittavat "
-"osiot"
+"%1$s sisältää edelleen LVM-ryhmän %2$s sekä käynnistykseen tarvittavat osiot"
 
 #. TRANSLATORS: %1$s is the name of the volume group and %2$s the name of the disk such as
 #. "sda"
 #: src/components/storage/shared/use-retarget.tsx:114
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The LVM group %1$s will remain at %2$s"
-msgstr "LVM-ryhmä ”%1$s” säilyy levyllä %2$s"
+msgstr "LVM-ryhmä %1$s säilyy levyllä %2$s"
 
 #. TRANSLATORS: %s is the name of the disk, such as "sda"
 #: src/components/storage/shared/use-retarget.tsx:122
