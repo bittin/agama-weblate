@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-22 21:14+0000\n"
+"PO-Revision-Date: 2026-12-23 14:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -4033,13 +4033,17 @@ msgstr[1] ""
 #. TRANSLATORS: %1$d is the number of partitions being made smaller, %2$s a list of the
 #. operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:71
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Includes a non-destructive reduction of %1$d partition affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
-msgstr[0] "%d tietoja tuhoava toimenpide suunniteltu kohteeseen %s"
-msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu kohteeseen %s"
+msgstr[0] ""
+"Sisältää %d osion tuhoamattoman pienentämisen, mikä vaikuttaa "
+"käyttöjärjestelmään %2$s."
+msgstr[1] ""
+"Sisältää %d osion tuhoamattoman pienentämisen, mikä vaikuttaa ainakin "
+"käyttöjärjestelmiin %2$s."
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:81
@@ -4052,14 +4056,18 @@ msgstr[1] "Sisältää %d osion tuhoamattoman pienentämisen."
 #. TRANSLATORS: %1$d is the number of logical volumes being made smaller, %2$s a list of
 #. the operating systems installed on them.
 #: src/components/storage/ProposalHighlightedActions.tsx:95
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Includes a non-destructive reduction of %1$d logical volume affecting %2$s."
 msgid_plural ""
 "Includes non-destructive reductions of %1$d logical volumes affecting at "
 "least %2$s."
-msgstr[0] "%d tietoja tuhoava toimenpide suunniteltu kohteeseen %s"
-msgstr[1] "%d tietoja tuhoavaa toimenpidettä suunniteltu kohteeseen %s"
+msgstr[0] ""
+"Sisältää %1$d loogisen taltion tuhoamattoman pienentämisen, mikä vaikuttaa "
+"käyttöjärjestelmään %2$s."
+msgstr[1] ""
+"Sisältää %1$d loogisen taltion tuhoamattoman pienentämisen, mikä vaikuttaa "
+"ainakin käyttöjärjestelmiin %2$s."
 
 #. TRANSLATORS: %d is the number of logical volumes being made smaller.
 #: src/components/storage/ProposalHighlightedActions.tsx:105
@@ -4104,9 +4112,8 @@ msgstr "Vasta luotu"
 
 #. TRANSLATORS: an existing device the installer formats, losing its data
 #: src/components/storage/ProposalResultTable.tsx:77
-#, fuzzy
 msgid "Reformatted"
-msgstr "Alustettu"
+msgstr "Alustettu uudelleen"
 
 #. TRANSLATORS: %s is the current size of a device, such as "3.00 GiB"
 #: src/components/storage/ProposalResultTable.tsx:118
@@ -4508,11 +4515,11 @@ msgid "No logical volumes detected."
 msgstr "Loogisia taltioita ei havaittu."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:109
-#, fuzzy
 msgid ""
 "Customize how the new volume group will be created and define its logical "
 "volumes."
-msgstr "Valitse taltioryhmä loogisten taltioiden määrittämiseksi"
+msgstr ""
+"Määritä, miten uusi taltioryhmä luodaan, ja määrittele sen loogiset taltiot."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
@@ -4567,9 +4574,9 @@ msgstr "%s-tiedostojärjestelmä: [se poistetaan ja sen tiedot menetetään]."
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s file system."
-msgstr "Tiedostojärjestelmä"
+msgstr "%s -tiedostojärjestelmä."
 
 #. TRANSLATORS: %s is a volume group name, like "system". Keep the brackets: they mark
 #. the data loss.
@@ -4597,23 +4604,21 @@ msgstr "Osa RAIDia: [koko RAID %s poistetaan ja sen tiedot menetetään]."
 
 #. TRANSLATORS: %s is an MD RAID name, like "md0".
 #: src/components/storage/device-details/ExistingContent.tsx:126
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Part of the RAID %s."
-msgstr "Liitä RAID %s"
+msgstr "RAID %s:n osa."
 
 #: src/components/storage/device-details/ExistingContent.tsx:133
-#, fuzzy
 msgid "No content detected."
-msgstr "Sisältöä ei löytynyt"
+msgstr "Sisältöä ei havaittu."
 
 #: src/components/storage/device-details/PartitionableContent.tsx:58
 msgid "Change boot options"
 msgstr "Muuta käynnistysvalintoja"
 
 #: src/components/storage/device-details/PartitionableContent.tsx:83
-#, fuzzy
 msgid "No new partitions planned yet."
-msgstr "Tukea ei ole suunniteltu."
+msgstr "Uusia osioita ei ole vielä suunniteltu."
 
 #. TRANSLATORS: %1$s is a file system type, like Ext4, %2$s a mount point, like "/home"
 #: src/components/storage/device-details/PartitionableMountContent.tsx:50
@@ -4657,17 +4662,18 @@ msgstr ""
 "tai aseta laite alustettavaksi ilman osioita."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:46
-#, fuzzy
 msgid "Define some partitions or format the whole device."
-msgstr "Tiedostojärjestelmää käytetään koko laitteelle"
+msgstr "Määritä osioita tai alusta koko laite."
 
 #. TRANSLATORS: %s is a filesystem type like "Ext4" or "Btrfs"
 #: src/components/storage/device-details/PartitionableNoContent.tsx:50
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "Define some partitions, format the whole device or mount the existing %s "
 "file system."
-msgstr "Alusta koko laite tai liitä olemassa oleva tiedostojärjestelmä"
+msgstr ""
+"Määritä osioita, alusta koko laite tai liitä olemassa oleva %s -"
+"tiedostojärjestelmä."
 
 #: src/components/storage/device-details/PartitionableNoContent.tsx:69
 #: src/components/storage/device-details/PlannedActions.tsx:55
@@ -5413,9 +5419,8 @@ msgid "It is chosen for booting"
 msgstr "Se on valittu käynnistykseen"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
-#, fuzzy
 msgid "Change target disk"
-msgstr "Vaihda laitteeseen %s"
+msgstr "Vaihda kohdelevy"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
 msgid "Selected disk cannot be changed"
@@ -6799,37 +6804,32 @@ msgid "XFS"
 msgstr "XFS"
 
 #: src/components/storage/utils.ts:329
-#, fuzzy
 msgid "BIOS boot partition"
-msgstr "Käynnistysvalinnat"
+msgstr "BIOS-käynnistysosio"
 
 #: src/components/storage/utils.ts:331
-#, fuzzy
 msgid "EFI system partition"
-msgstr "Uusi osio"
+msgstr "EFI-järjestelmäosio"
 
 #: src/components/storage/utils.ts:333
-#, fuzzy
 msgid "Linux partition"
-msgstr "osio"
+msgstr "Linux-osio"
 
 #: src/components/storage/utils.ts:335
 msgid "LVM physical volume"
 msgstr "LVM-fyysinen taltio"
 
 #: src/components/storage/utils.ts:337
-#, fuzzy
 msgid "PReP boot partition"
-msgstr "Uusi osio"
+msgstr "PReP-käynnistysosio"
 
 #: src/components/storage/utils.ts:339
 msgid "RAID member"
 msgstr "RAID-jäsen"
 
 #: src/components/storage/utils.ts:341
-#, fuzzy
 msgid "Swap partition"
-msgstr "Uusi osio"
+msgstr "Sivutusosio"
 
 #. TRANSLATORS: sub-string used to represent a path like "/" or "/var". %s is replaced by the path
 #. itself, the rest of the string (quotation marks in the English case) is used to encapsulate the
@@ -6891,11 +6891,11 @@ msgstr "Sisältöä ei löytynyt"
 
 #. TRANSLATORS: %s is a list of logical volume names, such as "home, root and swap"
 #: src/components/storage/utils/device.tsx:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volume %s"
 msgid_plural "Volumes %s"
-msgstr[0] "Taltio %s"
-msgstr[1] "Taltio %s"
+msgstr[0] "%s-taltio"
+msgstr[1] "%s-taltiot"
 
 #. TRANSLATORS: disk partition info, %s is replaced by partition table
 #. type (MS-DOS or GPT), %d is the number of the partitions
@@ -6905,14 +6905,12 @@ msgid "%s with %d partitions"
 msgstr "%s-osiotaulu, %d osiota"
 
 #: src/components/storage/utils/device.tsx:155
-#, fuzzy
 msgid "New volume group"
-msgstr "Poista taltioryhmä"
+msgstr "Uusi taltioryhmä"
 
 #: src/components/storage/utils/device.tsx:155
-#, fuzzy
 msgid "Volume group"
-msgstr "Taltioryhmä %s"
+msgstr "Taltioryhmä"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:50
 msgid "No controllers available"
