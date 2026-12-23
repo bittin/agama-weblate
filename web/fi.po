@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:16+0000\n"
-"PO-Revision-Date: 2026-12-23 14:14+0000\n"
+"PO-Revision-Date: 2026-12-23 15:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3006,9 +3006,8 @@ msgstr[1] "Vaihda johonkin %d saatavilla olevasta tuotteesta"
 #, javascript-format
 msgid "Switch to a different mode or another product"
 msgid_plural "Switch to a different mode or to one of %d available products"
-msgstr[0] "Vaihda toiseen tilaan tai toiseen tuotteeseen"
-msgstr[1] ""
-"Vaihda toiseen tilaan tai johonkin %d saatavilla olevasta tuotteesta"
+msgstr[0] "Vaihda eri tilaan tai toiseen tuotteeseen"
+msgstr[1] "Vaihda eri tilaan tai muuhun saatavilla olevaan tuotteeseen (%d )"
 
 #: src/components/product/product-selection-form/ProductOption.tsx:79
 #, javascript-format
@@ -6835,7 +6834,7 @@ msgstr "Sivutusosio"
 #. itself, the rest of the string (quotation marks in the English case) is used to encapsulate the
 #. path in a bigger sentence like 'Create partitions for "/" and "/var"'.
 #: src/components/storage/utils.ts:374
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "\"%s\""
 msgstr "\"%s\""
 
@@ -7346,16 +7345,14 @@ msgstr "%s Gb/s"
 
 #. TRANSLATORS: shown for a network device with no cable plugged in.
 #: src/utils/network.ts:139
-#, fuzzy
 msgid "No link"
 msgstr "Ei kytketty"
 
 #. TRANSLATORS: shown for a network device that has a link but does not
 #. report how fast it is, e.g. a wireless or a virtual one.
 #: src/utils/network.ts:144
-#, fuzzy
 msgid "Link up"
-msgstr "Yhteys toiminnassa"
+msgstr "Kytketty"
 
 #: src/utils/network.ts:197
 msgid "Ethernet"
