@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-11 21:13+0000\n"
+"PO-Revision-Date: 2026-12-23 16:44+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: agama-autoinstall/src/auto_loader.rs:167
 msgid ""
@@ -457,13 +457,12 @@ msgid "The content is not valid JSON"
 msgstr "Se ei ole kelvollinen JSON-tiedosto"
 
 #: agama-cli/src/config.rs:591
-#, fuzzy
 msgid "Error"
-msgstr "Virhe:"
+msgstr "Virhe"
 
 #: agama-cli/src/config.rs:593
 msgid "Do you want to edit the content again?"
-msgstr ""
+msgstr "Haluatko muokata sisältöä uudelleen?"
 
 #. TRANSLATORS: CLI help for: agama
 #: agama-cli/src/lib.rs:92
@@ -551,9 +550,8 @@ msgstr "Käynnistyslataaja"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:43
-#, fuzzy
 msgid "Manager"
-msgstr "Hallinnoija"
+msgstr "Hallinta"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:45
@@ -562,7 +560,6 @@ msgstr "Verkko"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:47
-#, fuzzy
 msgid "NTP"
 msgstr "NTP"
 
@@ -608,13 +605,11 @@ msgstr "iSCSI"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:65
-#, fuzzy
 msgid "DASD"
 msgstr "DASD"
 
 #. TRANSLATORS: an installation "scope", used in the "agama monitor" command
 #: agama-cli/src/monitor/ui.rs:67
-#, fuzzy
 msgid "zFCP"
 msgstr "zFCP"
 
@@ -997,19 +992,18 @@ msgid "Preparing the software proposal"
 msgstr "Valmistellaan ohjelmistoehdotusta"
 
 #: agama-manager/src/actions.rs:777
-#, fuzzy
 msgid "Configuring the security module"
-msgstr "Määritetään järjestelmän asetuksia"
+msgstr "Määritetään tietoturvamoduulia"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:144
 msgid ""
 "The network configuration was not applied: the connection {0} is not valid"
-msgstr ""
+msgstr "Verkkomääritystä ei otettu käyttöön: yhteys {0} ei ole kelvollinen"
 
 #: agama-network/src/issues.rs:151
 msgid "The network configuration was not applied, as it is not valid"
-msgstr ""
+msgstr "Verkon määrityksiä ei otettu käyttöön, koska ne eivät ole kelvollisia"
 
 #: agama-network/src/issues.rs:161
 msgid "The network configuration could not be applied"
