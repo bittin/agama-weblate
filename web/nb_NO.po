@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:16+0000\n"
+"POT-Creation-Date: 2026-12-23 16:21+0000\n"
 "PO-Revision-Date: 2026-12-11 21:11+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Norwegian Bokmål <https://l10n.opensuse.org/projects/agama/"
@@ -617,7 +617,7 @@ msgstr "Programvare"
 #: src/components/storage/BootSelectionPage.tsx:184
 #: src/components/storage/DeviceSelectorPage.tsx:77
 #: src/components/storage/ISCSIPage.tsx:37
-#: src/components/storage/LvmPage.tsx:209
+#: src/components/storage/LvmPage.tsx:213
 #: src/components/storage/StoragePage.tsx:41
 #: src/components/storage/dasd/DASDPage.tsx:72
 #: src/components/storage/encryption-form/Form.tsx:141
@@ -1592,7 +1592,7 @@ msgstr ""
 #: src/components/network/ConnectionsTable.tsx:271
 #: src/components/network/connection-form/Form.tsx:206
 #: src/components/storage/DeviceSelectorPage.tsx:56
-#: src/components/storage/LvmPage.tsx:223
+#: src/components/storage/LvmPage.tsx:227
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:66
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:75
 #: src/components/storage/iscsi/TargetsTable.tsx:285
@@ -3732,7 +3732,7 @@ msgid "Keep %s"
 msgstr ""
 
 #: src/components/storage/DeviceSelectorModal.tsx:357
-#: src/components/storage/LvmPage.tsx:226
+#: src/components/storage/LvmPage.tsx:230
 msgid "Disks"
 msgstr "Disker"
 
@@ -3741,7 +3741,7 @@ msgid "RAID"
 msgstr "RAID"
 
 #: src/components/storage/DeviceSelectorModal.tsx:359
-#: src/components/storage/LvmPage.tsx:210
+#: src/components/storage/LvmPage.tsx:214
 msgid "LVM"
 msgstr ""
 
@@ -3911,42 +3911,43 @@ msgstr "Logiske volum på system LVM"
 msgid "Enter a name for the volume group."
 msgstr "Angi et navn for volumgruppen."
 
-#: src/components/storage/LvmPage.tsx:102
+#. TRANSLATORS: %s is a volume group name, such as "system"
+#: src/components/storage/LvmPage.tsx:104
 #, javascript-format
-msgid "Volume group '%s' already exists. Enter a different name."
+msgid "Volume group %s already exists. Enter a different name."
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:106
+#: src/components/storage/LvmPage.tsx:110
 #, fuzzy
 msgid "Select at least one disk."
 msgstr "Velg en disk"
 
-#: src/components/storage/LvmPage.tsx:116
+#: src/components/storage/LvmPage.tsx:120
 msgid ""
 "This volume group only occupies the space required by its logical volumes. "
 "To expand it to cover all available disk space, recreate the volume group."
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:211
+#: src/components/storage/LvmPage.tsx:215
 #, fuzzy
 msgid "Configure Volume Group"
 msgstr "Opprett en LVM Volumgruppe"
 
-#: src/components/storage/LvmPage.tsx:217
+#: src/components/storage/LvmPage.tsx:221
 msgid "Check the following before continuing"
 msgstr ""
 
-#: src/components/storage/LvmPage.tsx:228
+#: src/components/storage/LvmPage.tsx:232
 #, fuzzy
 msgid "LVM physical volumes will be added as partitions on the chosen disks."
 msgstr "Filsystemet vil bli allokert som en ny partisjon på den valgte disken."
 
-#: src/components/storage/LvmPage.tsx:261
+#: src/components/storage/LvmPage.tsx:265
 #, fuzzy
 msgid "Move mount points"
 msgstr "Monteringspunkt"
 
-#: src/components/storage/LvmPage.tsx:265
+#: src/components/storage/LvmPage.tsx:269
 msgid ""
 "Move the mount points currently configured at the selected disks to logical "
 "volumes of this volume group."
@@ -4814,7 +4815,7 @@ msgstr "%s disk"
 msgid "Format %s"
 msgstr "Formater"
 
-#. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
+#. TRANSLATORS: refers to an LVM logical volume, %s is its name, such as "root"
 #: src/components/storage/device-details/PlannedContentSection.tsx:101
 #, fuzzy, javascript-format
 msgid "Create %s"
@@ -5482,46 +5483,46 @@ msgstr ""
 msgid "Must match the password."
 msgstr "Sett et root passord"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:68
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:69
 #, fuzzy
 msgid "This uses the existing file system at the disk"
 msgstr "Krymp eksisterende partisjoner"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:71
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:72
 #, fuzzy
 msgid "This uses existing partitions at the disk"
 msgstr "Krymp eksisterende partisjoner"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:78
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:79
 msgid "It is chosen for booting and for some LVM groups"
 msgstr ""
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:80
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:81
 msgid "It is chosen for some LVM groups"
 msgstr ""
 
-#. TRANSLATORS: %s is the name of the LVM
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:85
+#. TRANSLATORS: %s is a volume group name, such as "system"
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:86
 #, javascript-format
-msgid "It is chosen for booting and for the LVM group '%s'"
+msgid "It is chosen for booting and for the LVM group %s"
 msgstr ""
 
-#. TRANSLATORS: %s is the name of the LVM
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:91
+#. TRANSLATORS: %s is a volume group name, such as "system"
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:92
 #, javascript-format
-msgid "It is chosen for the LVM group '%s'"
+msgid "It is chosen for the LVM group %s"
 msgstr ""
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:95
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:96
 msgid "It is chosen for booting"
 msgstr ""
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:130
 #, fuzzy
 msgid "Change target disk"
 msgstr "Koblet til %s"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:130
 #, fuzzy
 msgid "Selected disk cannot be changed"
 msgstr "Velg hva som skal skje med hver partisjon."
@@ -5638,17 +5639,17 @@ msgstr "Ingen bruker definert ennå."
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:74
-#: src/components/storage/entries-table/cells.tsx:283
-#: src/components/storage/entries-table/cells.tsx:306
-#: src/components/storage/entries-table/cells.tsx:354
+#: src/components/storage/entries-table/cells.tsx:295
+#: src/components/storage/entries-table/cells.tsx:318
+#: src/components/storage/entries-table/cells.tsx:366
 #, fuzzy
 msgid "The current data will be kept"
 msgstr "%d partisjonen vil bli krympet"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:97
-#: src/components/storage/entries-table/cells.tsx:315
-#: src/components/storage/entries-table/cells.tsx:349
+#: src/components/storage/entries-table/cells.tsx:327
+#: src/components/storage/entries-table/cells.tsx:361
 #, fuzzy
 msgid "All disk content will be deleted"
 msgstr "Innholdet kan bli slettet"
@@ -5707,181 +5708,181 @@ msgid "New"
 msgstr "Ny"
 
 #. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
-#: src/components/storage/entries-table/cells.tsx:69
+#: src/components/storage/entries-table/cells.tsx:80
 msgid "Nothing yet (skipped)"
 msgstr ""
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
-#: src/components/storage/entries-table/cells.tsx:75
+#: src/components/storage/entries-table/cells.tsx:86
 #, fuzzy, javascript-format
 msgid "Mounting it at %s"
 msgstr "%s disk"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
-#: src/components/storage/entries-table/cells.tsx:77
+#: src/components/storage/entries-table/cells.tsx:88
 #, fuzzy, javascript-format
 msgid "Formatting it for %s"
 msgstr "Formaterer DASD enheter"
 
-#: src/components/storage/entries-table/cells.tsx:86
-#: src/components/storage/entries-table/cells.tsx:185
+#: src/components/storage/entries-table/cells.tsx:97
+#: src/components/storage/entries-table/cells.tsx:197
 #, fuzzy
 msgid "Installing the system"
 msgstr "Installer nytt system på"
 
-#: src/components/storage/entries-table/cells.tsx:89
+#: src/components/storage/entries-table/cells.tsx:100
 msgid "Setting up the system boot"
 msgstr ""
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
-#: src/components/storage/entries-table/cells.tsx:96
+#: src/components/storage/entries-table/cells.tsx:107
 #, fuzzy, javascript-format
 msgid "Hosting the volume group %s"
 msgid_plural "Hosting the volume groups %s"
 msgstr[0] "Opprett en LVM Volumgruppe"
 msgstr[1] "Opprett en LVM Volumgruppe"
 
-#: src/components/storage/entries-table/cells.tsx:103
+#: src/components/storage/entries-table/cells.tsx:115
 #, fuzzy, javascript-format
 msgid "Hosting %d LVM volume group"
 msgid_plural "Hosting %d LVM volume groups"
 msgstr[0] "En ny LVM volumgruppe"
 msgstr[1] "En ny LVM volumgruppe"
 
-#: src/components/storage/entries-table/cells.tsx:116
+#: src/components/storage/entries-table/cells.tsx:128
 #, fuzzy, javascript-format
 msgid "%s on an existing partition"
 msgid_plural "%s on existing partitions"
 msgstr[0] "Krymp eksisterende partisjoner"
 msgstr[1] "Krymp eksisterende partisjoner"
 
-#: src/components/storage/entries-table/cells.tsx:123
+#: src/components/storage/entries-table/cells.tsx:135
 #, fuzzy, javascript-format
 msgid "%d existing partition"
 msgid_plural "%d existing partitions"
 msgstr[0] "Krymp eksisterende partisjoner"
 msgstr[1] "Krymp eksisterende partisjoner"
 
-#: src/components/storage/entries-table/cells.tsx:137
+#: src/components/storage/entries-table/cells.tsx:149
 #, fuzzy, javascript-format
 msgid "%s as an additional partition"
 msgid_plural "%s as additional partitions"
 msgstr[0] "Krymper partisjoner"
 msgstr[1] "Krymper partisjoner"
 
-#: src/components/storage/entries-table/cells.tsx:144
+#: src/components/storage/entries-table/cells.tsx:156
 #, fuzzy, javascript-format
 msgid "%d additional partition"
 msgid_plural "%d additional partitions"
 msgstr[0] "Krymper partisjoner"
 msgstr[1] "Krymper partisjoner"
 
-#: src/components/storage/entries-table/cells.tsx:153
+#: src/components/storage/entries-table/cells.tsx:165
 #, fuzzy, javascript-format
 msgid "%s as a new partition"
 msgid_plural "%s as new partitions"
 msgstr[0] "Opprett en ny partisjon"
 msgstr[1] "Opprett en ny partisjon"
 
-#: src/components/storage/entries-table/cells.tsx:160
+#: src/components/storage/entries-table/cells.tsx:172
 #, fuzzy, javascript-format
 msgid "%d new partition"
 msgid_plural "%d new partitions"
 msgstr[0] "Partisjon på %s"
 msgstr[1] "Partisjon på %s"
 
-#: src/components/storage/entries-table/cells.tsx:177
+#: src/components/storage/entries-table/cells.tsx:189
 #, fuzzy
 msgid "Nothing yet"
 msgstr "Ingen enhet er valgt ennå"
 
-#: src/components/storage/entries-table/cells.tsx:194
+#: src/components/storage/entries-table/cells.tsx:206
 #, fuzzy, javascript-format
 msgid "%s on an existing logical volume"
 msgid_plural "%s on existing logical volumes"
 msgstr[0] "Krymp eksisterende partisjoner"
 msgstr[1] "Krymp eksisterende partisjoner"
 
-#: src/components/storage/entries-table/cells.tsx:204
+#: src/components/storage/entries-table/cells.tsx:216
 #, fuzzy, javascript-format
 msgid "%d existing logical volume"
 msgid_plural "%d existing logical volumes"
 msgstr[0] "Krymp eksisterende partisjoner"
 msgstr[1] "Krymp eksisterende partisjoner"
 
-#: src/components/storage/entries-table/cells.tsx:216
+#: src/components/storage/entries-table/cells.tsx:228
 #, fuzzy, javascript-format
 msgid "%s as a new logical volume"
 msgid_plural "%s as new logical volumes"
 msgstr[0] "Logiske volum på system LVM"
 msgstr[1] "Logiske volum på system LVM"
 
-#: src/components/storage/entries-table/cells.tsx:226
+#: src/components/storage/entries-table/cells.tsx:238
 #, fuzzy, javascript-format
 msgid "%d new logical volume"
 msgid_plural "%d new logical volumes"
 msgstr[0] "Logiske volum på system LVM"
 msgstr[1] "Logiske volum på system LVM"
 
-#: src/components/storage/entries-table/cells.tsx:264
+#: src/components/storage/entries-table/cells.tsx:276
 #, fuzzy, javascript-format
 msgid "%d existing logical volume will be formatted"
 msgid_plural "%d existing logical volumes will be formatted"
 msgstr[0] "%d partisjonen vil bli krympet"
 msgstr[1] "%d partisjonen vil bli krympet"
 
-#: src/components/storage/entries-table/cells.tsx:272
+#: src/components/storage/entries-table/cells.tsx:284
 #, fuzzy
 msgid "An existing logical volume may be shrunk"
 msgstr "Krymp eksisterende partisjoner"
 
-#: src/components/storage/entries-table/cells.tsx:276
+#: src/components/storage/entries-table/cells.tsx:288
 #, fuzzy
 msgid "Some existing logical volumes may be shrunk"
 msgstr "Krymp eksisterende partisjoner"
 
-#: src/components/storage/entries-table/cells.tsx:280
+#: src/components/storage/entries-table/cells.tsx:292
 #, fuzzy
 msgid "All volume group content will be deleted"
 msgstr "Innholdet kan bli slettet"
 
-#: src/components/storage/entries-table/cells.tsx:285
+#: src/components/storage/entries-table/cells.tsx:297
 #, fuzzy
 msgid "The current data and logical volumes will be kept"
 msgstr "Innholdet kan bli slettet"
 
-#: src/components/storage/entries-table/cells.tsx:290
+#: src/components/storage/entries-table/cells.tsx:302
 #, fuzzy, javascript-format
 msgid "%d logical volume will be deleted"
 msgid_plural "%d logical volumes will be deleted"
 msgstr[0] "Innholdet kan bli slettet"
 msgstr[1] "Innholdet kan bli slettet"
 
-#: src/components/storage/entries-table/cells.tsx:333
+#: src/components/storage/entries-table/cells.tsx:345
 #, fuzzy, javascript-format
 msgid "%d partition will be formatted"
 msgid_plural "%d partitions will be formatted"
 msgstr[0] "%d partisjonen vil bli krympet"
 msgstr[1] "%d partisjonen vil bli krympet"
 
-#: src/components/storage/entries-table/cells.tsx:342
+#: src/components/storage/entries-table/cells.tsx:354
 #, fuzzy, javascript-format
 msgid "%d partition may be shrunk"
 msgid_plural "Up to %d partitions may be shrunk"
 msgstr[0] "%d partisjonen vil bli krympet"
 msgstr[1] "%d partisjonen vil bli krympet"
 
-#: src/components/storage/entries-table/cells.tsx:351
+#: src/components/storage/entries-table/cells.tsx:363
 #, fuzzy
 msgid "All data will be deleted"
 msgstr "Innholdet kan bli slettet"
 
-#: src/components/storage/entries-table/cells.tsx:356
+#: src/components/storage/entries-table/cells.tsx:368
 #, fuzzy
 msgid "The current data and partitions will be kept"
 msgstr "%d partisjonen vil bli krympet"
 
-#: src/components/storage/entries-table/cells.tsx:361
+#: src/components/storage/entries-table/cells.tsx:373
 #, fuzzy, javascript-format
 msgid "%d partition will be deleted"
 msgid_plural "%d partitions will be deleted"
@@ -5889,13 +5890,13 @@ msgstr[0] "%d partisjonen vil bli krympet"
 msgstr[1] "%d partisjonen vil bli krympet"
 
 #. TRANSLATORS: read by screen readers for a device with nothing planned yet
-#: src/components/storage/entries-table/cells.tsx:394
+#: src/components/storage/entries-table/cells.tsx:406
 #, fuzzy
 msgid "No actions planned yet."
 msgstr "Ingen Wi-Fi støttes"
 
 #. TRANSLATORS: read by screen readers for a device holding nothing yet
-#: src/components/storage/entries-table/cells.tsx:406
+#: src/components/storage/entries-table/cells.tsx:418
 #, fuzzy
 msgid "No existing data"
 msgstr "En eksisterende disk"
@@ -6563,16 +6564,27 @@ msgid "%1$s is already assigned to %2$s"
 msgstr "Produkt problemer"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
-#: src/components/storage/shared/form/mount-point-holder.ts:86
+#: src/components/storage/shared/form/mount-point-holder.ts:87
 #, fuzzy, javascript-format
-msgid "%1$s is already assigned to a new logical volume in %2$s"
+msgid ""
+"%1$s is already assigned to a new logical volume in the volume group %2$s"
+msgstr "Logiske volum på system LVM"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "root"), %3$s its
+#. volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:96
+#, fuzzy, javascript-format
+msgid ""
+"%1$s is already assigned to the new logical volume %2$s in the volume group "
+"%3$s"
 msgstr "Logiske volum på system LVM"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
-#: src/components/storage/shared/form/mount-point-holder.ts:94
+#: src/components/storage/shared/form/mount-point-holder.ts:105
 #, fuzzy, javascript-format
-msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+msgid ""
+"%1$s is already assigned to the logical volume %2$s in the volume group %3$s"
 msgstr "Logiske volum på system LVM"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
@@ -6610,16 +6622,16 @@ msgstr ""
 #. TRANSLATORS: %1$s is the name of the disk, such as "sda" and %2$s the name of the volume
 #. group
 #: src/components/storage/shared/use-retarget.tsx:105
-#, javascript-format
+#, fuzzy, javascript-format
 msgid ""
-"%1$s will still contain the LVM group '%2$s' and any partition needed to boot"
-msgstr ""
+"%1$s will still contain the LVM group %2$s and any partition needed to boot"
+msgstr "Installasjonen vil ikke konfigurere partisjoner for oppstart."
 
 #. TRANSLATORS: %1$s is the name of the volume group and %2$s the name of the disk such as
 #. "sda"
 #: src/components/storage/shared/use-retarget.tsx:114
 #, javascript-format
-msgid "The LVM group '%1$s' will remain at %2$s"
+msgid "The LVM group %1$s will remain at %2$s"
 msgstr ""
 
 #. TRANSLATORS: %s is the name of the disk, such as "sda"
@@ -6975,19 +6987,22 @@ msgstr "Swap partisjon (%s)"
 #. TRANSLATORS: sub-string used to represent a path like "/" or "/var". %s is replaced by the path
 #. itself, the rest of the string (quotation marks in the English case) is used to encapsulate the
 #. path in a bigger sentence like 'Create partitions for "/" and "/var"'.
-#: src/components/storage/utils.ts:374
+#. TRANSLATORS: sub-string used to represent a name like "system" or "md0". %s is replaced by the
+#. name itself, the rest of the string (quotation marks in the English case) is used to
+#. encapsulate the name in a bigger sentence like 'Hosting the volume group "system"'.
+#: src/components/storage/utils.ts:374 src/components/storage/utils.ts:385
 #, javascript-format
 msgid "\"%s\""
 msgstr ""
 
 #. TRANSLATORS: Size range, %1$s is the min size and %2$s is the max
-#: src/components/storage/utils.ts:385
+#: src/components/storage/utils.ts:396
 #, fuzzy, javascript-format
 msgid "%1$s - %2$s"
 msgstr "Swap på %1$s (%2$s)"
 
 #. TRANSLATORS: minimum device size, %s is replaced by size string, e.g. "17.5 GiB"
-#: src/components/storage/utils.ts:387
+#: src/components/storage/utils.ts:398
 #, javascript-format
 msgid "at least %s"
 msgstr "minst %s"
@@ -8726,11 +8741,6 @@ msgstr "Loopback"
 #~ msgid ""
 #~ "This disk will contain the configured LVM groups and any partition needed "
 #~ "to boot"
-#~ msgstr "Installasjonen vil ikke konfigurere partisjoner for oppstart."
-
-#, fuzzy, c-format
-#~ msgid ""
-#~ "This disk will contain the LVM group '%s' and any partition needed to boot"
 #~ msgstr "Installasjonen vil ikke konfigurere partisjoner for oppstart."
 
 #, fuzzy
