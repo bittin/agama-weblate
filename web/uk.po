@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:16+0000\n"
+"POT-Creation-Date: 2026-12-23 16:21+0000\n"
 "PO-Revision-Date: 2026-12-20 20:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -610,7 +610,7 @@ msgstr "Програми"
 #: src/components/storage/BootSelectionPage.tsx:184
 #: src/components/storage/DeviceSelectorPage.tsx:77
 #: src/components/storage/ISCSIPage.tsx:37
-#: src/components/storage/LvmPage.tsx:209
+#: src/components/storage/LvmPage.tsx:213
 #: src/components/storage/StoragePage.tsx:41
 #: src/components/storage/dasd/DASDPage.tsx:72
 #: src/components/storage/encryption-form/Form.tsx:141
@@ -1567,7 +1567,7 @@ msgstr "(порт із %s)"
 #: src/components/network/ConnectionsTable.tsx:271
 #: src/components/network/connection-form/Form.tsx:206
 #: src/components/storage/DeviceSelectorPage.tsx:56
-#: src/components/storage/LvmPage.tsx:223
+#: src/components/storage/LvmPage.tsx:227
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:66
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:75
 #: src/components/storage/iscsi/TargetsTable.tsx:285
@@ -3629,7 +3629,7 @@ msgid "Keep %s"
 msgstr "Зберігати %s"
 
 #: src/components/storage/DeviceSelectorModal.tsx:357
-#: src/components/storage/LvmPage.tsx:226
+#: src/components/storage/LvmPage.tsx:230
 msgid "Disks"
 msgstr "Диски"
 
@@ -3638,7 +3638,7 @@ msgid "RAID"
 msgstr "RAID"
 
 #: src/components/storage/DeviceSelectorModal.tsx:359
-#: src/components/storage/LvmPage.tsx:210
+#: src/components/storage/LvmPage.tsx:214
 msgid "LVM"
 msgstr "LVM"
 
@@ -3812,16 +3812,17 @@ msgstr "Фізичний розмір"
 msgid "Enter a name for the volume group."
 msgstr "Введіть назву групи томів."
 
-#: src/components/storage/LvmPage.tsx:102
-#, javascript-format
-msgid "Volume group '%s' already exists. Enter a different name."
+#. TRANSLATORS: %s is a volume group name, such as "system"
+#: src/components/storage/LvmPage.tsx:104
+#, fuzzy, javascript-format
+msgid "Volume group %s already exists. Enter a different name."
 msgstr "Група томів „%s“ вже існує. Введіть іншу назву."
 
-#: src/components/storage/LvmPage.tsx:106
+#: src/components/storage/LvmPage.tsx:110
 msgid "Select at least one disk."
 msgstr "Оберіть хоча б один диск."
 
-#: src/components/storage/LvmPage.tsx:116
+#: src/components/storage/LvmPage.tsx:120
 msgid ""
 "This volume group only occupies the space required by its logical volumes. "
 "To expand it to cover all available disk space, recreate the volume group."
@@ -3830,23 +3831,23 @@ msgstr ""
 "томів. Щоб розширити її на весь доступний простір на диску, створіть групу "
 "томів заново."
 
-#: src/components/storage/LvmPage.tsx:211
+#: src/components/storage/LvmPage.tsx:215
 msgid "Configure Volume Group"
 msgstr "Налаштувати групу томів"
 
-#: src/components/storage/LvmPage.tsx:217
+#: src/components/storage/LvmPage.tsx:221
 msgid "Check the following before continuing"
 msgstr "Перш ніж продовжити, перевірте наступне"
 
-#: src/components/storage/LvmPage.tsx:228
+#: src/components/storage/LvmPage.tsx:232
 msgid "LVM physical volumes will be added as partitions on the chosen disks."
 msgstr "Фізичні томи LVM будуть додані як розділи на вибраних дисках."
 
-#: src/components/storage/LvmPage.tsx:261
+#: src/components/storage/LvmPage.tsx:265
 msgid "Move mount points"
 msgstr "Перемістити точки монтування"
 
-#: src/components/storage/LvmPage.tsx:265
+#: src/components/storage/LvmPage.tsx:269
 msgid ""
 "Move the mount points currently configured at the selected disks to logical "
 "volumes of this volume group."
@@ -4743,7 +4744,7 @@ msgstr "Змонтувати %s"
 msgid "Format %s"
 msgstr "Форматувати %s"
 
-#. TRANSLATORS: refers to an LVM logical volume, %s is its escaped name
+#. TRANSLATORS: refers to an LVM logical volume, %s is its name, such as "root"
 #: src/components/storage/device-details/PlannedContentSection.tsx:101
 #, javascript-format
 msgid "Create %s"
@@ -5445,44 +5446,44 @@ msgstr ""
 msgid "Must match the password."
 msgstr "Використовуючи хешований пароль."
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:68
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:69
 msgid "This uses the existing file system at the disk"
 msgstr "Для цього використовується наявна файлова система на диску"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:71
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:72
 msgid "This uses existing partitions at the disk"
 msgstr "Для цього використовуються наявні розділи на диску"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:78
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:79
 msgid "It is chosen for booting and for some LVM groups"
 msgstr "Його обрано для завантаження та для деяких груп LVM"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:80
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:81
 msgid "It is chosen for some LVM groups"
 msgstr "Його обрано для деяких груп LVM"
 
-#. TRANSLATORS: %s is the name of the LVM
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:85
-#, javascript-format
-msgid "It is chosen for booting and for the LVM group '%s'"
+#. TRANSLATORS: %s is a volume group name, such as "system"
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:86
+#, fuzzy, javascript-format
+msgid "It is chosen for booting and for the LVM group %s"
 msgstr "Його обрано для завантаження і для групи LVM «%s»"
 
-#. TRANSLATORS: %s is the name of the LVM
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:91
-#, javascript-format
-msgid "It is chosen for the LVM group '%s'"
+#. TRANSLATORS: %s is a volume group name, such as "system"
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:92
+#, fuzzy, javascript-format
+msgid "It is chosen for the LVM group %s"
 msgstr "Його обрано для групи LVM '%s'"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:95
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:96
 msgid "It is chosen for booting"
 msgstr "Його обрано для завантаження"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:130
 #, fuzzy
 msgid "Change target disk"
 msgstr "Змінити на %s"
 
-#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:129
+#: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:130
 msgid "Selected disk cannot be changed"
 msgstr "Обраний диск неможливо змінити"
 
@@ -5598,17 +5599,17 @@ msgstr "Користувача ще не вказано."
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:74
-#: src/components/storage/entries-table/cells.tsx:283
-#: src/components/storage/entries-table/cells.tsx:306
-#: src/components/storage/entries-table/cells.tsx:354
+#: src/components/storage/entries-table/cells.tsx:295
+#: src/components/storage/entries-table/cells.tsx:318
+#: src/components/storage/entries-table/cells.tsx:366
 #, fuzzy
 msgid "The current data will be kept"
 msgstr "Поточні розділи буде збережено"
 
 #. TRANSLATORS: reason to disable the menu entry "Actions on current content"
 #: src/components/storage/entries-table/SpacePolicyMenuItem.tsx:97
-#: src/components/storage/entries-table/cells.tsx:315
-#: src/components/storage/entries-table/cells.tsx:349
+#: src/components/storage/entries-table/cells.tsx:327
+#: src/components/storage/entries-table/cells.tsx:361
 #, fuzzy
 msgid "All disk content will be deleted"
 msgstr "Весь вміст буде видалений"
@@ -5667,34 +5668,34 @@ msgid "New"
 msgstr "Новий"
 
 #. TRANSLATORS: a disk with nothing planned on it, which the installer leaves untouched
-#: src/components/storage/entries-table/cells.tsx:69
+#: src/components/storage/entries-table/cells.tsx:80
 msgid "Nothing yet (skipped)"
 msgstr ""
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
-#: src/components/storage/entries-table/cells.tsx:75
+#: src/components/storage/entries-table/cells.tsx:86
 #, fuzzy, javascript-format
 msgid "Mounting it at %s"
 msgstr "Монтувати диск %s"
 
 #. TRANSLATORS: %s is a mount point, such as "/home"
-#: src/components/storage/entries-table/cells.tsx:77
+#: src/components/storage/entries-table/cells.tsx:88
 #, fuzzy, javascript-format
 msgid "Formatting it for %s"
 msgstr "Форматування пристроїв"
 
-#: src/components/storage/entries-table/cells.tsx:86
-#: src/components/storage/entries-table/cells.tsx:185
+#: src/components/storage/entries-table/cells.tsx:97
+#: src/components/storage/entries-table/cells.tsx:197
 #, fuzzy
 msgid "Installing the system"
 msgstr "Встановити нову систему на"
 
-#: src/components/storage/entries-table/cells.tsx:89
+#: src/components/storage/entries-table/cells.tsx:100
 msgid "Setting up the system boot"
 msgstr ""
 
 #. TRANSLATORS: %s is a list of volume group names, such as "system and data"
-#: src/components/storage/entries-table/cells.tsx:96
+#: src/components/storage/entries-table/cells.tsx:107
 #, fuzzy, javascript-format
 msgid "Hosting the volume group %s"
 msgid_plural "Hosting the volume groups %s"
@@ -5702,7 +5703,7 @@ msgstr[0] "Використати групу томів LVM %s"
 msgstr[1] "Використати групу томів LVM %s"
 msgstr[2] "Використати групу томів LVM %s"
 
-#: src/components/storage/entries-table/cells.tsx:103
+#: src/components/storage/entries-table/cells.tsx:115
 #, fuzzy, javascript-format
 msgid "Hosting %d LVM volume group"
 msgid_plural "Hosting %d LVM volume groups"
@@ -5710,7 +5711,7 @@ msgstr[0] "Додати групу томів LVM"
 msgstr[1] "Додати групу томів LVM"
 msgstr[2] "Додати групу томів LVM"
 
-#: src/components/storage/entries-table/cells.tsx:116
+#: src/components/storage/entries-table/cells.tsx:128
 #, fuzzy, javascript-format
 msgid "%s on an existing partition"
 msgid_plural "%s on existing partitions"
@@ -5718,7 +5719,7 @@ msgstr[0] "Використовуючи наявний розділ"
 msgstr[1] "Використовуючи наявний розділ"
 msgstr[2] "Використовуючи наявний розділ"
 
-#: src/components/storage/entries-table/cells.tsx:123
+#: src/components/storage/entries-table/cells.tsx:135
 #, fuzzy, javascript-format
 msgid "%d existing partition"
 msgid_plural "%d existing partitions"
@@ -5726,7 +5727,7 @@ msgstr[0] "Зменшення наявних розділів"
 msgstr[1] "Зменшення наявних розділів"
 msgstr[2] "Зменшення наявних розділів"
 
-#: src/components/storage/entries-table/cells.tsx:137
+#: src/components/storage/entries-table/cells.tsx:149
 #, fuzzy, javascript-format
 msgid "%s as an additional partition"
 msgid_plural "%s as additional partitions"
@@ -5734,7 +5735,7 @@ msgstr[0] "Використати диск %s для додаткових роз
 msgstr[1] "Використати диск %s для додаткових розділів"
 msgstr[2] "Використати диск %s для додаткових розділів"
 
-#: src/components/storage/entries-table/cells.tsx:144
+#: src/components/storage/entries-table/cells.tsx:156
 #, fuzzy, javascript-format
 msgid "%d additional partition"
 msgid_plural "%d additional partitions"
@@ -5742,7 +5743,7 @@ msgstr[0] "Використовуємо %d додатковий шаблон"
 msgstr[1] "Використовуємо %d додаткових шаблони"
 msgstr[2] "Використовуємо %d додаткових шаблонів"
 
-#: src/components/storage/entries-table/cells.tsx:153
+#: src/components/storage/entries-table/cells.tsx:165
 #, fuzzy, javascript-format
 msgid "%s as a new partition"
 msgid_plural "%s as new partitions"
@@ -5750,7 +5751,7 @@ msgstr[0] "Як новий розділ на %s"
 msgstr[1] "Як новий розділ на %s"
 msgstr[2] "Як новий розділ на %s"
 
-#: src/components/storage/entries-table/cells.tsx:160
+#: src/components/storage/entries-table/cells.tsx:172
 #, fuzzy, javascript-format
 msgid "%d new partition"
 msgid_plural "%d new partitions"
@@ -5758,12 +5759,12 @@ msgstr[0] "Новий розділ"
 msgstr[1] "Новий розділ"
 msgstr[2] "Новий розділ"
 
-#: src/components/storage/entries-table/cells.tsx:177
+#: src/components/storage/entries-table/cells.tsx:189
 #, fuzzy
 msgid "Nothing yet"
 msgstr "Ще не налаштовано"
 
-#: src/components/storage/entries-table/cells.tsx:194
+#: src/components/storage/entries-table/cells.tsx:206
 #, fuzzy, javascript-format
 msgid "%s on an existing logical volume"
 msgid_plural "%s on existing logical volumes"
@@ -5771,7 +5772,7 @@ msgstr[0] "Використання існуючого логічного том
 msgstr[1] "Використання існуючого логічного тому"
 msgstr[2] "Використання існуючого логічного тому"
 
-#: src/components/storage/entries-table/cells.tsx:204
+#: src/components/storage/entries-table/cells.tsx:216
 #, fuzzy, javascript-format
 msgid "%d existing logical volume"
 msgid_plural "%d existing logical volumes"
@@ -5779,7 +5780,7 @@ msgstr[0] "Зменшення наявних логічних томів"
 msgstr[1] "Зменшення наявних логічних томів"
 msgstr[2] "Зменшення наявних логічних томів"
 
-#: src/components/storage/entries-table/cells.tsx:216
+#: src/components/storage/entries-table/cells.tsx:228
 #, fuzzy, javascript-format
 msgid "%s as a new logical volume"
 msgid_plural "%s as new logical volumes"
@@ -5787,7 +5788,7 @@ msgstr[0] "Як новий логічний том на %s"
 msgstr[1] "Як новий логічний том на %s"
 msgstr[2] "Як новий логічний том на %s"
 
-#: src/components/storage/entries-table/cells.tsx:226
+#: src/components/storage/entries-table/cells.tsx:238
 #, fuzzy, javascript-format
 msgid "%d new logical volume"
 msgid_plural "%d new logical volumes"
@@ -5795,7 +5796,7 @@ msgstr[0] "Новий логічний том"
 msgstr[1] "Новий логічний том"
 msgstr[2] "Новий логічний том"
 
-#: src/components/storage/entries-table/cells.tsx:264
+#: src/components/storage/entries-table/cells.tsx:276
 #, fuzzy, javascript-format
 msgid "%d existing logical volume will be formatted"
 msgid_plural "%d existing logical volumes will be formatted"
@@ -5803,26 +5804,26 @@ msgstr[0] "Для %s буде використано наявний логічн
 msgstr[1] "Для %s будуть використані наявні логічні томи"
 msgstr[2] "Для %s будуть використані наявні логічні томи"
 
-#: src/components/storage/entries-table/cells.tsx:272
+#: src/components/storage/entries-table/cells.tsx:284
 #, fuzzy
 msgid "An existing logical volume may be shrunk"
 msgstr "Деякі наявні логічні томи можуть бути зменшені"
 
-#: src/components/storage/entries-table/cells.tsx:276
+#: src/components/storage/entries-table/cells.tsx:288
 msgid "Some existing logical volumes may be shrunk"
 msgstr "Деякі наявні логічні томи можуть бути зменшені"
 
-#: src/components/storage/entries-table/cells.tsx:280
+#: src/components/storage/entries-table/cells.tsx:292
 #, fuzzy
 msgid "All volume group content will be deleted"
 msgstr "Весь вміст буде видалений"
 
-#: src/components/storage/entries-table/cells.tsx:285
+#: src/components/storage/entries-table/cells.tsx:297
 #, fuzzy
 msgid "The current data and logical volumes will be kept"
 msgstr "Поточні логічні томи будуть збережені"
 
-#: src/components/storage/entries-table/cells.tsx:290
+#: src/components/storage/entries-table/cells.tsx:302
 #, fuzzy, javascript-format
 msgid "%d logical volume will be deleted"
 msgid_plural "%d logical volumes will be deleted"
@@ -5830,7 +5831,7 @@ msgstr[0] "Логічний том буде видалений"
 msgstr[1] "Логічний том буде видалений"
 msgstr[2] "Логічний том буде видалений"
 
-#: src/components/storage/entries-table/cells.tsx:333
+#: src/components/storage/entries-table/cells.tsx:345
 #, fuzzy, javascript-format
 msgid "%d partition will be formatted"
 msgid_plural "%d partitions will be formatted"
@@ -5838,7 +5839,7 @@ msgstr[0] "Розділ буде видалений"
 msgstr[1] "Розділ буде видалений"
 msgstr[2] "Розділ буде видалений"
 
-#: src/components/storage/entries-table/cells.tsx:342
+#: src/components/storage/entries-table/cells.tsx:354
 #, fuzzy, javascript-format
 msgid "%d partition may be shrunk"
 msgid_plural "Up to %d partitions may be shrunk"
@@ -5846,17 +5847,17 @@ msgstr[0] "Розділ може бути зменшений"
 msgstr[1] "Розділ може бути зменшений"
 msgstr[2] "Розділ може бути зменшений"
 
-#: src/components/storage/entries-table/cells.tsx:351
+#: src/components/storage/entries-table/cells.tsx:363
 #, fuzzy
 msgid "All data will be deleted"
 msgstr "Весь вміст буде видалений"
 
-#: src/components/storage/entries-table/cells.tsx:356
+#: src/components/storage/entries-table/cells.tsx:368
 #, fuzzy
 msgid "The current data and partitions will be kept"
 msgstr "Поточні розділи буде збережено"
 
-#: src/components/storage/entries-table/cells.tsx:361
+#: src/components/storage/entries-table/cells.tsx:373
 #, fuzzy, javascript-format
 msgid "%d partition will be deleted"
 msgid_plural "%d partitions will be deleted"
@@ -5865,13 +5866,13 @@ msgstr[1] "Розділ буде видалений"
 msgstr[2] "Розділ буде видалений"
 
 #. TRANSLATORS: read by screen readers for a device with nothing planned yet
-#: src/components/storage/entries-table/cells.tsx:394
+#: src/components/storage/entries-table/cells.tsx:406
 #, fuzzy
 msgid "No actions planned yet."
 msgstr "Підтримки немає у планах."
 
 #. TRANSLATORS: read by screen readers for a device holding nothing yet
-#: src/components/storage/entries-table/cells.tsx:406
+#: src/components/storage/entries-table/cells.tsx:418
 #, fuzzy
 msgid "No existing data"
 msgstr "Існуючий диск"
@@ -6525,16 +6526,27 @@ msgid "%1$s is already assigned to %2$s"
 msgstr "%s вже обрано."
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
-#: src/components/storage/shared/form/mount-point-holder.ts:86
+#: src/components/storage/shared/form/mount-point-holder.ts:87
 #, fuzzy, javascript-format
-msgid "%1$s is already assigned to a new logical volume in %2$s"
+msgid ""
+"%1$s is already assigned to a new logical volume in the volume group %2$s"
 msgstr "Створити новий логічний том на %s"
+
+#. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "root"), %3$s its
+#. volume group (e.g. "system").
+#: src/components/storage/shared/form/mount-point-holder.ts:96
+#, fuzzy, javascript-format
+msgid ""
+"%1$s is already assigned to the new logical volume %2$s in the volume group "
+"%3$s"
+msgstr "Відповідно до вимог логічних томів"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
-#: src/components/storage/shared/form/mount-point-holder.ts:94
+#: src/components/storage/shared/form/mount-point-holder.ts:105
 #, fuzzy, javascript-format
-msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+msgid ""
+"%1$s is already assigned to the logical volume %2$s in the volume group %3$s"
 msgstr "Відповідно до вимог логічних томів"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
@@ -6574,9 +6586,9 @@ msgstr "Налаштовані групи LVM залишаться у %s"
 #. TRANSLATORS: %1$s is the name of the disk, such as "sda" and %2$s the name of the volume
 #. group
 #: src/components/storage/shared/use-retarget.tsx:105
-#, javascript-format
+#, fuzzy, javascript-format
 msgid ""
-"%1$s will still contain the LVM group '%2$s' and any partition needed to boot"
+"%1$s will still contain the LVM group %2$s and any partition needed to boot"
 msgstr ""
 "%1$s, як і раніше, міститиме групу LVM '%2$s' і будь-який розділ, необхідний "
 "для завантаження"
@@ -6584,8 +6596,8 @@ msgstr ""
 #. TRANSLATORS: %1$s is the name of the volume group and %2$s the name of the disk such as
 #. "sda"
 #: src/components/storage/shared/use-retarget.tsx:114
-#, javascript-format
-msgid "The LVM group '%1$s' will remain at %2$s"
+#, fuzzy, javascript-format
+msgid "The LVM group %1$s will remain at %2$s"
 msgstr "Група LVM '%1$s' залишиться на %2$s"
 
 #. TRANSLATORS: %s is the name of the disk, such as "sda"
@@ -6956,19 +6968,22 @@ msgstr "Розділ свопу (%s)"
 #. TRANSLATORS: sub-string used to represent a path like "/" or "/var". %s is replaced by the path
 #. itself, the rest of the string (quotation marks in the English case) is used to encapsulate the
 #. path in a bigger sentence like 'Create partitions for "/" and "/var"'.
-#: src/components/storage/utils.ts:374
+#. TRANSLATORS: sub-string used to represent a name like "system" or "md0". %s is replaced by the
+#. name itself, the rest of the string (quotation marks in the English case) is used to
+#. encapsulate the name in a bigger sentence like 'Hosting the volume group "system"'.
+#: src/components/storage/utils.ts:374 src/components/storage/utils.ts:385
 #, javascript-format
 msgid "\"%s\""
 msgstr "\"%s\""
 
 #. TRANSLATORS: Size range, %1$s is the min size and %2$s is the max
-#: src/components/storage/utils.ts:385
+#: src/components/storage/utils.ts:396
 #, javascript-format
 msgid "%1$s - %2$s"
 msgstr "%1$s - %2$s"
 
 #. TRANSLATORS: minimum device size, %s is replaced by size string, e.g. "17.5 GiB"
-#: src/components/storage/utils.ts:387
+#: src/components/storage/utils.ts:398
 #, javascript-format
 msgid "at least %s"
 msgstr "не менше %s"
