@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 16:41+0000\n"
-"PO-Revision-Date: 2026-12-23 20:14+0000\n"
+"PO-Revision-Date: 2026-12-23 21:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -1043,9 +1043,9 @@ msgstr "Alas-nuolinäppäin avaa valintaluettelon."
 #. TRANSLATORS: read when a field taking several values gets focus, about
 #. reaching the values it already holds. %d is how many there are.
 #: src/components/form/multi-select-field/messages.ts:158
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Left arrow reaches the %d values already added."
-msgstr "Vasen-nuolinäppäin siirtyy jo lisättyihin arvoihin (%d)."
+msgstr "Siirry vasemmalla nuolella jo lisättyihin arvoihin (%d)."
 
 #. TRANSLATORS: keyboard hint shown under a field that already holds values.
 #: src/components/form/multi-select-field/messages.ts:182
@@ -1539,12 +1539,10 @@ msgid "Go to network page"
 msgstr "Siirry verkko-sivulle"
 
 #: src/components/network/ConnectionsTable.tsx:111
-#, fuzzy
 msgid "(bound by name)"
 msgstr "(nimen mukaan sidottu)"
 
 #: src/components/network/ConnectionsTable.tsx:112
-#, fuzzy
 msgid "(bound by MAC)"
 msgstr "(MAC-osoitteeseen sidottu)"
 
