@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 16:41+0000\n"
-"PO-Revision-Date: 2026-12-23 15:14+0000\n"
+"PO-Revision-Date: 2026-12-23 18:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -1406,7 +1406,6 @@ msgid "Bridge ports"
 msgstr "Sillan portit"
 
 #: src/components/network/ConnectionDetails.tsx:218 src/utils/network.ts:202
-#, fuzzy
 msgid "VLAN"
 msgstr "VLAN"
 
@@ -1417,7 +1416,6 @@ msgstr "VLAN-tiedot"
 #. TRANSLATORS: label for the VLAN ID field.
 #: src/components/network/ConnectionDetails.tsx:221
 #: src/components/network/connection-form/VlanFields.tsx:117
-#, fuzzy
 msgid "VLAN ID"
 msgstr "VLAN ID"
 
@@ -1466,9 +1464,8 @@ msgstr "Laitteen tiedot"
 #. TRANSLATORS: table header for an iSCSI targets table
 #: src/components/network/ConnectionDetails.tsx:325
 #: src/components/storage/iscsi/TargetsTable.tsx:454
-#, fuzzy
 msgid "Interface"
-msgstr "Liitäntä"
+msgstr "Liittymä"
 
 #: src/components/network/ConnectionDetails.tsx:333
 msgid "MAC address"
@@ -2025,7 +2022,6 @@ msgstr "Selaa lisätiedoilla..."
 #. TRANSLATORS: table column telling whether a network device has a cable
 #. plugged in and, when it does, how fast the link is.
 #: src/components/network/connection-form/DeviceSelectorModal.tsx:163
-#, fuzzy
 msgid "Link"
 msgstr "Kytketty"
 
@@ -2106,9 +2102,8 @@ msgstr "Verkosta osoitettu osoite ja yhdyskäytävä"
 
 #. TRANSLATORS: option label for advanced automatic IP configuration with static addresses.
 #: src/components/network/connection-form/IpFields.tsx:55
-#, fuzzy
 msgid "Automatic + manual"
-msgstr "Automaattinen ja käyttäjän määrittämä"
+msgstr "Automaattinen + manuaalinen"
 
 #. TRANSLATORS: description for advanced automatic mode with static addresses.
 #: src/components/network/connection-form/IpFields.tsx:57
@@ -3614,7 +3609,6 @@ msgstr "RAID"
 
 #: src/components/storage/DeviceSelectorModal.tsx:359
 #: src/components/storage/LvmPage.tsx:214
-#, fuzzy
 msgid "LVM"
 msgstr "LVM"
 
@@ -3788,9 +3782,9 @@ msgstr "Anna taltioryhmälle nimi."
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/LvmPage.tsx:104
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volume group %s already exists. Enter a different name."
-msgstr "Taltioryhmä ”%s” on jo olemassa. Anna toinen nimi."
+msgstr "Taltioryhmä %s on jo olemassa. Anna toinen nimi."
 
 #: src/components/storage/LvmPage.tsx:110
 msgid "Select at least one disk."
@@ -5399,15 +5393,15 @@ msgstr "Se on valittu joillekin LVM-ryhmille"
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "It is chosen for booting and for the LVM group %s"
-msgstr "Se on valittu käynnistykseen ja LVM-ryhmälle '%s'"
+msgstr "Se on valittu käynnistykseen ja LVM-ryhmälle %s"
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:92
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "It is chosen for the LVM group %s"
-msgstr "Se on valittu LVM-ryhmälle '%s'"
+msgstr "Se on valittu LVM-ryhmälle %s"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:96
 msgid "It is chosen for booting"
