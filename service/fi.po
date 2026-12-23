@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-19 18:14+0000\n"
+"PO-Revision-Date: 2026-12-23 18:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
@@ -481,15 +481,14 @@ msgstr ""
 #. @return [String, nil] nil if there is content or there is any other reasons.
 #: service/lib/agama/storage/device_shrinking.rb:157
 msgid "No content was detected on the device."
-msgstr ""
+msgstr "Laitteesta ei löytynyt sisältöä."
 
 #. Text of the reason preventing to shrink because there is no valid minimum size.
 #.
 #. @return [String, nil] nil if there is a minimum size or there is any other reasons.
 #: service/lib/agama/storage/device_shrinking.rb:166
-#, fuzzy
 msgid "Shrinking is not supported by this device."
-msgstr "Tämä laite ei tue koon pienentämistä"
+msgstr "Tämä laite ei tue koon pienentämistä."
 
 #. Copy /etc/nvme/host* to keep NVMe working after installation, bsc#1238038
 #: service/lib/agama/storage/finisher.rb:130
