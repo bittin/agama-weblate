@@ -10495,3 +10495,36 @@ msgstr "ループバック"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "%s に新しいパーティションとして"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr ""
+#~ "ボリュームグループ '%s' は既に存在しています。別の名前を入力してください。"
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "起動用と LVM グループ '%s' 向けに選択済み"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "LVM グループ '%s' 向けに選択済み"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "%1$s は既に %2$s 内の新しい論理ボリュームに割り当て済みです"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "%1$s は既に %3$s 内の論理ボリューム %2$s に割り当て済みです"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s には起動に必要な設定済み LVM グループ '%2$s' とパーティションが含まれ"
+#~ "ています"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "LVM グループ '%1$s' が %2$s に残されます"

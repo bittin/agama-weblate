@@ -9965,3 +9965,33 @@ msgstr "回环"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "作为 %s 上的新分区"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "卷组 '%s' 已存在。请输入其他名称。"
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "该设备选定用于引导及 LVM 组 '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "该设备选定用于 LVM 组 '%s'"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "在 %s 上创建新逻辑卷"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "根据逻辑卷的需求"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr "%1$s 仍将包含 LVM 组 '%2$s' 和引导所需的任何分区"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "LVM 组 '%1$s' 将保留在 %2$s 中"

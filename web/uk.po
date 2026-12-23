@@ -10207,3 +10207,35 @@ msgstr "Зациклення"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "Як новий розділ на %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "Група томів „%s“ вже існує. Введіть іншу назву."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "Його обрано для завантаження і для групи LVM «%s»"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "Його обрано для групи LVM '%s'"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "Створити новий логічний том на %s"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "Відповідно до вимог логічних томів"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s, як і раніше, міститиме групу LVM '%2$s' і будь-який розділ, "
+#~ "необхідний для завантаження"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "Група LVM '%1$s' залишиться на %2$s"

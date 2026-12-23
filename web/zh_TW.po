@@ -9084,3 +9084,33 @@ msgstr "迴路"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "做為 %s 上的新分割區"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "磁碟區群組 '%s' 已存在。請輸入其他名稱。"
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "該裝置選定用於開機及 LVM 群組 '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "該裝置選定用於 LVM 群組 '%s'"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "在 %s 上建立新邏輯磁碟區"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "依據邏輯磁碟區的要求"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr "%1$s 仍將包含 LVM 群組 '%2$s' 和開機所需的任何分割區"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "LVM 群組 '%1$s' 將保留在 %2$s 中"

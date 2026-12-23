@@ -10675,3 +10675,36 @@ msgstr "Schleifenschaltung"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "Als eine neue Partition auf %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr ""
+#~ "Volume-Gruppe ‚%s‘ existiert bereits. Geben Sie einen anderen Namen ein."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "Es wird zum Booten und für die LVM-Gruppe ‚%s‘ ausgewählt"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "Es wird für die LVM-Gruppe ‚%s‘ ausgewählt"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "Neues logisches Volume auf %s erstellen"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "Wie von den logischen Volumes verlangt"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s wird weiterhin die LVM-Gruppe ‚%2$s‘ und alle zum Booten benötigten "
+#~ "Partitionen enthalten"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "Die LVM-Gruppe ‚%1$s‘ wird bei %2$s bleiben"

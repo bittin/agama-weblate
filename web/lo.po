@@ -8103,3 +8103,33 @@ msgstr "Loopback"
 
 #~ msgid "partition"
 #~ msgstr "ພາທິຊັນ (partition)"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "ກຸ່ມວໍລຸມ '%s' ມີຢູ່ແລ້ວ. ກະລຸນາປ້ອນຊື່ອື່ນ."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "ມັນຖືກເລືອກສຳລັບການບູດ ແລະ ສຳລັບກຸ່ມ LVM '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "ມັນຖືກເລືອກສຳລັບກຸ່ມ LVM '%s'"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "ສ້າງບໍລິມາດໂລຈິກໃໝ່ໃນ %s"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "ຕາມທີ່ຕ້ອງການໂດຍໂລຈິຄໍວໍລຸມ"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr "%1$s ຈະຍັງຄົງມີກຸ່ມ LVM '%2$s' ແລະ ພາທິຊັນໃດໜຶ່ງທີ່ຈຳເປັນສຳລັບການບູດ"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "ກຸ່ມ LVM '%1$s' ຈະຍັງຄົງຢູ່ທີ່ %2$s"

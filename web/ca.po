@@ -10641,3 +10641,35 @@ msgstr "Bucle"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "Com a partició nova a %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "El grup de volums %s ja existeix. Introduïu un nom diferent."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "S'ha triat per a l'arrencada i per al grup d'LVM %s"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "S'ha triat per al grup d'LVM %s"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "%1$s ja s'ha assignat a un volum lògic nou a %2$s"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "%1$s ja s'ha assignat al volum lògic %2$s a %3$s"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s encara contindrà el grup d'LVM %2$s i qualsevol partició necessària "
+#~ "per a arrencar"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "El grup d'LVM %1$s es mantindrà a %2$s"

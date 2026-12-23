@@ -9405,3 +9405,35 @@ msgstr "Loopback"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "Ως νέα κατάτμηση στο %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "Η ομάδα τόμων '%s' υπάρχει ήδη. Εισαγάγετε ένα διαφορετικό όνομα."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "Έχει επιλεγεί για την εκκίνηση και για την ομάδα LVM '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "Έχει επιλεγεί για την ομάδα LVM '%s'"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "Λογικοί τόμοι για %s"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "Προσθήκη λογικού τόμου"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "Το %1$s θα εξακολουθεί να περιέχει την ομάδα LVM '%2$s' και τυχόν "
+#~ "κατατμήσεις που απαιτούνται για την εκκίνηση"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "Η ομάδα LVM '%1$s' θα παραμείνει στο %2$s"

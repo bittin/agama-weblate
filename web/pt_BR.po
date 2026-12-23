@@ -10453,3 +10453,35 @@ msgstr "Loopback"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "Como nova partição em %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "O grupo de volumes '%s' já existe. Insira outro nome."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "A opção foi definida para inicialização e o grupo do LVM '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "A opção foi definida para o grupo do LVM '%s'"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "Criar um novo volume lógico em %s"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "Conforme exigido pelos volumes lógicos"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s ainda incluirá o grupo de LVM '%2$s' e as partições necessárias para "
+#~ "inicialização"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "O grupo de LVM'%1$s' permanecerá em %2$s"

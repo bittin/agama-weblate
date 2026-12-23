@@ -7378,9 +7378,8 @@ msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
 #: src/utils/network.ts:199
-#, fuzzy
 msgid "Loopback"
-msgstr "Silmukkalaite"
+msgstr "Takaisinkytkentä"
 
 #~ msgid ""
 #~ "Select or enter a mount point that is not already assigned to another "
@@ -9388,3 +9387,36 @@ msgstr "Silmukkalaite"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "Uutena osiona kohteelle %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "Taltioryhmä ”%s” on jo olemassa. Anna toinen nimi."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "Se on valittu käynnistykseen ja LVM-ryhmälle '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "Se on valittu LVM-ryhmälle '%s'"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr ""
+#~ "%1$s on jo määritetty uudelle loogiselle taltiolle taltioryhmässä %2$s"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "%1$s on jo määritetty loogiselle taltiolle %2$s taltioryhmässä %3$s"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s sisältää edelleen LVM-ryhmän \"%2$s\" sekä käynnistykseen "
+#~ "tarvittavat osiot"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "LVM-ryhmä ”%1$s” säilyy levyllä %2$s"

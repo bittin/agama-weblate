@@ -10693,3 +10693,35 @@ msgstr "Loopback"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "Som en ny partition på %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "Volymgrupp '%s' existerar redan. Ange ett annat namn."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "Den är vald för uppstart och för LVM-gruppen '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "Den är vald för LVM-gruppen '%s'"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "%1$s är redan tilldelad en ny logisk volym i %2$s"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "%1$s är redan tilldelad den logiska volymen %2$s i %3$s"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s kommer fortfarande att innehålla LVM-gruppen '%2$s' och eventuell "
+#~ "partition som behövs för att starta systemet"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "LVM-gruppen '%1$s' kommer att vara kvar på %2$s"

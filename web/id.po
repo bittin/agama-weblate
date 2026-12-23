@@ -10317,3 +10317,35 @@ msgstr "Loopback"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "Sebagai partisi baru di %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "Grup volume ‘%s’ sudah ada. Masukkan nama yang berbeda."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "Ini dipilih untuk booting dan untuk grup LVM '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "Ini dipilih untuk grup LVM '%s'"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "%1$s sudah ditetapkan ke logical volume baru di %2$s"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "%1$s sudah ditetapkan ke logical volume %2$s di %3$s"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s masih akan berisi grup LVM ‘%2$s’ dan partisi apa pun yang "
+#~ "diperlukan untuk booting"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "Grup LVM ‘%1$s’ akan tetap berada di %2$s"

@@ -8886,3 +8886,34 @@ msgstr ""
 #, fuzzy, javascript-format
 #~ msgid "As a new logical volume on %s"
 #~ msgstr "Iblaɣen imeẓẓulen i %s"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "Agraw n ubleɣ '%s' yella yakan. Sekcem isem nniḍen."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "Aferdis-agi yettwafren i usenker akked ugraw LVM '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "Aferdis-a yettwafren i ugraw LVM '%s'"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "Iblaɣen imeẓẓulen i %s"
+
+#, fuzzy, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "Rnu ableɣ ameẓẓul"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s mazal ad igber agraw LVM '%2$s' akked yal aḥric ilaqen i usenker"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "Agraw LVM '%1$s' ad yeqqim di %2$s"

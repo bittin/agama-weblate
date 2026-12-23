@@ -9301,3 +9301,35 @@ msgstr "მარყუჟი"
 #, javascript-format
 #~ msgid "As a new partition on %s"
 #~ msgstr "როგორც ახალი დანაყოფი %s-ზე"
+
+#, javascript-format
+#~ msgid "Volume group '%s' already exists. Enter a different name."
+#~ msgstr "ტომების ჯგუფი '%s' უკვე არსებობს. შეიყვანეთ განსხვავებული სახელი."
+
+#, javascript-format
+#~ msgid "It is chosen for booting and for the LVM group '%s'"
+#~ msgstr "არჩეულია ჩასატვირთად და LVM-ის ჯგუფისთვის '%s'"
+
+#, javascript-format
+#~ msgid "It is chosen for the LVM group '%s'"
+#~ msgstr "არჩეულია LVM ჯგუფისთვის '%s'"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to a new logical volume in %2$s"
+#~ msgstr "%1$s უკვე მინიჭებულია ახალ ლოგიკურ ტომზე ჯგუფიდან %2$s"
+
+#, javascript-format
+#~ msgid "%1$s is already assigned to the logical volume %2$s in %3$s"
+#~ msgstr "%1$s უკვე მინიჭებულია ლოგიკურ ტომზე %2$s ჯგუფიდან %3$s"
+
+#, javascript-format
+#~ msgid ""
+#~ "%1$s will still contain the LVM group '%2$s' and any partition needed to "
+#~ "boot"
+#~ msgstr ""
+#~ "%1$s, მხოლოდ, შეიცავს LVM ჯგუფს '%2$s' და ყველა დანაყოფს, რომელიც "
+#~ "ჩატვირთვისთვისაა საჭირო"
+
+#, javascript-format
+#~ msgid "The LVM group '%1$s' will remain at %2$s"
+#~ msgstr "LVM ჯგუფი '%1$s' დარჩება დისკზე '%2$s'"
