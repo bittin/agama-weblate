@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-23 17:22+0000\n"
+"PO-Revision-Date: 2026-12-23 18:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/fi/>\n"
@@ -108,9 +108,8 @@ msgstr "Poista todennus poistamalla tunniste"
 
 #. TRANSLATORS: CLI help for: agama auth show
 #: agama-cli/src/auth.rs:93
-#, fuzzy
 msgid "Print the used token to the standard output"
-msgstr "Tulosta käytetty tunnus vakiolähtöön"
+msgstr "Tulosta käytetty tunniste vakiotulosteeseen"
 
 #. TRANSLATORS: CLI help for: agama auth login
 #: agama-cli/src/auth.rs:99
@@ -420,6 +419,16 @@ msgid ""
 "If an editor is not specified, it honors the EDITOR environment variable. It "
 "falls back to `/usr/bin/vi` as a last resort."
 msgstr ""
+"Muutoksia ei oteta käyttöön, jos editori sulkeutuu virhekoodilla.\n"
+"\n"
+"Jos muokattu sisältö ei ole kelvollista tai asetuksia ei voida ottaa "
+"käyttöön, näyttöön tulee virheilmoitus, ja voit halutessasi avata editorin "
+"uudelleen muutoksinesi. Jos päätät lopettaa, sisältö tallennetaan "
+"väliaikaiseen tiedostoon (jota vain sinä voit lukea) ja sen polku näytetään. "
+"Voit jatkaa muokkaamista myöhemmin --resume-vaihtoehdolla.\n"
+"\n"
+"Jos editoria ei ole määritetty, käytetään EDITOR-ympäristömuuttujaa. "
+"Viimeisenä keinona käytetään `/usr/bin/vi`-editoria."
 
 #. TRANSLATORS: CLI help for: agama config edit --editor <EDITOR>
 #: agama-cli/src/config.rs:206
@@ -432,6 +441,8 @@ msgid ""
 "Start editing from a file saved by a previous run instead of the current "
 "configuration"
 msgstr ""
+"Aloita muokkaaminen aiemmalla suorituskerralla tallennetusta tiedostosta "
+"nykyisen määrityksen sijaan"
 
 #: agama-cli/src/config.rs:240
 msgid "It is not a valid JSON file"
@@ -439,9 +450,8 @@ msgstr "Se ei ole kelvollinen JSON-tiedosto"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:271
-#, fuzzy
 msgid "Could not read {0}"
-msgstr "Asennuslähteitä ei voitu lukea"
+msgstr "Tiedostoa {0} ei voitu lukea"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:529
@@ -450,11 +460,13 @@ msgid ""
 "\"agama config edit --resume {0}\" to continue editing them and remove the "
 "file when you do not need it anymore"
 msgstr ""
+"Määritystä ei otettu käyttöön. Muutoksesi tallennettiin tiedostoon {0}. Voit "
+"jatkaa niiden muokkaamista komennolla ”agama config edit --resume {0}” ja "
+"poistaa tiedoston, kun et enää tarvitse sitä"
 
 #: agama-cli/src/config.rs:539
-#, fuzzy
 msgid "The content is not valid JSON"
-msgstr "Se ei ole kelvollinen JSON-tiedosto"
+msgstr "Sisältö ei ole kelvollista JSONia"
 
 #: agama-cli/src/config.rs:591
 msgid "Error"
