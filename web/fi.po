@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 16:41+0000\n"
-"PO-Revision-Date: 2026-12-23 19:14+0000\n"
+"PO-Revision-Date: 2026-12-23 20:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -3322,7 +3322,7 @@ msgstr "Lisäohjelmistoryhmiä ei ole saatavilla"
 #. TRANSLATORS: explanation shown when the product has no additional patterns
 #: src/components/software/SoftwarePage.tsx:322
 msgid "This product does not provide additional patterns."
-msgstr "Tämä tuote ei sisällä lisäohjelmistoryhmiä"
+msgstr "Tämä tuote ei sisällä lisäohjelmistoryhmiä."
 
 #. TRANSLATORS: hint shown when no additional software patterns have been chosen
 #: src/components/software/SoftwarePage.tsx:328
@@ -3498,15 +3498,15 @@ msgstr "Kaikki saatavilla olevat levyt ovat jo käytössä"
 #, javascript-format
 msgid "Extend the installation beyond the currently selected device"
 msgid_plural "Extend the installation beyond the current %d devices"
-msgstr[0] "Laajenna asennusta tällä hetkellä valitun laitteen ulkopuolelle"
-msgstr[1] "Laajenna asennusta nykyisen %d laitteen ulkopuolelle"
+msgstr[0] "Laajenna asennus tällä hetkellä valitun %d laitteen ulkopuolelle"
+msgstr[1] "Laajenna asennus nykyisten %d laitteen ulkopuolelle"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:86
 #, javascript-format
 msgid "Extend the installation beyond the currently selected disk"
 msgid_plural "Extend the installation beyond the current %d disks"
-msgstr[0] "Laajenna asennusta tällä hetkellä valitun levyn ulkopuolelle"
-msgstr[1] "Laajenna asennusta nykyisen %d levyn ulkopuolelle"
+msgstr[0] "Laajenna asennus tällä hetkellä valitun levyn ulkopuolelle"
+msgstr[1] "Laajenna asennus nykyisten %d levyn ulkopuolelle"
 
 #: src/components/storage/ConfigureDeviceMenu.tsx:94
 msgid "Start configuring a basic installation"
@@ -3723,7 +3723,7 @@ msgstr[1] "Määritystä on mukautettava seuraavien ongelmien ratkaisemiseksi."
 
 #: src/components/storage/FixableConfigInfo.tsx:55
 msgid "The configuration is not valid to install the system"
-msgstr "Määritys ei kelpaa järjestelmän asentamiseen."
+msgstr "Määritys ei kelpaa järjestelmän asentamiseen"
 
 #. TRANSLATORS: opens a dialog listing the problems of the storage
 #. settings. Keep the ellipsis: it says the button opens a dialog.
@@ -4029,10 +4029,10 @@ msgid_plural ""
 "Includes non-destructive reductions of %1$d partitions affecting at least "
 "%2$s."
 msgstr[0] ""
-"Sisältää %d osion tuhoamattoman pienentämisen, mikä vaikuttaa "
+"Sisältää %1$d osion tuhoamattoman pienentämisen, mikä vaikuttaa "
 "käyttöjärjestelmään %2$s."
 msgstr[1] ""
-"Sisältää %d osion tuhoamattoman pienentämisen, mikä vaikuttaa ainakin "
+"Sisältää %1$d osion tuhoamattoman pienentämisen, mikä vaikuttaa ainakin "
 "käyttöjärjestelmiin %2$s."
 
 #. TRANSLATORS: %d is the number of partitions being made smaller.
