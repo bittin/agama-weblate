@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-23 09:14+0000\n"
+"PO-Revision-Date: 2026-12-24 11:14+0000\n"
 "Last-Translator: Luna  Jernberg <bittin@opensuse.org>\n"
 "Language-Team: Swedish <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/sv/>\n"
@@ -417,6 +417,16 @@ msgid ""
 "If an editor is not specified, it honors the EDITOR environment variable. It "
 "falls back to `/usr/bin/vi` as a last resort."
 msgstr ""
+"Ändringarna tillämpas inte om redigeraren avslutas med en felkod.\n"
+"\n"
+"Om det redigerade innehållet inte är giltigt, eller om konfigurationen inte "
+"kan tillämpas, visas ett felmeddelande och du kan välja att öppna "
+"redigeraren igen med dina ändringar. Om du väljer att avsluta sparas "
+"innehållet i en temporär fil (som endast du kan läsa), och sökvägen till "
+"filen visas. Du kan återuppta redigeringen senare med flaggan --resume.\n"
+"\n"
+"Om ingen redigerare anges används miljövariabeln EDITOR. Som en sista utväg "
+"används `/usr/bin/vi`."
 
 #. TRANSLATORS: CLI help for: agama config edit --editor <EDITOR>
 #: agama-cli/src/config.rs:206
@@ -429,6 +439,8 @@ msgid ""
 "Start editing from a file saved by a previous run instead of the current "
 "configuration"
 msgstr ""
+"Börja redigera från en fil som sparats av en tidigare körning istället för "
+"den aktuella konfigurationen"
 
 #: agama-cli/src/config.rs:240
 msgid "It is not a valid JSON file"
@@ -436,9 +448,8 @@ msgstr "Det är inte en giltig JSON-fil"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:271
-#, fuzzy
 msgid "Could not read {0}"
-msgstr "Kunde inte läsa från förråd"
+msgstr "Kunde inte läsa {0}"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:529
@@ -447,20 +458,21 @@ msgid ""
 "\"agama config edit --resume {0}\" to continue editing them and remove the "
 "file when you do not need it anymore"
 msgstr ""
+"Konfigurationen tillämpades inte. Dina ändringar sparades i {0}. Använd ”"
+"agama config edit --resume {0}” för att fortsätta redigera dem, och ta bort "
+"filen när du inte längre behöver den"
 
 #: agama-cli/src/config.rs:539
-#, fuzzy
 msgid "The content is not valid JSON"
-msgstr "Det är inte en giltig JSON-fil"
+msgstr "Innehållet är inte giltig JSON"
 
 #: agama-cli/src/config.rs:591
-#, fuzzy
 msgid "Error"
-msgstr "Fel:"
+msgstr "Fel"
 
 #: agama-cli/src/config.rs:593
 msgid "Do you want to edit the content again?"
-msgstr ""
+msgstr "Vill du redigera innehållet igen?"
 
 #. TRANSLATORS: CLI help for: agama
 #: agama-cli/src/lib.rs:92
