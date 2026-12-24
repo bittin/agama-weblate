@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:41+0000\n"
+"POT-Creation-Date: 2026-12-24 13:53+0000\n"
 "PO-Revision-Date: 2026-12-11 21:13+0000\n"
 "Last-Translator: Background update <noreply-weblate-update@weblate.org>\n"
 "Language-Team: Greek <https://l10n.opensuse.org/projects/agama/agama-web/el/"
@@ -508,7 +508,7 @@ msgstr "Εισαγωγή συνθηματικού"
 msgid "Log in"
 msgstr "Σύνδεση"
 
-#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:207 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "Πίσω"
 

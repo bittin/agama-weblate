@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:41+0000\n"
+"POT-Creation-Date: 2026-12-24 13:53+0000\n"
 "PO-Revision-Date: 2026-12-24 06:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -506,7 +506,7 @@ msgstr "パスワード入力"
 msgid "Log in"
 msgstr "ログイン"
 
-#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:207 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "戻る"
 
@@ -3769,7 +3769,8 @@ msgstr "ボリュームグループに対する名前を入力してください
 #: src/components/storage/LvmPage.tsx:104
 #, javascript-format
 msgid "Volume group %s already exists. Enter a different name."
-msgstr "ボリュームグループ %s は既に存在しています。別の名前を入力してください。"
+msgstr ""
+"ボリュームグループ %s は既に存在しています。別の名前を入力してください。"
 
 #: src/components/storage/LvmPage.tsx:110
 msgid "Select at least one disk."
@@ -6320,7 +6321,8 @@ msgstr "%1$s は既に %2$s に割り当て済みです"
 #, javascript-format
 msgid ""
 "%1$s is already assigned to a new logical volume in the volume group %2$s"
-msgstr "%1$s は既にボリュームグループ %2$s 内の新しい論理ボリュームに割り当て済みです"
+msgstr ""
+"%1$s は既にボリュームグループ %2$s 内の新しい論理ボリュームに割り当て済みです"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "root"), %3$s its
 #. volume group (e.g. "system").
@@ -6339,7 +6341,8 @@ msgstr ""
 #, javascript-format
 msgid ""
 "%1$s is already assigned to the logical volume %2$s in the volume group %3$s"
-msgstr "%1$s は既にボリュームグループ %3$s 内の論理ボリューム %2$s に割り当て済みです"
+msgstr ""
+"%1$s は既にボリュームグループ %3$s 内の論理ボリューム %2$s に割り当て済みです"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -6378,7 +6381,8 @@ msgstr "設定済みの LVM グループが %s に残されます"
 #, javascript-format
 msgid ""
 "%1$s will still contain the LVM group %2$s and any partition needed to boot"
-msgstr "%1$s にはまだ LVM グループ %2$s と起動に必要なパーティションが含まれています"
+msgstr ""
+"%1$s にはまだ LVM グループ %2$s と起動に必要なパーティションが含まれています"
 
 #. TRANSLATORS: %1$s is the name of the volume group and %2$s the name of the disk such as
 #. "sda"
