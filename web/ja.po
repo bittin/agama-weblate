@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 16:41+0000\n"
-"PO-Revision-Date: 2026-12-16 01:14+0000\n"
+"PO-Revision-Date: 2026-12-24 06:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ja/>\n"
@@ -3767,10 +3767,9 @@ msgstr "ボリュームグループに対する名前を入力してください
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/LvmPage.tsx:104
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volume group %s already exists. Enter a different name."
-msgstr ""
-"ボリュームグループ '%s' は既に存在しています。別の名前を入力してください。"
+msgstr "ボリュームグループ %s は既に存在しています。別の名前を入力してください。"
 
 #: src/components/storage/LvmPage.tsx:110
 msgid "Select at least one disk."
@@ -5324,15 +5323,15 @@ msgstr "いくつかの LVM グループ向けに選択済み"
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "It is chosen for booting and for the LVM group %s"
-msgstr "起動用と LVM グループ '%s' 向けに選択済み"
+msgstr "起動用と LVM グループ %s 向けに選択済み"
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:92
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "It is chosen for the LVM group %s"
-msgstr "LVM グループ '%s' 向けに選択済み"
+msgstr "LVM グループ %s 向けに選択済み"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:96
 msgid "It is chosen for booting"
@@ -6318,27 +6317,29 @@ msgstr "%1$s は既に %2$s に割り当て済みです"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to a new logical volume in the volume group %2$s"
-msgstr "%1$s は既に %2$s 内の新しい論理ボリュームに割り当て済みです"
+msgstr "%1$s は既にボリュームグループ %2$s 内の新しい論理ボリュームに割り当て済みです"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "root"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to the new logical volume %2$s in the volume group "
 "%3$s"
-msgstr "%1$s は既に %3$s 内の論理ボリューム %2$s に割り当て済みです"
+msgstr ""
+"%1$s は既にボリュームグループ %3$s 内の新しい論理ボリューム %2$s に割り当て済"
+"みです"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:105
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to the logical volume %2$s in the volume group %3$s"
-msgstr "%1$s は既に %3$s 内の論理ボリューム %2$s に割り当て済みです"
+msgstr "%1$s は既にボリュームグループ %3$s 内の論理ボリューム %2$s に割り当て済みです"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -6374,19 +6375,17 @@ msgstr "設定済みの LVM グループが %s に残されます"
 #. TRANSLATORS: %1$s is the name of the disk, such as "sda" and %2$s the name of the volume
 #. group
 #: src/components/storage/shared/use-retarget.tsx:105
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s will still contain the LVM group %2$s and any partition needed to boot"
-msgstr ""
-"%1$s には起動に必要な設定済み LVM グループ '%2$s' とパーティションが含まれて"
-"います"
+msgstr "%1$s にはまだ LVM グループ %2$s と起動に必要なパーティションが含まれています"
 
 #. TRANSLATORS: %1$s is the name of the volume group and %2$s the name of the disk such as
 #. "sda"
 #: src/components/storage/shared/use-retarget.tsx:114
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The LVM group %1$s will remain at %2$s"
-msgstr "LVM グループ '%1$s' が %2$s に残されます"
+msgstr "LVM グループ %1$s が %2$s に残されます"
 
 #. TRANSLATORS: %s is the name of the disk, such as "sda"
 #: src/components/storage/shared/use-retarget.tsx:122
