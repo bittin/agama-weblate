@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:41+0000\n"
+"POT-Creation-Date: 2026-12-24 13:53+0000\n"
 "PO-Revision-Date: 2026-02-26 19:04+0000\n"
 "Last-Translator: Topalski <fujinami_goops@slmail.me>\n"
 "Language-Team: Bulgarian <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -488,7 +488,7 @@ msgstr ""
 msgid "Log in"
 msgstr ""
 
-#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:207 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr ""
 

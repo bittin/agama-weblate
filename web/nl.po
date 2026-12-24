@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:41+0000\n"
+"POT-Creation-Date: 2026-12-24 13:53+0000\n"
 "PO-Revision-Date: 2026-10-20 11:59+0000\n"
 "Last-Translator: Feike Donia <feikedonia@proton.me>\n"
 "Language-Team: Dutch <https://l10n.opensuse.org/projects/agama/agama-web/nl/"
@@ -495,7 +495,7 @@ msgstr "Wachtwoord invoer"
 msgid "Log in"
 msgstr "Inloggen"
 
-#: src/components/core/MenuButton.tsx:218 src/components/layout/Page.tsx:257
+#: src/components/core/MenuButton.tsx:207 src/components/layout/Page.tsx:257
 msgid "Back"
 msgstr "Terug"
 
