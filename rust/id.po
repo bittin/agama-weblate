@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-18 13:14+0000\n"
+"PO-Revision-Date: 2026-12-24 05:14+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/agama/agama-"
 "rust-master/id/>\n"
@@ -418,6 +418,17 @@ msgid ""
 "If an editor is not specified, it honors the EDITOR environment variable. It "
 "falls back to `/usr/bin/vi` as a last resort."
 msgstr ""
+"Perubahan tidak diterapkan jika editor keluar dengan kode kesalahan.\n"
+"\n"
+"Jika konten yang diedit tidak valid atau konfigurasi tidak dapat diterapkan, "
+"kesalahan akan ditampilkan dan Anda dapat memilih untuk membuka kembali "
+"editor dengan perubahan Anda. Jika Anda memutuskan untuk keluar, konten akan "
+"disimpan ke file sementara (hanya dapat dibaca oleh Anda) dan path-nya akan "
+"ditampilkan. Anda dapat melanjutkan pengeditannya nanti dengan opsi --"
+"resume.\n"
+"\n"
+"Jika editor tidak ditentukan, sistem akan menggunakan variabel lingkungan "
+"EDITOR. Sebagai pilihan terakhir, sistem akan menggunakan `/usr/bin/vi`."
 
 #. TRANSLATORS: CLI help for: agama config edit --editor <EDITOR>
 #: agama-cli/src/config.rs:206
@@ -430,6 +441,8 @@ msgid ""
 "Start editing from a file saved by a previous run instead of the current "
 "configuration"
 msgstr ""
+"Mulai mengedit dari file yang disimpan oleh eksekusi sebelumnya, bukan dari "
+"konfigurasi saat ini"
 
 #: agama-cli/src/config.rs:240
 msgid "It is not a valid JSON file"
@@ -437,9 +450,8 @@ msgstr "Ini bukan berkas JSON yang valid"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:271
-#, fuzzy
 msgid "Could not read {0}"
-msgstr "Tidak dapat membaca repositori"
+msgstr "Tidak dapat membaca {0}"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:529
@@ -448,20 +460,21 @@ msgid ""
 "\"agama config edit --resume {0}\" to continue editing them and remove the "
 "file when you do not need it anymore"
 msgstr ""
+"Konfigurasi tidak diterapkan. Perubahan Anda telah disimpan ke {0}. Gunakan "
+"\"agama config edit --resume {0}\" untuk melanjutkan pengeditan, dan hapus "
+"file tersebut jika sudah tidak diperlukan"
 
 #: agama-cli/src/config.rs:539
-#, fuzzy
 msgid "The content is not valid JSON"
-msgstr "Ini bukan berkas JSON yang valid"
+msgstr "Konten bukan JSON yang valid"
 
 #: agama-cli/src/config.rs:591
-#, fuzzy
 msgid "Error"
-msgstr "Galat:"
+msgstr "Kesalahan"
 
 #: agama-cli/src/config.rs:593
 msgid "Do you want to edit the content again?"
-msgstr ""
+msgstr "Apakah Anda ingin mengedit konten tersebut lagi?"
 
 #. TRANSLATORS: CLI help for: agama
 #: agama-cli/src/lib.rs:92
@@ -998,90 +1011,87 @@ msgstr "Mengonfigurasi modul keamanan"
 #: agama-network/src/issues.rs:144
 msgid ""
 "The network configuration was not applied: the connection {0} is not valid"
-msgstr ""
+msgstr "Konfigurasi jaringan tidak diterapkan: koneksi {0} tidak valid"
 
 #: agama-network/src/issues.rs:151
 msgid "The network configuration was not applied, as it is not valid"
-msgstr ""
+msgstr "Konfigurasi jaringan tidak diterapkan karena tidak valid"
 
 #: agama-network/src/issues.rs:161
 msgid "The network configuration could not be applied"
-msgstr ""
+msgstr "Konfigurasi jaringan tidak dapat diterapkan"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:172
 msgid "The connection {0} could not be removed"
-msgstr ""
+msgstr "Koneksi {0} tidak dapat dihapus"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:186
 msgid "The connection {0} could not be activated"
-msgstr ""
+msgstr "Koneksi {0} tidak dapat diaktifkan"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0", and {1} by
 #. the reason, e.g. "the cable is unplugged".
 #: agama-network/src/issues.rs:206
 msgid "The connection {0} could not be activated: {1}"
-msgstr ""
+msgstr "Koneksi {0} tidak dapat diaktifkan: {1}"
 
 #. TRANSLATORS: reason why a network connection could not be activated; {0} is replaced
 #. by a network device name, e.g. "eth1".
 #: agama-network/src/issues.rs:225
 msgid "the device {0} was not found"
-msgstr ""
+msgstr "perangkat {0} tidak ditemukan"
 
 #: agama-network/src/issues.rs:258
 msgid "the device could not be configured"
-msgstr ""
+msgstr "perangkat tidak dapat dikonfigurasi"
 
 #: agama-network/src/issues.rs:259
 msgid "no IP configuration could be obtained"
-msgstr ""
+msgstr "tidak ada konfigurasi IP yang dapat diperoleh"
 
 #: agama-network/src/issues.rs:260
 msgid "the password or other secrets are missing or wrong"
-msgstr ""
+msgstr "kata sandi atau secret lainnya hilang atau salah"
 
 #: agama-network/src/issues.rs:261
-#, fuzzy
 msgid "the authentication failed"
-msgstr "Validasi schema gagal"
+msgstr "autentikasi gagal"
 
 #: agama-network/src/issues.rs:262
 msgid "the authentication settings are not valid"
-msgstr ""
+msgstr "pengaturan autentikasi tidak valid"
 
 #: agama-network/src/issues.rs:263
-#, fuzzy
 msgid "the authentication service failed"
-msgstr "Skrip konfigurasi gagal"
+msgstr "layanan autentikasi gagal"
 
 #: agama-network/src/issues.rs:264
-#, fuzzy
 msgid "the authentication timed out"
-msgstr "Belum terotentikasi di {0}"
+msgstr "autentikasi kehabisan waktu"
 
 #: agama-network/src/issues.rs:266
 msgid "no address could be obtained via DHCP"
-msgstr ""
+msgstr "tidak ada alamat yang dapat diperoleh melalui DHCP"
 
 #: agama-network/src/issues.rs:268
 msgid "the cable is unplugged"
-msgstr ""
+msgstr "kabel tidak terpasang"
 
 #: agama-network/src/issues.rs:269
 msgid "the wireless network was not found"
-msgstr ""
+msgstr "jaringan nirkabel tidak ditemukan"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:280
 msgid "The connection {0} did not come up in time"
-msgstr ""
+msgstr "Koneksi {0} tidak aktif tepat waktu"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:293
 msgid "The connection {0} could not be deactivated"
-msgstr ""
+msgstr "Koneksi {0} tidak dapat dinonaktifkan"
 
 #: agama-network/src/service.rs:169
 msgid "Writing network configuration"
