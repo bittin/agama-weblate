@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-23 06:14+0000\n"
+"PO-Revision-Date: 2026-12-24 06:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
 "Language-Team: Japanese <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/ja/>\n"
@@ -416,6 +416,17 @@ msgid ""
 "If an editor is not specified, it honors the EDITOR environment variable. It "
 "falls back to `/usr/bin/vi` as a last resort."
 msgstr ""
+"エディタがエラー終了した場合には、変更点は適用されません。\n"
+"\n"
+"また、編集後の内容が正しくないか設定を適用できない場合、エラーメッセージが表"
+"示されて再度エディタを開くかどうかを選択することができます。ここで終了を選択"
+"すると、内容は自分自身のみがアクセスできる一時ファイル内に保存され、その一時"
+"ファイルのパスが表示されます。一時ファイルから編集を再開したい場合は、 --"
+"resume オプションをお使いください。\n"
+"\n"
+"なお、エディタが指定されていない場合は、 EDITOR 環境変数に指定されたエディタ"
+"を起動しようとします。 EDITOR 環境変数も設定されていない場合は、 /usr/bin/vi "
+"を使用します。"
 
 #. TRANSLATORS: CLI help for: agama config edit --editor <EDITOR>
 #: agama-cli/src/config.rs:206
@@ -427,7 +438,7 @@ msgstr "エディタコマンド (必要であれば追加のパラメータも�
 msgid ""
 "Start editing from a file saved by a previous run instead of the current "
 "configuration"
-msgstr ""
+msgstr "現在の設定ではなく、以前の実行時に保存したファイルから編集を再開します"
 
 #: agama-cli/src/config.rs:240
 msgid "It is not a valid JSON file"
@@ -435,9 +446,8 @@ msgstr "JSON ファイルの形式が正しくありません"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:271
-#, fuzzy
 msgid "Could not read {0}"
-msgstr "リポジトリの読み込みができませんでした"
+msgstr "{0} を読み込めません"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:529
@@ -446,20 +456,21 @@ msgid ""
 "\"agama config edit --resume {0}\" to continue editing them and remove the "
 "file when you do not need it anymore"
 msgstr ""
+"設定は適用されませんでした。変更点は {0} に保存されています。編集を再開したい"
+"場合は、 \"agama config edit --resume {0}\" コマンドを実行してください。また"
+"、ファイルが不要な場合は削除してください"
 
 #: agama-cli/src/config.rs:539
-#, fuzzy
 msgid "The content is not valid JSON"
-msgstr "JSON ファイルの形式が正しくありません"
+msgstr "書かれた内容が JSON 書式として正しくありません"
 
 #: agama-cli/src/config.rs:591
-#, fuzzy
 msgid "Error"
-msgstr "エラー:"
+msgstr "エラー"
 
 #: agama-cli/src/config.rs:593
 msgid "Do you want to edit the content again?"
-msgstr ""
+msgstr "この内容から編集をやり直しますか？"
 
 #. TRANSLATORS: CLI help for: agama
 #: agama-cli/src/lib.rs:92
