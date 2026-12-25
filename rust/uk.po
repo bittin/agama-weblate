@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-15 18:14+0000\n"
+"PO-Revision-Date: 2026-12-25 10:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-"
 "rust-master/uk/>\n"
@@ -419,6 +419,17 @@ msgid ""
 "If an editor is not specified, it honors the EDITOR environment variable. It "
 "falls back to `/usr/bin/vi` as a last resort."
 msgstr ""
+"Зміни не застосовуються, якщо редактор завершує роботу з кодом помилки.\n"
+"\n"
+"Якщо відредагований вміст є недійсним або конфігурацію неможливо "
+"застосувати, на екрані з’являється повідомлення про помилку, і Ви можете "
+"вибрати, чи відкрити редактор знову зі своїми змінами. Якщо Ви вирішите "
+"вийти, вміст збережеться у тимчасовому файлі (доступному для читання лише "
+"Вам), і на екрані відобразиться його шлях. Ви можете продовжити редагування "
+"пізніше за допомогою опції --resume.\n"
+"\n"
+"Якщо редактор не вказано, буде використано значення змінної середовища "
+"EDITOR. У крайньому випадку застосовано `/usr/bin/vi`."
 
 #. TRANSLATORS: CLI help for: agama config edit --editor <EDITOR>
 #: agama-cli/src/config.rs:206
@@ -431,6 +442,8 @@ msgid ""
 "Start editing from a file saved by a previous run instead of the current "
 "configuration"
 msgstr ""
+"Почати редагування на основі файлу, збереженого під час попереднього "
+"запуску, а не на основі поточної конфігурації"
 
 #: agama-cli/src/config.rs:240
 msgid "It is not a valid JSON file"
@@ -438,9 +451,8 @@ msgstr "Це недійсний файл JSON"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:271
-#, fuzzy
 msgid "Could not read {0}"
-msgstr "Не вдалося прочитати репозиторії"
+msgstr "Не вдалося прочитати {0}"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:529
@@ -449,20 +461,21 @@ msgid ""
 "\"agama config edit --resume {0}\" to continue editing them and remove the "
 "file when you do not need it anymore"
 msgstr ""
+"Конфігурація не була застосована. Ваші зміни було збережено у файлі {0}. "
+"Скористайтеся командою «agama config edit --resume {0}», щоб продовжити їх "
+"редагування, а коли файл більше не знадобиться, видаліть його"
 
 #: agama-cli/src/config.rs:539
-#, fuzzy
 msgid "The content is not valid JSON"
-msgstr "Це недійсний файл JSON"
+msgstr "Це недійсний вміст JSON"
 
 #: agama-cli/src/config.rs:591
-#, fuzzy
 msgid "Error"
-msgstr "Помилка:"
+msgstr "Помилка"
 
 #: agama-cli/src/config.rs:593
 msgid "Do you want to edit the content again?"
-msgstr ""
+msgstr "Бажаєте знову відредагувати вміст?"
 
 #. TRANSLATORS: CLI help for: agama
 #: agama-cli/src/lib.rs:92
@@ -998,90 +1011,87 @@ msgstr "Налаштування модуля безпеки"
 #: agama-network/src/issues.rs:144
 msgid ""
 "The network configuration was not applied: the connection {0} is not valid"
-msgstr ""
+msgstr "Конфігурація мережі не була застосована: з’єднання {0} є недійсним"
 
 #: agama-network/src/issues.rs:151
 msgid "The network configuration was not applied, as it is not valid"
-msgstr ""
+msgstr "Налаштування мережі не було застосовано, оскільки воно є недійсним"
 
 #: agama-network/src/issues.rs:161
 msgid "The network configuration could not be applied"
-msgstr ""
+msgstr "Не вдалося застосувати налаштування мережі"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:172
 msgid "The connection {0} could not be removed"
-msgstr ""
+msgstr "Не вдалося видалити з’єднання {0}"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:186
 msgid "The connection {0} could not be activated"
-msgstr ""
+msgstr "Не вдалося активувати з'єднання {0}"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0", and {1} by
 #. the reason, e.g. "the cable is unplugged".
 #: agama-network/src/issues.rs:206
 msgid "The connection {0} could not be activated: {1}"
-msgstr ""
+msgstr "Не вдалося активувати з’єднання {0}: {1}"
 
 #. TRANSLATORS: reason why a network connection could not be activated; {0} is replaced
 #. by a network device name, e.g. "eth1".
 #: agama-network/src/issues.rs:225
 msgid "the device {0} was not found"
-msgstr ""
+msgstr "пристрій {0} не знайдено"
 
 #: agama-network/src/issues.rs:258
 msgid "the device could not be configured"
-msgstr ""
+msgstr "не вдалося налаштувати пристрій"
 
 #: agama-network/src/issues.rs:259
 msgid "no IP configuration could be obtained"
-msgstr ""
+msgstr "не вдалося отримати дані про конфігурацію IP-адреси"
 
 #: agama-network/src/issues.rs:260
 msgid "the password or other secrets are missing or wrong"
-msgstr ""
+msgstr "пароль або інші секретні дані відсутні або вказані неправильно"
 
 #: agama-network/src/issues.rs:261
-#, fuzzy
 msgid "the authentication failed"
-msgstr "Помилка перевірки схеми"
+msgstr "аутентифікація не вдалася"
 
 #: agama-network/src/issues.rs:262
 msgid "the authentication settings are not valid"
-msgstr ""
+msgstr "параметри автентифікації є недійсними"
 
 #: agama-network/src/issues.rs:263
-#, fuzzy
 msgid "the authentication service failed"
-msgstr "Сценарій конфігурації завершився з помилкою"
+msgstr "сталася помилка у службі автентифікації"
 
 #: agama-network/src/issues.rs:264
-#, fuzzy
 msgid "the authentication timed out"
-msgstr "Не авторизовано в {0}"
+msgstr "час очікування автентифікації закінчився"
 
 #: agama-network/src/issues.rs:266
 msgid "no address could be obtained via DHCP"
-msgstr ""
+msgstr "не вдалося отримати адресу через DHCP"
 
 #: agama-network/src/issues.rs:268
 msgid "the cable is unplugged"
-msgstr ""
+msgstr "кабель від'єднано"
 
 #: agama-network/src/issues.rs:269
 msgid "the wireless network was not found"
-msgstr ""
+msgstr "бездротову мережу не вдалося знайти"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:280
 msgid "The connection {0} did not come up in time"
-msgstr ""
+msgstr "З'єднання {0} не було встановлено вчасно"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:293
 msgid "The connection {0} could not be deactivated"
-msgstr ""
+msgstr "Не вдалося вимкнути з’єднання {0}"
 
 #: agama-network/src/service.rs:169
 msgid "Writing network configuration"
