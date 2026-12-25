@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:53+0000\n"
-"PO-Revision-Date: 2026-12-20 20:14+0000\n"
+"PO-Revision-Date: 2026-12-25 10:14+0000\n"
 "Last-Translator: Eugene Krater <lachend@gmail.com>\n"
 "Language-Team: Ukrainian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "uk/>\n"
@@ -3810,9 +3810,9 @@ msgstr "Введіть назву групи томів."
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/LvmPage.tsx:104
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volume group %s already exists. Enter a different name."
-msgstr "Група томів „%s“ вже існує. Введіть іншу назву."
+msgstr "Група томів %s вже існує. Введіть іншу назву."
 
 #: src/components/storage/LvmPage.tsx:110
 msgid "Select at least one disk."
@@ -4518,57 +4518,57 @@ msgid "Free space"
 msgstr "Вільне місце"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:570
-#, fuzzy
 msgid "All the content of the device will be deleted"
-msgstr "Весь вміст буде видалений"
+msgstr "Весь вміст пристрою буде видалений"
 
 #: src/components/storage/device-details/CurrentContentSection.tsx:572
 msgid "Use if needed"
-msgstr ""
+msgstr "Застосувати при необхідності"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:74
-#, fuzzy
 msgid "Logical volumes for the new system"
-msgstr "Логічні томи для %s"
+msgstr "Логічні томи для нової системи"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:84
 msgid ""
 "Define the logical volumes, existing volumes can be deleted or reduced to "
 "make space for the new system or can be used by it."
 msgstr ""
+"Задайте логічні томи; існуючі томи можна видалити або зменшити, щоб "
+"звільнити місце для нової системи, або ж вони можуть бути використані цією "
+"системою."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:88
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:99
-#, fuzzy
 msgid "Current logical volumes"
-msgstr "Налаштувати логічний том"
+msgstr "Поточні логічні томи"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:97
-#, fuzzy
 msgid "Define logical volumes for the new system."
-msgstr "Логічні томи ще не задано"
+msgstr "Задайте логічні томи для нової системи."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:100
-#, fuzzy
 msgid "No logical volumes detected."
-msgstr "Деякі логічні томи можуть бути видалені"
+msgstr "Логічних томів не виявлено."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:109
-#, fuzzy
 msgid ""
 "Customize how the new volume group will be created and define its logical "
 "volumes."
-msgstr "Виберіть групу томів, щоб задати логічні томи"
+msgstr ""
+"Налаштуйте параметри створення нової групи томів та задайте її логічні томи."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:111
 msgid "Properties"
-msgstr ""
+msgstr "Властивості"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:124
 msgid ""
 "Customize how the system will use this disk, any current content may be "
 "affected."
 msgstr ""
+"Налаштуйте спосіб використання цього диска системою; це може вплинути на "
+"наявний вміст."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:132
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:142
@@ -4580,21 +4580,22 @@ msgstr "Файлова система"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:146
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:172
-#, fuzzy
 msgid "Current partitions"
-msgstr "Налаштувати розділ"
+msgstr "Поточні розділи"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:166
 msgid ""
 "Customize how this disk will be used, existing partitions can be deleted or "
 "reduced to make space for the new system or can be used by it."
 msgstr ""
+"Налаштуйте спосіб використання цього диска: існуючі розділи можна видалити "
+"або зменшити, щоб звільнити місце для нової системи, або ж залишити їх для "
+"використання новою системою."
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:169
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:182
-#, fuzzy
 msgid "Partitions for the new system"
-msgstr "Розділи і файлові системи"
+msgstr "Розділи для нової системи"
 
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:198
 #: src/components/storage/device-details/DeviceDetailsBody.tsx:208
@@ -4606,7 +4607,7 @@ msgstr "Використання"
 #: src/components/storage/device-details/ExistingContent.tsx:61
 #, javascript-format
 msgid "%s file system: [it will be deleted and its data lost]."
-msgstr ""
+msgstr "Файлова система %s: [вона буде видалена, а її дані — втрачені]."
 
 #. TRANSLATORS: %s is a file system type, like "Ext4"
 #: src/components/storage/device-details/ExistingContent.tsx:72
@@ -4999,22 +5000,22 @@ msgstr[2] "[%1$d логічних томів]: усі будуть змонто�
 #. TRANSLATORS: %1$d is the total. Keep the brackets (bold text). "Mounted" means used
 #. as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:233
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d partition]: it will be mounted."
 msgid_plural "[%1$d partitions]: all will be mounted."
-msgstr[0] "Буде змонтовано такий розділ."
-msgstr[1] "Будуть змонтовані такі розділи."
-msgstr[2] "Будуть змонтовані такі розділи."
+msgstr[0] "[%1$d розділ]: він буде змонтований."
+msgstr[1] "[%1$d розділи]: їх буде змонтовано."
+msgstr[2] "[%1$d розділів]: усі будуть змонтовані."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
 #: src/components/storage/device-details/current-content-summary.ts:246
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "[%1$d logical volume]: %2$d will be mounted."
 msgid_plural "[%1$d logical volumes]: %2$d will be mounted."
-msgstr[0] "Логічний том буде видалений"
-msgstr[1] "Логічний том буде видалений"
-msgstr[2] "Логічний том буде видалений"
+msgstr[0] "[%1$d логічний том]: %2$d буде змонтований."
+msgstr[1] "[%1$d логічних томи]: %2$d буде змонтовано."
+msgstr[2] "[%1$d логічних томів]: %2$d буде змонтовано."
 
 #. TRANSLATORS: %1$d is the total, %2$d the mounted ones. Keep the brackets (bold text).
 #. "Mounted" means used as is, keeping its data.
