@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:53+0000\n"
-"PO-Revision-Date: 2026-12-16 23:14+0000\n"
+"PO-Revision-Date: 2026-12-25 23:14+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
-"Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-web/de/"
-">\n"
+"Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-web/"
+"de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -3769,9 +3769,8 @@ msgstr[1] ""
 "beheben:"
 
 #: src/components/storage/FixableConfigInfo.tsx:55
-#, fuzzy
 msgid "The configuration is not valid to install the system"
-msgstr "Das Gerät ändern, auf dem das System installiert werden soll"
+msgstr "Die Konfiguration ist für die Installation des Systems ungültig"
 
 #. TRANSLATORS: opens a dialog listing the problems of the storage
 #. settings. Keep the ellipsis: it says the button opens a dialog.
