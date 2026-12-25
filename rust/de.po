@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-04 06:13+0000\n"
+"PO-Revision-Date: 2026-12-25 23:14+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: agama-autoinstall/src/auto_loader.rs:167
 msgid ""
@@ -440,6 +440,8 @@ msgid ""
 "Start editing from a file saved by a previous run instead of the current "
 "configuration"
 msgstr ""
+"Beginnen Sie die Bearbeitung anhand einer Datei, die bei einem früheren "
+"Durchlauf gespeichert wurde, anstatt anhand der aktuellen Konfiguration"
 
 #: agama-cli/src/config.rs:240
 msgid "It is not a valid JSON file"
@@ -447,9 +449,8 @@ msgstr "Es ist keine gültige JSON-Datei"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:271
-#, fuzzy
 msgid "Could not read {0}"
-msgstr "Repositorys konnten nicht gelesen werden"
+msgstr "{0} konnte nicht gelesen werden"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:529
@@ -458,20 +459,22 @@ msgid ""
 "\"agama config edit --resume {0}\" to continue editing them and remove the "
 "file when you do not need it anymore"
 msgstr ""
+"Die Konfiguration wurde nicht übernommen. Ihre Änderungen wurden unter {0} "
+"gespeichert. Verwenden Sie den Befehl „agama config edit --resume {0}“, um "
+"die Bearbeitung fortzusetzen, und löschen Sie die Datei, sobald Sie sie "
+"nicht mehr benötigen"
 
 #: agama-cli/src/config.rs:539
-#, fuzzy
 msgid "The content is not valid JSON"
-msgstr "Es ist keine gültige JSON-Datei"
+msgstr "Der Inhalt ist kein gültiges JSON"
 
 #: agama-cli/src/config.rs:591
-#, fuzzy
 msgid "Error"
-msgstr "Fehler:"
+msgstr "Fehler"
 
 #: agama-cli/src/config.rs:593
 msgid "Do you want to edit the content again?"
-msgstr ""
+msgstr "Möchten Sie den Inhalt noch einmal bearbeiten?"
 
 #. TRANSLATORS: CLI help for: agama
 #: agama-cli/src/lib.rs:92
@@ -1007,101 +1010,99 @@ msgstr "Bootloader-Einstellungen speichern"
 
 #: agama-manager/src/actions.rs:739
 msgid "Preparing the software proposal"
-msgstr "Softwareangebot wird vorbereitet"
+msgstr "Softwareangebot vorbereiten"
 
 #: agama-manager/src/actions.rs:777
-#, fuzzy
 msgid "Configuring the security module"
-msgstr "System wird konfiguriert"
+msgstr "Sicherheitsmodul konfigurieren"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:144
 msgid ""
 "The network configuration was not applied: the connection {0} is not valid"
 msgstr ""
+"Die Netzwerkkonfiguration wurde nicht übernommen: Die Verbindung {0} ist "
+"ungültig"
 
 #: agama-network/src/issues.rs:151
 msgid "The network configuration was not applied, as it is not valid"
-msgstr ""
+msgstr "Die Netzwerkkonfiguration wurde nicht übernommen, da sie ungültig ist"
 
 #: agama-network/src/issues.rs:161
 msgid "The network configuration could not be applied"
-msgstr ""
+msgstr "Die Netzwerkkonfiguration konnte nicht übernommen werden"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:172
 msgid "The connection {0} could not be removed"
-msgstr ""
+msgstr "Die Verbindung {0} konnte nicht entfernt werden"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:186
 msgid "The connection {0} could not be activated"
-msgstr ""
+msgstr "Die Verbindung {0} konnte nicht aktiviert werden"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0", and {1} by
 #. the reason, e.g. "the cable is unplugged".
 #: agama-network/src/issues.rs:206
 msgid "The connection {0} could not be activated: {1}"
-msgstr ""
+msgstr "Die Verbindung {0} konnte nicht aktiviert werden: {1}"
 
 #. TRANSLATORS: reason why a network connection could not be activated; {0} is replaced
 #. by a network device name, e.g. "eth1".
 #: agama-network/src/issues.rs:225
 msgid "the device {0} was not found"
-msgstr ""
+msgstr "das Gerät {0} wurde nicht gefunden"
 
 #: agama-network/src/issues.rs:258
 msgid "the device could not be configured"
-msgstr ""
+msgstr "das Gerät konnte nicht konfiguriert werden"
 
 #: agama-network/src/issues.rs:259
 msgid "no IP configuration could be obtained"
-msgstr ""
+msgstr "es konnte keine IP-Konfiguration abgerufen werden"
 
 #: agama-network/src/issues.rs:260
 msgid "the password or other secrets are missing or wrong"
-msgstr ""
+msgstr "das Passwort oder andere Geheimnisse fehlen oder sind falsch"
 
 #: agama-network/src/issues.rs:261
-#, fuzzy
 msgid "the authentication failed"
-msgstr "Fehler bei der Schemavalidierung"
+msgstr "die Authentifizierung ist fehlgeschlagen"
 
 #: agama-network/src/issues.rs:262
 msgid "the authentication settings are not valid"
-msgstr ""
+msgstr "die Authentifizierungseinstellungen sind ungültig"
 
 #: agama-network/src/issues.rs:263
-#, fuzzy
 msgid "the authentication service failed"
-msgstr "Konfigurationsskript fehlgeschlagen"
+msgstr "der Authentifizierungsdienst ist fehlgeschlagen"
 
 #: agama-network/src/issues.rs:264
-#, fuzzy
 msgid "the authentication timed out"
-msgstr "Nicht authentifiziert in {0}"
+msgstr "die Authentifizierung ist abgelaufen"
 
 #: agama-network/src/issues.rs:266
 msgid "no address could be obtained via DHCP"
-msgstr ""
+msgstr "über DHCP konnte keine Adresse bezogen werden"
 
 #: agama-network/src/issues.rs:268
 msgid "the cable is unplugged"
-msgstr ""
+msgstr "das Kabel ist ausgesteckt"
 
 #: agama-network/src/issues.rs:269
 msgid "the wireless network was not found"
-msgstr ""
+msgstr "das Drahtlosnetzwerk wurde nicht gefunden"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:280
 msgid "The connection {0} did not come up in time"
-msgstr ""
+msgstr "Die Verbindung {0} kam nicht rechtzeitig zustande"
 
 #. TRANSLATORS: {0} is replaced by a network connection ID, e.g. "eth0".
 #: agama-network/src/issues.rs:293
 msgid "The connection {0} could not be deactivated"
-msgstr ""
+msgstr "Die Verbindung {0} konnte nicht deaktiviert werden"
 
 #: agama-network/src/service.rs:169
 msgid "Writing network configuration"
