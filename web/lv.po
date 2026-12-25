@@ -8,15 +8,17 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:53+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 17:43+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/agama/agama-web/"
+"lv/>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. TRANSLATORS: accessible name for the button that opens the appearance settings
 #: src/components/core/AppearanceSettings.tsx:63
@@ -81,7 +83,7 @@ msgstr ""
 #. TRANSLATORS: short label for the option shown in the UI
 #: src/components/core/AppearanceSettings.tsx:117
 msgid "Standard"
-msgstr ""
+msgstr "Standarta"
 
 #. TRANSLATORS: accessible name for the normal contrast option
 #: src/components/core/AppearanceSettings.tsx:119
@@ -274,7 +276,7 @@ msgstr ""
 
 #: src/components/core/InstallationFinished.tsx:68
 msgid "You can reboot the machine to log in to the new system."
-msgstr ""
+msgstr "Varat pārstartēt datoru, lai pierakstītos jaunajā sistēmā."
 
 #: src/components/core/InstallationFinished.tsx:75
 msgid "Installation complete"
@@ -474,7 +476,7 @@ msgstr ""
 #: src/components/users/authentication-form/RootAuthFields.tsx:52
 #: src/components/users/authentication-form/RootAuthFields.tsx:83
 msgid "Password"
-msgstr ""
+msgstr "Parole"
 
 #: src/components/core/LoginPage.tsx:105
 msgid "Password input"
@@ -576,7 +578,7 @@ msgstr ""
 #: src/components/software/SoftwarePage.tsx:394
 #: src/components/software/patterns-form/Form.tsx:363
 msgid "Software"
-msgstr ""
+msgstr "Programmatūra"
 
 #. TRANSLATORS: breadcrumb label for the storage configuration section
 #. TRANSLATORS: breadcrumb label for the storage configuration section.
@@ -598,7 +600,7 @@ msgstr ""
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:190
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "Storage"
-msgstr ""
+msgstr "Krātuve"
 
 #. TRANSLATORS: breadcrumb label for the network configuration section.
 #: src/components/core/ProgressStatusMonitor.tsx:43
@@ -610,11 +612,11 @@ msgstr ""
 #: src/components/network/connection-form/Form.tsx:415
 #: src/components/overview/NetworkSummary.tsx:149
 msgid "Network"
-msgstr ""
+msgstr "Tīkls"
 
 #: src/components/core/ProgressStatusMonitor.tsx:44
 msgid "Localization"
-msgstr ""
+msgstr "Lokalizācija"
 
 #: src/components/core/ProgressStatusMonitor.tsx:53
 #, javascript-format
@@ -1245,7 +1247,7 @@ msgstr ""
 #: src/components/network/WifiConnectionForm.tsx:156
 #: src/components/network/WifiConnectionForm.tsx:159
 msgid "Security"
-msgstr ""
+msgstr "Drošība"
 
 #. TRANSLATORS: table header for a DASD devices table
 #. TRANSLATORS: table header for a zFCP devices table.
@@ -2586,7 +2588,7 @@ msgstr ""
 #: src/components/overview/SystemInformationSection.tsx:61
 #: src/utils/network.ts:63 src/utils/network.ts:81 src/utils/network.ts:203
 msgid "Unknown"
-msgstr ""
+msgstr "Nezināms"
 
 #: src/components/overview/SystemInformationSection.tsx:80
 msgid "IPs"
@@ -3001,12 +3003,12 @@ msgstr ""
 
 #: src/components/questions/GenericQuestion.tsx:50
 msgid "Question"
-msgstr ""
+msgstr "Jautājums"
 
 #. TRANSLATORS: field label for location of configuration file
 #: src/components/questions/LoadConfigRetryQuestion.tsx:62
 msgid "Location"
-msgstr ""
+msgstr "Atrašanās vieta"
 
 #. TRANSLATORS: help text in popup to clarify what user should do
 #: src/components/questions/LoadConfigRetryQuestion.tsx:74
@@ -3066,7 +3068,7 @@ msgstr ""
 
 #: src/components/questions/TechnicalDetails.tsx:61
 msgid "Technical details"
-msgstr ""
+msgstr "Tehniskā informācija"
 
 #: src/components/questions/TechnicalDetails.tsx:65
 #: src/components/questions/TechnicalDetails.tsx:72
@@ -3631,7 +3633,7 @@ msgstr ""
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:59
 #: src/components/storage/iscsi/TargetLoginPage.tsx:303
 msgid "iSCSI"
-msgstr ""
+msgstr "iSCSI"
 
 #. TRANSLATORS: Option to decide which physical volumes create for an LVM
 #: src/components/storage/LvmPage.tsx:62
@@ -3990,7 +3992,7 @@ msgstr ""
 
 #: src/components/storage/dasd/DASDPage.tsx:72
 msgid "DASD"
-msgstr ""
+msgstr "DASD"
 
 #: src/components/storage/dasd/DASDTable.tsx:123
 msgid "Active"
@@ -4010,7 +4012,7 @@ msgstr ""
 #: src/components/storage/iscsi/TargetsTable.tsx:468
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:298
 msgid "Yes"
-msgstr ""
+msgstr "Jā"
 
 #: src/components/storage/dasd/DASDTable.tsx:140
 #: src/components/storage/dasd/DASDTable.tsx:540
@@ -4018,7 +4020,7 @@ msgstr ""
 #: src/components/storage/iscsi/TargetsTable.tsx:468
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:298
 msgid "No"
-msgstr ""
+msgstr "Nē"
 
 #: src/components/storage/dasd/DASDTable.tsx:195
 #: src/components/storage/zfcp/ZFCPDevicesTable.tsx:229
@@ -6120,7 +6122,7 @@ msgstr ""
 
 #: src/components/storage/shared/form/SizeFields.tsx:351
 msgid "Value"
-msgstr ""
+msgstr "Vērtība"
 
 #: src/components/storage/shared/form/SizeFields.tsx:362
 #: src/components/storage/shared/form/SizeFields.tsx:376
@@ -6678,7 +6680,7 @@ msgstr ""
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:191
 #: src/components/storage/zfcp/ZFCPPage.tsx:161
 msgid "zFCP"
-msgstr ""
+msgstr "zFCP"
 
 #: src/components/storage/zfcp/ZFCPControllersPage.tsx:192
 #: src/components/storage/zfcp/ZFCPPage.tsx:104
@@ -6774,7 +6776,7 @@ msgstr ""
 #. TRANSLATORS: fieldset legend for hostname configuration
 #: src/components/system/system-form/HostnameFields.tsx:109
 msgid "Hostname"
-msgstr ""
+msgstr "Resursdatora nosaukums"
 
 #. TRANSLATORS: hostname mode option
 #: src/components/system/system-form/HostnameFields.tsx:131
@@ -7035,7 +7037,7 @@ msgstr ""
 #. TRANSLATORS: state of a network device whose connection attempt did not succeed
 #: src/utils/network.ts:96
 msgid "Failed"
-msgstr ""
+msgstr "Neizdevās"
 
 #. TRANSLATORS: link speed of a network device in megabits per second. %d is
 #. replaced by the number, e.g. "100 Mb/s".
