@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:31+0000\n"
-"PO-Revision-Date: 2026-12-17 05:14+0000\n"
+"PO-Revision-Date: 2026-12-26 05:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.opensuse.org/projects/agama/agama-rust-"
 "master/ka/>\n"
@@ -359,9 +359,8 @@ msgstr "ეს სწორი JSON ფაილი არაა"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:271
-#, fuzzy
 msgid "Could not read {0}"
-msgstr "რეპოზიტორიების წაკითხვა შეუძლებელია"
+msgstr "{0}-ის წაკითხვა შეუძლებელია"
 
 #. TRANSLATORS: {0} is a file path
 #: agama-cli/src/config.rs:529
@@ -372,14 +371,12 @@ msgid ""
 msgstr ""
 
 #: agama-cli/src/config.rs:539
-#, fuzzy
 msgid "The content is not valid JSON"
-msgstr "ეს სწორი JSON ფაილი არაა"
+msgstr "შემცველობა სწორი JSON არაა"
 
 #: agama-cli/src/config.rs:591
-#, fuzzy
 msgid "Error"
-msgstr "შეცდომა:"
+msgstr "შეცდომა"
 
 #: agama-cli/src/config.rs:593
 msgid "Do you want to edit the content again?"
@@ -929,23 +926,20 @@ msgid "the password or other secrets are missing or wrong"
 msgstr ""
 
 #: agama-network/src/issues.rs:261
-#, fuzzy
 msgid "the authentication failed"
-msgstr "სქემის გადამოწმება ჩავარდა"
+msgstr "ავთენტიკაცია ჩავარდა"
 
 #: agama-network/src/issues.rs:262
 msgid "the authentication settings are not valid"
 msgstr ""
 
 #: agama-network/src/issues.rs:263
-#, fuzzy
 msgid "the authentication service failed"
-msgstr "მორგების სკრიპტი ჩავარდა"
+msgstr "ავთენტიკაციის სერვისი ჩავარდა"
 
 #: agama-network/src/issues.rs:264
-#, fuzzy
 msgid "the authentication timed out"
-msgstr "{0}-ზე ავთენტიკაცია არ გაგივლიათ"
+msgstr "ავთენტიკაციის მოლოდინის დრო ამოიწურა"
 
 #: agama-network/src/issues.rs:266
 msgid "no address could be obtained via DHCP"
