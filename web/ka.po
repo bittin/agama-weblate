@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:53+0000\n"
-"PO-Revision-Date: 2026-12-17 05:14+0000\n"
+"PO-Revision-Date: 2026-12-26 05:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.opensuse.org/projects/agama/agama-web/"
 "ka/>\n"
@@ -3701,9 +3701,9 @@ msgstr "შეიყვანეთ სახელი ტომების ჯ
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/LvmPage.tsx:104
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Volume group %s already exists. Enter a different name."
-msgstr "ტომების ჯგუფი '%s' უკვე არსებობს. შეიყვანეთ განსხვავებული სახელი."
+msgstr "ტომების ჯგუფი %s უკვე არსებობს. შეიყვანეთ განსხვავებული სახელი."
 
 #: src/components/storage/LvmPage.tsx:110
 msgid "Select at least one disk."
@@ -5231,15 +5231,15 @@ msgstr "ის არჩეულია ზოგიერთი LVM ჯგუ�
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:86
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "It is chosen for booting and for the LVM group %s"
-msgstr "არჩეულია ჩასატვირთად და LVM-ის ჯგუფისთვის '%s'"
+msgstr "არჩეულია ჩასატვირთად და LVM-ის ჯგუფისთვის %s"
 
 #. TRANSLATORS: %s is a volume group name, such as "system"
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:92
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "It is chosen for the LVM group %s"
-msgstr "არჩეულია LVM ჯგუფისთვის '%s'"
+msgstr "არჩეულია LVM ჯგუფისთვის %s"
 
 #: src/components/storage/entries-table/ChangeDeviceMenuItem.tsx:96
 msgid "It is chosen for booting"
@@ -6222,7 +6222,7 @@ msgstr "%1$s უკვე მინიჭებულია %2$s-ზე"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:87
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to a new logical volume in the volume group %2$s"
 msgstr "%1$s უკვე მინიჭებულია ახალ ლოგიკურ ტომზე ჯგუფიდან %2$s"
@@ -6230,7 +6230,7 @@ msgstr "%1$s უკვე მინიჭებულია ახალ ლო�
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "root"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:96
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to the new logical volume %2$s in the volume group "
 "%3$s"
@@ -6239,10 +6239,10 @@ msgstr "%1$s უკვე მინიჭებულია ლოგიკუ�
 #. TRANSLATORS: %1$s is a mount point, %2$s a logical volume (e.g. "home"), %3$s its
 #. volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:105
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s is already assigned to the logical volume %2$s in the volume group %3$s"
-msgstr "%1$s უკვე მინიჭებულია ლოგიკურ ტომზე %2$s ჯგუფიდან %3$s"
+msgstr "%1$s უკვე მინიჭებულია ლოგიკურ ტომზე %2$s ტომების ჯგუფიდან %3$s"
 
 #: src/components/storage/shared/form/validation-helpers.ts:74
 msgid "Mount point is required"
@@ -6280,19 +6280,19 @@ msgstr "მორგებული LVM ჯგუფები დარჩებ
 #. TRANSLATORS: %1$s is the name of the disk, such as "sda" and %2$s the name of the volume
 #. group
 #: src/components/storage/shared/use-retarget.tsx:105
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s will still contain the LVM group %2$s and any partition needed to boot"
 msgstr ""
-"%1$s, მხოლოდ, შეიცავს LVM ჯგუფს '%2$s' და ყველა დანაყოფს, რომელიც "
+"%1$s მაინც შეიცავს LVM ჯგუფს '%2$s' და ყველა დანაყოფს, რომელიც "
 "ჩატვირთვისთვისაა საჭირო"
 
 #. TRANSLATORS: %1$s is the name of the volume group and %2$s the name of the disk such as
 #. "sda"
 #: src/components/storage/shared/use-retarget.tsx:114
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The LVM group %1$s will remain at %2$s"
-msgstr "LVM ჯგუფი '%1$s' დარჩება დისკზე '%2$s'"
+msgstr "LVM ჯგუფი %1$s დარჩება დისკზე %2$s"
 
 #. TRANSLATORS: %s is the name of the disk, such as "sda"
 #: src/components/storage/shared/use-retarget.tsx:122
