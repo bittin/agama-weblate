@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:53+0000\n"
-"PO-Revision-Date: 2026-12-23 21:14+0000\n"
+"PO-Revision-Date: 2026-12-27 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web/"
 "fi/>\n"
@@ -2309,7 +2309,7 @@ msgstr "Jotkin DNS-hakudomainit ovat virheellisiä"
 #: src/components/network/connection-form/validations.ts:256
 #, javascript-format
 msgid "The 'primary' option is only valid for %s modes"
-msgstr "'primary'-vaihtoehto on pätevä vain %s-tiloissa"
+msgstr "\"primary\"-vaihtoehto on kelvollinen vain %s-tiloissa"
 
 #. TRANSLATORS: validation error for the bond device name field.
 #. TRANSLATORS: validation error for the bridge device name field.
