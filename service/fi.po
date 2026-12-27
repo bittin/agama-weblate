@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-11 14:58+0000\n"
-"PO-Revision-Date: 2026-12-23 19:14+0000\n"
+"PO-Revision-Date: 2026-12-27 17:22+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-"
 "service-master/fi/>\n"
@@ -139,7 +139,7 @@ msgstr "Tallennustilavirhe"
 #: service/lib/agama/storage/config_checkers/alias.rb:74
 #, c-format
 msgid "The device with alias '%s' is used by more than one device"
-msgstr "Laitetta aliaksella '%s' käyttää useampi kuin yksi laite"
+msgstr "Laitetta aliaksella \"%s\" käyttää useampi kuin yksi laite"
 
 #. Issue when the device has both filesystem and a user.
 #.
