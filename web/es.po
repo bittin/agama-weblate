@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 11:17+0000\n"
+"POT-Creation-Date: 2026-12-30 10:59+0000\n"
 "PO-Revision-Date: 2026-12-11 21:10+0000\n"
 "Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Spanish <https://l10n.opensuse.org/projects/agama/agama-web/"
@@ -379,7 +379,7 @@ msgstr ""
 #: src/components/form/SubmitButton.tsx:54
 #: src/components/l10n/l10n-form/Form.tsx:112
 #: src/components/layout/Page.tsx:274
-#: src/components/network/connection-form/DeviceSelectorModal.tsx:224
+#: src/components/network/connection-form/DeviceSelectorModal.tsx:223
 #: src/components/storage/dasd/FormatActionHandler.tsx:94
 #: src/components/storage/dasd/FormatActionHandler.tsx:119
 #: src/components/storage/encryption-form/Form.tsx:117
@@ -917,7 +917,7 @@ msgstr ""
 
 #: src/components/form/PreservedValueField.tsx:64
 #: src/components/product/product-selection-form/Form.tsx:67
-#: src/components/storage/DeviceSelectorModal.tsx:320
+#: src/components/storage/DeviceSelectorModal.tsx:319
 #: src/components/storage/iscsi/InitiatorFormPage.tsx:80
 msgid "Change"
 msgstr "Cambiar"
@@ -1439,7 +1439,7 @@ msgstr "Puerta de enlace"
 #: src/components/network/ConnectionDetails.tsx:263
 #: src/components/network/ConnectionDetails.tsx:461
 #: src/components/network/ConnectionsTable.tsx:191
-#: src/components/network/connection-form/DeviceSelectorModal.tsx:185
+#: src/components/network/connection-form/DeviceSelectorModal.tsx:184
 msgid "IP Addresses"
 msgstr "Direcciones IP"
 
@@ -1583,7 +1583,7 @@ msgstr "Nombre"
 #. TRANSLATORS: label for the network connection type field.
 #: src/components/network/ConnectionsTable.tsx:154
 #: src/components/network/ConnectionsTable.tsx:279
-#: src/components/network/connection-form/DeviceSelectorModal.tsx:149
+#: src/components/network/connection-form/DeviceSelectorModal.tsx:148
 #: src/components/network/connection-form/Form.tsx:191
 #: src/components/storage/DeviceSelectorPage.tsx:55
 #: src/components/storage/dasd/DASDTable.tsx:528
@@ -1592,7 +1592,7 @@ msgstr "Tipo"
 
 #: src/components/network/ConnectionsTable.tsx:160
 #: src/components/network/ConnectionsTable.tsx:294
-#: src/components/network/connection-form/DeviceSelectorModal.tsx:168
+#: src/components/network/connection-form/DeviceSelectorModal.tsx:167
 msgid "State"
 msgstr "Estado"
 
@@ -1601,7 +1601,7 @@ msgstr "Estado"
 #. TRANSLATORS: table column with the name of a network device and, below
 #. it, the hardware identifier of its interface.
 #: src/components/network/ConnectionsTable.tsx:166
-#: src/components/network/connection-form/DeviceSelectorModal.tsx:137
+#: src/components/network/connection-form/DeviceSelectorModal.tsx:136
 #: src/components/storage/DrivesTable.tsx:65
 #: src/components/storage/MdRaidsTable.tsx:71
 #: src/components/storage/ProposalResultTable.tsx:144
@@ -2022,20 +2022,20 @@ msgstr "Consulta con detalles..."
 
 #. TRANSLATORS: table column telling whether a network device has a cable
 #. plugged in and, when it does, how fast the link is.
-#: src/components/network/connection-form/DeviceSelectorModal.tsx:163
+#: src/components/network/connection-form/DeviceSelectorModal.tsx:162
 msgid "Link"
 msgstr "Enlace"
 
 #. TRANSLATORS: table column telling which bond or bridge already
 #. uses a network device as one of its ports.
-#: src/components/network/connection-form/DeviceSelectorModal.tsx:177
+#: src/components/network/connection-form/DeviceSelectorModal.tsx:176
 msgid "Used by"
 msgstr "Utilizado por"
 
 #. TRANSLATORS: shown next to the disabled confirmation button
 #. of the network device dialog, when no device is picked.
-#: src/components/network/connection-form/DeviceSelectorModal.tsx:211
-#: src/components/storage/DeviceSelectorModal.tsx:333
+#: src/components/network/connection-form/DeviceSelectorModal.tsx:210
+#: src/components/storage/DeviceSelectorModal.tsx:332
 msgid "Select a device"
 msgstr "Seleccione un dispositivo"
 
@@ -2954,7 +2954,7 @@ msgstr "He leído y acepto los %s"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
 #: src/components/product/product-selection-form/Form.tsx:66
-#: src/components/storage/DeviceSelectorModal.tsx:326
+#: src/components/storage/DeviceSelectorModal.tsx:325
 #, javascript-format
 msgid "Change to %s"
 msgstr "Cambiar a %s"
@@ -3606,68 +3606,68 @@ msgstr ""
 msgid "Rescan devices"
 msgstr "Volver a buscar dispositivos"
 
-#: src/components/storage/DeviceSelectorModal.tsx:320
+#: src/components/storage/DeviceSelectorModal.tsx:319
 msgid "Add"
 msgstr "Añadir"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
-#: src/components/storage/DeviceSelectorModal.tsx:322
+#: src/components/storage/DeviceSelectorModal.tsx:321
 #, javascript-format
 msgid "Add %s"
 msgstr "Añadir %s"
 
 #. TRANSLATORS: %s is replaced by a device label, e.g. "sda (512 GiB)"
-#: src/components/storage/DeviceSelectorModal.tsx:324
+#: src/components/storage/DeviceSelectorModal.tsx:323
 #, javascript-format
 msgid "Keep %s"
 msgstr "Conservar %s"
 
-#: src/components/storage/DeviceSelectorModal.tsx:357
+#: src/components/storage/DeviceSelectorModal.tsx:356
 #: src/components/storage/LvmPage.tsx:230
 msgid "Disks"
 msgstr "Discos"
 
-#: src/components/storage/DeviceSelectorModal.tsx:358
+#: src/components/storage/DeviceSelectorModal.tsx:357
 msgid "RAID"
 msgstr "RAID"
 
-#: src/components/storage/DeviceSelectorModal.tsx:359
+#: src/components/storage/DeviceSelectorModal.tsx:358
 #: src/components/storage/LvmPage.tsx:214
 msgid "LVM"
 msgstr "LVM"
 
-#: src/components/storage/DeviceSelectorModal.tsx:365
+#: src/components/storage/DeviceSelectorModal.tsx:364
 msgid "No disks found"
 msgstr "No se han encontrado discos"
 
-#: src/components/storage/DeviceSelectorModal.tsx:366
+#: src/components/storage/DeviceSelectorModal.tsx:365
 msgid "No disks are available for selection."
 msgstr "No hay discos disponibles para ser seleccionados."
 
-#: src/components/storage/DeviceSelectorModal.tsx:380
+#: src/components/storage/DeviceSelectorModal.tsx:379
 msgid "No RAID devices found"
 msgstr "No se han encontrado dispositivos RAID"
 
-#: src/components/storage/DeviceSelectorModal.tsx:382
+#: src/components/storage/DeviceSelectorModal.tsx:381
 msgid "No software RAID devices are available for selection."
 msgstr ""
 "No hay dispositivos de software RAID disponibles para ser seleccionados."
 
-#: src/components/storage/DeviceSelectorModal.tsx:397
+#: src/components/storage/DeviceSelectorModal.tsx:396
 msgid "No LVM volume groups found"
 msgstr "No se han encontrado grupos de volúmenes LVM"
 
-#: src/components/storage/DeviceSelectorModal.tsx:399
+#: src/components/storage/DeviceSelectorModal.tsx:398
 msgid "No LVM volume groups are available for selection."
 msgstr "No hay grupos de volúmenes LVM disponibles para ser seleccionados."
 
-#: src/components/storage/DeviceSelectorModal.tsx:433
+#: src/components/storage/DeviceSelectorModal.tsx:432
 msgid "Use the tabs to browse disks, RAID devices and LVM volume groups."
 msgstr ""
 "Use las pestañas para explorar discos, dispositivos RAID y grupos de "
 "volúmenes LVM."
 
-#: src/components/storage/DeviceSelectorModal.tsx:435
+#: src/components/storage/DeviceSelectorModal.tsx:434
 #, fuzzy
 msgid "Use the tabs to browse the available devices."
 msgstr ""
